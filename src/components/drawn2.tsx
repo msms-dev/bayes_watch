@@ -4,6 +4,7 @@ import { colors } from '../theme/tokens.ts';
 import { mulberry32 as random } from '../engine/random.ts';
 import { Arrow, Box, drawn, line, Node, series, T } from './drawn.tsx';
 import { drawn3 } from './drawn3.tsx';
+import { drawn4 } from './drawn4.tsx';
 
 // Second batch of drawn "See it" pictures.
 
@@ -508,6 +509,6 @@ export const drawnAliases: Record<string, string> = {
 };
 
 export function drawnFor(id: string) {
-  const all = { ...drawn, ...drawn2, ...drawn3 };
+  const all = { ...drawn, ...drawn2, ...drawn3, ...drawn4 };
   return all[id] ?? (drawnAliases[id] ? all[drawnAliases[id]] : undefined);
 }
