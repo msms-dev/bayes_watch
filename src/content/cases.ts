@@ -232,8 +232,6 @@ export const cases: CaseFile[] = [...baseCases, ...moreCases];
 
 /** Listed in the app as coming soon (from the syllabus Case Files bank). */
 export const comingSoon: { title: string; collection: 'entertainment' | 'classic'; concepts: string; layers: string }[] = [
-  { title: 'Weekly viewing forecasts by title, genre and country', collection: 'entertainment', concepts: 'Hierarchical forecasting · reconciliation · backtesting', layers: '10B' },
-  { title: 'Google Flu Trends overshooting', collection: 'classic', concepts: 'Spurious correlation · overfitting · drift', layers: '1 · 5 · 11' },
 ];
 
 export const caseById: Record<string, CaseFile> = Object.fromEntries(cases.map((c) => [c.id, c]));

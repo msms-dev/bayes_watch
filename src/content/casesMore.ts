@@ -223,4 +223,108 @@ export const moreCases: CaseFile[] = [
       },
     ],
   },
+  {
+    id: 'weekly-hierarchy',
+    collection: 'entertainment',
+    title: 'Weekly viewing forecasts by title, genre and country',
+    summary: 'Three teams forecast at three levels. The numbers don’t add up, and everyone trusts their own.',
+    layers: '10B',
+    concepts: ['hierarchical-forecasting', 'backtesting', 'probabilistic-forecasts'],
+    chapters: [
+      {
+        title: 'They don’t add up',
+        situation: [
+          'The content team forecasts each title. The genre team forecasts each genre. Finance forecasts the total.',
+          'Next week: the titles add up to 9.4m hours, the genres add up to 10.1m, and finance says 10.6m. Planning needs one set of numbers.',
+        ],
+        question: 'What’s the best way to get one consistent set?',
+        choices: [
+          { text: 'Use finance’s total and ignore the rest', correct: false, feedback: 'That gives one number but no breakdown, and throws away the detail the title forecasts contain.' },
+          { text: 'Reconcile: adjust all levels together so they add up, using each level’s information', correct: true, feedback: 'Reconciliation (for example MinT) combines forecasts from every level and adjusts them to be coherent. It’s usually more accurate than any single level alone.' },
+          { text: 'Average the three totals and leave the breakdowns as they are', correct: false, feedback: 'The breakdowns still won’t add up to the new total.' },
+        ],
+        takeaway: 'Forecasts at different levels rarely add up on their own. Reconcile them rather than picking a winner.',
+        concepts: ['hierarchical-forecasting'],
+      },
+      {
+        title: 'Why bottom-up falls short',
+        situation: [
+          'A colleague suggests forecasting only each title and adding them up: "then it always adds up".',
+          'Many titles are small and noisy, with a few hundred hours a week.',
+        ],
+        question: 'What’s the main risk of pure bottom-up here?',
+        choices: [
+          { text: 'None: adding is exact', correct: false, feedback: 'The adding is exact, but the inputs are noisy.' },
+          { text: 'Noisy small-title forecasts miss patterns that are clear at the genre or total level, like holiday effects', correct: true, feedback: 'Aggregates are smoother, so seasonal and trend signals show up better there. Reconciliation lets those signals flow down to titles.' },
+          { text: 'It takes too long to run', correct: false, feedback: 'Speed isn’t the issue; accuracy is.' },
+        ],
+        takeaway: 'Each level sees different patterns. Good hierarchies use them all.',
+        concepts: ['hierarchical-forecasting'],
+      },
+      {
+        title: 'Proving it works',
+        situation: ['Before switching, the head of planning asks how you know reconciliation is better.'],
+        question: 'What evidence should you bring?',
+        choices: [
+          { text: 'Last week’s numbers, where it happened to be closer', correct: false, feedback: 'One week is noise.' },
+          { text: 'A rolling-origin backtest over the past year, comparing errors at every level against the current approach', correct: true, feedback: 'Repeated "train on the past, forecast the next weeks" tests show whether it’s reliably better, and at which levels.' },
+          { text: 'A paper showing reconciliation works in retail', correct: false, feedback: 'Useful background, but your data is what matters.' },
+        ],
+        takeaway: 'Prove forecast changes with backtests on your own history.',
+        concepts: ['backtesting'],
+      },
+    ],
+  },
+  {
+    id: 'flu-trends',
+    collection: 'classic',
+    title: 'Google Flu Trends overshooting',
+    summary: 'Search data predicted flu brilliantly, until it didn’t.',
+    layers: '1 · 5 · 11',
+    concepts: ['correlation', 'multiple-testing', 'overfitting', 'distribution-shift'],
+    chapters: [
+      {
+        title: 'Too good to be true',
+        situation: [
+          'Around 2008, Google Flu Trends estimated flu levels from search queries. Engineers screened tens of millions of search terms and kept the ones whose history best matched past flu data.',
+          'Some of the selected terms were only loosely related to flu, such as seasonal searches that just happened to peak in winter.',
+        ],
+        question: 'What was the main statistical risk in how terms were chosen?',
+        choices: [
+          { text: 'Too little data', correct: false, feedback: 'There was enormous data. The risk came from how much searching was done.' },
+          { text: 'Testing millions of terms guarantees some match flu by chance or only through seasonality', correct: true, feedback: 'With that many candidates, coincidental and season-only matches are inevitable. It’s the multiple comparisons problem at scale.' },
+          { text: 'Search data is always private', correct: false, feedback: 'Privacy matters, but it doesn’t explain the poor predictions.' },
+        ],
+        takeaway: 'Search through enough features and some will fit the past by luck.',
+        concepts: ['multiple-testing', 'correlation'],
+      },
+      {
+        title: 'The overshoot',
+        situation: [
+          'In the 2012–13 season, Flu Trends predicted roughly double the flu doctor visits that official surveillance recorded.',
+          'Heavy media coverage of flu that winter had sent many healthy people searching about it. Google’s search features had also changed over the years.',
+        ],
+        question: 'What went wrong?',
+        choices: [
+          { text: 'There really was twice as much flu', correct: false, feedback: 'Official surveillance data showed otherwise.' },
+          { text: 'The link between searches and flu shifted: behaviour and the search engine changed, but the model assumed the old relationship', correct: true, feedback: 'That’s distribution shift. The model learned a correlation, not a cause, so when people searched for other reasons, it broke.' },
+          { text: 'The model was too simple', correct: false, feedback: 'Complexity wasn’t the issue. Reliance on an unstable correlation was.' },
+        ],
+        takeaway: 'Correlations learned from the past can break when behaviour or measurement changes.',
+        concepts: ['distribution-shift', 'overfitting'],
+      },
+      {
+        title: 'In your work',
+        situation: ['You’re building a model that predicts a title’s audience from social media buzz. It back-tests beautifully on the last two years.'],
+        question: 'What protects you most from a Flu Trends-style failure?',
+        choices: [
+          { text: 'Adding more buzz features', correct: false, feedback: 'More features make it easier to fit the past by chance.' },
+          { text: 'Monitoring live accuracy, combining buzz with stable signals, and watching for shifts like marketing pushes or platform changes', correct: true, feedback: 'Buzz can be driven by things other than real interest. Blend it with steadier inputs and watch for drift.' },
+          { text: 'Trusting the backtest', correct: false, feedback: 'Flu Trends also looked great on past data.' },
+        ],
+        takeaway: 'Treat noisy proxies with suspicion: combine, monitor, and expect drift.',
+        concepts: ['distribution-shift'],
+      },
+    ],
+  },
 ];

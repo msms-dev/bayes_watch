@@ -8,9 +8,9 @@
 - [x] Full syllabus as data: 223 concepts in 20 sections, with prerequisite links for the Atlas
 - [x] Every concept: See it page, 2 auto-generated recall cards, Gym reviews, Atlas node
 - [x] Screens: Home, Atlas, Gym, Case Files, Me (with settings), concept overview, See it, Try it, Play with it, Prove it, Lock it in, layer pages, case chapters
-- [x] **All 223 concepts have full walkthroughs** (plain English, formula with tappable parts and animated build-up, use it when / watch out / not the right tool, recall cards, explain-it-back), 91 with a worked "Try it", 69 with a tappable formula, 78 linked to an interactive playground
+- [x] **All 223 concepts have full walkthroughs** (plain English, formula with tappable parts and animated build-up, use it when / watch out / not the right tool, recall cards, explain-it-back), 113 with a worked "Try it", 91 with a tappable formula, 28 with a drawn picture, 78 linked to an interactive playground
 - [x] 32 interactive playgrounds
-- [x] 9 complete case files: hit show (5 chapters), Bayesian trailer test (3), new-release forecast (4), finale churn (2), watch time vs satisfaction (2), rare-disease test (3), Monty Hall (2), Berkeley admissions (2), bomber armour (2)
+- [x] 11 complete case files: hit show (5 chapters), Bayesian trailer test (3), new-release forecast (4), finale churn (2), watch time vs satisfaction (2), weekly forecasts by title/genre/country (3), rare-disease test (3), Monty Hall (2), Berkeley admissions (2), bomber armour (2), Google Flu Trends (3)
 - [x] Answer options are shuffled (fixed order per question), so the right answer isn’t always in the same place
 - [x] Settings: daily goal, start at See it / Try it, Prove it by default, code appendix (Python / SQL / both), reduce motion, reset
 - [x] Tests: engine maths and content integrity (`npm test`); end-to-end click-through checked in a phone-sized browser
@@ -45,11 +45,10 @@ Walkthroughs added later (sections 8–13 and the second half of 2–7) are comp
 
 ## Next
 
-- [ ] Formulas and worked Try it steps for the compact walkthroughs (biggest gaps: causal inference and forecasting)
-- [ ] Two more case files from the coming-soon list (hierarchical forecasting, Google Flu Trends)
-- [ ] Evening reminder notification (needs `expo-notifications`)
+- [ ] Formulas and worked Try it steps for the remaining compact walkthroughs (causal inference and forecasting now mostly done)
+- [ ] Evening reminder notification (needs `expo-notifications`; local notifications should work in Expo Go on iPhone, but test on the device)
 - [ ] Your-work case files
-- [ ] Hand-drawn See it visuals for more concepts (currently 2 drawn visuals; the rest show the picture as text, and their playground shows the visual)
+- [ ] Drawn See it pictures for more concepts (28 so far, in `src/components/drawn.tsx`; the rest show the picture as text, and their playground shows the visual)
 
 ## Content to spot-check
 
