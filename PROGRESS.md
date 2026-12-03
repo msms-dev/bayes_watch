@@ -8,7 +8,7 @@
 - [x] Full syllabus as data: 223 concepts in 20 sections, with prerequisite links for the Atlas
 - [x] Every concept: See it page, 2 auto-generated recall cards, Gym reviews, Atlas node
 - [x] Screens: Home, Atlas, Gym, Case Files, Me (with settings), concept overview, See it, Try it, Play with it, Prove it, Lock it in, layer pages, case chapters
-- [x] **117 full walkthroughs** (plain English, formula with tappable parts and animated build-up, use it when / watch out / not the right tool, recall cards, explain-it-back), 75 with a worked "Try it", 47 with an interactive playground
+- [x] **All 223 concepts have full walkthroughs** (plain English, formula with tappable parts and animated build-up, use it when / watch out / not the right tool, recall cards, explain-it-back), 75 with a worked "Try it", 78 linked to an interactive playground
 - [x] 32 interactive playgrounds
 - [x] 4 complete case files: hit show (5 chapters), Bayesian trailer test (3), rare-disease test (3), Monty Hall (2)
 - [x] Settings: daily goal, start at See it / Try it, Prove it by default, code appendix (Python / SQL / both), reduce motion, reset
@@ -21,30 +21,30 @@
 | --- | --- |
 | 0 Maths foundations | 9 / 9 |
 | 1 Describing data | 9 / 9 |
-| 2A Probability foundations | 6 / 8 |
-| 2B Bayesian reasoning | 10 / 14 |
-| 2C Distributions | 6 / 17 |
-| 2D Limits, simulation, information | 3 / 7 |
-| 3 Inference | 11 / 12 |
-| 4A Linear algebra | 6 / 9 |
-| 4B Calculus | 5 / 6 |
-| 5 Core ML | 7 / 11 |
-| 6 Supervised models | 8 / 11 |
-| 7 Evaluation | 9 / 12 |
-| 8 Unsupervised | 2 / 9 |
-| 9 Neural networks | 5 / 12 |
-| 10A Causal inference | 6 / 16 |
-| 10B Forecasting | 5 / 19 |
-| 10C Specialist | 0 / 7 |
+| 2A Probability foundations | 8 / 8 |
+| 2B Bayesian reasoning | 14 / 14 |
+| 2C Distributions | 17 / 17 |
+| 2D Limits, simulation, information | 7 / 7 |
+| 3 Inference | 12 / 12 |
+| 4A Linear algebra | 9 / 9 |
+| 4B Calculus | 6 / 6 |
+| 5 Core ML | 11 / 11 |
+| 6 Supervised models | 11 / 11 |
+| 7 Evaluation | 12 / 12 |
+| 8 Unsupervised | 9 / 9 |
+| 9 Neural networks | 12 / 12 |
+| 10A Causal inference | 16 / 16 |
+| 10B Forecasting | 19 / 19 |
+| 10C Specialist | 7 / 7 |
 | 11 Practitioner judgement | 10 / 10 |
-| 12 ML engineering | 0 / 13 |
-| 13 Agentic AI | 0 / 12 |
+| 12 ML engineering | 13 / 13 |
+| 13 Agentic AI | 12 / 12 |
 
-Concepts without a full walkthrough still have a See it page (picture + why it matters) and recall cards, so they can be reviewed in the Gym.
+Walkthroughs added later (sections 8–13 and the second half of 2–7) are compact: plain English, use it when, watch out, not the right tool, one scenario card plus explain-it-back. Earlier ones also have formulas and worked Try it steps.
 
 ## Next
 
-- [ ] Full walkthroughs for the remaining sections (10C, 12 and 13 first, then the rest of 2C, 8 and 10A/10B)
+- [ ] Formulas and worked Try it steps for the compact walkthroughs (biggest gaps: causal inference and forecasting)
 - [ ] More case files (the "coming soon" list in `src/content/cases.ts`), especially forecasting a new release
 - [ ] Evening reminder notification (needs `expo-notifications`)
 - [ ] Your-work case files
