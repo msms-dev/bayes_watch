@@ -61,10 +61,10 @@ export function registerVisual(id: string, render: () => React.ReactElement) {
 export { Frame as VisualFrame };
 
 /** The See it picture: a drawn visual if there is one, otherwise the real-life hook as a card. */
-export function ConceptVisual({ id, conceptId, hook }: { id?: string; conceptId?: string; hook: string }) {
+export function ConceptVisual({ id, conceptId, playground, hook }: { id?: string; conceptId?: string; playground?: string; hook: string }) {
   const V = id ? visuals[id] : undefined;
   if (V) return <V />;
-  const d = conceptId ? drawnFor(conceptId) : undefined;
+  const d = conceptId ? drawnFor(conceptId, playground) : undefined;
   if (d)
     return (
       <View style={{ gap: 8 }}>

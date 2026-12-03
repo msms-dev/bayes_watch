@@ -35,7 +35,7 @@ export default function ConceptOverview() {
         <H1>{c.title}</H1>
         <Soft style={{ fontSize: 15 }}>{c.oneLiner ?? c.hook}</Soft>
       </View>
-      <ConceptVisual id={c.visual} conceptId={c.id} hook={c.hook} />
+      <ConceptVisual id={c.visual} conceptId={c.id} playground={c.playground} hook={c.hook} />
 
       <Card style={{ paddingVertical: 4, gap: 0 }}>
         {stepOrder.map((s, i) => {

@@ -5,6 +5,7 @@ import { mulberry32 as random } from '../engine/random.ts';
 import { Arrow, Box, drawn, line, Node, series, T } from './drawn.tsx';
 import { drawn3 } from './drawn3.tsx';
 import { drawn4 } from './drawn4.tsx';
+import { byPlayground, playgroundOverrides } from './drawn5.tsx';
 
 // Second batch of drawn "See it" pictures.
 
@@ -508,7 +509,9 @@ export const drawnAliases: Record<string, string> = {
   'ate-att-cate': 'potential-outcomes',
 };
 
-export function drawnFor(id: string) {
-  const all = { ...drawn, ...drawn2, ...drawn3, ...drawn4 };
-  return all[id] ?? (drawnAliases[id] ? all[drawnAliases[id]] : undefined);
+const all = { ...drawn, ...drawn2, ...drawn3, ...drawn4, ...playgroundOverrides };
+
+/** The drawn picture for a concept: its own, an alias's, or its playground's. */
+export function drawnFor(id: string, playground?: string) {
+  return all[id] ?? (drawnAliases[id] ? all[drawnAliases[id]] : undefined) ?? (playground ? byPlayground[playground] : undefined);
 }
