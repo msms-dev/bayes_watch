@@ -1,5 +1,6 @@
 import type { CaseFile } from '../engine/types.ts';
 import { moreCases } from './casesMore.ts';
+import { industryCases } from './casesIndustry.ts';
 
 const baseCases: CaseFile[] = [
   {
@@ -228,7 +229,7 @@ const baseCases: CaseFile[] = [
   },
 ];
 
-export const cases: CaseFile[] = [...baseCases, ...moreCases];
+export const cases: CaseFile[] = [...baseCases, ...moreCases, ...industryCases];
 
 /** Listed in the app as coming soon (from the syllabus Case Files bank). */
 export const comingSoon: { title: string; collection: 'entertainment' | 'classic'; concepts: string; layers: string }[] = [
