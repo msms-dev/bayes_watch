@@ -1,0 +1,372 @@
+import type { Concept } from '../../engine/types.ts';
+
+// Layer 4A (linear algebra) and 4B (calculus, apart from gradient descent).
+export const layer4: Record<string, Partial<Concept>> = {
+  vectors: {
+    oneLiner: 'A list of numbers that you can also picture as an arrow.',
+    playground: 'dot-product',
+    plain: [
+      'A vector is an ordered list of numbers. With two numbers you can draw it as an arrow: (3, 4) means 3 across and 4 up. Its length is √(3² + 4²) = 5.',
+      'A customer described by age, tenure and monthly spend is a vector too, just in three dimensions. Every row of your data is a vector, and ML is largely about measuring and transforming them.',
+    ],
+    formula: {
+      tokens: [
+        { text: '‖v‖', role: 'param', part: 'len' },
+        { text: ' = ', role: 'plain' },
+        { text: '√', role: 'op', part: 'root' },
+        { text: '(v₁² + v₂² + …)', role: 'gradient', part: 'sq' },
+      ],
+      parts: [
+        { key: 'sq', label: 'v₁² + v₂² + … · squared parts', role: 'gradient', explain: 'Square each component and add: Pythagoras in any number of dimensions.' },
+        { key: 'root', label: '√ · back to a length', role: 'op', explain: 'The square root turns the sum back into a length.' },
+        { key: 'len', label: '‖v‖ · length (norm)', role: 'param', explain: 'How long the arrow is: how far the point is from the origin.' },
+      ],
+    },
+    useWhen: ['Thinking about rows of data, embeddings or model weights.', 'Measuring size (norms) and direction.'],
+    watchOut: ['**Units:** mixing pounds and years in one vector makes lengths meaningless until you scale.'],
+    notWhen: ['Nothing: vectors are the basic unit of ML data.'],
+    inWork: 'Each row of X, each embedding and the weights of a linear model are all vectors.',
+    tryIt: {
+      setup: [{ label: 'VECTOR', value: '(3, 4)', role: 'param' }],
+      worked: { title: 'Worked example', steps: ['Length = √(3² + 4²) = √25 = 5.'], result: '‖(3, 4)‖ = 5' },
+      yourTurn: {
+        prompt: 'Two quick ones.',
+        fields: [
+          { label: 'length of (5, 12) =', answer: 13, role: 'param' },
+          { label: '(2, −1) + (1, 4): the second number =', answer: 3 },
+        ],
+        hints: ['√(25 + 144).', 'Add matching parts: −1 + 4.'],
+        solution: '13, and (3, 3).',
+        success: 'Adding vectors is adding their parts: walk one arrow, then the other.',
+      },
+    },
+    cards: [{ kind: 'mcq', label: 'CONNECT', q: 'A customer row is (age 34, tenure 2.5, spend 40). What is it, mathematically?', options: ['A matrix', 'A vector in 3 dimensions', 'A scalar', 'A function'], answer: 1, why: 'An ordered list of numbers: a point (or arrow) in 3D feature space.' }],
+    explain: { prompt: 'In one sentence: how can a customer be a vector?', model: 'Their features form an ordered list of numbers, which is a point in a space with one dimension per feature.', check: 'Features as coordinates.' },
+  },
+  'dot-product': {
+    oneLiner: 'How much two arrows point the same way.',
+    playground: 'dot-product',
+    plain: [
+      'The dot product multiplies matching parts of two vectors and adds them up. It’s large and positive when they point the same way, zero when they’re at right angles, and negative when they point apart.',
+      'Divide by both lengths and you get cosine similarity: just the angle, ignoring size. That’s how "people who like this also like that" and embedding search measure taste.',
+    ],
+    formula: {
+      tokens: [
+        { text: 'a · b', role: 'param', part: 'dot' },
+        { text: ' = ', role: 'plain' },
+        { text: 'Σ', role: 'op', part: 'sum' },
+        { text: ' aᵢ', role: 'hyper', part: 'a' },
+        { text: 'bᵢ', role: 'gradient', part: 'b' },
+      ],
+      parts: [
+        { key: 'a', label: 'aᵢ · first vector', role: 'hyper', explain: 'Each component of the first vector.' },
+        { key: 'b', label: 'bᵢ · second vector', role: 'gradient', explain: 'The matching component of the second.' },
+        { key: 'sum', label: 'Σ · multiply and add', role: 'op', explain: 'Multiply matching pairs and add them all up.' },
+        { key: 'dot', label: 'a · b · agreement', role: 'param', explain: 'Equals ‖a‖ ‖b‖ cos θ: big when aligned, zero at right angles.' },
+      ],
+    },
+    useWhen: ['Similarity between users, titles or texts (embeddings).', 'Understanding neurons and linear models: both compute a dot product of weights and inputs.'],
+    watchOut: ['**Length matters** in the raw dot product: normalise for pure similarity.'],
+    notWhen: ['Features aren’t comparable in scale: standardise first.'],
+    inWork: 'Recommendation similarity, vector search and every linear layer.',
+    tryIt: {
+      setup: [{ label: 'a', value: '(1, 2)', role: 'hyper' }, { label: 'b', value: '(3, 4)', role: 'gradient' }],
+      worked: { title: 'Worked example', steps: ['1 × 3 + 2 × 4 = 3 + 8 = 11.'], result: 'a · b = 11' },
+      yourTurn: {
+        prompt: 'Two more.',
+        fields: [
+          { label: '(2, 3) · (4, −1) =', answer: 5, role: 'param' },
+          { label: 'cosine similarity of (1, 1) and (1, 0) ≈', answer: 0.707, tolerance: 0.002, role: 'param' },
+        ],
+        hints: ['8 − 3.', 'Dot = 1; lengths √2 and 1; 1 ÷ √2.'],
+        solution: '5, and ≈ 0.707 (a 45° angle).',
+        success: 'A neuron computes exactly this: weights · inputs, then a squash.',
+      },
+    },
+    cards: [{ kind: 'mcq', label: 'READ IT', q: 'Two users’ taste embeddings have cosine similarity close to 0. What does that mean?', options: ['Identical tastes', 'Opposite tastes', 'Unrelated tastes', 'One user has no data'], answer: 2, why: 'Near-zero cosine means the vectors are roughly at right angles: no shared direction.' }],
+    explain: { prompt: 'In one sentence: what does a dot product of zero mean?', model: 'The two vectors are at right angles, so they share no direction at all.', check: 'Right angles or no overlap.' },
+    code: { python: 'import numpy as np\na @ b                                   # dot product\na @ b / (np.linalg.norm(a) * np.linalg.norm(b))  # cosine' },
+  },
+  'matrices-transform': {
+    oneLiner: 'A matrix moves every point: stretching, rotating or squashing space.',
+    playground: 'matrix',
+    plain: [
+      'Multiplying by a 2×2 matrix sends every point in the plane somewhere new. Its first column says where the arrow (1, 0) lands; its second, where (0, 1) lands. Everything else follows.',
+      'Stretch, rotate, shear or flatten: a neural-network layer is a matrix like this (followed by a non-linear squash), and PCA finds the directions a data cloud is stretched along.',
+    ],
+    useWhen: ['Picturing what a layer, rotation or projection does to data.'],
+    watchOut: ['**Flattening:** a matrix with a zero determinant squashes space onto a line, losing information.'],
+    notWhen: ['Relationships are non-linear: a single matrix can only do straight-line transformations.'],
+    inWork: 'Dense layers, PCA rotations and embedding projections.',
+    tryIt: {
+      setup: [{ label: 'STRETCH', value: '[[2, 0], [0, 1]]', role: 'op' }],
+      worked: { title: 'Worked example', steps: ['(1, 1) becomes (2 × 1 + 0 × 1, 0 × 1 + 1 × 1) = (2, 1).'], result: 'stretched sideways' },
+      yourTurn: {
+        prompt: 'Two transformations.',
+        fields: [
+          { label: 'Rotate [[0, −1], [1, 0]]: (1, 0) lands at y =', answer: 1 },
+          { label: 'Shear [[1, 1], [0, 1]]: (2, 3) lands at x =', answer: 5 },
+        ],
+        hints: ['First column of the matrix is where (1, 0) goes: (0, 1).', '1 × 2 + 1 × 3.'],
+        solution: '(0, 1): a quarter turn. (5, 3): pushed sideways by its height.',
+        success: 'Read the columns and you know the whole transformation.',
+      },
+    },
+    cards: [{ kind: 'mcq', label: 'READ IT', q: 'Where does the matrix [[3, 0], [0, 3]] send the point (1, 2)?', options: ['(3, 2)', '(3, 6)', '(1, 6)', '(4, 5)'], answer: 1, why: 'It scales everything by 3: (3, 6).' }],
+    explain: { prompt: 'In one sentence: what do a matrix’s columns tell you?', model: 'Where the basic arrows (1, 0) and (0, 1) end up, which fixes where every other point goes.', check: 'Columns = where the axes land.' },
+  },
+  'matrix-multiplication': {
+    oneLiner: 'Many dot products at once: the core operation of ML.',
+    plain: [
+      'Each entry of a matrix product is a dot product: a row of the first matrix with a column of the second. Recipes × ingredient prices gives the cost of every recipe in one go.',
+      'Applying a model to a whole dataset is one matrix multiplication: X (rows of data) times w (weights) gives every prediction at once. GPUs exist largely to do this fast.',
+    ],
+    formula: {
+      tokens: [
+        { text: '(AB)ᵢⱼ', role: 'param', part: 'out' },
+        { text: ' = ', role: 'plain' },
+        { text: 'row i of A', role: 'hyper', part: 'row' },
+        { text: ' · ', role: 'op', part: 'dot' },
+        { text: 'column j of B', role: 'gradient', part: 'col' },
+      ],
+      parts: [
+        { key: 'row', label: 'row i of A', role: 'hyper', explain: 'One recipe: how much of each ingredient it uses.' },
+        { key: 'col', label: 'column j of B', role: 'gradient', explain: 'One price list: the cost of each ingredient.' },
+        { key: 'dot', label: '· · dot product', role: 'op', explain: 'Multiply matching amounts and prices, then add.' },
+        { key: 'out', label: '(AB)ᵢⱼ · one result', role: 'param', explain: 'The cost of recipe i at price list j.' },
+      ],
+    },
+    useWhen: ['Scoring every row with a model at once.', 'Chaining transformations (layer after layer).'],
+    watchOut: ['**Shapes must match:** (n × k) times (k × m). The inner sizes agree.', '**Order matters:** AB is usually not BA.'],
+    notWhen: ['Nothing: it’s the workhorse.'],
+    inWork: 'model.predict for linear models is literally X @ w + b.',
+    tryIt: {
+      setup: [{ label: 'PRICES', value: 'egg £0.30, flour £1', role: 'gradient' }],
+      worked: { title: 'Worked example', steps: ['Recipe A: 2 eggs, 1 flour.', '2 × 0.30 + 1 × 1 = £1.60.'], result: 'recipe A costs £1.60' },
+      yourTurn: {
+        prompt: 'More dot products.',
+        fields: [
+          { label: 'Recipe B (3 eggs, 2 flour) costs £', answer: 2.9, tolerance: 0.01, role: 'param' },
+          { label: 'row (1, 2) times column (3, 4) =', answer: 11, role: 'param' },
+        ],
+        hints: ['3 × 0.30 + 2 × 1.', '1 × 3 + 2 × 4.'],
+        solution: '£2.90 and 11.',
+        success: 'Stack all the recipes as rows and you’ve costed the whole menu in one multiplication.',
+      },
+    },
+    cards: [{ kind: 'mcq', label: 'SHAPES', q: 'X is 1,000 × 20 (rows × features) and w has 20 weights. What shape is X @ w?', options: ['20', '1,000 predictions', '1,000 × 20', 'It fails'], answer: 1, why: 'Each of the 1,000 rows is dotted with the 20 weights: one prediction per row.' }],
+    explain: { prompt: 'In one sentence: what is each number in a matrix product?', model: 'The dot product of a row from the first matrix with a column from the second.', check: 'Row · column.' },
+    code: { python: 'preds = X @ w + b' },
+  },
+  projections: {
+    oneLiner: 'The shadow of one vector on another.',
+    plain: [
+      'Shine a light straight down and an arrow casts a shadow on the floor. That shadow is its projection: the part of the vector that lies along a chosen direction.',
+      'Least-squares regression is a projection: it finds the point in the space of possible predictions closest to the actual outcomes. The leftover (the residual) is at right angles to every feature.',
+    ],
+    useWhen: ['Understanding regression geometrically.', 'Removing a component (de-meaning, de-trending, orthogonalising features).'],
+    watchOut: ['**Use a unit direction** (length 1), or divide by its length squared.'],
+    notWhen: ['Nothing specific.'],
+    inWork: 'Residuals in linear regression and PCA scores are both projections.',
+    tryIt: {
+      setup: [{ label: 'VECTOR', value: '(2, 2)', role: 'param' }],
+      worked: { title: 'Worked example', steps: ['Shadow of (3, 4) on the x-axis is (3, 0): length 3.'], result: 'keep the along-axis part' },
+      yourTurn: {
+        prompt: 'Project (2, 2).',
+        fields: [
+          { label: 'onto direction (1, 0): length =', answer: 2 },
+          { label: 'onto unit direction (0.6, 0.8): length =', answer: 2.8, tolerance: 0.01 },
+        ],
+        hints: ['(2, 2) · (1, 0).', '2 × 0.6 + 2 × 0.8.'],
+        solution: '2 and 2.8.',
+        success: 'With a unit direction, the projection length is just the dot product.',
+      },
+    },
+    cards: [{ kind: 'mcq', label: 'CONNECT', q: 'In least-squares regression, the residuals are…', options: ['Parallel to the features', 'At right angles to every feature', 'Always zero', 'Random'], answer: 1, why: 'Least squares projects y onto the feature space; what’s left over is perpendicular to it.' }],
+    explain: { prompt: 'In one sentence: what is a projection?', model: 'The part of a vector that points along a chosen direction, like its shadow on that line.', check: 'Shadow along a direction.' },
+  },
+  eigen: {
+    oneLiner: 'The directions a transformation only stretches, never turns.',
+    playground: 'matrix',
+    plain: [
+      'Most arrows change direction when a matrix acts on them. Eigenvectors are the special arrows that keep their direction and only stretch or shrink. The stretch factor is the eigenvalue.',
+      'Like the axis of a spinning globe, they reveal a transformation’s natural directions. For a covariance matrix, they’re the directions the data spreads along most: exactly what PCA finds.',
+    ],
+    formula: {
+      tokens: [
+        { text: 'A', role: 'op', part: 'A' },
+        { text: 'v', role: 'param', part: 'v' },
+        { text: ' = ', role: 'plain' },
+        { text: 'λ', role: 'hyper', part: 'l' },
+        { text: 'v', role: 'param', part: 'v' },
+      ],
+      parts: [
+        { key: 'A', label: 'A · the transformation', role: 'op', explain: 'The matrix acting on space.' },
+        { key: 'v', label: 'v · eigenvector', role: 'param', explain: 'A direction that A doesn’t turn.' },
+        { key: 'l', label: 'λ · eigenvalue', role: 'hyper', explain: 'How much A stretches that direction (negative flips it).' },
+      ],
+    },
+    useWhen: ['PCA and dimensionality reduction.', 'Understanding stability (repeated application) and PageRank-style rankings.'],
+    watchOut: ['**Rotations** have no real eigenvectors: nothing keeps its direction.'],
+    notWhen: ['You just need predictions: eigen-stuff explains models more than it builds them.'],
+    inWork: 'PCA = eigenvectors of the covariance matrix, sorted by eigenvalue.',
+    tryIt: {
+      setup: [{ label: 'MATRIX', value: '[[2, 0], [0, 3]]', role: 'op' }],
+      worked: { title: 'Worked example', steps: ['(1, 0) → (2, 0): same direction, stretched ×2.', '(0, 1) → (0, 3): stretched ×3.'], result: 'eigenvalues 2 and 3' },
+      yourTurn: {
+        prompt: 'Find the biggest stretch.',
+        fields: [
+          { label: '[[4, 0], [0, 1]]: largest eigenvalue =', answer: 4, role: 'hyper' },
+          { label: '[[2, 1], [1, 2]]: (1, 1) is stretched by', answer: 3, role: 'hyper' },
+        ],
+        hints: ['Diagonal matrices stretch the axes by their diagonal entries.', '[[2, 1], [1, 2]] × (1, 1) = (3, 3) = 3 × (1, 1).'],
+        solution: '4, and 3 (the other eigenvector, (1, −1), has eigenvalue 1).',
+        success: 'Check: if A v points the same way as v, you’ve found an eigenvector.',
+      },
+    },
+    cards: [{ kind: 'mcq', label: 'CONNECT', q: 'In PCA, the first principal component is…', options: ['The first column of the data', 'The eigenvector of the covariance matrix with the largest eigenvalue', 'The mean', 'A random direction'], answer: 1, why: 'It’s the direction of greatest spread, which is the top eigenvector of the covariance matrix.' }],
+    explain: { prompt: 'In one sentence: what makes a vector an eigenvector?', model: 'Applying the matrix only stretches or shrinks it, without changing its direction.', check: 'Direction unchanged.' },
+    code: { python: 'vals, vecs = np.linalg.eigh(np.cov(X.T))' },
+  },
+  derivatives: {
+    oneLiner: 'The slope at a single point: the speedometer reading.',
+    playground: 'tangent',
+    plain: [
+      'The derivative is the slope of a curve at one point: how fast the output changes for a tiny change in the input. It’s the limit of rise ÷ run as the run shrinks to nothing.',
+      'In ML, the derivative of the loss with respect to a weight says which way to nudge that weight, and how strongly the loss responds.',
+    ],
+    formula: {
+      tokens: [
+        { text: 'f′(x)', role: 'gradient', part: 'd' },
+        { text: ' = ', role: 'plain' },
+        { text: 'lim', role: 'op', part: 'lim' },
+        { text: ' [f(x + h) − f(x)]', role: 'param', part: 'rise' },
+        { text: ' / ', role: 'plain' },
+        { text: 'h', role: 'hyper', part: 'h' },
+      ],
+      parts: [
+        { key: 'rise', label: 'f(x + h) − f(x) · rise', role: 'param', explain: 'How much the output changes over a small step.' },
+        { key: 'h', label: 'h · tiny step', role: 'hyper', explain: 'The size of the step in the input.' },
+        { key: 'lim', label: 'lim · let h shrink to 0', role: 'op', explain: 'Make the step smaller and smaller: the average slope becomes the slope at the point.' },
+        { key: 'd', label: 'f′(x) · derivative', role: 'gradient', explain: 'The instantaneous rate of change.' },
+      ],
+    },
+    useWhen: ['Training any model with gradients.', 'Marginal effects: how much does output change per extra unit of input?'],
+    watchOut: ['**Kinks:** at sharp corners (like |x| at 0) there’s no single slope.'],
+    notWhen: ['Inputs are categories: there’s no "tiny change".'],
+    inWork: 'Autograd in PyTorch and the gradients inside XGBoost compute derivatives for you.',
+    tryIt: {
+      setup: [{ label: 'RULE', value: 'the derivative of xⁿ is n xⁿ⁻¹', role: 'op' }],
+      worked: { title: 'Worked example', steps: ['f(x) = x². f′(x) = 2x.', 'At x = 3: slope 6.'], result: 'f′(3) = 6' },
+      yourTurn: {
+        prompt: 'Use the power rule.',
+        fields: [
+          { label: 'f(x) = 3x² at x = 2: slope =', answer: 12, role: 'gradient' },
+          { label: 'f(x) = 5x at any x: slope =', answer: 5, role: 'gradient' },
+        ],
+        hints: ['f′(x) = 6x.', 'A straight line has the same slope everywhere.'],
+        solution: '12 and 5.',
+        success: 'For a straight line the derivative is just its slope; curves get a new slope at every point.',
+      },
+    },
+    cards: [{ kind: 'mcq', label: 'READ IT', q: 'The derivative of the loss with respect to a weight is 0. What does that mean?', options: ['The weight is zero', 'You’re at a flat point: a minimum, maximum or saddle', 'The loss is zero', 'Training failed'], answer: 1, why: 'Zero slope means a small change in the weight doesn’t change the loss.' }],
+    explain: { prompt: 'In one sentence: what does a derivative tell you?', model: 'How quickly the output changes in response to a tiny change in the input, at that exact point.', check: 'Instant rate of change.' },
+  },
+  gradient: {
+    oneLiner: 'The slope in every direction at once: an arrow pointing uphill.',
+    plain: [
+      'With many weights, each has its own slope (its partial derivative): how the loss changes if you nudge just that weight. Stack them into a vector and you get the gradient.',
+      'The gradient points in the direction of steepest ascent. Gradient descent steps the opposite way, downhill.',
+    ],
+    formula: {
+      tokens: [
+        { text: '∇L', role: 'gradient', part: 'g' },
+        { text: ' = ', role: 'plain' },
+        { text: '(', role: 'plain' },
+        { text: '∂L/∂w₁', role: 'param', part: 'p' },
+        { text: ', ', role: 'plain' },
+        { text: '∂L/∂w₂', role: 'param', part: 'p' },
+        { text: ', …)', role: 'plain' },
+      ],
+      parts: [
+        { key: 'p', label: '∂L/∂wᵢ · one slope', role: 'param', explain: 'How the loss changes if only weight i moves, holding the rest still.' },
+        { key: 'g', label: '∇L · the gradient', role: 'gradient', explain: 'All the slopes together: an arrow pointing straight uphill.' },
+      ],
+    },
+    useWhen: ['Training any model with many parameters.', 'Feature sensitivity: which input moves the output most?'],
+    watchOut: ['**Scale:** if features have very different scales, the gradient is lopsided and descent zig-zags.', '**Vanishing or exploding gradients** in deep networks.'],
+    notWhen: ['The loss isn’t differentiable (tree splits).'],
+    inWork: 'Every optimiser step in neural-network training uses the gradient.',
+    tryIt: {
+      setup: [{ label: 'LOSS', value: 'L = w₁² + 3w₂²' }],
+      worked: { title: 'Worked example', steps: ['∂L/∂w₁ = 2w₁; ∂L/∂w₂ = 6w₂.', 'At (1, 1): gradient (2, 6).'], result: '∇L(1, 1) = (2, 6)' },
+      yourTurn: {
+        prompt: 'At the point (2, −1).',
+        fields: [
+          { label: '∂L/∂w₁ =', answer: 4, role: 'param' },
+          { label: '∂L/∂w₂ =', answer: -6, role: 'param' },
+        ],
+        hints: ['2 × 2.', '6 × (−1).'],
+        solution: '(4, −6). Gradient descent would step towards (−4, +6) × η.',
+        success: 'The w₂ slope is steeper, so that weight gets the bigger nudge.',
+      },
+    },
+    cards: [{ kind: 'mcq', label: 'DIRECTION', q: 'To reduce the loss, which way do you step?', options: ['Along the gradient', 'Opposite the gradient', 'At right angles to it', 'Randomly'], answer: 1, why: 'The gradient points uphill; descent goes the other way.' }],
+    explain: { prompt: 'In one sentence: what is the gradient?', model: 'The vector of slopes for every weight, which points in the direction the loss increases fastest.', check: 'All slopes, uphill.' },
+  },
+  'chain-rule': {
+    oneLiner: 'Gears turning gears: multiply the rates along the chain.',
+    plain: [
+      'If A turns B 3 times faster, and B turns C 2 times faster, A turns C 6 times faster. The chain rule says the same for functions inside functions: multiply the derivatives along the chain.',
+      'A neural network is a long chain of functions, so the chain rule is how blame for an error is passed backwards through every layer: backpropagation.',
+    ],
+    formula: {
+      tokens: [
+        { text: 'dy/dx', role: 'gradient', part: 'total' },
+        { text: ' = ', role: 'plain' },
+        { text: 'dy/du', role: 'param', part: 'outer' },
+        { text: ' × ', role: 'op', part: 'times' },
+        { text: 'du/dx', role: 'hyper', part: 'inner' },
+      ],
+      parts: [
+        { key: 'inner', label: 'du/dx · inner gear', role: 'hyper', explain: 'How fast the middle step u responds to x.' },
+        { key: 'outer', label: 'dy/du · outer gear', role: 'param', explain: 'How fast the output y responds to u.' },
+        { key: 'times', label: '× · rates multiply', role: 'op', explain: 'Effects pass through each link, so their rates multiply.' },
+        { key: 'total', label: 'dy/dx · end to end', role: 'gradient', explain: 'How fast y responds to x through the whole chain.' },
+      ],
+    },
+    useWhen: ['Differentiating anything built from layers or steps.', 'Understanding backpropagation and why gradients vanish.'],
+    watchOut: ['**Long chains of small numbers** shrink to almost nothing (vanishing gradients).'],
+    notWhen: ['Nothing: autograd applies it for you, but knowing it explains training problems.'],
+    inWork: 'loss.backward() in PyTorch is the chain rule applied through the whole network.',
+    tryIt: {
+      setup: [{ label: 'FUNCTION', value: 'y = (x² + 1)²' }],
+      worked: { title: 'Worked example', steps: ['Gears: A turns 3× per B; B turns 2× per C.', 'A turns 3 × 2 = 6× per C.'], result: 'rates multiply' },
+      yourTurn: {
+        prompt: 'At x = 1, with u = x² + 1 and y = u².',
+        fields: [
+          { label: 'du/dx = 2x =', answer: 2, role: 'hyper' },
+          { label: 'dy/dx = 2u × 2x =', answer: 8, role: 'gradient' },
+        ],
+        hints: ['2 × 1.', 'u = 2 at x = 1, so 2 × 2 × 2.'],
+        solution: 'du/dx = 2; dy/du = 2u = 4; dy/dx = 4 × 2 = 8.',
+        success: 'Backprop just repeats this, layer after layer, from the loss back to each weight.',
+      },
+    },
+    cards: [{ kind: 'mcq', label: 'WHY', q: 'Why do gradients "vanish" in very deep networks?', options: ['Too much data', 'Multiplying many small derivatives along the chain gives a tiny product', 'The learning rate is zero', 'Weights are too big'], answer: 1, why: 'The chain rule multiplies one factor per layer; many factors below 1 shrink towards zero.' }],
+    explain: { prompt: 'In one sentence: what does the chain rule say?', model: 'The rate of change through a chain of steps is the product of the rates of each step.', check: 'Multiply the rates.' },
+  },
+  convexity: {
+    oneLiner: 'A bowl has one bottom; an egg box has many.',
+    plain: [
+      'A convex loss is shaped like a bowl: any downhill path leads to the single lowest point. Linear and logistic regression have convex losses, so training reliably finds the best answer.',
+      'Neural networks have bumpy, egg-box losses with many dips and flat saddles. Training finds a good dip rather than the best, which works surprisingly well in practice.',
+    ],
+    useWhen: ['Understanding why some models train reliably and others need care (initialisation, learning-rate schedules).'],
+    watchOut: ['**Saddle points** (flat in some directions) slow training more often than bad local minima.'],
+    notWhen: ['Nothing specific.'],
+    inWork: 'Why logistic regression gives the same answer every run, but a neural net can vary with the random seed.',
+    cards: [{ kind: 'mcq', label: 'WHY', q: 'Why does logistic regression give the same fitted weights every time you train it?', options: ['It’s tiny', 'Its loss is convex, with a single minimum', 'It uses no data', 'Luck'], answer: 1, why: 'With one bottom to the bowl, every downhill route ends in the same place.' }],
+    explain: { prompt: 'In one sentence: why is a convex loss good news?', model: 'It has a single minimum, so any downhill path reaches the best solution.', check: 'One minimum.' },
+  },
+};
