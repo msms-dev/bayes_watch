@@ -21,7 +21,7 @@ export default function SeeIt() {
 
   return (
     <StepScreen concept={c} step="see" title={c.title} intro={c.oneLiner} footer={<NextButton concept={c} step="see" onPress={() => completeStep(c.id, 'see')} />}>
-      <ConceptVisual id={c.visual} hook={c.hook} />
+      <ConceptVisual id={c.visual} conceptId={c.id} hook={c.hook} />
       <Card>
         <Label>// plain english</Label>
         {plain.map((p, i) => (

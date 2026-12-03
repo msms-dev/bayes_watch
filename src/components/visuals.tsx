@@ -2,7 +2,8 @@ import React from 'react';
 import { View } from 'react-native';
 import Svg, { Circle, Line, Path, Rect } from 'react-native-svg';
 import { colors } from '../theme/tokens.ts';
-import { Body, Card, Mono } from './ui.tsx';
+import { Body, Card, Mono, Muted } from './ui.tsx';
+import { drawn } from './drawn.tsx';
 
 function Frame({ children, label, h = 120 }: { children: React.ReactNode; label: string; h?: number }) {
   const grid: React.ReactNode[] = [];
@@ -60,9 +61,19 @@ export function registerVisual(id: string, render: () => React.ReactElement) {
 export { Frame as VisualFrame };
 
 /** The See it picture: a drawn visual if there is one, otherwise the real-life hook as a card. */
-export function ConceptVisual({ id, hook }: { id?: string; hook: string }) {
+export function ConceptVisual({ id, conceptId, hook }: { id?: string; conceptId?: string; hook: string }) {
   const V = id ? visuals[id] : undefined;
   if (V) return <V />;
+  const d = conceptId ? drawn[conceptId] : undefined;
+  if (d)
+    return (
+      <View style={{ gap: 8 }}>
+        <Frame h={d.h ?? 130} label={d.label}>
+          {d.render()}
+        </Frame>
+        <Muted>{hook}</Muted>
+      </View>
+    );
   return (
     <Card style={{ minHeight: 110, justifyContent: 'center' }}>
       <Mono style={{ fontSize: 11, color: colors.accent, letterSpacing: 1.2 }}>PICTURE IT</Mono>
