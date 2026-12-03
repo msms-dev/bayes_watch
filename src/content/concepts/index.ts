@@ -13,6 +13,7 @@ import { layer10c_12_13 } from './layer10c_12_13.ts';
 import { remainingA } from './remainingA.ts';
 import { remainingB } from './remainingB.ts';
 import { enrich } from './enrich.ts';
+import { enrich2, notWhenFix } from './enrich2.ts';
 
 const base: Record<string, Partial<Concept>> = {
   ...layer0,
@@ -32,4 +33,5 @@ const base: Record<string, Partial<Concept>> = {
 
 // Layer formulas and worked examples onto existing walkthroughs.
 export const fullConcepts: Record<string, Partial<Concept>> = { ...base };
-for (const [id, extra] of Object.entries(enrich)) fullConcepts[id] = { ...base[id], ...extra };
+for (const [id, extra] of Object.entries({ ...enrich, ...enrich2 })) fullConcepts[id] = { ...base[id], ...extra };
+for (const [id, notWhen] of Object.entries(notWhenFix)) fullConcepts[id] = { ...fullConcepts[id], notWhen };
