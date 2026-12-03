@@ -7,6 +7,7 @@ import { layer2cd } from './layer2cd.ts';
 import { layer3 } from './layer3.ts';
 import { layer5_7 } from './layer5_7.ts';
 import { layer4 } from './layer4.ts';
+import { layer6_10 } from './layer6_10.ts';
 
 export const fullConcepts: Record<string, Partial<Concept>> = {
   ...layer0,
@@ -16,5 +17,6 @@ export const fullConcepts: Record<string, Partial<Concept>> = {
   ...layer3,
   ...layer5_7,
   ...layer4,
+  ...layer6_10,
   ...calculus,
 };

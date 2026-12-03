@@ -6,6 +6,7 @@ import { BayesGrid, BetaBinomial, Binomial, Birthday, CentralLimit, LawLargeNumb
 import { AbTest, CiCoverage, MultipleTesting } from './inference.tsx';
 import { Overfit, Threshold } from './models.tsx';
 import { DotProduct, MatrixTransform } from './linalg.tsx';
+import { DiffInDiff, Logistic, Regression, Seasonality } from './applied.tsx';
 import { Area, Compound, Distance, LogScale, StraightLine, Tangent } from './foundations.tsx';
 
 export type Playground = React.ComponentType<{ concept: Concept }>;
@@ -38,4 +39,8 @@ export const playgrounds: Record<string, Playground> = {
   threshold: Threshold,
   'dot-product': DotProduct,
   matrix: MatrixTransform,
+  regression: Regression,
+  logistic: Logistic,
+  did: DiffInDiff,
+  seasonality: Seasonality,
 };
