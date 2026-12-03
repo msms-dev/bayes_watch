@@ -4,7 +4,7 @@ import GradientDescent from './GradientDescent.tsx';
 import { Correlation, MeanMedian, Skew, Spread, ZScore } from './describing.tsx';
 import { BayesGrid, BetaBinomial, Binomial, Birthday, CentralLimit, LawLargeNumbers, Normal, Poisson } from './probability.tsx';
 import { AbTest, CiCoverage, MultipleTesting } from './inference.tsx';
-import { Overfit, Threshold } from './models.tsx';
+import { KMeans, Overfit, Threshold } from './models.tsx';
 import { DotProduct, MatrixTransform } from './linalg.tsx';
 import { DiffInDiff, Logistic, Regression, Seasonality } from './applied.tsx';
 import { Area, Compound, Distance, LogScale, StraightLine, Tangent } from './foundations.tsx';
@@ -37,6 +37,7 @@ export const playgrounds: Record<string, Playground> = {
   'multiple-testing': MultipleTesting,
   overfit: Overfit,
   threshold: Threshold,
+  kmeans: KMeans,
   'dot-product': DotProduct,
   matrix: MatrixTransform,
   regression: Regression,

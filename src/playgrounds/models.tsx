@@ -212,3 +212,68 @@ export function Threshold({ concept }: { concept: Concept }) {
     </View>
   );
 }
+
+const clusterColors = [colors.param, colors.hyper, colors.gradient, colors.op, colors.good, colors.inkSoft];
+
+export function KMeans() {
+  const [k, setK] = useState(3);
+  const [iter, setIter] = useState(0);
+  const pts = useMemo(() => {
+    const r = mulberry32(21);
+    const centres: [number, number][] = [[-1.5, 1], [1.5, 1.2], [0, -1.4]];
+    return centres.flatMap(([cx, cy]) => Array.from({ length: 30 }, () => [cx + 0.55 * normalSample(r), cy + 0.55 * normalSample(r)] as [number, number]));
+  }, []);
+  const run = useMemo(() => {
+    // deterministic starting centres on a ring around the data, so the iterations are visible
+    let cs: [number, number][] = Array.from({ length: k }, (_, i) => {
+      const a = Math.PI / 2 + (2 * Math.PI * i) / k + 0.6;
+      return [2.6 * Math.cos(a), 2.6 * Math.sin(a)] as [number, number];
+    });
+    const history: { cs: [number, number][]; assign: number[] }[] = [];
+    for (let it = 0; it <= 8; it++) {
+      const assign = pts.map(([x, y]) => {
+        let best = 0;
+        let bd = Infinity;
+        cs.forEach(([cx, cy], j) => {
+          const d = (x - cx) ** 2 + (y - cy) ** 2;
+          if (d < bd) { bd = d; best = j; }
+        });
+        return best;
+      });
+      history.push({ cs, assign });
+      cs = cs.map((c, j) => {
+        const mine = pts.filter((_, i) => assign[i] === j);
+        if (!mine.length) return c;
+        return [mine.reduce((s, p) => s + p[0], 0) / mine.length, mine.reduce((s, p) => s + p[1], 0) / mine.length] as [number, number];
+      });
+    }
+    return history;
+  }, [k, pts]);
+  const step = run[Math.min(iter, run.length - 1)];
+  const sse = pts.reduce((s, [x, y], i) => s + (x - step.cs[step.assign[i]][0]) ** 2 + (y - step.cs[step.assign[i]][1]) ** 2, 0);
+  const H = 230;
+  const X = scale(-3.2, 3.2, (W - (H - 20)) / 2, (W + (H - 20)) / 2);
+  const Y = scale(-3.2, 3.2, H - 10, 10);
+  return (
+    <View style={{ gap: 14 }}>
+      <SymbolsOrNumbers numbers={<NumLine tokens={[tok('total squared distance '), tok(fmt(sse, 1), 'param'), tok(`  · step ${iter}`, 'hyper')]} />} />
+      <Plot title={`// k = ${k} clusters`} h={H} label={`k-means with ${k} clusters after ${iter} steps`}>
+        {pts.map(([x, y], i) => (
+          <Circle key={i} cx={X(x)} cy={Y(y)} r={3.5} fill={clusterColors[step.assign[i] % clusterColors.length]} opacity={0.75} />
+        ))}
+        {step.cs.map(([cx, cy], j) => (
+          <React.Fragment key={'c' + j}>
+            <Circle cx={X(cx)} cy={Y(cy)} r={9} fill={colors.bg} stroke={clusterColors[j % clusterColors.length]} strokeWidth={3} />
+            <Line x1={X(cx) - 4} x2={X(cx) + 4} y1={Y(cy)} y2={Y(cy)} stroke={colors.ink} strokeWidth={2} />
+            <Line x1={X(cx)} x2={X(cx)} y1={Y(cy) - 4} y2={Y(cy) + 4} stroke={colors.ink} strokeWidth={2} />
+          </React.Fragment>
+        ))}
+      </Plot>
+      <Controls>
+        <ParamSlider label="k · number of clusters" color={colors.hyper} value={k} min={1} max={6} step={1} onChange={(v) => { setK(v); setIter(0); }} display={String(k)} />
+        <ParamSlider label="steps of assign → move" color={colors.param} value={iter} min={0} max={8} step={1} onChange={setIter} display={String(iter)} />
+      </Controls>
+      <Insight text={iter === 0 ? 'The centres start in poor places. Each step: every point joins its nearest centre, then each centre moves to the middle of its points. Slide the steps up.' : k === 3 ? 'With k = 3 the centres settle on the three real groups and the total distance stops falling.' : `With k = ${k} the algorithm still finds ${k} groups, whether or not ${k} real groups exist. Choosing k is your job.`} />
+    </View>
+  );
+}
