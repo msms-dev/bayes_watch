@@ -8,27 +8,53 @@
 - [x] Full syllabus as data: 223 concepts in 20 sections, with prerequisite links for the Atlas
 - [x] Every concept: See it page, 2 auto-generated recall cards, Gym reviews, Atlas node
 - [x] Screens: Home, Atlas, Gym, Case Files, Me (with settings), concept overview, See it, Try it, Play with it, Prove it, Lock it in, layer pages, case chapters
-- [x] Full walkthroughs: Layer 0 (all 9), Layer 1 (all 9), Layer 2 (25 of 46, including all the core Bayes concepts), gradient descent
-- [x] 25 interactive playgrounds
+- [x] **117 full walkthroughs** (plain English, formula with tappable parts and animated build-up, use it when / watch out / not the right tool, recall cards, explain-it-back), 75 with a worked "Try it", 47 with an interactive playground
+- [x] 40 interactive playgrounds
 - [x] 4 complete case files: hit show (5 chapters), Bayesian trailer test (3), rare-disease test (3), Monty Hall (2)
-- [x] Tests: engine maths and content integrity (`npm test`)
+- [x] Settings: daily goal, start at See it / Try it, Prove it by default, code appendix (Python / SQL / both), reduce motion, reset
+- [x] Tests: engine maths and content integrity (`npm test`); end-to-end click-through checked in a phone-sized browser
 - [x] README with Mac and iPhone setup
+
+### Full walkthroughs by section
+
+| Section | Full / total |
+| --- | --- |
+| 0 Maths foundations | 9 / 9 |
+| 1 Describing data | 9 / 9 |
+| 2A Probability foundations | 6 / 8 |
+| 2B Bayesian reasoning | 10 / 14 |
+| 2C Distributions | 6 / 17 |
+| 2D Limits, simulation, information | 3 / 7 |
+| 3 Inference | 11 / 12 |
+| 4A Linear algebra | 6 / 9 |
+| 4B Calculus | 5 / 6 |
+| 5 Core ML | 7 / 11 |
+| 6 Supervised models | 8 / 11 |
+| 7 Evaluation | 9 / 12 |
+| 8 Unsupervised | 2 / 9 |
+| 9 Neural networks | 5 / 12 |
+| 10A Causal inference | 6 / 16 |
+| 10B Forecasting | 5 / 19 |
+| 10C Specialist | 0 / 7 |
+| 11 Practitioner judgement | 10 / 10 |
+| 12 ML engineering | 0 / 13 |
+| 13 Agentic AI | 0 / 12 |
+
+Concepts without a full walkthrough still have a See it page (picture + why it matters) and recall cards, so they can be reviewed in the Gym.
 
 ## Next
 
-- [ ] Full walkthroughs: Layer 3 (statistical inference)
-- [ ] Full walkthroughs: Layer 5 (core ML) and Layer 7 (evaluation)
-- [ ] Full walkthroughs: Layer 4 (linear algebra and calculus)
-- [ ] More case files (the "coming soon" list in `src/content/cases.ts`)
-- [ ] Animated formula build-ups (the "Play build-up" idea from the designs)
+- [ ] Full walkthroughs for the remaining sections (10C, 12 and 13 first, then the rest of 2C, 8 and 10A/10B)
+- [ ] More case files (the "coming soon" list in `src/content/cases.ts`), especially forecasting a new release
 - [ ] Evening reminder notification (needs `expo-notifications`)
 - [ ] Your-work case files
+- [ ] Hand-drawn See it visuals for more concepts (currently 2 drawn visuals; the rest show the picture as text, and their playground shows the visual)
 
 ## Content to spot-check
 
-All explanations, formulas, worked answers and quiz answers were written for this build. Numeric answers were checked by running the maths, but please flag anything that reads wrong. The newest content is listed at the top of each `src/content/concepts/*.ts` file's git history.
+All explanations, formulas, worked answers and quiz answers were written for this build. Numeric answers were checked by running the maths, but please flag anything that reads wrong.
 
 ## Known limitations
 
-- Tested here as a web build in a phone-sized browser, plus TypeScript and unit tests. The first run on a real iPhone is the first device test.
-- The Home "from your work" prompt is fixed to cross-validation for now.
+- Tested as a web build in a phone-sized browser, plus TypeScript and unit tests. The first run on a real iPhone is the first device test.
+- Sliders use `@react-native-community/slider`, which is included in Expo Go.

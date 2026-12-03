@@ -47,7 +47,7 @@ npx expo start
 | Tab | What it does |
 | --- | --- |
 | **Home** | Today's session (reviews due, the concept you're on, what's next, a case file), search, fading concepts and progress by band. |
-| **Atlas** | All 220+ concepts across 20 layer sections, coloured by mastered / learning / fading / not started. Tap any concept for its links and to open it. |
+| **Atlas** | All 223 concepts across 20 layer sections, coloured by mastered / learning / fading / not started. Tap any concept for its links and to open it. |
 | **Gym** | Daily spaced-repetition reviews. Your Again / Hard / Good / Easy rating sets when each concept comes back. |
 | **Cases** | Real-world stories solved in short chapters (entertainment and classic). |
 | **Me** | Streak, recall accuracy, activity, progress by layer, and settings. |
