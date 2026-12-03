@@ -32,6 +32,6 @@ export function SymbolsOrNumbers({ formula, numbers, initial = 'numbers' }: { fo
 
 export const tok = (text: string, role: FormulaToken['role'] = 'plain', sub = false): FormulaToken => ({ text, role, sub });
 
-export function NumLine({ tokens, size = 19 }: { tokens: FormulaToken[]; size?: number }) {
+export function NumLine({ tokens, size = 17 }: { tokens: FormulaToken[]; size?: number }) {
   return <FormulaLine tokens={tokens} size={size} />;
 }
