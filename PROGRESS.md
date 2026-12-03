@@ -9,7 +9,7 @@
 - [x] Every concept: See it page, 2 auto-generated recall cards, Gym reviews, Atlas node
 - [x] Screens: Home, Atlas, Gym, Case Files, Me (with settings), concept overview, See it, Try it, Play with it, Prove it, Lock it in, layer pages, case chapters
 - [x] **117 full walkthroughs** (plain English, formula with tappable parts and animated build-up, use it when / watch out / not the right tool, recall cards, explain-it-back), 75 with a worked "Try it", 47 with an interactive playground
-- [x] 40 interactive playgrounds
+- [x] 32 interactive playgrounds
 - [x] 4 complete case files: hit show (5 chapters), Bayesian trailer test (3), rare-disease test (3), Monty Hall (2)
 - [x] Settings: daily goal, start at See it / Try it, Prove it by default, code appendix (Python / SQL / both), reduce motion, reset
 - [x] Tests: engine maths and content integrity (`npm test`); end-to-end click-through checked in a phone-sized browser
