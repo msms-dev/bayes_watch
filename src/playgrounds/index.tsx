@@ -3,6 +3,7 @@ import type { Concept } from '../engine/types.ts';
 import GradientDescent from './GradientDescent.tsx';
 import { Correlation, MeanMedian, Skew, Spread, ZScore } from './describing.tsx';
 import { BayesGrid, BetaBinomial, Binomial, Birthday, CentralLimit, LawLargeNumbers, Normal, Poisson } from './probability.tsx';
+import { AbTest, CiCoverage, MultipleTesting } from './inference.tsx';
 import { Area, Compound, Distance, LogScale, StraightLine, Tangent } from './foundations.tsx';
 
 export type Playground = React.ComponentType<{ concept: Concept }>;
@@ -28,4 +29,7 @@ export const playgrounds: Record<string, Playground> = {
   lln: LawLargeNumbers,
   clt: CentralLimit,
   birthday: Birthday,
+  'ci-coverage': CiCoverage,
+  'ab-test': AbTest,
+  'multiple-testing': MultipleTesting,
 };

@@ -4,11 +4,13 @@ import { layer0 } from './layer0.ts';
 import { layer1 } from './layer1.ts';
 import { layer2ab } from './layer2ab.ts';
 import { layer2cd } from './layer2cd.ts';
+import { layer3 } from './layer3.ts';
 
 export const fullConcepts: Record<string, Partial<Concept>> = {
   ...layer0,
   ...layer1,
   ...layer2ab,
   ...layer2cd,
+  ...layer3,
   ...calculus,
 };
