@@ -1,6 +1,7 @@
 import type { CaseFile } from '../engine/types.ts';
+import { moreCases } from './casesMore.ts';
 
-export const cases: CaseFile[] = [
+const baseCases: CaseFile[] = [
   {
     id: 'hit-show',
     collection: 'entertainment',
@@ -227,14 +228,11 @@ export const cases: CaseFile[] = [
   },
 ];
 
+export const cases: CaseFile[] = [...baseCases, ...moreCases];
+
 /** Listed in the app as coming soon (from the syllabus Case Files bank). */
 export const comingSoon: { title: string; collection: 'entertainment' | 'classic'; concepts: string; layers: string }[] = [
-  { title: "Forecasting a new release's first-week audience", collection: 'entertainment', concepts: 'Cold-start forecasting · lookalikes · prediction intervals', layers: '10B' },
   { title: 'Weekly viewing forecasts by title, genre and country', collection: 'entertainment', concepts: 'Hierarchical forecasting · reconciliation · backtesting', layers: '10B' },
-  { title: 'Watch time vs satisfaction: optimising the wrong metric', collection: 'entertainment', concepts: "Goodhart's law · proxy metrics", layers: '11' },
-  { title: 'When do subscribers cancel after a season finale?', collection: 'entertainment', concepts: 'Survival analysis · churn modelling', layers: '10C' },
-  { title: 'Berkeley admissions (1973): bias that reverses', collection: 'classic', concepts: "Simpson's paradox · confounding", layers: '1 · 10A' },
-  { title: 'Wartime bomber armour', collection: 'classic', concepts: 'Survivorship bias', layers: '11' },
   { title: 'Google Flu Trends overshooting', collection: 'classic', concepts: 'Spurious correlation · overfitting · drift', layers: '1 · 5 · 11' },
 ];
 

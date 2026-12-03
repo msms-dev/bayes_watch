@@ -7,6 +7,7 @@ import { conceptById } from '../../content/index.ts';
 import { BackHeader, Body, Button, Card, Chip, H1, Inset, Kicker, Label, Mono, Screen } from '../../components/ui.tsx';
 import { CaseVisual } from '../../components/caseVisuals.tsx';
 import { colors, fonts, radius } from '../../theme/tokens.ts';
+import { shuffled } from '../../engine/random.ts';
 
 export default function CaseScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -72,7 +73,8 @@ export default function CaseScreen() {
       <Card tone={colors.accent}>
         <Label color={colors.accent}>// your call</Label>
         <Body>{ch.question}</Body>
-        {ch.choices.map((o, i) => {
+        {shuffled(ch.choices.map((_, i) => i), `${cf.id}:${chapter}`).map((i, pos) => {
+          const o = ch.choices[i];
           const isPick = pick === i;
           const border = answered && o.correct ? colors.good : answered && isPick ? colors.bad : colors.border;
           return (
@@ -83,7 +85,7 @@ export default function CaseScreen() {
               onPress={() => chooseInCase(cf.id, chapter, i)}
               style={{ minHeight: 48, flexDirection: 'row', alignItems: 'center', gap: 12, padding: 12, borderRadius: radius.sm, borderWidth: answered && (o.correct || isPick) ? 2 : 1, borderColor: border, backgroundColor: colors.bg }}
             >
-              <Mono style={{ fontSize: 12, color: colors.muted }}>{'ABCD'[i]}</Mono>
+              <Mono style={{ fontSize: 12, color: colors.muted }}>{'ABCD'[pos]}</Mono>
               <Body style={{ flex: 1, fontSize: 14 }}>{o.text}</Body>
               {answered && (o.correct || isPick) ? <Mono style={{ fontSize: 10, color: o.correct ? colors.good : colors.bad }}>{o.correct ? '✓' : '✗'}</Mono> : null}
             </Pressable>

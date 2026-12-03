@@ -1,3 +1,4 @@
+import { shuffled } from '../engine/random.ts';
 import React, { useEffect, useRef, useState } from 'react';
 import { useProgress } from '../engine/progress.tsx';
 import { Pressable, Text, TextInput, View } from 'react-native';
@@ -119,7 +120,8 @@ export function McqBlock({
   return (
     <View style={{ gap: 10 }}>
       {!compact ? <Body style={{ fontSize: 16 }}>{card.q}</Body> : null}
-      {card.options.map((o, i) => {
+      {shuffled(card.options.map((_, i) => i), card.q).map((i, pos) => {
+        const o = card.options[i];
         const isRight = i === card.answer;
         const isPick = i === pick;
         const border = answered && isRight ? colors.good : answered && isPick ? colors.bad : colors.border;
@@ -135,7 +137,7 @@ export function McqBlock({
             }}
             style={{ minHeight: 48, flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 12, paddingVertical: 10, borderRadius: radius.sm, borderWidth: answered && (isRight || isPick) ? 2 : 1, borderColor: border, backgroundColor: colors.surfaceInset }}
           >
-            <Mono style={{ color: colors.muted, fontSize: 12 }}>{'ABCDEF'[i]}</Mono>
+            <Mono style={{ color: colors.muted, fontSize: 12 }}>{'ABCDEF'[pos]}</Mono>
             <Text style={{ flex: 1, fontFamily: fonts.sans, fontSize: 14, lineHeight: 20, color: colors.ink }}>{o}</Text>
             {answered && (isRight || isPick) ? (
               <Mono style={{ fontSize: 10, color: isRight ? colors.good : colors.bad }}>{isRight ? 'CORRECT' : 'YOUR PICK'}</Mono>

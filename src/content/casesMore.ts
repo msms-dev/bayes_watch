@@ -1,0 +1,226 @@
+import type { CaseFile } from '../engine/types.ts';
+
+export const moreCases: CaseFile[] = [
+  {
+    id: 'new-release',
+    collection: 'entertainment',
+    title: "Forecasting a new release's first-week audience",
+    summary: 'A new thriller launches on Friday. Marketing wants a number, and a range, before anyone has watched a minute.',
+    layers: '10B',
+    concepts: ['cold-start-forecasting', 'posterior-predictive', 'forecast-evaluation', 'communicating-uncertainty'],
+    chapters: [
+      {
+        title: 'No history',
+        situation: [
+          'A new crime thriller launches on Friday. The marketing team needs a first-week audience forecast by Wednesday to set spend and plan the homepage.',
+          'The title has no viewing history at all.',
+        ],
+        question: 'What is the most sensible starting point?',
+        choices: [
+          { text: 'The average first week of every title in the catalogue', correct: false, feedback: 'Too broad: a children’s short and a flagship thriller tell you very different things. The average ignores everything you know about this title.' },
+          { text: 'The first weeks of comparable past titles: genre, cast profile, marketing, release slot', correct: true, feedback: 'Lookalikes give a realistic starting curve for a title with no history. This is the cold-start approach.' },
+          { text: 'Wait until the data comes in', correct: false, feedback: 'Spend and placement decisions can’t wait. A forecast with honest uncertainty is far more useful than none.' },
+        ],
+        takeaway: 'With no history, borrow it: comparable titles provide the starting forecast.',
+        concepts: ['cold-start-forecasting'],
+      },
+      {
+        title: 'A number or a range?',
+        situation: [
+          'Ten lookalike thrillers had first weeks between 0.8m and 2.6m viewers, with a median of 1.4m.',
+          'The marketing lead asks: "So what number do I put in the plan?"',
+        ],
+        question: 'What should you give them?',
+        choices: [
+          { text: '1.4m, because it’s the median', correct: false, feedback: 'A single number hides a threefold spread. If spend depends on the forecast, they need the plausible range too.' },
+          { text: 'A central estimate with a range: about 1.4m, likely between 0.9m and 2.3m', correct: true, feedback: 'Decisions depend on the downside and upside as well as the middle. A range lets them plan for both.' },
+          { text: 'The best lookalike: 2.6m', correct: false, feedback: 'Picking the most optimistic comparable bakes in wishful thinking.' },
+        ],
+        takeaway: 'Forecasts are distributions. Give the middle and the range, in words a decision-maker can use.',
+        concepts: ['posterior-predictive', 'communicating-uncertainty'],
+      },
+      {
+        title: 'Day one lands',
+        situation: [
+          'Launch day brings 420,000 viewers. Lookalikes averaged about 300,000 on day one, and day one was consistently around 25% of their first week.',
+        ],
+        question: 'How should you update the weekly forecast?',
+        choices: [
+          { text: 'Keep 1.4m: one day is too little to change anything', correct: false, feedback: 'Day one is the strongest single signal you’ll get, and it’s well above the lookalikes. Ignoring it throws away information.' },
+          { text: 'Move it up towards roughly 1.7m, combining the lookalike prior with the strong day one', correct: true, feedback: 'That’s Bayesian updating: day one alone suggests about 1.7m (420k ÷ 0.25). Blending with the prior keeps you near there, and the range narrows.' },
+          { text: 'Multiply day one by 7: 2.9m', correct: false, feedback: 'Launch days are front-loaded: viewing usually falls after day one, so ×7 overshoots badly.' },
+        ],
+        takeaway: 'Start from lookalikes, then update quickly as real data arrives, without over-reacting to a single day.',
+        concepts: ['cold-start-forecasting', 'bayes-theorem'],
+      },
+      {
+        title: 'Judging the forecaster',
+        situation: [
+          'The actual first week was 1.9m. The forecast was 1.4m before launch and 1.7m after day one.',
+          'A colleague says the method "failed" because it missed by 0.5m.',
+        ],
+        question: 'How should the method be judged?',
+        choices: [
+          { text: 'By this one miss', correct: false, feedback: 'A single outcome is noisy. A good method can miss; a bad one can get lucky.' },
+          { text: 'Across many releases: errors vs a simple baseline, and how often actuals fall inside the ranges', correct: true, feedback: 'Backtest across many titles. Check accuracy against a naive baseline (MASE) and calibration: about 80% of actuals should land inside 80% ranges.' },
+          { text: 'By whether marketing liked the number', correct: false, feedback: 'Popularity isn’t accuracy.' },
+        ],
+        takeaway: 'Judge forecasters over many forecasts: accuracy against baselines, and whether their ranges are honest.',
+        concepts: ['forecast-evaluation', 'baselines'],
+      },
+    ],
+  },
+  {
+    id: 'finale-churn',
+    collection: 'entertainment',
+    title: 'When do subscribers cancel after a season finale?',
+    summary: 'A big season ends. How many subscribers will leave, and when?',
+    layers: '10C',
+    concepts: ['survival-analysis', 'communicating-uncertainty'],
+    chapters: [
+      {
+        title: 'Who counts?',
+        situation: [
+          'Eight weeks after a season finale, you look at 50,000 people who joined for the show. 15,000 have cancelled; 35,000 are still subscribed.',
+          'A colleague averages time to cancel using only the 15,000 who left: 3 weeks.',
+        ],
+        question: 'What’s wrong with "subscribers last 3 weeks on average"?',
+        choices: [
+          { text: 'Nothing: it’s the average of real data', correct: false, feedback: 'It ignores 70% of people. The 35,000 still subscribed have lasted at least 8 weeks, and that’s information too.' },
+          { text: 'It ignores the 35,000 still subscribed, so it badly understates how long people stay', correct: true, feedback: 'They’re censored: we know they’ve lasted at least 8 weeks, but not their final tenure. Survival analysis uses that instead of dropping it.' },
+          { text: 'The sample is too small', correct: false, feedback: '15,000 is plenty. The problem is who was left out, not how many.' },
+        ],
+        takeaway: 'People who haven’t had the event yet still carry information. Dropping them biases durations downwards.',
+        concepts: ['survival-analysis'],
+      },
+      {
+        title: 'Read the curve',
+        situation: [
+          'The survival curve drops steeply in the first two weeks after the finale, then flattens. There’s another small drop at week 4, when monthly renewals come round.',
+        ],
+        question: 'What should the retention team take from this?',
+        choices: [
+          { text: 'Churn risk is constant, so timing doesn’t matter', correct: false, feedback: 'The curve shows the opposite: risk is concentrated right after the finale and again at renewal.' },
+          { text: 'Act early: give finale fans something new to watch in the first two weeks, and before renewal', correct: true, feedback: 'The hazard is highest early and at renewal, so that’s when interventions have the most to save.' },
+          { text: 'Wait until week 8 to act', correct: false, feedback: 'By then most people who were going to leave have gone.' },
+        ],
+        takeaway: 'Survival curves show when risk peaks, which tells you when to act.',
+        concepts: ['survival-analysis', 'communicating-uncertainty'],
+      },
+    ],
+  },
+  {
+    id: 'wrong-metric',
+    collection: 'entertainment',
+    title: 'Watch time vs satisfaction: optimising the wrong metric',
+    summary: 'A recommender is tuned to maximise watch time. Watch time rises. So do complaints.',
+    layers: '11',
+    concepts: ['goodhart'],
+    chapters: [
+      {
+        title: 'The success that isn’t',
+        situation: [
+          'A recommendation model was retrained to maximise minutes watched. Watch time is up 6%.',
+          'But surveys show satisfaction falling, and cancellations three months later are slightly higher.',
+        ],
+        question: 'What’s the most likely explanation?',
+        choices: [
+          { text: 'Surveys are unreliable', correct: false, feedback: 'Surveys and cancellations agree with each other. Dismissing both is risky.' },
+          { text: 'The model learned to push long, binge-friendly content people don’t value, because watch time was the target', correct: true, feedback: 'Goodhart’s law: when a measure becomes a target, it stops being a good measure. Watch time was a proxy for value, and the model optimised the proxy.' },
+          { text: 'A coincidence', correct: false, feedback: 'The timing and direction line up with the change. Investigate before calling it chance.' },
+        ],
+        takeaway: 'Optimising a proxy can drift away from what you actually care about.',
+        concepts: ['goodhart'],
+      },
+      {
+        title: 'Fixing the target',
+        situation: ['You’re asked to choose what the next version should optimise.'],
+        question: 'What’s the best approach?',
+        choices: [
+          { text: 'Keep watch time, just add more data', correct: false, feedback: 'More data optimises the same proxy harder.' },
+          { text: 'Combine metrics closer to long-term value (completion, return visits, retention) and keep guardrails like satisfaction', correct: true, feedback: 'A balanced target plus guardrails makes it harder to game any one number.' },
+          { text: 'Optimise satisfaction surveys only', correct: false, feedback: 'Surveys are sparse and can be gamed too: one proxy swapped for another.' },
+        ],
+        takeaway: 'Choose targets close to long-term value and protect them with guardrail metrics.',
+        concepts: ['goodhart'],
+      },
+    ],
+  },
+  {
+    id: 'berkeley',
+    collection: 'classic',
+    title: 'Berkeley admissions (1973): bias that reverses',
+    summary: 'Overall, men were admitted at a higher rate. Department by department, the picture flipped.',
+    layers: '1 · 10A',
+    concepts: ['simpsons-paradox', 'dags'],
+    chapters: [
+      {
+        title: 'The headline',
+        situation: [
+          'In 1973 at UC Berkeley, about 44% of men who applied to graduate school were admitted, compared with about 35% of women.',
+          'Department by department, most admitted women at similar or higher rates than men.',
+        ],
+        question: 'How can both be true?',
+        choices: [
+          { text: 'The data must be wrong', correct: false, feedback: 'Both figures are correct. This is a famous real example.' },
+          { text: 'Women applied more to competitive departments with low admission rates for everyone', correct: true, feedback: 'Department choice was a confounder: it affected both who applied and the chance of admission. Combining departments hid that.' },
+          { text: 'Men applied to more departments', correct: false, feedback: 'What matters is which departments, and how selective they were.' },
+        ],
+        takeaway: 'Simpson’s paradox: a trend in combined data can reverse within every group when a confounder is unevenly spread.',
+        concepts: ['simpsons-paradox'],
+      },
+      {
+        title: 'In your work',
+        situation: [
+          'A new homepage design has a higher overall completion rate than the old one. But on mobile and on TV, each looked at separately, the old design does better.',
+          'The new design was shown mostly to TV users, who complete more anyway.',
+        ],
+        question: 'Which comparison should you trust?',
+        choices: [
+          { text: 'The overall rate: it uses all the data', correct: false, feedback: 'The overall rate is distorted by device mix: the new design simply got more high-completing TV users.' },
+          { text: 'The within-device comparisons, because device affects both exposure and completion', correct: true, feedback: 'Device is a confounder. Compare like with like, then combine using the same weights for both designs.' },
+          { text: 'Neither: discard the test', correct: false, feedback: 'The data is useful; it just needs analysing by device.' },
+        ],
+        takeaway: 'When a confounder is unevenly spread, compare within groups. Better still, randomise so it can’t be.',
+        concepts: ['simpsons-paradox', 'dags'],
+      },
+    ],
+  },
+  {
+    id: 'bomber-armour',
+    collection: 'classic',
+    title: 'Wartime bomber armour',
+    summary: 'Add armour where the returning planes were hit, or where they weren’t?',
+    layers: '11',
+    concepts: ['survivorship-bias'],
+    chapters: [
+      {
+        title: 'Where the holes are',
+        situation: [
+          'In the Second World War, analysts studied bombers returning from missions. Bullet holes clustered on the wings and fuselage, with few on the engines.',
+          'The proposal: add armour where the holes are.',
+        ],
+        question: 'Where should the armour go?',
+        choices: [
+          { text: 'Wings and fuselage, where the holes are', correct: false, feedback: 'These planes came back despite those holes. Hits there were survivable.' },
+          { text: 'The engines, where returning planes have few holes', correct: true, feedback: 'Planes hit in the engines mostly didn’t return, so they’re missing from the data. The statistician Abraham Wald made this point.' },
+          { text: 'Spread it evenly', correct: false, feedback: 'The data does tell you something, just not what it first seems to.' },
+        ],
+        takeaway: 'Survivorship bias: if you only see the survivors, the missing cases may hold the real answer.',
+        concepts: ['survivorship-bias'],
+      },
+      {
+        title: 'In your work',
+        situation: ['You study "what makes a hit" using the 50 most-watched titles of the decade. All had big marketing budgets.'],
+        question: 'What’s missing from this analysis?',
+        choices: [
+          { text: 'Nothing: big budgets make hits', correct: false, feedback: 'You haven’t looked at big-budget titles that flopped.' },
+          { text: 'The titles that had big budgets and didn’t become hits', correct: true, feedback: 'Without the failures, you can’t tell whether budget separates hits from flops, or whether every big title had one anyway.' },
+          { text: 'More hits', correct: false, feedback: 'More survivors only deepen the bias.' },
+        ],
+        takeaway: 'Always ask which cases never made it into your data.',
+        concepts: ['survivorship-bias'],
+      },
+    ],
+  },
+];

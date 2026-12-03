@@ -10,7 +10,8 @@
 - [x] Screens: Home, Atlas, Gym, Case Files, Me (with settings), concept overview, See it, Try it, Play with it, Prove it, Lock it in, layer pages, case chapters
 - [x] **All 223 concepts have full walkthroughs** (plain English, formula with tappable parts and animated build-up, use it when / watch out / not the right tool, recall cards, explain-it-back), 75 with a worked "Try it", 78 linked to an interactive playground
 - [x] 32 interactive playgrounds
-- [x] 4 complete case files: hit show (5 chapters), Bayesian trailer test (3), rare-disease test (3), Monty Hall (2)
+- [x] 9 complete case files: hit show (5 chapters), Bayesian trailer test (3), new-release forecast (4), finale churn (2), watch time vs satisfaction (2), rare-disease test (3), Monty Hall (2), Berkeley admissions (2), bomber armour (2)
+- [x] Answer options are shuffled (fixed order per question), so the right answer isn’t always in the same place
 - [x] Settings: daily goal, start at See it / Try it, Prove it by default, code appendix (Python / SQL / both), reduce motion, reset
 - [x] Tests: engine maths and content integrity (`npm test`); end-to-end click-through checked in a phone-sized browser
 - [x] README with Mac and iPhone setup
@@ -45,7 +46,7 @@ Walkthroughs added later (sections 8–13 and the second half of 2–7) are comp
 ## Next
 
 - [ ] Formulas and worked Try it steps for the compact walkthroughs (biggest gaps: causal inference and forecasting)
-- [ ] More case files (the "coming soon" list in `src/content/cases.ts`), especially forecasting a new release
+- [ ] Two more case files from the coming-soon list (hierarchical forecasting, Google Flu Trends)
 - [ ] Evening reminder notification (needs `expo-notifications`)
 - [ ] Your-work case files
 - [ ] Hand-drawn See it visuals for more concepts (currently 2 drawn visuals; the rest show the picture as text, and their playground shows the visual)
