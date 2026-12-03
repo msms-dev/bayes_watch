@@ -1,0 +1,164 @@
+import React, { useMemo, useState } from 'react';
+import { Pressable, TextInput, View } from 'react-native';
+import { useRouter } from 'expo-router';
+import { useProgress } from '../../engine/progress.tsx';
+import { bandProgress, continueConcept, fadingConcepts, nextStepFor, stepMeta, upNext } from '../../engine/selectors.ts';
+import { dueConcepts } from '../../engine/state.ts';
+import { streak } from '../../engine/srs.ts';
+import { strength } from '../../engine/srs.ts';
+import { bands, conceptById, searchConcepts } from '../../content/index.ts';
+import { cases } from '../../content/cases.ts';
+import { Bar, Body, Button, Card, H1, Kicker, Label, Mono, Muted, Screen } from '../../components/ui.tsx';
+import { ChevronIcon, FlameIcon, SearchIcon } from '../../components/icons.tsx';
+import { colors, fonts, radius } from '../../theme/tokens.ts';
+
+function greeting(now: number): string {
+  const d = new Date(now);
+  const day = d.toLocaleDateString('en-GB', { weekday: 'long' }).toUpperCase();
+  const h = d.getHours();
+  const part = h < 5 ? 'TONIGHT' : h < 12 ? 'THIS MORNING' : h < 18 ? 'THIS AFTERNOON' : 'TONIGHT';
+  return `${day} · ${part}`;
+}
+
+function SessionRow({ n, color, title, sub, mins, onPress }: { n: number; color: string; title: string; sub: string; mins: string; onPress: () => void }) {
+  return (
+    <Pressable accessibilityRole="button" onPress={onPress} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 52, borderBottomWidth: 1, borderBottomColor: colors.border, paddingVertical: 6 }}>
+      <View style={{ width: 32, height: 32, borderRadius: 8, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.bg, alignItems: 'center', justifyContent: 'center' }}>
+        <Mono style={{ fontSize: 12, color, fontFamily: fonts.monoBold }}>{n}</Mono>
+      </View>
+      <View style={{ flex: 1, gap: 2 }}>
+        <Body style={{ fontFamily: fonts.sansSemi }}>{title}</Body>
+        <Muted>{sub}</Muted>
+      </View>
+      <Mono style={{ fontSize: 12, color: colors.muted }}>{mins}</Mono>
+    </Pressable>
+  );
+}
+
+export default function Home() {
+  const { state, now } = useProgress();
+  const router = useRouter();
+  const [q, setQ] = useState('');
+  const results = useMemo(() => searchConcepts(q), [q]);
+  const activeDays = new Set(Object.keys(state.activity).filter((k) => state.activity[k] > 0));
+  const days = streak(activeDays, now);
+  const due = dueConcepts(state, now);
+  const cont = continueConcept(state, now);
+  const next = upNext(state, now, 1)[0];
+  const fading = fadingConcepts(state, now, 3);
+  const openCase = cases.find((cf) => {
+    const p = state.cases[cf.id];
+    return !p || Object.keys(p.answers).length < cf.chapters.length;
+  });
+  const casePos = openCase ? Math.min(Object.keys(state.cases[openCase.id]?.answers ?? {}).length, openCase.chapters.length - 1) : 0;
+
+  const rows: React.ReactNode[] = [];
+  let n = 1;
+  if (due.length) rows.push(<SessionRow key="gym" n={n++} color={colors.warn} title={`Gym: ${due.length} review${due.length === 1 ? '' : 's'}`} sub="the concepts you're about to forget" mins={`${Math.max(2, Math.round(due.length * 0.7))} min`} onPress={() => router.push('/gym')} />);
+  if (cont) {
+    const st = nextStepFor(cont, state, state.settings.startAt);
+    rows.push(<SessionRow key="cont" n={n++} color={colors.param} title={`Continue: ${cont.title}`} sub={`Step ${stepMeta[st].n} · ${stepMeta[st].name}`} mins="6 min" onPress={() => router.push(`/concept/${cont.id}/${st}`)} />);
+  }
+  if (next && (!cont || next.id !== cont.id)) rows.push(<SessionRow key="next" n={n++} color={colors.accent} title={`New: ${next.title}`} sub={next.hook} mins={`${next.minutes ?? (next.plain ? 12 : 4)} min`} onPress={() => router.push(`/concept/${next.id}`)} />);
+  if (openCase) rows.push(<SessionRow key="case" n={n++} color={colors.accent} title={`Case file: ${openCase.title}`} sub={`Chapter ${casePos + 1} · ${openCase.chapters[casePos].title}`} mins="4 min" onPress={() => router.push(`/case/${openCase.id}`)} />);
+  const startHref = due.length ? '/gym' : cont ? `/concept/${cont.id}` : next ? `/concept/${next.id}` : '/atlas';
+
+  return (
+    <Screen>
+      <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12, paddingTop: 12 }}>
+        <View style={{ gap: 6, flex: 1 }}>
+          <Kicker>{greeting(now)}</Kicker>
+          <H1>{Object.keys(state.concepts).length ? `Ready for ${state.settings.goal} minutes?` : 'Welcome to Bayes Watch'}</H1>
+        </View>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, height: 32, paddingHorizontal: 10, borderWidth: 1, borderColor: colors.border, borderRadius: 8 }}>
+          <FlameIcon color={colors.warn} />
+          <Mono style={{ fontSize: 12, color: colors.warn, fontFamily: fonts.monoBold }}>{days} {days === 1 ? 'day' : 'days'}</Mono>
+        </View>
+      </View>
+
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, height: 46, paddingHorizontal: 12, backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border, borderRadius: radius.md }}>
+        <SearchIcon color={colors.muted} />
+        <TextInput
+          accessibilityLabel="Search concepts"
+          value={q}
+          onChangeText={setQ}
+          placeholder="A concept, or a tool you use (e.g. SHAP)"
+          placeholderTextColor={colors.muted}
+          style={{ flex: 1, color: colors.ink, fontFamily: fonts.sans, fontSize: 15, height: 44 }}
+          returnKeyType="search"
+        />
+      </View>
+      {q.trim() ? (
+        <Card style={{ paddingVertical: 4, gap: 0 }}>
+          {results.length === 0 ? (
+            <Muted style={{ paddingVertical: 12 }}>No matches yet. Try a broader word.</Muted>
+          ) : (
+            results.map((c, i) => (
+              <Pressable key={c.id} accessibilityRole="button" onPress={() => router.push(`/concept/${c.id}`)} style={{ minHeight: 50, paddingVertical: 8, borderBottomWidth: i < results.length - 1 ? 1 : 0, borderBottomColor: colors.border, gap: 2 }}>
+                <Body style={{ fontFamily: fonts.sansSemi }}>{c.title}</Body>
+                <Muted numberOfLines={1}>Layer {c.layer} · {c.hook}</Muted>
+              </Pressable>
+            ))
+          )}
+        </Card>
+      ) : null}
+
+      <Card tone={colors.accent}>
+        <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+          <Label color={colors.accent}>// today's session</Label>
+          <Mono style={{ fontSize: 12, color: colors.muted }}>~{state.settings.goal} min</Mono>
+        </View>
+        {rows.length ? rows : <Muted>All caught up. Open the Atlas to pick something new.</Muted>}
+        <Button label="Start session →" onPress={() => router.push(startHref as never)} />
+      </Card>
+
+      {fading.length ? (
+        <Card>
+          <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+            <Label color={colors.warn}>! fading</Label>
+            <Pressable accessibilityRole="button" onPress={() => router.push('/atlas')}>
+              <Mono style={{ fontSize: 12, color: colors.accent }}>see on Atlas →</Mono>
+            </Pressable>
+          </View>
+          {fading.map((c) => {
+            const s = strength(state.concepts[c.id]?.memory, now);
+            return (
+              <Pressable key={c.id} accessibilityRole="button" onPress={() => router.push(`/concept/${c.id}`)} style={{ gap: 6 }}>
+                <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+                  <Body style={{ fontSize: 14 }}>{c.title}</Body>
+                  <Mono style={{ fontSize: 12, color: colors.warn }}>{Math.round(s * 100)}%</Mono>
+                </View>
+                <Bar value={s} color={colors.warn} />
+              </Pressable>
+            );
+          })}
+          <Muted>Memory strength drops over time. Reviewing brings these back up.</Muted>
+        </Card>
+      ) : null}
+
+      <Card>
+        <Label>// your map so far</Label>
+        {bands.map((b) => {
+          const p = bandProgress(state, b.id, now);
+          return (
+            <View key={b.id} style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+              <Body style={{ width: 96, fontSize: 13 }}>{b.title}</Body>
+              <Bar value={p} color={colors.good} height={8} />
+              <Mono style={{ width: 40, textAlign: 'right', fontSize: 12, color: colors.muted }}>{Math.round(p * 100)}%</Mono>
+            </View>
+          );
+        })}
+      </Card>
+
+      <Pressable accessibilityRole="button" onPress={() => router.push(`/concept/${conceptById['cross-validation'].id}`)}>
+        <Card style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <View style={{ flex: 1, gap: 4 }}>
+            <Label>// from your work</Label>
+            <Body style={{ fontSize: 14 }}>Used cross-validation this week? See what it's really doing, and where it can mislead you.</Body>
+          </View>
+          <ChevronIcon color={colors.accent} />
+        </Card>
+      </Pressable>
+    </Screen>
+  );
+}
