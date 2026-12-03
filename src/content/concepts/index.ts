@@ -12,8 +12,9 @@ import { layer8_9_11 } from './layer8_9_11.ts';
 import { layer10c_12_13 } from './layer10c_12_13.ts';
 import { remainingA } from './remainingA.ts';
 import { remainingB } from './remainingB.ts';
+import { enrich } from './enrich.ts';
 
-export const fullConcepts: Record<string, Partial<Concept>> = {
+const base: Record<string, Partial<Concept>> = {
   ...layer0,
   ...layer1,
   ...layer2ab,
@@ -28,3 +29,7 @@ export const fullConcepts: Record<string, Partial<Concept>> = {
   ...remainingB,
   ...calculus,
 };
+
+// Layer formulas and worked examples onto existing walkthroughs.
+export const fullConcepts: Record<string, Partial<Concept>> = { ...base };
+for (const [id, extra] of Object.entries(enrich)) fullConcepts[id] = { ...base[id], ...extra };
