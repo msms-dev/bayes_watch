@@ -5,6 +5,7 @@ import { layerProgress, statusCounts } from '../../engine/selectors.ts';
 import { recallAccuracy } from '../../engine/state.ts';
 import { dayKey, msPerDay, streak } from '../../engine/srs.ts';
 import { layers, totalConcepts } from '../../content/index.ts';
+import { applyReminder, reminderTimes } from '../../engine/reminders.ts';
 import { Bar, Body, Button, Card, H1, Kicker, Label, Mono, Muted, Screen, Segmented, Toggle } from '../../components/ui.tsx';
 import { colors, fonts } from '../../theme/tokens.ts';
 
@@ -174,6 +175,24 @@ export default function Me() {
             />
           </View>
         ) : null}
+        <View style={{ gap: 8, paddingVertical: 12, borderBottomWidth: 1, borderBottomColor: colors.border }}>
+          <Body style={{ fontSize: 14, fontFamily: fonts.sansMedium }}>Daily reminder</Body>
+          <Segmented
+            label="Daily reminder"
+            value={st.reminder}
+            onChange={(reminder) => {
+              updateSettings({ reminder });
+              applyReminder(reminder).then((ok) => {
+                if (!ok) {
+                  updateSettings({ reminder: 'off' });
+                  Alert.alert('Notifications are off', 'To get reminders, allow notifications for Expo Go (or Bayes Watch) in the iPhone Settings app.');
+                }
+              });
+            }}
+            options={reminderTimes.map((t) => ({ value: t as string, label: t === 'off' ? 'Off' : t }))}
+          />
+          <Muted style={{ fontSize: 12 }}>A daily nudge to review what’s fading.</Muted>
+        </View>
         <SettingRow label="Reduce motion" help="Keep animations to a minimum.">
           <Toggle label="Reduce motion" value={st.reduceMotion} onChange={(reduceMotion) => updateSettings({ reduceMotion })} />
         </SettingRow>

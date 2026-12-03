@@ -12,6 +12,7 @@
 - [x] 32 interactive playgrounds
 - [x] 11 complete case files: hit show (5 chapters), Bayesian trailer test (3), new-release forecast (4), finale churn (2), watch time vs satisfaction (2), weekly forecasts by title/genre/country (3), rare-disease test (3), Monty Hall (2), Berkeley admissions (2), bomber armour (2), Google Flu Trends (3)
 - [x] Answer options are shuffled (fixed order per question), so the right answer isn’t always in the same place
+- [x] Daily reminder notification (Me → settings; local notification, not yet tested on a device)
 - [x] Settings: daily goal, start at See it / Try it, Prove it by default, code appendix (Python / SQL / both), reduce motion, reset
 - [x] Tests: engine maths and content integrity (`npm test`); end-to-end click-through checked in a phone-sized browser
 - [x] README with Mac and iPhone setup
@@ -46,7 +47,6 @@ Walkthroughs added later (sections 8–13 and the second half of 2–7) are comp
 ## Next
 
 - [ ] Formulas and worked Try it steps for the remaining compact walkthroughs (causal inference and forecasting now mostly done)
-- [ ] Evening reminder notification (needs `expo-notifications`; local notifications should work in Expo Go on iPhone, but test on the device)
 - [ ] Your-work case files
 - [ ] Drawn See it pictures for more concepts (28 so far, in `src/components/drawn.tsx`; the rest show the picture as text, and their playground shows the visual)
 

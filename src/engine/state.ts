@@ -14,7 +14,7 @@ export interface Settings {
   code: boolean;
   codeLang: 'python' | 'sql' | 'both';
   reduceMotion: boolean;
-  reminder: string; // "21:00"
+  reminder: string; // 'off' or "HH:MM"
 }
 
 export interface AppState {
@@ -34,7 +34,7 @@ export const defaultSettings: Settings = {
   code: true,
   codeLang: 'python',
   reduceMotion: false,
-  reminder: '21:00',
+  reminder: 'off',
 };
 
 export const initialState: AppState = {
