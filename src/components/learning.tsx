@@ -1,37 +1,78 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
+import { useProgress } from '../engine/progress.tsx';
 import { Pressable, Text, TextInput, View } from 'react-native';
 import type { Formula, FormulaToken, McqCard, TryIt } from '../engine/types.ts';
 import { colors, fonts, radius, roleColor, type FormulaRole } from '../theme/tokens.ts';
 import { Body, Button, Card, Inset, Label, Mono, Muted, Soft } from './ui.tsx';
 import { nextLabel, type Memory, type Rating } from '../engine/srs.ts';
 
-export function FormulaLine({ tokens, size = 24 }: { tokens: FormulaToken[]; size?: number }) {
+export function FormulaLine({ tokens, size = 24, visibleParts }: { tokens: FormulaToken[]; size?: number; visibleParts?: Set<string> | null }) {
   return (
     <Text style={{ fontFamily: fonts.monoBold, fontSize: size, lineHeight: size * 1.5, color: colors.ink, textAlign: 'center' }}>
-      {tokens.map((t, i) => (
-        <Text
-          key={i}
-          style={{
-            color: roleColor[t.role],
-            fontSize: t.sub ? size * 0.55 : size,
-            lineHeight: size * 1.5,
-          }}
-        >
-          {t.text}
-        </Text>
-      ))}
+      {tokens.map((t, i) => {
+        const hidden = visibleParts && t.part ? !visibleParts.has(t.part) : false;
+        return (
+          <Text
+            key={i}
+            style={{
+              color: roleColor[t.role],
+              opacity: hidden ? 0.15 : 1,
+              fontSize: t.sub ? size * 0.55 : size,
+              lineHeight: size * 1.5,
+            }}
+          >
+            {t.text}
+          </Text>
+        );
+      })}
     </Text>
   );
 }
 
-/** Formula with tappable labelled parts. */
+/** Formula with tappable labelled parts and an optional animated build-up. */
 export function FormulaExplorer({ formula }: { formula: Formula }) {
+  const { state } = useProgress();
   const [sel, setSel] = useState(formula.parts[0]?.key);
+  const [shown, setShown] = useState<Set<string> | null>(null);
+  const timer = useRef<ReturnType<typeof setInterval> | null>(null);
   const part = formula.parts.find((p) => p.key === sel) ?? formula.parts[0];
+  // Build-up order: the teaching order of the parts (ingredients first, result last).
+  const order = formula.parts.map((p) => p.key);
+  useEffect(() => () => { if (timer.current) clearInterval(timer.current); }, []);
+  const play = () => {
+    if (timer.current) clearInterval(timer.current);
+    if (state.settings.reduceMotion) {
+      setShown(null);
+      setSel(order[0]);
+      return;
+    }
+    let i = 0;
+    setShown(new Set([order[0]]));
+    setSel(order[0]);
+    timer.current = setInterval(() => {
+      i += 1;
+      if (i >= order.length) {
+        if (timer.current) clearInterval(timer.current);
+        setTimeout(() => setShown(null), 1800);
+        return;
+      }
+      setShown(new Set(order.slice(0, i + 1)));
+      setSel(order[i]);
+    }, 1800);
+  };
   return (
     <View style={{ gap: 10 }}>
-      <FormulaLine tokens={formula.tokens} />
-      <Muted>Tap a part to see what it does</Muted>
+      <FormulaLine tokens={formula.tokens} visibleParts={shown} />
+      <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+        <Muted style={{ flex: 1 }}>Tap a part to see what it does</Muted>
+        <Pressable
+          accessibilityRole="button"
+          onPress={play}
+          style={{ minHeight: 32, paddingHorizontal: 12, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.accent, justifyContent: 'center' }}
+        >
+          <Text style={{ fontFamily: fonts.mono, fontSize: 12, color: colors.accent }}>{shown ? 'Building…' : 'Play build-up'}</Text>
+        </Pressable>
+      </View>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         {formula.parts.map((p) => {
           const on = p.key === sel;
@@ -41,7 +82,11 @@ export function FormulaExplorer({ formula }: { formula: Formula }) {
               key={p.key}
               accessibilityRole="button"
               accessibilityState={{ selected: on }}
-              onPress={() => setSel(p.key)}
+              onPress={() => {
+                if (timer.current) clearInterval(timer.current);
+                setShown(null);
+                setSel(p.key);
+              }}
               style={{ minHeight: 36, paddingHorizontal: 12, borderRadius: radius.sm, borderWidth: 2, borderColor: c, backgroundColor: on ? c : 'transparent', justifyContent: 'center' }}
             >
               <Text style={{ fontFamily: fonts.mono, fontSize: 12, color: on ? colors.onAccent : c }}>{p.label}</Text>
