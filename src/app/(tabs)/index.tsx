@@ -6,7 +6,7 @@ import { bandProgress, continueConcept, fadingConcepts, nextStepFor, stepMeta, u
 import { dueConcepts } from '../../engine/state.ts';
 import { streak } from '../../engine/srs.ts';
 import { strength } from '../../engine/srs.ts';
-import { bands, conceptById, searchConcepts } from '../../content/index.ts';
+import { bands, searchConcepts } from '../../content/index.ts';
 import { cases } from '../../content/cases.ts';
 import { Bar, Body, Button, Card, H1, Kicker, Label, Mono, Muted, Screen } from '../../components/ui.tsx';
 import { ChevronIcon, FlameIcon, SearchIcon } from '../../components/icons.tsx';
@@ -35,6 +35,17 @@ function SessionRow({ n, color, title, sub, mins, onPress }: { n: number; color:
   );
 }
 
+const workPrompts: { id: string; prompt: string }[] = [
+  { id: 'cross-validation', prompt: "Used cross-validation this week? See what it's really doing, and where it can mislead you." },
+  { id: 'data-leakage', prompt: 'Model scoring suspiciously well? Check the five most common ways answers leak into features.' },
+  { id: 'precision-recall', prompt: 'Setting an alert threshold? See how precision and recall trade off, and why rare events hurt precision.' },
+  { id: 'calibration', prompt: 'Using predicted probabilities to drive spend? Check whether your model\u2019s 70% really means 70%.' },
+  { id: 'gradient-descent', prompt: "Calling .fit() on a boosted model or neural net? Watch what's happening inside, step by step." },
+  { id: 'ab-testing', prompt: 'Reading an A/B test? Check power, peeking and sample-ratio mismatch before you trust it.' },
+  { id: 'regularisation', prompt: 'Tuning alpha or lambda? See exactly what the penalty does to your weights.' },
+  { id: 'confidence-intervals', prompt: 'Reporting a metric? Add an honest margin of error in one line.' },
+];
+
 export default function Home() {
   const { state, now } = useProgress();
   const router = useRouter();
@@ -61,6 +72,7 @@ export default function Home() {
   }
   if (next && (!cont || next.id !== cont.id)) rows.push(<SessionRow key="next" n={n++} color={colors.accent} title={`New: ${next.title}`} sub={next.hook} mins={`${next.minutes ?? (next.plain ? 12 : 4)} min`} onPress={() => router.push(`/concept/${next.id}`)} />);
   if (openCase) rows.push(<SessionRow key="case" n={n++} color={colors.accent} title={`Case file: ${openCase.title}`} sub={`Chapter ${casePos + 1} · ${openCase.chapters[casePos].title}`} mins="4 min" onPress={() => router.push(`/case/${openCase.id}`)} />);
+  const work = workPrompts[Math.floor(now / 86400000) % workPrompts.length];
   const startHref = due.length ? '/gym' : cont ? `/concept/${cont.id}` : next ? `/concept/${next.id}` : '/atlas';
 
   return (
@@ -150,11 +162,11 @@ export default function Home() {
         })}
       </Card>
 
-      <Pressable accessibilityRole="button" onPress={() => router.push(`/concept/${conceptById['cross-validation'].id}`)}>
+      <Pressable accessibilityRole="button" onPress={() => router.push(`/concept/${work.id}`)}>
         <Card style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <View style={{ flex: 1, gap: 4 }}>
             <Label>// from your work</Label>
-            <Body style={{ fontSize: 14 }}>Used cross-validation this week? See what it's really doing, and where it can mislead you.</Body>
+            <Body style={{ fontSize: 14 }}>{work.prompt}</Body>
           </View>
           <ChevronIcon color={colors.accent} />
         </Card>

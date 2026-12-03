@@ -81,10 +81,10 @@ export default function Me() {
           <View style={{ flex: Math.max(counts.new, 1), backgroundColor: colors.border }} />
         </View>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
-          <Mono style={{ fontSize: 12, color: colors.inkSoft }}>■ {counts.mastered} mastered</Mono>
-          <Mono style={{ fontSize: 12, color: colors.inkSoft }}>■ {counts.learning} learning</Mono>
-          <Mono style={{ fontSize: 12, color: colors.inkSoft }}>■ {counts.fading} fading</Mono>
-          <Mono style={{ fontSize: 12, color: colors.inkSoft }}>■ {counts.new} not started</Mono>
+          <Mono style={{ fontSize: 12, color: colors.inkSoft }}><Mono style={{ fontSize: 12, color: colors.good }}>■</Mono> {counts.mastered} mastered</Mono>
+          <Mono style={{ fontSize: 12, color: colors.inkSoft }}><Mono style={{ fontSize: 12, color: colors.accent }}>■</Mono> {counts.learning} learning</Mono>
+          <Mono style={{ fontSize: 12, color: colors.inkSoft }}><Mono style={{ fontSize: 12, color: colors.warn }}>■</Mono> {counts.fading} fading</Mono>
+          <Mono style={{ fontSize: 12, color: colors.inkSoft }}><Mono style={{ fontSize: 12, color: colors.muted }}>■</Mono> {counts.new} not started</Mono>
         </View>
       </Card>
 
