@@ -19,7 +19,28 @@ function Frame({ children, label, h = 120 }: { children: React.ReactNode; label:
   );
 }
 
+function NaturalFrequencyGrid() {
+  const fp = new Set([37, 141, 268, 333, 412, 509, 588, 671, 802, 933]);
+  const dots: React.ReactNode[] = [];
+  for (let i = 0; i < 1000; i++) {
+    const tp = i === 455;
+    dots.push(<Circle key={i} cx={12 + (i % 40) * 7.8} cy={10 + Math.floor(i / 40) * 7.8} r={tp || fp.has(i) ? 3.2 : 2} fill={tp ? colors.good : fp.has(i) ? colors.bad : colors.borderStrong} />);
+  }
+  return (
+    <View style={{ gap: 6 }}>
+      <Frame h={206} label="1,000 people: 1 true positive in green and about 10 false positives in red">
+        {dots}
+      </Frame>
+      <Mono style={{ fontSize: 11, color: colors.muted }}>
+        <Mono style={{ fontSize: 11, color: colors.good }}>● </Mono>has it, tests positive{'   '}
+        <Mono style={{ fontSize: 11, color: colors.bad }}>● </Mono>healthy, tests positive
+      </Mono>
+    </View>
+  );
+}
+
 const visuals: Record<string, () => React.ReactElement> = {
+  grid: NaturalFrequencyGrid,
   bowl: () => (
     <Frame label="A ball stepping down a bowl-shaped loss curve towards the lowest point">
       <Path d="M20 10 Q165 190 310 10" fill="none" stroke={colors.ink} strokeWidth={2.5} />
