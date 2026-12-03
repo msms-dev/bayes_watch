@@ -42,6 +42,29 @@ npx expo start
 - **Strange errors after pulling new code:** run `npx expo start --clear`.
 - **Want to start your progress again:** Me tab → Reset all progress.
 
+## Use it without your laptop (free)
+
+The steps above load the app live from your Mac, so the Mac has to be on. To put a copy on Expo's servers instead, do this once from the Mac:
+
+1. **Create a free Expo account** at [expo.dev/signup](https://expo.dev/signup).
+2. In Terminal, inside the `bayes_watch` folder:
+
+   ```bash
+   npm install --global eas-cli
+   eas login
+   eas update:configure
+   eas update --channel main --environment production --message "First version"
+   ```
+
+   `eas update:configure` links the project to your account and adds a project ID to `app.json`. Say yes if it offers to install anything. Commit that change (`git commit -am "Link to Expo account" && git push`) so it isn't lost.
+3. **On your iPhone,** open Expo Go and sign in with the same Expo account. Then open the link that `eas update` printed (or go to the update on expo.dev and tap **Preview**, then scan the QR code with the Camera). The app opens in Expo Go over mobile data, with no laptop.
+
+Expo Go only opens published projects that belong to your own account, which is fine here.
+
+**When there's new content:** on the Mac, run `git pull`, then `eas update --channel main --environment production --message "New content"` again. Your progress on the phone is kept.
+
+**For a proper app with its own icon** that works fully offline, you need a paid Apple Developer account, then an EAS build installed through TestFlight. See "Later: the App Store" below.
+
 ## What's in the app
 
 | Tab | What it does |
