@@ -3,6 +3,7 @@ import { Circle, Ellipse, G, Line, Path, Rect } from 'react-native-svg';
 import { colors } from '../theme/tokens.ts';
 import { mulberry32 as random } from '../engine/random.ts';
 import { Arrow, Box, drawn, line, Node, series, T } from './drawn.tsx';
+import { drawn3 } from './drawn3.tsx';
 
 // Second batch of drawn "See it" pictures.
 
@@ -507,6 +508,6 @@ export const drawnAliases: Record<string, string> = {
 };
 
 export function drawnFor(id: string) {
-  const all = { ...drawn, ...drawn2 };
+  const all = { ...drawn, ...drawn2, ...drawn3 };
   return all[id] ?? (drawnAliases[id] ? all[drawnAliases[id]] : undefined);
 }
