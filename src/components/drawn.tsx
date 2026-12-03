@@ -6,13 +6,13 @@ import { mulberry32 as random } from '../engine/random.ts';
 // Drawn "See it" pictures, keyed by concept id. Each is a small schematic,
 // 330 wide, using the formula colour code where it helps.
 
-const T = ({ x, y, children, c = colors.muted, s = 10, a = 'middle' as 'start' | 'middle' | 'end' }: { x: number; y: number; children: React.ReactNode; c?: string; s?: number; a?: 'start' | 'middle' | 'end' }) => (
+export const T = ({ x, y, children, c = colors.muted, s = 10, a = 'middle' as 'start' | 'middle' | 'end' }: { x: number; y: number; children: React.ReactNode; c?: string; s?: number; a?: 'start' | 'middle' | 'end' }) => (
   <SvgText x={x} y={y} fill={c} fontSize={s} fontFamily={fonts.mono} textAnchor={a}>
     {children}
   </SvgText>
 );
 
-const Arrow = ({ x1, y1, x2: ex, y2: ey, c = colors.inkSoft, w = 2, pad = 0 }: { x1: number; y1: number; x2: number; y2: number; c?: string; w?: number; pad?: number }) => {
+export const Arrow = ({ x1, y1, x2: ex, y2: ey, c = colors.inkSoft, w = 2, pad = 0 }: { x1: number; y1: number; x2: number; y2: number; c?: string; w?: number; pad?: number }) => {
   const ang = Math.atan2(ey - y1, ex - x1);
   const x2 = ex - pad * Math.cos(ang);
   const y2 = ey - pad * Math.sin(ang);
@@ -28,7 +28,7 @@ const Arrow = ({ x1, y1, x2: ex, y2: ey, c = colors.inkSoft, w = 2, pad = 0 }: {
   );
 };
 
-const Node = ({ x, y, label, c = colors.ink, r = 20 }: { x: number; y: number; label: string; c?: string; r?: number }) => (
+export const Node = ({ x, y, label, c = colors.ink, r = 20 }: { x: number; y: number; label: string; c?: string; r?: number }) => (
   <G>
     <Circle cx={x} cy={y} r={r} fill={colors.bg} stroke={c} strokeWidth={2} />
     <T x={x} y={y + 4} c={c} s={11}>
@@ -37,7 +37,7 @@ const Node = ({ x, y, label, c = colors.ink, r = 20 }: { x: number; y: number; l
   </G>
 );
 
-const Box = ({ x, y, w, h, label, c = colors.ink }: { x: number; y: number; w: number; h: number; label: string; c?: string }) => (
+export const Box = ({ x, y, w, h, label, c = colors.ink }: { x: number; y: number; w: number; h: number; label: string; c?: string }) => (
   <G>
     <Rect x={x} y={y} width={w} height={h} rx={6} fill={colors.bg} stroke={c} strokeWidth={1.5} />
     <T x={x + w / 2} y={y + h / 2 + 4} c={c}>
@@ -46,10 +46,10 @@ const Box = ({ x, y, w, h, label, c = colors.ink }: { x: number; y: number; w: n
   </G>
 );
 
-const line = (pts: [number, number][]) => pts.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join(' ');
+export const line = (pts: [number, number][]) => pts.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join(' ');
 
 /** A deterministic noisy series for decoration. */
-function series(n: number, seed: number, f: (i: number) => number, noise: number): number[] {
+export function series(n: number, seed: number, f: (i: number) => number, noise: number): number[] {
   const r = random(seed);
   return Array.from({ length: n }, (_, i) => f(i) + (r() - 0.5) * 2 * noise);
 }

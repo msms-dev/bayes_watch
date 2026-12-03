@@ -3,7 +3,7 @@ import { View } from 'react-native';
 import Svg, { Circle, Line, Path, Rect } from 'react-native-svg';
 import { colors } from '../theme/tokens.ts';
 import { Body, Card, Mono, Muted } from './ui.tsx';
-import { drawn } from './drawn.tsx';
+import { drawnFor } from './drawn2.tsx';
 
 function Frame({ children, label, h = 120 }: { children: React.ReactNode; label: string; h?: number }) {
   const grid: React.ReactNode[] = [];
@@ -64,7 +64,7 @@ export { Frame as VisualFrame };
 export function ConceptVisual({ id, conceptId, hook }: { id?: string; conceptId?: string; hook: string }) {
   const V = id ? visuals[id] : undefined;
   if (V) return <V />;
-  const d = conceptId ? drawn[conceptId] : undefined;
+  const d = conceptId ? drawnFor(conceptId) : undefined;
   if (d)
     return (
       <View style={{ gap: 8 }}>

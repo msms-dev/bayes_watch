@@ -8,7 +8,7 @@
 - [x] Full syllabus as data: 223 concepts in 20 sections, with prerequisite links for the Atlas
 - [x] Every concept: See it page, 2 auto-generated recall cards, Gym reviews, Atlas node
 - [x] Screens: Home, Atlas, Gym, Case Files, Me (with settings), concept overview, See it, Try it, Play with it, Prove it, Lock it in, layer pages, case chapters
-- [x] **All 223 concepts have full walkthroughs** (plain English, formula with tappable parts and animated build-up, use it when / watch out / not the right tool, recall cards, explain-it-back), 113 with a worked "Try it", 91 with a tappable formula, 28 with a drawn picture, 78 linked to an interactive playground
+- [x] **All 223 concepts have full walkthroughs** (plain English, formula with tappable parts and animated build-up, use it when / watch out / not the right tool, recall cards, explain-it-back), 113 with a worked "Try it", 91 with a tappable formula, 55 with a drawn picture, 78 linked to an interactive playground
 - [x] 32 interactive playgrounds
 - [x] 11 complete case files: hit show (5 chapters), Bayesian trailer test (3), new-release forecast (4), finale churn (2), watch time vs satisfaction (2), weekly forecasts by title/genre/country (3), rare-disease test (3), Monty Hall (2), Berkeley admissions (2), bomber armour (2), Google Flu Trends (3)
 - [x] Answer options are shuffled (fixed order per question), so the right answer isn’t always in the same place
@@ -48,7 +48,7 @@ Walkthroughs added later (sections 8–13 and the second half of 2–7) are comp
 
 - [ ] Formulas and worked Try it steps for the remaining compact walkthroughs (causal inference and forecasting now mostly done)
 - [ ] Your-work case files
-- [ ] Drawn See it pictures for more concepts (28 so far, in `src/components/drawn.tsx`; the rest show the picture as text, and their playground shows the visual)
+- [ ] Drawn See it pictures for more concepts (55 so far, in `src/components/drawn.tsx` and `drawn2.tsx`; the rest show the picture as text, and their playground shows the visual)
 
 ## Content to spot-check
 
