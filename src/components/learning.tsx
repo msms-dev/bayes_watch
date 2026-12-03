@@ -7,7 +7,13 @@ import { colors, fonts, radius, roleColor, type FormulaRole } from '../theme/tok
 import { Body, Button, Card, Inset, Label, Mono, Muted, Soft } from './ui.tsx';
 import { nextLabel, type Memory, type Rating } from '../engine/srs.ts';
 
-export function FormulaLine({ tokens, size = 24, visibleParts }: { tokens: FormulaToken[]; size?: number; visibleParts?: Set<string> | null }) {
+/** Keep each token on one line: spaces inside a token become non-breaking. */
+const keepTogether = (text: string) => text.replace(/(\S) (?=\S)/g, '$1\u00A0');
+
+export function FormulaLine({ tokens, size: requested, visibleParts }: { tokens: FormulaToken[]; size?: number; visibleParts?: Set<string> | null }) {
+  // Long formulas get a slightly smaller size so they wrap less on a phone.
+  const length = tokens.reduce((n, t) => n + t.text.length, 0);
+  const size = requested ?? (length > 34 ? 18 : length > 24 ? 20 : 24);
   return (
     <Text style={{ fontFamily: fonts.monoBold, fontSize: size, lineHeight: size * 1.5, color: colors.ink, textAlign: 'center' }}>
       {tokens.map((t, i) => {
@@ -22,7 +28,7 @@ export function FormulaLine({ tokens, size = 24, visibleParts }: { tokens: Formu
               lineHeight: size * 1.5,
             }}
           >
-            {t.text}
+            {keepTogether(t.text)}
           </Text>
         );
       })}
