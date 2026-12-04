@@ -8,6 +8,8 @@ import { KMeans, Overfit, Threshold } from './models.tsx';
 import { DotProduct, MatrixTransform } from './linalg.tsx';
 import { DiffInDiff, Logistic, Regression, Seasonality } from './applied.tsx';
 import { Area, Compound, Distance, LogScale, StraightLine, Tangent } from './foundations.tsx';
+import { Lab } from './Lab.tsx';
+import { labs } from './labs/index.ts';
 
 export type Playground = React.ComponentType<{ concept: Concept }>;
 
@@ -45,3 +47,10 @@ export const playgrounds: Record<string, Playground> = {
   did: DiffInDiff,
   seasonality: Seasonality,
 };
+
+// Every lab spec becomes a playground called "lab:<concept id>".
+for (const [id, spec] of Object.entries(labs)) {
+  const LabPlayground = ({ concept }: { concept: Concept }) => <Lab concept={concept} spec={spec} />;
+  LabPlayground.displayName = `Lab(${id})`;
+  playgrounds[`lab:${id}`] = LabPlayground;
+}
