@@ -16,6 +16,7 @@ import { enrich } from './enrich.ts';
 import { enrich2, notWhenFix } from './enrich2.ts';
 import { enrich3 } from './enrich3.ts';
 import { enrich4 } from './enrich4.ts';
+import { proofs } from '../proofs/index.ts';
 
 const base: Record<string, Partial<Concept>> = {
   ...layer0,
@@ -37,3 +38,4 @@ const base: Record<string, Partial<Concept>> = {
 export const fullConcepts: Record<string, Partial<Concept>> = { ...base };
 for (const [id, extra] of Object.entries({ ...enrich, ...enrich2, ...enrich3, ...enrich4 })) fullConcepts[id] = { ...base[id], ...extra };
 for (const [id, notWhen] of Object.entries(notWhenFix)) fullConcepts[id] = { ...fullConcepts[id], notWhen };
+for (const [id, prove] of Object.entries(proofs)) if (!fullConcepts[id]?.prove) fullConcepts[id] = { ...fullConcepts[id], prove };

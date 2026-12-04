@@ -28,7 +28,7 @@ export function stepHref(c: Concept, step: StepId | 'overview'): Href {
 
 /** Where the "next" button on a step screen goes. */
 export function nextAfter(c: Concept, step: StepId, includeProve = false): { href: Href; label: string } {
-  const steps: StepId[] = availableSteps(c).filter((s) => includeProve || s !== 'prove');
+  const steps: StepId[] = availableSteps(c).filter((s) => includeProve || s !== 'prove' || s === step);
   const i = steps.indexOf(step);
   const next = steps[i + 1];
   if (!next) return { href: stepHref(c, 'overview'), label: 'Back to overview' };

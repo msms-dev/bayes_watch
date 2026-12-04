@@ -53,3 +53,10 @@ test('case files are well formed', () => {
     for (const id of cf.concepts) assert.ok(conceptById[id], `${cf.id}: unknown concept ${id}`);
   }
 });
+
+test('every concept has a Prove it section with content', () => {
+  for (const c of concepts) {
+    assert.ok(c.prove && c.prove.length > 0, `${c.id} has no Prove it`);
+    for (const s of c.prove!) assert.ok(s.heading && s.body.length > 0, `${c.id}: empty section`);
+  }
+});

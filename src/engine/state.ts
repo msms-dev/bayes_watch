@@ -18,7 +18,7 @@ export interface Settings {
 }
 
 export interface AppState {
-  version: 1;
+  version: 2;
   concepts: Record<string, ConceptProgress>;
   cases: Record<string, { chapter: number; answers: Record<number, number> }>;
   activity: Record<string, number>; // dayKey → minutes
@@ -30,7 +30,7 @@ export interface AppState {
 export const defaultSettings: Settings = {
   goal: 15,
   startAt: 'see',
-  proveDefault: false,
+  proveDefault: true,
   code: true,
   codeLang: 'python',
   reduceMotion: false,
@@ -38,7 +38,7 @@ export const defaultSettings: Settings = {
 };
 
 export const initialState: AppState = {
-  version: 1,
+  version: 2,
   concepts: {},
   cases: {},
   activity: {},
@@ -135,14 +135,17 @@ export function recallAccuracy(state: AppState, now: number, days = 30): number 
 /** Accept saved state from older/newer versions without crashing. */
 export function migrate(raw: unknown): AppState {
   if (!raw || typeof raw !== 'object') return initialState;
-  const r = raw as Partial<AppState>;
+  const r = raw as Partial<Omit<AppState, 'version'>> & { version?: number };
+  const settings = { ...defaultSettings, ...(r.settings ?? {}) };
+  // Version 2 added "Prove it" for almost every concept, so it joins the flow by default.
+  if ((r.version ?? 1) < 2) settings.proveDefault = true;
   return {
-    version: 1,
+    version: 2,
     concepts: r.concepts ?? {},
     cases: r.cases ?? {},
     activity: r.activity ?? {},
     reviews: Array.isArray(r.reviews) ? r.reviews : [],
-    settings: { ...defaultSettings, ...(r.settings ?? {}) },
+    settings,
     lastConcept: r.lastConcept,
   };
 }

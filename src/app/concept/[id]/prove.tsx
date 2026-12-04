@@ -1,8 +1,8 @@
 import React from 'react';
 import { View } from 'react-native';
 import { useProgress } from '../../../engine/progress.tsx';
-import { Body, Button, Card, H2, Inset, Mono } from '../../../components/ui.tsx';
-import { NotFound, StepScreen, stepHref, useConceptParam } from '../../../components/conceptCommon.tsx';
+import { Body, Card, H2, Inset, Mono } from '../../../components/ui.tsx';
+import { NextButton, NotFound, StepScreen, useConceptParam } from '../../../components/conceptCommon.tsx';
 import { colors } from '../../../theme/tokens.ts';
 
 export default function ProveIt() {
@@ -14,8 +14,8 @@ export default function ProveIt() {
       concept={c}
       step="prove"
       title="The full maths"
-      intro="Optional depth: where the formula comes from and when it breaks."
-      footer={<Button label="Back to overview" href={stepHref(c, 'overview')} onPress={() => completeStep(c.id, 'prove')} />}
+      intro="Where the formula comes from, and the reasoning that makes it work."
+      footer={<NextButton concept={c} step="prove" onPress={() => completeStep(c.id, 'prove')} />}
     >
       {(c.prove ?? []).map((sec, i) => (
         <Card key={i}>
