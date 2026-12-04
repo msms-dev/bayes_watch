@@ -34,6 +34,22 @@
     },
     "splash": {
       "backgroundColor": "#0E1116"
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "f7b79253-26e2-4dc0-92e2-3b2cfef0db55"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/f7b79253-26e2-4dc0-92e2-3b2cfef0db55"
     }
   }
 }
