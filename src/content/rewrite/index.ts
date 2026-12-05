@@ -2,6 +2,8 @@ import type { Rewrite } from './types.ts';
 import { r0 } from './r0.ts';
 import { r1 } from './r1.ts';
 import { r2a } from './r2a.ts';
+import { r2b1 } from './r2b1.ts';
+import { r2b2 } from './r2b2.ts';
 
 /** Rewritten concept text, by concept id (docs/voice.md). Applied over the original content. */
-export const rewrites: Record<string, Rewrite> = { ...r0, ...r1, ...r2a };
+export const rewrites: Record<string, Rewrite> = { ...r0, ...r1, ...r2a, ...r2b1, ...r2b2 };
