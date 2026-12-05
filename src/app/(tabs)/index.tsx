@@ -2,13 +2,13 @@ import React, { useMemo, useState } from 'react';
 import { Pressable, TextInput, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useProgress } from '../../engine/progress.tsx';
-import { bandProgress, continueConcept, fadingConcepts, nextStepFor, stepMeta, upNext } from '../../engine/selectors.ts';
+import { bandProgress, continueConcept, didSomethingToday, fadingConcepts, nextStepFor, stepMeta, todaySummary, upNext, type TodaySummary } from '../../engine/selectors.ts';
 import { dueConcepts } from '../../engine/state.ts';
 import { streak , strength } from '../../engine/srs.ts';
 import { bands, searchConcepts } from '../../content/index.ts';
 import { cases } from '../../content/cases.ts';
 import { Bar, Body, Button, Card, H1, Kicker, Label, Mono, Muted, Screen } from '../../components/ui.tsx';
-import { ChevronIcon, FlameIcon, SearchIcon } from '../../components/icons.tsx';
+import { CheckIcon, ChevronIcon, FlameIcon, SearchIcon } from '../../components/icons.tsx';
 import { colors, fonts, radius } from '../../theme/tokens.ts';
 
 function greeting(now: number): string {
@@ -31,6 +31,51 @@ function SessionRow({ n, color, title, sub, mins, onPress }: { n: number; color:
       </View>
       <Mono style={{ fontSize: 12, color: colors.muted }}>{mins}</Mono>
     </Pressable>
+  );
+}
+
+function DoneToday({ t, goal, onOpen }: { t: TodaySummary; goal: number; onOpen: (href: string) => void }) {
+  return (
+    <Card tone={colors.good}>
+      <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Label color={colors.good}>// done today</Label>
+        <Mono style={{ fontSize: 12, color: colors.muted }}>
+          {t.minutes} of {goal} min
+        </Mono>
+      </View>
+      <Bar value={t.minutes / goal} color={colors.good} />
+      {t.concepts.map((c) => (
+        <Pressable key={c.id} accessibilityRole="button" onPress={() => onOpen(`/concept/${c.id}`)} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 48, borderBottomWidth: 1, borderBottomColor: colors.border, paddingVertical: 6 }}>
+          <View style={{ width: 28, height: 28, borderRadius: 14, borderWidth: 1.5, borderColor: c.completed ? colors.good : colors.border, alignItems: 'center', justifyContent: 'center' }}>
+            {c.completed ? <CheckIcon color={colors.good} size={14} /> : <Mono style={{ fontSize: 11, color: colors.muted }}>{c.steps.length}</Mono>}
+          </View>
+          <View style={{ flex: 1, gap: 2 }}>
+            <Body style={{ fontFamily: fonts.sansSemi }}>{c.title}</Body>
+            <Muted>{c.completed ? `Locked in · ${c.steps.length} step${c.steps.length === 1 ? '' : 's'} today` : `In progress · ${c.steps.map((st) => stepMeta[st].name).join(' · ')}`}</Muted>
+          </View>
+        </Pressable>
+      ))}
+      {t.reviews ? (
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 44 }}>
+          <View style={{ width: 28, alignItems: 'center' }}>
+            <Mono style={{ fontSize: 12, color: colors.warn }}>{t.reviews}</Mono>
+          </View>
+          <Body style={{ flex: 1 }}>
+            Gym review{t.reviews === 1 ? '' : 's'} · {t.reviewsCorrect} recalled correctly
+          </Body>
+        </View>
+      ) : null}
+      {t.caseChapters.map((cc) => (
+        <View key={cc.id} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 44 }}>
+          <View style={{ width: 28, alignItems: 'center' }}>
+            <Mono style={{ fontSize: 12, color: colors.accent }}>{cc.chapters}</Mono>
+          </View>
+          <Body style={{ flex: 1 }}>
+            {cc.title} · {cc.chapters} chapter{cc.chapters === 1 ? '' : 's'}
+          </Body>
+        </View>
+      ))}
+    </Card>
   );
 }
 
@@ -71,6 +116,8 @@ export default function Home() {
   }
   if (next && (!cont || next.id !== cont.id)) rows.push(<SessionRow key="next" n={n++} color={colors.accent} title={`New: ${next.title}`} sub={next.hook} mins={`${next.minutes ?? (next.plain ? 12 : 4)} min`} onPress={() => router.push(`/concept/${next.id}`)} />);
   if (openCase) rows.push(<SessionRow key="case" n={n++} color={colors.accent} title={`Case file: ${openCase.title}`} sub={`Chapter ${casePos + 1} · ${openCase.chapters[casePos].title}`} mins="4 min" onPress={() => router.push(`/case/${openCase.id}`)} />);
+  const today = todaySummary(state, now);
+  const didToday = didSomethingToday(today);
   const work = workPrompts[Math.floor(now / 86400000) % workPrompts.length];
   const startHref = due.length ? '/gym' : cont ? `/concept/${cont.id}` : next ? `/concept/${next.id}` : '/atlas';
 
@@ -79,7 +126,7 @@ export default function Home() {
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12, paddingTop: 12 }}>
         <View style={{ gap: 6, flex: 1 }}>
           <Kicker>{greeting(now)}</Kicker>
-          <H1>{Object.keys(state.concepts).length ? `Ready for ${state.settings.goal} minutes?` : 'Welcome to Bayes Watch'}</H1>
+          <H1>{didToday ? (today.minutes >= state.settings.goal ? 'Goal met for today' : 'Good progress today') : Object.keys(state.concepts).length ? `Ready for ${state.settings.goal} minutes?` : 'Welcome to Bayes Watch'}</H1>
         </View>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, height: 32, paddingHorizontal: 10, borderWidth: 1, borderColor: colors.border, borderRadius: 8 }}>
           <FlameIcon color={colors.warn} />
@@ -114,13 +161,15 @@ export default function Home() {
         </Card>
       ) : null}
 
+      {didToday && !q.trim() ? <DoneToday t={today} goal={state.settings.goal} onOpen={(h) => router.push(h as never)} /> : null}
+
       <Card tone={colors.accent}>
         <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-          <Label color={colors.accent}>// today's session</Label>
+          <Label color={colors.accent}>{didToday ? '// next session' : "// today's session"}</Label>
           <Mono style={{ fontSize: 12, color: colors.muted }}>~{state.settings.goal} min</Mono>
         </View>
         {rows.length ? rows : <Muted>All caught up. Open the Atlas to pick something new.</Muted>}
-        <Button label="Start session →" onPress={() => router.push(startHref as never)} />
+        <Button label={didToday ? 'Start next session →' : 'Start session →'} onPress={() => router.push(startHref as never)} />
       </Card>
 
       {fading.length ? (

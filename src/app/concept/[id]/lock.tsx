@@ -2,8 +2,10 @@ import React, { useState } from 'react';
 import { TextInput } from 'react-native';
 import { useProgress } from '../../../engine/progress.tsx';
 import { cardsFor } from '../../../content/index.ts';
-import { Body, Button, Card, Inset, Label, Mono, Muted } from '../../../components/ui.tsx';
+import { Body, Button, Card, Inset, KEYBOARD_DONE_ID, Label, Mono, Muted } from '../../../components/ui.tsx';
 import { McqBlock, RatingRow } from '../../../components/learning.tsx';
+import { Achievement } from '../../../components/achievement.tsx';
+import { availableSteps } from '../../../engine/selectors.ts';
 import { NotFound, StepScreen, stepHref, useConceptParam } from '../../../components/conceptCommon.tsx';
 import { nextLabel, type Rating } from '../../../engine/srs.ts';
 import { colors, fonts, radius } from '../../../theme/tokens.ts';
@@ -16,6 +18,8 @@ export default function LockItIn() {
   const [showModel, setShowModel] = useState(false);
   const [rated, setRated] = useState<Rating | null>(null);
   const [ratedLabel, setRatedLabel] = useState('');
+  // Keep the review intervals shown on the buttons as they were before rating.
+  const [memoryBefore] = useState(() => (c ? state.concepts[c.id]?.memory : undefined));
   if (!c) return <NotFound />;
   const cards = cardsFor(c).slice(0, 2);
   const memory = state.concepts[c.id]?.memory;
@@ -50,6 +54,7 @@ export default function LockItIn() {
           <TextInput
             accessibilityLabel={c.explain.prompt}
             multiline
+            inputAccessoryViewID={KEYBOARD_DONE_ID}
             value={text}
             onChangeText={setText}
             placeholder="Type your answer in your own words"
@@ -68,11 +73,21 @@ export default function LockItIn() {
       ) : null}
       <Card>
         <Label>// how did that feel?</Label>
-        <RatingRow memory={memory} now={now} onRate={onRate} chosen={rated} />
+        <RatingRow memory={rated ? memoryBefore : memory} now={now} onRate={onRate} chosen={rated} />
         <Mono style={{ fontSize: 12, color: colors.muted }}>
           {rated ? `next review in ${ratedLabel} · added to your Gym` : 'your answer sets the next review'}
         </Mono>
       </Card>
+      {rated ? (
+        <Achievement
+          title="Concept complete"
+          detail={`${c.title} is locked in. You'll see it again in ${ratedLabel}.`}
+          stats={[
+            { label: 'steps', value: `${availableSteps(c).filter((st) => state.concepts[c.id]?.steps[st] || st === 'lock').length}/${availableSteps(c).length}` },
+            ...(answered ? [{ label: 'recall', value: `${Object.values(results).filter(Boolean).length}/${answered}` }] : []),
+          ]}
+        />
+      ) : null}
     </StepScreen>
   );
 }

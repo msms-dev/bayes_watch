@@ -1,10 +1,11 @@
 import { shuffled } from '../engine/random.ts';
 import React, { useEffect, useRef, useState } from 'react';
 import { useProgress } from '../engine/progress.tsx';
-import { Pressable, Text, TextInput, View } from 'react-native';
+import { Keyboard, Pressable, Text, TextInput, View } from 'react-native';
 import type { Formula, FormulaToken, McqCard, TryIt } from '../engine/types.ts';
 import { colors, fonts, radius, roleColor, type FormulaRole } from '../theme/tokens.ts';
-import { Body, Button, Card, Inset, Label, Mono, Muted, Soft } from './ui.tsx';
+import { Body, Button, Card, Inset, KEYBOARD_DONE_ID, Label, Mono, Muted, Soft } from './ui.tsx';
+import { Achievement } from './achievement.tsx';
 import { nextLabel, type Memory, type Rating } from '../engine/srs.ts';
 
 /** Keep each token on one line: spaces inside a token become non-breaking. */
@@ -199,7 +200,11 @@ function parseNum(v: string): number {
 export function TryItBlock({ tryIt, onSolved }: { tryIt: TryIt; onSolved: () => void }) {
   const [values, setValues] = useState<string[]>(tryIt.yourTurn.fields.map(() => ''));
   const [result, setResult] = useState<{ kind: 'right' | 'hint' | 'shown'; index?: number } | null>(null);
+  const [attempts, setAttempts] = useState(0);
   const check = () => {
+    if (result?.kind === 'right' || result?.kind === 'shown') return;
+    Keyboard.dismiss();
+    setAttempts((a) => a + 1);
     const wrong = tryIt.yourTurn.fields.findIndex((f, i) => {
       const v = parseNum(values[i]);
       return !(Math.abs(v - f.answer) <= (f.tolerance ?? 0.011));
@@ -251,6 +256,8 @@ export function TryItBlock({ tryIt, onSolved }: { tryIt: TryIt; onSolved: () => 
               value={values[i]}
               onChangeText={(t) => setValues((vs) => vs.map((v, j) => (j === i ? t : v)))}
               keyboardType="numbers-and-punctuation"
+              returnKeyType="done"
+              inputAccessoryViewID={KEYBOARD_DONE_ID}
               placeholder="your answer"
               placeholderTextColor={colors.muted}
               style={{ height: 44, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.bg, color: colors.ink, paddingHorizontal: 12, fontFamily: fonts.mono, fontSize: 16 }}
@@ -261,17 +268,18 @@ export function TryItBlock({ tryIt, onSolved }: { tryIt: TryIt; onSolved: () => 
           <Button label="Check" onPress={check} style={{ flex: 1, minHeight: 44, borderRadius: radius.sm }} />
           <Button label="Show me" kind="secondary" onPress={reveal} style={{ flex: 1 }} />
         </View>
-        {result ? (
-          <Inset tone={result.kind === 'right' ? colors.good : result.kind === 'shown' ? colors.accent : colors.warn}>
-            <Mono style={{ fontSize: 12, color: result.kind === 'right' ? colors.good : result.kind === 'shown' ? colors.accent : colors.warn }}>
-              {result.kind === 'right' ? 'CORRECT' : result.kind === 'shown' ? "HERE'S THE WORKING" : `CHECK ANSWER ${(result.index ?? 0) + 1}`}
+        {result?.kind === 'right' ? (
+          <Achievement
+            title={attempts <= 1 ? 'Solved first time' : `Solved in ${attempts} tries`}
+            detail={tryIt.yourTurn.success}
+          />
+        ) : result ? (
+          <Inset tone={result.kind === 'shown' ? colors.accent : colors.warn}>
+            <Mono style={{ fontSize: 12, color: result.kind === 'shown' ? colors.accent : colors.warn }}>
+              {result.kind === 'shown' ? "HERE'S THE WORKING" : `CHECK ANSWER ${(result.index ?? 0) + 1}`}
             </Mono>
             <Body style={{ fontSize: 14 }}>
-              {result.kind === 'right'
-                ? tryIt.yourTurn.success
-                : result.kind === 'shown'
-                  ? tryIt.yourTurn.solution
-                  : tryIt.yourTurn.hints[result.index ?? 0] ?? tryIt.yourTurn.hints[0]}
+              {result.kind === 'shown' ? tryIt.yourTurn.solution : tryIt.yourTurn.hints[result.index ?? 0] ?? tryIt.yourTurn.hints[0]}
             </Body>
           </Inset>
         ) : null}

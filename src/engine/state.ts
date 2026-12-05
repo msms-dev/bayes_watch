@@ -20,7 +20,7 @@ export interface Settings {
 export interface AppState {
   version: 2;
   concepts: Record<string, ConceptProgress>;
-  cases: Record<string, { chapter: number; answers: Record<number, number> }>;
+  cases: Record<string, { chapter: number; answers: Record<number, number>; at?: Record<number, number> }>;
   activity: Record<string, number>; // dayKey → minutes
   reviews: { t: number; correct: boolean }[];
   settings: Settings;
@@ -94,7 +94,7 @@ export function answerCase(state: AppState, caseId: string, chapter: number, cho
   if (prev.answers[chapter] !== undefined) return state;
   return {
     ...state,
-    cases: { ...state.cases, [caseId]: { ...prev, answers: { ...prev.answers, [chapter]: choice } } },
+    cases: { ...state.cases, [caseId]: { ...prev, answers: { ...prev.answers, [chapter]: choice }, at: { ...(prev.at ?? {}), [chapter]: now } } },
     activity: addActivity(state, 2, now),
   };
 }

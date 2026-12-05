@@ -67,3 +67,23 @@ test('maths helpers match known values', () => {
   assert.equal(sd([2, 4, 4, 4, 5, 5, 7, 9]), 2);
   assert.ok(Math.abs(pearson([1, 2, 3], [2, 4, 6]) - 1) < 1e-12);
 });
+
+test('today summary lists today’s steps, reviews and case chapters only', async () => {
+  const { todaySummary, didSomethingToday } = await import('../src/engine/selectors.ts');
+  const { initialState, markStep, rateConcept, answerCase } = await import('../src/engine/state.ts');
+  const day = 24 * 60 * 60 * 1000;
+  const now = Date.UTC(2026, 11, 5, 14, 0);
+  let s = markStep(initialState, 'mean-median-mode', 'see', now - 2 * day);
+  s = markStep(s, 'bayes-theorem', 'see', now - 60_000);
+  s = markStep(s, 'bayes-theorem', 'try', now - 30_000);
+  s = rateConcept(s, 'bayes-theorem', 'good', true, now);
+  s = answerCase(s, 'monty-hall', 0, 1, now);
+  const t = todaySummary(s, now);
+  assert.equal(t.concepts.length, 1);
+  assert.deepEqual(t.concepts[0].steps, ['see', 'try', 'lock']);
+  assert.equal(t.concepts[0].completed, true);
+  assert.equal(t.reviews, 1);
+  assert.equal(t.caseChapters[0]?.chapters, 1);
+  assert.ok(didSomethingToday(t));
+  assert.equal(didSomethingToday(todaySummary(initialState, now)), false);
+});

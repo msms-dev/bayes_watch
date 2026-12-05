@@ -1,6 +1,7 @@
 import type { BandId, Concept, StepId } from './types.ts';
 import { statusOf, type AppState, type ConceptStatus } from './state.ts';
-import { strength } from './srs.ts';
+import { dayKey, strength } from './srs.ts';
+import { caseById } from '../content/cases.ts';
 import { bands, concepts, conceptById, layerById, layers, prereqsOf } from '../content/index.ts';
 
 export const stepOrder: StepId[] = ['see', 'try', 'play', 'prove', 'lock'];
@@ -95,3 +96,37 @@ export function statusCounts(state: AppState, now: number): Record<ConceptStatus
 export const crumbFor = (c: Concept): string => `atlas / layer ${c.layer.toLowerCase()} / ${c.title.toLowerCase()}`;
 
 export { bands, layerById };
+
+export interface TodaySummary {
+  concepts: { id: string; title: string; steps: StepId[]; completed: boolean }[];
+  reviews: number;
+  reviewsCorrect: number;
+  caseChapters: { id: string; title: string; chapters: number }[];
+  minutes: number;
+}
+
+/** What the user has done today, for the Home screen. */
+export function todaySummary(state: AppState, now: number): TodaySummary {
+  const today = dayKey(now);
+  const isToday = (t?: number) => t !== undefined && dayKey(t) === today;
+  const concepts: TodaySummary['concepts'] = [];
+  for (const [id, p] of Object.entries(state.concepts)) {
+    const c = conceptById[id];
+    if (!c) continue;
+    const steps = (Object.entries(p.steps) as [StepId, number][]).filter(([, t]) => isToday(t)).map(([st]) => st);
+    if (steps.length) concepts.push({ id, title: c.title, steps: stepOrder.filter((st) => steps.includes(st)), completed: steps.includes('lock') });
+  }
+  concepts.sort((a, b) => Number(b.completed) - Number(a.completed));
+  const reviewsToday = state.reviews.filter((r) => isToday(r.t));
+  const caseChapters: TodaySummary['caseChapters'] = [];
+  for (const [id, p] of Object.entries(state.cases)) {
+    const n = Object.values(p.at ?? {}).filter((t) => isToday(t)).length;
+    const cf = caseById[id];
+    if (n && cf) caseChapters.push({ id, title: cf.title, chapters: n });
+  }
+  return { concepts, reviews: reviewsToday.length, reviewsCorrect: reviewsToday.filter((r) => r.correct).length, caseChapters, minutes: state.activity[today] ?? 0 };
+}
+
+export function didSomethingToday(t: TodaySummary): boolean {
+  return t.concepts.length > 0 || t.reviews > 0 || t.caseChapters.length > 0;
+}

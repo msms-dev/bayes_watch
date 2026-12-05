@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   Pressable,
   ScrollView,
@@ -8,6 +8,9 @@ import {
   type StyleProp,
   type TextStyle,
   type ViewStyle,
+  Keyboard,
+  Platform,
+  InputAccessoryView,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, type Href } from 'expo-router';
@@ -54,6 +57,36 @@ export const Label = ({ children, style, color }: TxtProps & { color?: string })
   </Text>
 );
 
+/** Shared id for the iOS "Done" bar above the keyboard (rendered once in the root layout). */
+export const KEYBOARD_DONE_ID = 'bw-keyboard-done';
+
+/** iOS keyboards for numbers and multi-line text have no way to close; this adds a Done bar. */
+export function KeyboardDoneBar() {
+  if (Platform.OS !== 'ios') return null;
+  return (
+    <InputAccessoryView nativeID={KEYBOARD_DONE_ID} backgroundColor={colors.surface}>
+      <View style={{ flexDirection: 'row', justifyContent: 'flex-end', borderTopWidth: 1, borderTopColor: colors.border, paddingHorizontal: 12 }}>
+        <Pressable accessibilityRole="button" accessibilityLabel="Close keyboard" onPress={() => Keyboard.dismiss()} style={{ minHeight: 44, minWidth: 64, alignItems: 'flex-end', justifyContent: 'center' }}>
+          <Text style={{ color: colors.accent, fontFamily: fonts.monoBold, fontSize: 15 }}>Done</Text>
+        </Pressable>
+      </View>
+    </InputAccessoryView>
+  );
+}
+
+function useKeyboardOpen(): boolean {
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    const show = Keyboard.addListener(Platform.OS === 'ios' ? 'keyboardWillShow' : 'keyboardDidShow', () => setOpen(true));
+    const hide = Keyboard.addListener(Platform.OS === 'ios' ? 'keyboardWillHide' : 'keyboardDidHide', () => setOpen(false));
+    return () => {
+      show.remove();
+      hide.remove();
+    };
+  }, []);
+  return open;
+}
+
 export function Screen({
   children,
   footer,
@@ -65,19 +98,24 @@ export function Screen({
   scroll?: boolean;
   pad?: boolean;
 }) {
+  const keyboardOpen = useKeyboardOpen();
   return (
     <SafeAreaView style={s.screen} edges={['top', 'left', 'right']}>
       {scroll ? (
         <ScrollView
           contentContainerStyle={[pad && s.screenPad, { gap: space.md, paddingBottom: 32 }]}
           keyboardShouldPersistTaps="handled"
+          keyboardDismissMode={Platform.OS === 'ios' ? 'interactive' : 'on-drag'}
+          automaticallyAdjustKeyboardInsets
         >
           {children}
         </ScrollView>
       ) : (
-        <View style={[{ flex: 1 }, pad && s.screenPad, { gap: space.md }]}>{children}</View>
+        <Pressable accessible={false} onPress={() => Keyboard.dismiss()} style={[{ flex: 1 }, pad && s.screenPad, { gap: space.md }]}>
+          {children}
+        </Pressable>
       )}
-      {footer ? <View style={s.footer}>{footer}</View> : null}
+      {footer && !keyboardOpen ? <View style={s.footer}>{footer}</View> : null}
     </SafeAreaView>
   );
 }
@@ -157,7 +195,11 @@ export function BackHeader({ crumb, onBack }: { crumb: string; onBack?: () => vo
       <Mono style={{ fontSize: 12, color: colors.muted, flex: 1, textAlign: 'center' }} numberOfLines={1}>
         {crumb}
       </Mono>
-      <View style={{ width: 44 }} />
+      <Pressable accessibilityRole="button" accessibilityLabel="Home" onPress={() => router.navigate('/')} style={[s.iconBtn, { alignItems: 'flex-end' }]}>
+        <Svg width={22} height={22} viewBox="0 0 24 24" fill="none" stroke={colors.ink} strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round">
+          <Path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" />
+        </Svg>
+      </Pressable>
     </View>
   );
 }

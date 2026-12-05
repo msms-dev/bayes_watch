@@ -11,6 +11,7 @@ import { IBMPlexSans_600SemiBold } from '@expo-google-fonts/ibm-plex-sans/600Sem
 import { JetBrainsMono_500Medium } from '@expo-google-fonts/jetbrains-mono/500Medium';
 import { JetBrainsMono_700Bold } from '@expo-google-fonts/jetbrains-mono/700Bold';
 import { ProgressProvider } from '../engine/progress.tsx';
+import { KeyboardDoneBar } from '../components/ui.tsx';
 import { colors } from '../theme/tokens.ts';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
@@ -45,6 +46,7 @@ export default function RootLayout() {
           <Stack.Screen name="case/[id]" />
           <Stack.Screen name="layer/[id]" />
         </Stack>
+        <KeyboardDoneBar />
       </ProgressProvider>
     </SafeAreaProvider>
   );
