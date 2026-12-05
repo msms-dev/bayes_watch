@@ -5,6 +5,7 @@ import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useFonts } from 'expo-font';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { IBMPlexSans_400Regular } from '@expo-google-fonts/ibm-plex-sans/400Regular';
 import { IBMPlexSans_500Medium } from '@expo-google-fonts/ibm-plex-sans/500Medium';
 import { IBMPlexSans_600SemiBold } from '@expo-google-fonts/ibm-plex-sans/600SemiBold';
@@ -32,6 +33,7 @@ export default function RootLayout() {
   if (!loaded && !error) return <View style={{ flex: 1, backgroundColor: colors.bg }} />;
 
   return (
+    <GestureHandlerRootView style={{ flex: 1 }}>
     <SafeAreaProvider>
       <ProgressProvider>
         <StatusBar style="light" />
@@ -50,5 +52,6 @@ export default function RootLayout() {
         <KeyboardDoneBar />
       </ProgressProvider>
     </SafeAreaProvider>
+    </GestureHandlerRootView>
   );
 }

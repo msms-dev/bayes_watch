@@ -7,6 +7,8 @@ import { bands, conceptById, concepts, isFull, layers, prereqsOf, totalConcepts,
 import type { ConceptStatus } from '../../engine/state.ts';
 import { Bar, Body, Button, Card, H1, Kicker, Label, Mono, Muted, Screen, Segmented } from '../../components/ui.tsx';
 import { colors, fonts, radius } from '../../theme/tokens.ts';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { AtlasMap } from '../../components/AtlasMap.tsx';
 
 type Filter = 'all' | 'next' | 'fading' | 'learning';
 
@@ -22,6 +24,7 @@ export default function Atlas() {
   const router = useRouter();
   const [filter, setFilter] = useState<Filter>('all');
   const [sel, setSel] = useState<string | null>(null);
+  const [mode, setMode] = useState<'map' | 'list'>('map');
   const nextIds = useMemo(() => new Set(upNext(state, now, 12, false).map((c) => c.id)), [state, now]);
   const statusMap = useMemo(() => Object.fromEntries(concepts.map((c) => [c.id, conceptStatus(state, c.id, now)])), [state, now]);
   const show = (id: string) =>
@@ -52,13 +55,29 @@ export default function Atlas() {
     </View>
   ) : undefined;
 
-  return (
-    <Screen footer={panel}>
-      <View style={{ gap: 2, paddingTop: 12 }}>
-        <Kicker>
-          {layers.length} SECTIONS · {totalConcepts} CONCEPTS
-        </Kicker>
-        <H1>Atlas</H1>
+  const header = (
+    <>
+      <View style={{ flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between', gap: 12, paddingTop: 12 }}>
+        <View style={{ gap: 2 }}>
+          <Kicker>
+            {layers.length} SECTIONS · {totalConcepts} CONCEPTS
+          </Kicker>
+          <H1>Atlas</H1>
+        </View>
+        <View style={{ width: 150 }}>
+          <Segmented
+            label="Atlas view"
+            value={mode}
+            onChange={(m) => {
+              setMode(m);
+              setSel(null);
+            }}
+            options={[
+              { value: 'map', label: 'Map' },
+              { value: 'list', label: 'List' },
+            ]}
+          />
+        </View>
       </View>
       <Segmented
         label="Filter concepts"
@@ -71,6 +90,46 @@ export default function Atlas() {
           { value: 'fading', label: 'Fading' },
         ]}
       />
+    </>
+  );
+
+  if (mode === 'map') {
+    return (
+      <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg }} edges={['top', 'left', 'right']}>
+        <View style={{ flex: 1, paddingHorizontal: 16, gap: 10, paddingBottom: 8 }}>
+          {header}
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
+            {(['mastered', 'learning', 'fading', 'new'] as ConceptStatus[]).map((st) => (
+              <Mono key={st} style={{ fontSize: 11, color: colors.muted }}>
+                <Text style={{ color: st === 'new' ? colors.muted : look[st].border }}>● </Text>
+                {look[st].word.toLowerCase()}
+              </Mono>
+            ))}
+            {sel ? (
+              <Mono style={{ fontSize: 11, color: colors.muted }}>
+                <Text style={{ color: colors.hyper }}>— </Text>builds on <Text style={{ color: colors.gradient }}> — </Text>unlocks
+              </Mono>
+            ) : null}
+          </View>
+          <AtlasMap
+            statusOf={(id) => statusMap[id]}
+            progressOf={(lid) => {
+              const p = layerProgress(state, lid, now);
+              return p.total ? p.done / p.total : 0;
+            }}
+            visible={show}
+            selected={sel}
+            onSelect={setSel}
+          />
+        </View>
+        {panel ? <View style={{ padding: 16, borderTopWidth: 1, borderTopColor: colors.border, backgroundColor: colors.bg }}>{panel}</View> : null}
+      </SafeAreaView>
+    );
+  }
+
+  return (
+    <Screen footer={panel}>
+      {header}
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
         {(['mastered', 'learning', 'fading', 'new'] as ConceptStatus[]).map((st) => (
           <Mono key={st} style={{ fontSize: 11, color: colors.muted }}>
