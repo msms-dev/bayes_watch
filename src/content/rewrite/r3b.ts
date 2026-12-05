@@ -404,6 +404,7 @@ export const r3b: Record<string, Rewrite> = {
   },
 
   'frequentist-vs-bayesian': {
+    notWhen: [],
     hook: 'Two ways to read "70% chance of rain"',
     oneLiner: 'Two ways to read "70% chance": how often over many repeats, or how strongly you believe it.',
     plain: [

@@ -3,6 +3,7 @@ import type { Rewrite } from './types.ts';
 /** Layer 2C, part 1: random variables and distributions, rewritten in the app's voice (docs/voice.md). */
 export const r2c1: Record<string, Rewrite> = {
   'random-variables': {
+    notWhen: [],
     hook: 'Goals in a match, or minutes until the first goal',
     oneLiner: 'A number whose value depends on chance.',
     plain: [

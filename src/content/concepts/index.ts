@@ -48,7 +48,9 @@ export const answersBefore: Record<string, number[]> = {};
 for (const [id, r] of Object.entries(rewrites)) {
   const before = fullConcepts[id];
   if (before?.tryIt) answersBefore[id] = before.tryIt.yourTurn.fields.map((f) => f.answer);
-  const { formulaExplain, ...text } = r;
+  const { formulaExplain, ...rest } = r;
+  // An empty list in a rewrite removes that section.
+  const text = Object.fromEntries(Object.entries(rest).map(([k, v]) => [k, Array.isArray(v) && v.length === 0 ? undefined : v]));
   const formula = before?.formula && formulaExplain ? { ...before.formula, parts: before.formula.parts.map((p) => ({ ...p, explain: formulaExplain[p.key] ?? p.explain })) } : before?.formula;
   fullConcepts[id] = { ...before, ...text, formula };
 }

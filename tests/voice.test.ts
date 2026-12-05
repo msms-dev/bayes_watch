@@ -25,6 +25,7 @@ test('rewritten concepts follow the voice rules', () => {
   for (const c of rewritten) {
     for (const t of prose(c)) {
       const plainText = t.replace(/`[^`]*`/g, '');
+      if (/^Nothing\b/.test(plainText)) problems.push(`${c.id}: filler "${t.slice(0, 60)}"`);
       if (plainText.includes(';')) problems.push(`${c.id}: semicolon in "${t.slice(0, 60)}"`);
       if (/\b(leverage|robust|crucial|delve|seamless|powerful|workhorse|superpower|under the hood)\b/i.test(plainText)) problems.push(`${c.id}: banned word in "${t.slice(0, 60)}"`);
       for (const sentence of plainText.split(/(?<=[.!?])\s+/)) {

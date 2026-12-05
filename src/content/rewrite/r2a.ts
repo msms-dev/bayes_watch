@@ -3,6 +3,7 @@ import type { Rewrite } from './types.ts';
 /** Layer 2A: probability basics, rewritten in the app's voice (docs/voice.md). */
 export const r2a: Record<string, Rewrite> = {
   'sample-spaces': {
+    notWhen: [],
     hook: 'Every way a dice roll can land',
     oneLiner: 'List every possible outcome before you work out any chances.',
     plain: [

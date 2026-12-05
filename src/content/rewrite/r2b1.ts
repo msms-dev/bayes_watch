@@ -98,6 +98,7 @@ export const r2b1: Record<string, Rewrite> = {
   },
 
   'prior-posterior': {
+    notWhen: [],
     hook: 'A detective weighing each new clue against a hunch',
     oneLiner: 'What you believed before, the evidence, and what you believe after.',
     plain: [
@@ -253,6 +254,7 @@ export const r2b1: Record<string, Rewrite> = {
   },
 
   'inverse-conditional': {
+    notWhen: [],
     hook: '"Few innocent people match" is not "few people who match are innocent"',
     oneLiner: 'The chance of the evidence if innocent is not the chance of being innocent given the evidence.',
     plain: [
