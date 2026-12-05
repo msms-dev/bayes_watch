@@ -1,9 +1,6 @@
-import React, { useCallback, useMemo, useState } from 'react';
-import { View, type LayoutChangeEvent } from 'react-native';
+import React, { useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react';
+import { Animated, Easing, PanResponder, View, type GestureResponderEvent, type LayoutChangeEvent } from 'react-native';
 import Slider from '@react-native-community/slider';
-import { GestureDetector, usePanGesture, usePinchGesture, useSimultaneousGestures, useTapGesture } from 'react-native-gesture-handler';
-import Animated, { useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
-import { scheduleOnRN } from 'react-native-worklets';
 import Svg, { Circle, G, Path, Rect, Text as SvgText } from 'react-native-svg';
 import type { ConceptStatus } from '../engine/state.ts';
 import { atlasLayout, boxById, COL_W, hitTest, levelOf, nodeById, type MapLevel } from '../engine/atlasLayout.ts';
@@ -22,7 +19,6 @@ const statusColor: Record<ConceptStatus, string> = {
 };
 
 function clampT(t: number, s: number, view: number, content: number): number {
-  'worklet';
   const size = content * s;
   if (size <= view) return (view - size) / 2;
   const margin = 40;
@@ -55,6 +51,68 @@ function curve(x1: number, y1: number, x2: number, y2: number): string {
   return `M${x1} ${y1} C${x1 + dx} ${y1} ${x2 - dx} ${y2} ${x2} ${y2}`;
 }
 
+type Cur = { s: number; tx: number; ty: number; vw: number; vh: number; minZ: number; ox: number; oy: number };
+type Handlers = { apply: (z: number, x: number, y: number) => void; tap: (x: number, y: number) => void; settle: (z: number) => void };
+
+/** One-finger drag, two-finger pinch around the fingers' midpoint, and tap — with React Native's own responder. */
+function makeResponder(curRef: RefObject<Cur>, h: RefObject<Handlers>) {
+  let t0 = 0;
+  let moved = false;
+  let pan = { tx: 0, ty: 0, x: 0, y: 0 };
+  let pinch: { d: number; s: number; wx: number; wy: number } | null = null;
+  const pts = (e: GestureResponderEvent) => e.nativeEvent.touches.map((t) => ({ x: t.pageX - curRef.current.ox, y: t.pageY - curRef.current.oy }));
+  const startPan = (x: number, y: number) => {
+    pan = { tx: curRef.current.tx, ty: curRef.current.ty, x, y };
+  };
+  return PanResponder.create({
+    onStartShouldSetPanResponder: () => true,
+    onMoveShouldSetPanResponder: () => true,
+    onPanResponderTerminationRequest: () => false,
+    onPanResponderGrant: (e) => {
+      t0 = Date.now();
+      moved = false;
+      pinch = null;
+      const p = pts(e)[0] ?? { x: 0, y: 0 };
+      startPan(p.x, p.y);
+    },
+    onPanResponderMove: (e) => {
+      const c = curRef.current;
+      const p = pts(e);
+      if (p.length >= 2) {
+        const d = Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y) || 1;
+        const mx = (p[0].x + p[1].x) / 2;
+        const my = (p[0].y + p[1].y) / 2;
+        if (!pinch) pinch = { d, s: c.s, wx: (mx - c.tx) / c.s, wy: (my - c.ty) / c.s };
+        const nz = Math.min(MAX_ZOOM, Math.max(c.minZ, (pinch.s * d) / pinch.d));
+        h.current.apply(nz, clampT(mx - pinch.wx * nz, nz, c.vw, WW), clampT(my - pinch.wy * nz, nz, c.vh, WH));
+        moved = true;
+        return;
+      }
+      if (!p.length) return;
+      if (pinch) {
+        // Two fingers back to one: carry on as a drag from here.
+        pinch = null;
+        startPan(p[0].x, p[0].y);
+        h.current.settle(c.s);
+        return;
+      }
+      const dx = p[0].x - pan.x;
+      const dy = p[0].y - pan.y;
+      if (Math.abs(dx) + Math.abs(dy) > 6) moved = true;
+      if (moved) h.current.apply(c.s, clampT(pan.tx + dx, c.s, c.vw, WW), clampT(pan.ty + dy, c.s, c.vh, WH));
+    },
+    onPanResponderRelease: (_e, g) => {
+      if (!moved && Date.now() - t0 < 350) h.current.tap(g.x0 - curRef.current.ox, g.y0 - curRef.current.oy);
+      else h.current.settle(curRef.current.s);
+      pinch = null;
+    },
+    onPanResponderTerminate: () => {
+      pinch = null;
+      h.current.settle(curRef.current.s);
+    },
+  });
+}
+
 export function AtlasMap({
   statusOf,
   progressOf,
@@ -70,62 +128,64 @@ export function AtlasMap({
 }) {
   const [view, setView] = useState({ w: 0, h: 0 });
   const [zoom, setZoom] = useState(0.2);
-  const s = useSharedValue(0.2);
-  const tx = useSharedValue(0);
-  const ty = useSharedValue(0);
-  const start = useSharedValue({ s: 1, tx: 0, ty: 0, wx: 0, wy: 0 });
-  const vw = useSharedValue(0);
-  const vh = useSharedValue(0);
+  // Live transform: Animated values drive the view, `cur` mirrors them for gesture maths.
+  const [anim] = useState(() => ({ s: new Animated.Value(0.2), tx: new Animated.Value(0), ty: new Animated.Value(0) }));
+  const cur = useRef<Cur>({ s: 0.2, tx: 0, ty: 0, vw: 0, vh: 0, minZ: 0.15, ox: 0, oy: 0 });
+  const box = useRef<React.ComponentRef<typeof View>>(null);
   const minZoom = view.w ? Math.min(view.w / WW, view.h / WH) * 0.96 : 0.15;
-  const minZ = useSharedValue(0.15);
   const level: MapLevel = levelOf(zoom);
+
+  const apply = useCallback(
+    (z: number, x: number, y: number, ms = 0) => {
+      const c = cur.current;
+      c.s = z;
+      c.tx = x;
+      c.ty = y;
+      if (ms) {
+        const t = (v: Animated.Value, to: number) => Animated.timing(v, { toValue: to, duration: ms, easing: Easing.out(Easing.cubic), useNativeDriver: true });
+        Animated.parallel([t(anim.s, z), t(anim.tx, x), t(anim.ty, y)]).start();
+      } else {
+        anim.s.setValue(z);
+        anim.tx.setValue(x);
+        anim.ty.setValue(y);
+      }
+    },
+    [anim],
+  );
+
+  const measure = () => box.current?.measureInWindow((x: number, y: number) => {
+    cur.current.ox = x;
+    cur.current.oy = y;
+  });
 
   const onLayout = (e: LayoutChangeEvent) => {
     const { width, height } = e.nativeEvent.layout;
+    measure();
     if (Math.abs(width - view.w) < 1 && Math.abs(height - view.h) < 1) return;
     const first = view.w === 0;
     setView({ w: width, h: height });
-    vw.set(width);
-    vh.set(height);
+    const c = cur.current;
+    c.vw = width;
+    c.vh = height;
     const fitAll = Math.min(width / WW, height / WH) * 0.96;
-    minZ.set(fitAll);
-    if (first) {
-      // Start fitted to the width at the top (sections visible); zoom out to see everything.
-      const z = Math.max(fitAll, (width / WW) * 0.98);
-      s.set(z);
-      tx.set(clampT(0, z, width, WW));
-      ty.set(clampT(0, z, height, WH));
-      setZoom(z);
-    } else {
-      // The panel below opened or closed: keep the view, just re-clamp it.
-      const z = Math.max(fitAll, s.get());
-      s.set(z);
-      tx.set(clampT(tx.get(), z, width, WW));
-      ty.set(clampT(ty.get(), z, height, WH));
-      setZoom(z);
-    }
+    c.minZ = fitAll;
+    // First time: fit the width at the top. Later (panel opened/closed): keep the view, re-clamp.
+    const z = first ? Math.max(fitAll, (width / WW) * 0.98) : Math.max(fitAll, c.s);
+    apply(z, clampT(first ? 0 : c.tx, z, width, WW), clampT(first ? 0 : c.ty, z, height, WH));
+    setZoom(z);
   };
 
   /** Jump or glide to a zoom level, keeping a given screen point fixed. */
   const zoomTo = useCallback(
     (z: number, cx: number, cy: number, animate: boolean) => {
-      const nz = Math.min(MAX_ZOOM, Math.max(minZ.get(), z));
-      const wx = (cx - tx.get()) / s.get();
-      const wy = (cy - ty.get()) / s.get();
-      const ntx = clampT(cx - wx * nz, nz, vw.get(), WW);
-      const nty = clampT(cy - wy * nz, nz, vh.get(), WH);
-      if (animate) {
-        s.set(withTiming(nz, { duration: 380 }));
-        tx.set(withTiming(ntx, { duration: 380 }));
-        ty.set(withTiming(nty, { duration: 380 }));
-      } else {
-        s.set(nz);
-        tx.set(ntx);
-        ty.set(nty);
-      }
+      const c = cur.current;
+      const nz = Math.min(MAX_ZOOM, Math.max(c.minZ, z));
+      const wx = (cx - c.tx) / c.s;
+      const wy = (cy - c.ty) / c.s;
+      apply(nz, clampT(cx - wx * nz, nz, c.vw, WW), clampT(cy - wy * nz, nz, c.vh, WH), animate ? 380 : 0);
       setZoom(nz);
     },
-    [s, tx, ty, vw, vh, minZ],
+    [apply],
   );
 
   /** Fit a section's box to the screen. */
@@ -133,62 +193,35 @@ export function AtlasMap({
     (id: string) => {
       const b = boxById[id];
       if (!b) return;
-      const nz = Math.min(MAX_ZOOM, Math.max(1.05, Math.min((vw.get() * 0.92) / b.w, (vh.get() * 0.92) / b.h)));
-      const ntx = clampT(vw.get() / 2 - (b.x + b.w / 2) * nz, nz, vw.get(), WW);
-      const nty = clampT(vh.get() / 2 - (b.y + Math.min(b.h, vh.get() / nz) / 2) * nz, nz, vh.get(), WH);
-      s.set(withTiming(nz, { duration: 420 }));
-      tx.set(withTiming(ntx, { duration: 420 }));
-      ty.set(withTiming(nty, { duration: 420 }));
+      const c = cur.current;
+      const nz = Math.min(MAX_ZOOM, Math.max(1.05, Math.min((c.vw * 0.92) / b.w, (c.vh * 0.92) / b.h)));
+      const ntx = clampT(c.vw / 2 - (b.x + b.w / 2) * nz, nz, c.vw, WW);
+      const nty = clampT(c.vh / 2 - (b.y + Math.min(b.h, c.vh / nz) / 2) * nz, nz, c.vh, WH);
+      apply(nz, ntx, nty, 420);
       setZoom(nz);
     },
-    [s, tx, ty, vw, vh],
+    [apply],
   );
 
-  const pinch = usePinchGesture({
-    onActivate: (e) => {
-      start.set({ s: s.get(), tx: tx.get(), ty: ty.get(), wx: (e.focalX - tx.get()) / s.get(), wy: (e.focalY - ty.get()) / s.get() });
-    },
-    onUpdate: (e) => {
-      const nz = Math.min(MAX_ZOOM, Math.max(minZ.get(), start.get().s * e.scale));
-      s.set(nz);
-      tx.set(clampT(e.focalX - start.get().wx * nz, nz, vw.get(), WW));
-      ty.set(clampT(e.focalY - start.get().wy * nz, nz, vh.get(), WH));
-    },
-    onFinalize: () => {
-      scheduleOnRN(setZoom, s.get());
-    },
+  // The responder is created once; it reaches the latest handlers through this ref.
+  const handlers = useRef<Handlers>({ apply, tap: () => {}, settle: () => {} });
+  useEffect(() => {
+    handlers.current = {
+      apply,
+      settle: (z: number) => setZoom(z),
+      tap: (x: number, y: number) => {
+        const c = cur.current;
+        const hit = hitTest((x - c.tx) / c.s, (y - c.ty) / c.s);
+        if (!hit) return onSelect(null);
+        if (hit.kind === 'concept' && levelOf(c.s) === 2) return onSelect(hit.id === selected ? null : hit.id);
+        // Zoomed out, a tap opens up the section it landed in.
+        focusLayer(hit.kind === 'concept' ? (nodeById[hit.id]?.layer ?? '') : hit.id);
+      },
+    };
   });
-
-  const pan = usePanGesture({
-    maxPointers: 1,
-    onBegin: () => {
-      start.set({ s: s.get(), tx: tx.get(), ty: ty.get(), wx: 0, wy: 0 });
-    },
-    onUpdate: (e) => {
-      tx.set(clampT(start.get().tx + e.translationX, s.get(), vw.get(), WW));
-      ty.set(clampT(start.get().ty + e.translationY, s.get(), vh.get(), WH));
-    },
-  });
-
-  const tap = useTapGesture({
-    runOnJS: true,
-    onActivate: (e) => {
-      const wx = (e.x - tx.get()) / s.get();
-      const wy = (e.y - ty.get()) / s.get();
-      const hit = hitTest(wx, wy);
-      if (!hit) return onSelect(null);
-      if (hit.kind === 'concept' && levelOf(s.get()) === 2) return onSelect(hit.id === selected ? null : hit.id);
-      // Zoomed out, a tap opens up the section it landed in.
-      const lid = hit.kind === 'concept' ? (nodeById[hit.id]?.layer ?? '') : hit.id;
-      focusLayer(lid);
-    },
-  });
-
-  const gestures = useSimultaneousGestures(pinch, pan, tap);
-
-  const stage = useAnimatedStyle(() => ({
-    transform: [{ translateX: tx.get() }, { translateY: ty.get() }, { scale: s.get() }],
-  }));
+  // The refs are only read inside touch handlers, never while rendering.
+  // eslint-disable-next-line react-hooks/refs
+  const [responder] = useState(() => makeResponder(cur, handlers));
 
   // Sizes are set in screen pixels and divided by the zoom, so text stays readable at every level.
   const px = (n: number) => n / zoom;
@@ -298,11 +331,14 @@ export function AtlasMap({
   return (
     <View style={{ flex: 1, gap: 8 }}>
       <View onLayout={onLayout} style={{ flex: 1, overflow: 'hidden', borderRadius: 12, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.bg }}>
-        <GestureDetector gesture={gestures}>
-          <View style={{ flex: 1 }} accessibilityLabel="Map of all concepts. Pinch to zoom, drag to move, tap a concept to see its connections.">
-            <Animated.View style={[{ position: 'absolute', left: 0, top: 0, width: WW, height: WH, transformOrigin: 'top left' }, stage]}>{svg}</Animated.View>
-          </View>
-        </GestureDetector>
+        <View ref={box} style={{ flex: 1 }} {...responder.panHandlers} accessibilityLabel="Map of all concepts. Pinch to zoom, drag to move, tap a concept to see its connections.">
+          <Animated.View
+            pointerEvents="none"
+            style={{ position: 'absolute', left: 0, top: 0, width: WW, height: WH, transformOrigin: 'top left', transform: [{ translateX: anim.tx }, { translateY: anim.ty }, { scale: anim.s }] }}
+          >
+            {svg}
+          </Animated.View>
+        </View>
       </View>
       <View style={{ gap: 2 }}>
         <Slider

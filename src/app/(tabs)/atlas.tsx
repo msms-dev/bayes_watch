@@ -10,6 +10,20 @@ import { colors, fonts, radius } from '../../theme/tokens.ts';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AtlasMap } from '../../components/AtlasMap.tsx';
 
+/** If the map ever fails to draw, fall back to the list instead of a blank screen. */
+class MapGuard extends React.Component<{ onFail: () => void; children: React.ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+  componentDidCatch() {
+    this.props.onFail();
+  }
+  render() {
+    return this.state.failed ? null : this.props.children;
+  }
+}
+
 type Filter = 'all' | 'next' | 'fading' | 'learning';
 
 const look: Record<ConceptStatus, { border: string; bg: string; text: string; word: string; dashed?: boolean; width: number }> = {
@@ -111,6 +125,7 @@ export default function Atlas() {
               </Mono>
             ) : null}
           </View>
+          <MapGuard onFail={() => setMode('list')}>
           <AtlasMap
             statusOf={(id) => statusMap[id]}
             progressOf={(lid) => {
@@ -121,6 +136,7 @@ export default function Atlas() {
             selected={sel}
             onSelect={setSel}
           />
+          </MapGuard>
         </View>
         {panel ? <View style={{ padding: 16, borderTopWidth: 1, borderTopColor: colors.border, backgroundColor: colors.bg }}>{panel}</View> : null}
       </SafeAreaView>
