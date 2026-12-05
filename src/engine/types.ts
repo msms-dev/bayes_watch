@@ -74,6 +74,20 @@ export interface ExplainBack {
   check: string;
 }
 
+/** "Overview & mechanics": how it works (leading into the formula) plus an expandable "More detail". */
+export interface ConceptDetail {
+  /** How it works, in 1–3 sentences. If the concept has a formula, this names it and ends by pointing to it. */
+  mechanics: string;
+  /** What it is for: the question it answers. */
+  purpose: string;
+  steps?: string[];
+  choices?: string[];
+  tradeoffs?: string[];
+  evaluate?: string[];
+  assumptions?: string[];
+  practice?: string[];
+}
+
 export interface Concept {
   id: string;
   layer: string; // Layer.id
@@ -93,6 +107,7 @@ export interface Concept {
   visual?: string; // visual id for See it
   tryIt?: TryIt;
   prove?: ProveSection[];
+  detail?: ConceptDetail;
   cards?: Card[];
   explain?: ExplainBack;
   code?: { python?: string; sql?: string };

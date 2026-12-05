@@ -1,13 +1,16 @@
 import React, { useState } from 'react';
-import { Pressable, View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useProgress } from '../../../engine/progress.tsx';
 import { conceptById, prereqsOf, unlocksOf } from '../../../content/index.ts';
 import { Body, Bullets, Card, Chip, Label, Mono, Rich } from '../../../components/ui.tsx';
+import { MoreDetail } from '../../../components/moreDetail.tsx';
 import { FormulaExplorer } from '../../../components/learning.tsx';
 import { ConceptVisual } from '../../../components/visuals.tsx';
 import { NextButton, NotFound, StepScreen, useConceptParam } from '../../../components/conceptCommon.tsx';
 import { colors, fonts } from '../../../theme/tokens.ts';
+
+const sub = { fontFamily: fonts.sansSemi, fontSize: 15, color: colors.ink, marginTop: 4 } as const;
 
 export default function SeeIt() {
   const c = useConceptParam();
@@ -23,10 +26,17 @@ export default function SeeIt() {
     <StepScreen concept={c} step="see" title={c.title} intro={c.oneLiner} footer={<NextButton concept={c} step="see" onPress={() => completeStep(c.id, 'see')} />}>
       <ConceptVisual id={c.visual} conceptId={c.id} playground={c.playground} hook={c.hook} />
       <Card>
-        <Label>plain english</Label>
+        <Label>Overview & mechanics</Label>
         {plain.map((p, i) => (
           <Body key={i}>{p}</Body>
         ))}
+        {c.detail ? (
+          <>
+            <Text style={sub}>How it works</Text>
+            <Rich text={c.detail.mechanics} />
+            <MoreDetail detail={c.detail} />
+          </>
+        ) : null}
       </Card>
       {c.formula ? (
         <Card>

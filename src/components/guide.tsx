@@ -8,7 +8,7 @@ import { Body, Mono, Muted } from './ui.tsx';
 
 /** One-line explanations shown the first time someone reaches each step. */
 const stepTips: Record<StepId, string> = {
-  see: 'Start here: the picture, the idea in plain English, when to use it and what to watch out for. Tap any part of a formula to see what it means.',
+  see: 'Start here: the picture, the overview and how it works (tap More detail for depth), when to use it and what to watch out for. Tap any part of a formula to see what it means.',
   try: 'One worked example, then your turn with small numbers. Wrong answers get a hint; "Show me" reveals the working.',
   play: 'Drag the sliders. The formula, the graph and the explanation all update, so you can see what each part does.',
   prove: 'Where the formula comes from, line by line. Take it slowly; it’s the step that makes the rest stick.',

@@ -1,17 +1,19 @@
 import React, { useState } from 'react';
 import { TextInput } from 'react-native';
+import { useRouter } from 'expo-router';
 import { useProgress } from '../../../engine/progress.tsx';
 import { cardsFor } from '../../../content/index.ts';
 import { Body, Button, Card, Inset, KEYBOARD_DONE_ID, Label, Mono, Muted } from '../../../components/ui.tsx';
 import { McqBlock, RatingRow } from '../../../components/learning.tsx';
 import { Achievement } from '../../../components/achievement.tsx';
 import { availableSteps } from '../../../engine/selectors.ts';
-import { NotFound, StepScreen, stepHref, useConceptParam } from '../../../components/conceptCommon.tsx';
+import { NotFound, StepScreen, useConceptParam } from '../../../components/conceptCommon.tsx';
 import { nextLabel, type Rating } from '../../../engine/srs.ts';
 import { colors, fonts, radius } from '../../../theme/tokens.ts';
 
 export default function LockItIn() {
   const c = useConceptParam();
+  const router = useRouter();
   const { state, now, rate } = useProgress();
   const [results, setResults] = useState<Record<number, boolean>>({});
   const [text, setText] = useState('');
@@ -39,7 +41,7 @@ export default function LockItIn() {
       step="lock"
       title="Recall check"
       intro="A few quick questions, then tell the app how it felt. That sets when you'll see this again."
-      footer={rated ? <Button label="Done · back to overview" href={stepHref(c, 'overview')} /> : undefined}
+      footer={rated ? <Button label="Done · back to Home" onPress={() => router.navigate('/')} /> : undefined}
     >
       {cards.map((card, i) => (
         <Card key={i}>

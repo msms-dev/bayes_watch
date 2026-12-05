@@ -60,3 +60,22 @@ test('every concept has a Prove it section with content', () => {
     for (const s of c.prove!) assert.ok(s.heading && s.body.length > 0, `${c.id}: empty section`);
   }
 });
+
+test('every concept has Overview & mechanics detail, and formulas are introduced', () => {
+  const missing: string[] = [];
+  const noLead: string[] = [];
+  const thin: string[] = [];
+  for (const c of concepts) {
+    const d = c.detail;
+    if (!d?.mechanics || !d.purpose) {
+      missing.push(c.id);
+      continue;
+    }
+    const sections = [d.steps, d.choices, d.tradeoffs, d.evaluate, d.assumptions, d.practice].filter((x) => x?.length).length;
+    if (sections < 3) thin.push(c.id);
+    if (c.formula && !/formula below/i.test(d.mechanics)) noLead.push(c.id);
+  }
+  assert.deepEqual(missing, [], `missing detail: ${missing.join(', ')}`);
+  assert.deepEqual(noLead, [], `formula not introduced: ${noLead.join(', ')}`);
+  assert.deepEqual(thin, [], `fewer than 3 detail sections: ${thin.join(', ')}`);
+});

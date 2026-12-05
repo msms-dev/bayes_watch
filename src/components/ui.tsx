@@ -279,15 +279,19 @@ export function Bullets({ items, color = colors.ink }: { items: string[]; color?
   );
 }
 
-/** Body text that renders **bold** segments. */
+/** Body text that renders **bold** and `code` segments. */
 export function Rich({ text, style }: { text: string; style?: StyleProp<TextStyle> }) {
-  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  const parts = text.split(/(\*\*[^*]+\*\*|`[^`]+`)/g);
   return (
     <Text style={[s.body, style]}>
       {parts.map((p, i) =>
         p.startsWith('**') ? (
           <Text key={i} style={{ fontFamily: fonts.sansSemi }}>
             {p.slice(2, -2)}
+          </Text>
+        ) : p.startsWith('`') && p.endsWith('`') && p.length > 1 ? (
+          <Text key={i} style={{ fontFamily: fonts.mono, fontSize: 13, color: colors.accent }}>
+            {p.slice(1, -1)}
           </Text>
         ) : (
           p
