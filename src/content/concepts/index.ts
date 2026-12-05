@@ -18,6 +18,7 @@ import { enrich3 } from './enrich3.ts';
 import { enrich4 } from './enrich4.ts';
 import { proofs } from '../proofs/index.ts';
 import { details } from '../detail/index.ts';
+import { rewrites } from '../rewrite/index.ts';
 import { labs } from '../../playgrounds/labs/index.ts';
 
 const base: Record<string, Partial<Concept>> = {
@@ -42,4 +43,13 @@ for (const [id, extra] of Object.entries({ ...enrich, ...enrich2, ...enrich3, ..
 for (const [id, notWhen] of Object.entries(notWhenFix)) fullConcepts[id] = { ...fullConcepts[id], notWhen };
 for (const [id, prove] of Object.entries(proofs)) if (!fullConcepts[id]?.prove) fullConcepts[id] = { ...fullConcepts[id], prove };
 for (const [id, detail] of Object.entries(details)) fullConcepts[id] = { ...fullConcepts[id], detail };
+/** Your-turn answers before rewriting, so tests can check the rewrite kept them correct. */
+export const answersBefore: Record<string, number[]> = {};
+for (const [id, r] of Object.entries(rewrites)) {
+  const before = fullConcepts[id];
+  if (before?.tryIt) answersBefore[id] = before.tryIt.yourTurn.fields.map((f) => f.answer);
+  const { formulaExplain, ...text } = r;
+  const formula = before?.formula && formulaExplain ? { ...before.formula, parts: before.formula.parts.map((p) => ({ ...p, explain: formulaExplain[p.key] ?? p.explain })) } : before?.formula;
+  fullConcepts[id] = { ...before, ...text, formula };
+}
 for (const id of Object.keys(labs)) if (!fullConcepts[id]?.playground) fullConcepts[id] = { ...fullConcepts[id], playground: `lab:${id}` };
