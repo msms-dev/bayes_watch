@@ -8,11 +8,11 @@ import { Body, Mono, Muted } from './ui.tsx';
 
 /** One-line explanations shown the first time someone reaches each step. */
 const stepTips: Record<StepId, string> = {
-  see: 'Start here: the picture, the overview and how it works (tap More detail for depth), when to use it and what to watch out for. Tap any part of a formula to see what it means.',
-  try: 'One worked example, then your turn with small numbers. Wrong answers get a hint; "Show me" reveals the working.',
+  see: 'Start here: a picture, the idea in plain words, and how it works. Tap More detail to go deeper, or tap any part of a formula to see what it means.',
+  try: 'Follow one worked example, then try it yourself with small numbers. A wrong answer gets a hint, and "Show me" reveals the working.',
   play: 'Drag the sliders. The formula, the graph and the explanation all update, so you can see what each part does.',
-  prove: 'Where the formula comes from, line by line. Take it slowly; it’s the step that makes the rest stick.',
-  lock: 'A quick recall check. How it felt sets when the Gym brings this concept back, just before you’d forget it.',
+  prove: 'Why it works, starting with numbers before any symbols. Take it slowly. It’s the step that makes the rest stick.',
+  lock: 'A quick check of what you remember. How easy it felt decides when the Gym brings this concept back, just before you’d forget it.',
 };
 
 export function StepTip({ step }: { step: StepId }) {

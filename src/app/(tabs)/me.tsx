@@ -156,7 +156,7 @@ export default function Me() {
           />
           <Muted style={{ fontSize: 12 }}>Try it skips straight to the worked example, for topics you half-know from work.</Muted>
         </View>
-        <SettingRow label="Show Prove it by default" help="Include the full-maths step in each concept's path.">
+        <SettingRow label="Show Prove it by default" help="Include the step that shows why each idea works.">
           <Toggle label="Show Prove it by default" value={st.proveDefault} onChange={(proveDefault) => updateSettings({ proveDefault })} />
         </SettingRow>
         <SettingRow label="Code appendix" help={'A collapsed "the line you\'d write" note on See it pages.'}>

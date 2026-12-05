@@ -13,16 +13,16 @@ export const industryCases: CaseFile[] = [
       {
         title: 'Choosing the scoreboard',
         situation: [
-          'In 2006 Netflix offered $1 million to anyone who could improve its rating predictions by 10%, measured by RMSE: the typical size of the error when predicting a member’s star rating.',
+          'In 2006, Netflix offered $1 million to anyone who could improve its rating predictions by 10%. Success was measured by RMSE, roughly the typical size of the miss when predicting a member’s star rating.',
           'Thousands of teams entered. Every leaderboard decision came down to that single number.',
         ],
         question: 'What’s the main risk in making RMSE on star ratings the only target?',
         choices: [
           { text: 'None: lower error always means better recommendations', correct: false, feedback: 'Better rating predictions help, but members experience a ranked list of titles, not predicted stars. The two don’t move perfectly together.' },
-          { text: 'It rewards predicting ratings for every title, including ones nobody would watch, rather than getting the top of the list right', correct: true, feedback: 'RMSE averages over all ratings. What matters to a viewer is whether the handful of titles shown first are ones they’ll love. The metric is a proxy.' },
+          { text: 'It rewards predicting ratings for every title, including ones nobody would watch, rather than getting the top of the list right', correct: true, feedback: 'RMSE averages over every rating. What matters to a viewer is whether the handful of titles shown first are ones they’ll love. The score was only a stand-in for that.' },
           { text: 'RMSE is too hard to compute', correct: false, feedback: 'It’s easy to compute. The question is whether it measures what matters.' },
         ],
-        takeaway: 'A competition metric is a proxy. Check that it lines up with what users actually experience.',
+        takeaway: 'A competition score is a stand-in. Check that it lines up with what users actually experience.',
         concepts: ['regression-metrics', 'goodhart'],
       },
       {
@@ -33,11 +33,11 @@ export const industryCases: CaseFile[] = [
         ],
         question: 'Why does blending many models help?',
         choices: [
-          { text: 'More models always means less bias', correct: false, feedback: 'Blending mainly reduces variance: different models make different mistakes.' },
-          { text: 'Different models make different errors, so averaging them cancels some of those errors out', correct: true, feedback: 'The same idea as random forests and boosting: combine many imperfect learners whose mistakes aren’t identical.' },
+          { text: 'More models always means less bias', correct: false, feedback: 'Blending mainly reduces how jumpy the predictions are, because different models make different mistakes.' },
+          { text: 'Different models make different errors, so averaging them cancels some of those errors out', correct: true, feedback: 'It’s the same idea as random forests: combine many imperfect models whose mistakes aren’t identical.' },
           { text: 'It hides overfitting from the judges', correct: false, feedback: 'The final test set was held back, so overfitting would have been punished.' },
         ],
-        takeaway: 'Ensembles win competitions because diverse errors partly cancel.',
+        takeaway: 'Blends of models win competitions because their different mistakes partly cancel out.',
         concepts: ['gradient-boosting', 'collaborative-filtering'],
       },
       {
@@ -50,7 +50,7 @@ export const industryCases: CaseFile[] = [
         choices: [
           { text: 'Competitions are a waste of time', correct: false, feedback: 'Some ideas from the prize, such as matrix factorisation, were genuinely useful. The full blend wasn’t worth its cost.' },
           { text: 'Judge an improvement by its value against the cost of building, running and maintaining it, in the setting it will actually be used', correct: true, feedback: 'Hundreds of blended models are expensive to run and maintain. A small accuracy gain on an old setting may not pay for that.' },
-          { text: 'Always ship the most accurate model', correct: false, feedback: 'Accuracy is one input. Cost, latency, maintainability and changing context matter too.' },
+          { text: 'Always ship the most accurate model', correct: false, feedback: 'Accuracy is one factor. Cost, speed, upkeep and a changing business matter too.' },
         ],
         takeaway: 'The best model on a leaderboard isn’t always the best model to run.',
         concepts: ['cost-latency'],
@@ -75,9 +75,9 @@ export const industryCases: CaseFile[] = [
         choices: [
           { text: 'Yes: a random shuffle would spread artists evenly', correct: false, feedback: 'Even spacing is a pattern. True randomness produces clumps quite often.' },
           { text: 'No: clusters are very likely in a truly random order, the same way shared birthdays are likely in a small group', correct: true, feedback: 'With many pairs of neighbouring songs, the chance that some pair shares an artist is high. People expect randomness to look evenly spread, and it doesn’t.' },
-          { text: 'Only if it happens every time', correct: false, feedback: 'Even frequent clumps are expected. You’d need a proper test against the random baseline to show bias.' },
+          { text: 'Only if it happens every time', correct: false, feedback: 'Even frequent clumps are expected. You’d need a proper test against what true randomness produces to show a problem.' },
         ],
-        takeaway: 'Randomness clumps. Our sense of "random" is closer to "evenly spread".',
+        takeaway: 'Randomness clumps. What people picture as "random" is closer to "evenly spread".',
         concepts: ['birthday-problem', 'independence'],
       },
       {
@@ -114,10 +114,10 @@ export const industryCases: CaseFile[] = [
         question: 'Why did 2.4 million responses lose to 50,000?',
         choices: [
           { text: 'Gallup was lucky', correct: false, feedback: 'Gallup also correctly predicted what the Digest would find. Method, not luck.' },
-          { text: 'Who was asked, and who answered, differed from the voters; more data from a biased sample just gives a more confident wrong answer', correct: true, feedback: 'In the Depression, households with phones and cars were better off than average. Size can’t fix a skewed sample.' },
-          { text: '2.4 million is too many to count accurately', correct: false, feedback: 'Counting wasn’t the issue. Representativeness was.' },
+          { text: 'The people asked, and the people who answered, weren’t like the voters. More data from a skewed sample just gives a more confident wrong answer', correct: true, feedback: 'In the Depression, households with phones and cars were better off than average. Size can’t fix a skewed sample.' },
+          { text: '2.4 million is too many to count accurately', correct: false, feedback: 'Counting wasn’t the problem. Who was in the sample was.' },
         ],
-        takeaway: 'A huge biased sample is still biased. Representativeness beats size.',
+        takeaway: 'A huge skewed sample is still skewed. Asking the right mix of people beats asking lots of them.',
         concepts: ['sampling-bias'],
       },
       {
@@ -128,10 +128,10 @@ export const industryCases: CaseFile[] = [
         question: 'What kind of problem is this?',
         choices: [
           { text: 'Random missing data that averages out', correct: false, feedback: 'It wasn’t random: whether people replied was linked to how they’d vote.' },
-          { text: 'Non-response bias: whether someone answered depended on the very thing being measured', correct: true, feedback: 'When missingness is tied to the answer, ignoring the missing people skews the result.' },
+          { text: 'Non-response bias: whether someone answered depended on the very thing being measured', correct: true, feedback: 'When whether people reply is tied to their answer, ignoring the people who didn’t reply skews the result.' },
           { text: 'A printing error', correct: false, feedback: 'The ballots arrived. Some groups just didn’t send them back.' },
         ],
-        takeaway: 'Ask why data is missing. If the reason is linked to the answer, the gap biases you.',
+        takeaway: 'Ask why data is missing. If the reason is linked to the answer, the gap skews your result.',
         concepts: ['missing-data', 'sampling-bias'],
       },
       {
@@ -140,10 +140,10 @@ export const industryCases: CaseFile[] = [
         question: 'What should you check first?',
         choices: [
           { text: 'Nothing: thousands of ratings is plenty', correct: false, feedback: 'That’s the Digest’s mistake.' },
-          { text: 'Who reaches the end and chooses to rate: people who gave up mid-episode never see the prompt', correct: true, feedback: 'Completers who bother to rate are a self-selected, happier group. Compare with completion and drop-off data.' },
+          { text: 'Who reaches the end and chooses to rate: people who gave up mid-episode never see the prompt', correct: true, feedback: 'People who finish and bother to rate are a happier group, who chose themselves. Compare with how many people finish, and where they drop off.' },
           { text: 'Whether the stars are rounded', correct: false, feedback: 'Rounding is minor next to who’s answering.' },
         ],
-        takeaway: 'In-app ratings are a modern straw poll. Always ask who didn’t answer.',
+        takeaway: 'In-app ratings are a modern version of the Digest poll. Always ask who didn’t answer.',
         concepts: ['sampling-bias'],
       },
     ],
@@ -168,7 +168,7 @@ export const industryCases: CaseFile[] = [
           { text: 'The bandit: it keeps exploring but quickly sends most views to the strongest artwork, wasting fewer views during the launch', correct: true, feedback: 'When the goal is to do well now rather than measure precisely, bandits lose less along the way.' },
           { text: 'Neither: choose by committee', correct: false, feedback: 'Taste matters, but data from millions of views is hard to beat.' },
         ],
-        takeaway: 'Use bandits when you want to earn while you learn; A/B tests when you need a clean measurement.',
+        takeaway: 'Use a bandit when you want to earn while you learn. Use an A/B test when you need a clean measurement.',
         concepts: ['bandits', 'thompson-sampling'],
       },
       {
@@ -188,8 +188,8 @@ export const industryCases: CaseFile[] = [
         situation: ['Leadership asks how much better the chosen artwork is than the original. The bandit showed the winner far more often, mostly later in the week when traffic was higher.'],
         question: 'Can you just compare the raw rates from the bandit’s data?',
         choices: [
-          { text: 'Yes: the data is the data', correct: false, feedback: 'Traffic was assigned adaptively and unevenly over time, so raw comparisons are biased.' },
-          { text: 'Not directly: adaptive assignment means you need weighting or a short clean holdout test to estimate the lift fairly', correct: true, feedback: 'Bandits optimise; they don’t automatically give unbiased effect sizes. A small randomised holdout settles it.' },
+          { text: 'Yes: the data is the data', correct: false, feedback: 'Traffic shifted unevenly over the week, so a raw comparison is skewed.' },
+          { text: 'Not directly: because traffic shifted over time, you need weighting or a short, clean test to measure the gain fairly', correct: true, feedback: 'Bandits are built to do well, not to measure fairly. A small randomised test settles it.' },
           { text: 'Only if the difference is large', correct: false, feedback: 'Bias doesn’t go away because an effect looks big.' },
         ],
         takeaway: 'Optimising and measuring are different jobs. Plan for both.',

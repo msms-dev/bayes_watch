@@ -158,7 +158,7 @@ export default function Home() {
             autoFocus
             value={q}
             onChangeText={setQ}
-            placeholder="A concept, or a tool you use (e.g. SHAP)"
+            placeholder="A concept, or a tool you use, like SHAP"
             placeholderTextColor={colors.muted}
             style={{ flex: 1, color: colors.ink, fontFamily: fonts.sans, fontSize: 15, height: 44 }}
             returnKeyType="search"

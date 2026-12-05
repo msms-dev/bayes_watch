@@ -10,11 +10,11 @@ import { Body, Button, H1, Kicker, Label, Mono, Muted, Segmented } from '../comp
 import { colors, fonts, roleColor } from '../theme/tokens.ts';
 
 const steps = [
-  { name: 'See it', sub: 'the picture and the plain-English idea', color: colors.accent },
-  { name: 'Try it', sub: 'one worked example by hand, then yours', color: roleColor.param },
+  { name: 'See it', sub: 'a picture, and the idea in plain words', color: colors.accent },
+  { name: 'Try it', sub: 'follow one example, then try your own', color: roleColor.param },
   { name: 'Play with it', sub: 'move the numbers, watch the graph', color: roleColor.hyper },
-  { name: 'Prove it', sub: 'where the formula really comes from', color: roleColor.gradient },
-  { name: 'Lock it in', sub: 'quick recall check, then spaced review', color: colors.good },
+  { name: 'Prove it', sub: 'why it works, numbers first', color: roleColor.gradient },
+  { name: 'Lock it in', sub: 'a quick check, then reviews over time', color: colors.good },
 ];
 
 /** Rows that slide in one after another. */
@@ -157,7 +157,7 @@ export default function Welcome() {
         {slide(
           '1 OF 4 · HOW IT WORKS',
           'Five steps to really understand',
-          'Every concept, from the mean to transformers, follows the same ladder. Go as deep as you like.',
+          'Every concept, from the average to AI models, follows the same five steps. Go as deep as you like.',
           <Ladder active={page === 0} still={st.reduceMotion} />,
         )}
         {slide(
@@ -169,7 +169,7 @@ export default function Welcome() {
         {slide(
           '3 OF 4 · ATLAS AND CASES',
           'A map of everything, and real stories',
-          `The Atlas shows all ${totalConcepts} concepts and how they connect, coloured by how well you know them. Case files put them to work on real decisions.`,
+          `The Atlas shows all ${totalConcepts} concepts and how they connect, coloured by how well you know them. Case files use them to make real decisions, step by step.`,
           <MapAndCases />,
         )}
         <ScrollView style={{ width }} contentContainerStyle={{ paddingHorizontal: 20, gap: 16, paddingTop: 8, paddingBottom: 24 }}>

@@ -18,10 +18,10 @@ export const moreCases: CaseFile[] = [
         question: 'What is the most sensible starting point?',
         choices: [
           { text: 'The average first week of every title in the catalogue', correct: false, feedback: 'Too broad: a children’s short and a flagship thriller tell you very different things. The average ignores everything you know about this title.' },
-          { text: 'The first weeks of comparable past titles: genre, cast profile, marketing, release slot', correct: true, feedback: 'Lookalikes give a realistic starting curve for a title with no history. This is the cold-start approach.' },
+          { text: 'The first weeks of comparable past titles: genre, cast profile, marketing, release slot', correct: true, feedback: 'Similar past titles give a realistic starting point for a title with no history. This is the usual approach for a cold start.' },
           { text: 'Wait until the data comes in', correct: false, feedback: 'Spend and placement decisions can’t wait. A forecast with honest uncertainty is far more useful than none.' },
         ],
-        takeaway: 'With no history, borrow it: comparable titles provide the starting forecast.',
+        takeaway: 'With no history of its own, borrow some. Similar past titles give the starting forecast.',
         concepts: ['cold-start-forecasting'],
       },
       {
@@ -34,9 +34,9 @@ export const moreCases: CaseFile[] = [
         choices: [
           { text: '1.4m, because it’s the median', correct: false, feedback: 'A single number hides a threefold spread. If spend depends on the forecast, they need the plausible range too.' },
           { text: 'A central estimate with a range: about 1.4m, likely between 0.9m and 2.3m', correct: true, feedback: 'Decisions depend on the downside and upside as well as the middle. A range lets them plan for both.' },
-          { text: 'The best lookalike: 2.6m', correct: false, feedback: 'Picking the most optimistic comparable bakes in wishful thinking.' },
+          { text: 'The best lookalike: 2.6m', correct: false, feedback: 'Picking the most optimistic lookalike builds in wishful thinking.' },
         ],
-        takeaway: 'Forecasts are distributions. Give the middle and the range, in words a decision-maker can use.',
+        takeaway: 'A forecast is a range of possible outcomes. Give the middle and the range, in words a decision-maker can use.',
         concepts: ['posterior-predictive', 'communicating-uncertainty'],
       },
       {
@@ -47,8 +47,8 @@ export const moreCases: CaseFile[] = [
         question: 'How should you update the weekly forecast?',
         choices: [
           { text: 'Keep 1.4m: one day is too little to change anything', correct: false, feedback: 'Day one is the strongest single signal you’ll get, and it’s well above the lookalikes. Ignoring it throws away information.' },
-          { text: 'Move it up towards roughly 1.7m, combining the lookalike prior with the strong day one', correct: true, feedback: 'That’s Bayesian updating: day one alone suggests about 1.7m (420k ÷ 0.25). Blending with the prior keeps you near there, and the range narrows.' },
-          { text: 'Multiply day one by 7: 2.9m', correct: false, feedback: 'Launch days are front-loaded: viewing usually falls after day one, so ×7 overshoots badly.' },
+          { text: 'Move it up towards roughly 1.7m, combining the lookalike prior with the strong day one', correct: true, feedback: 'Day one alone suggests about 1.7m, because 420,000 ÷ 0.25 = 1.68m. Blending that with the lookalikes keeps you near there, and the range gets narrower.' },
+          { text: 'Multiply day one by 7: 2.9m', correct: false, feedback: 'Viewing is heaviest at launch and usually falls after day one, so multiplying by 7 overshoots badly.' },
         ],
         takeaway: 'Start from lookalikes, then update quickly as real data arrives, without over-reacting to a single day.',
         concepts: ['cold-start-forecasting', 'bayes-theorem'],
@@ -61,8 +61,8 @@ export const moreCases: CaseFile[] = [
         ],
         question: 'How should the method be judged?',
         choices: [
-          { text: 'By this one miss', correct: false, feedback: 'A single outcome is noisy. A good method can miss; a bad one can get lucky.' },
-          { text: 'Across many releases: errors vs a simple baseline, and how often actuals fall inside the ranges', correct: true, feedback: 'Backtest across many titles. Check accuracy against a naive baseline (MASE) and calibration: about 80% of actuals should land inside 80% ranges.' },
+          { text: 'By this one miss', correct: false, feedback: 'One result is noisy. A good method can miss, and a bad one can get lucky.' },
+          { text: 'Across many releases: errors vs a simple baseline, and how often actuals fall inside the ranges', correct: true, feedback: 'Test it on many past titles. Check its misses against a simple baseline, and check its ranges are honest: about 80% of real results should land inside the 80% ranges.' },
           { text: 'By whether marketing liked the number', correct: false, feedback: 'Popularity isn’t accuracy.' },
         ],
         takeaway: 'Judge forecasters over many forecasts: accuracy against baselines, and whether their ranges are honest.',
@@ -81,16 +81,16 @@ export const moreCases: CaseFile[] = [
       {
         title: 'Who counts?',
         situation: [
-          'Eight weeks after a season finale, you look at 50,000 people who joined for the show. 15,000 have cancelled; 35,000 are still subscribed.',
+          'Eight weeks after a season finale, you look at 50,000 people who joined for the show. 15,000 have cancelled, and 35,000 are still subscribed.',
           'A colleague averages time to cancel using only the 15,000 who left: 3 weeks.',
         ],
         question: 'What’s wrong with "subscribers last 3 weeks on average"?',
         choices: [
           { text: 'Nothing: it’s the average of real data', correct: false, feedback: 'It ignores 70% of people. The 35,000 still subscribed have lasted at least 8 weeks, and that’s information too.' },
-          { text: 'It ignores the 35,000 still subscribed, so it badly understates how long people stay', correct: true, feedback: 'They’re censored: we know they’ve lasted at least 8 weeks, but not their final tenure. Survival analysis uses that instead of dropping it.' },
+          { text: 'It ignores the 35,000 still subscribed, so it badly understates how long people stay', correct: true, feedback: 'We know they’ve lasted at least 8 weeks, but not how long they’ll stay in total. This is called censoring. Survival analysis uses that information instead of dropping it.' },
           { text: 'The sample is too small', correct: false, feedback: '15,000 is plenty. The problem is who was left out, not how many.' },
         ],
-        takeaway: 'People who haven’t had the event yet still carry information. Dropping them biases durations downwards.',
+        takeaway: 'People who haven’t cancelled yet still tell you something. Leave them out and subscriptions look shorter than they are.',
         concepts: ['survival-analysis'],
       },
       {
@@ -101,7 +101,7 @@ export const moreCases: CaseFile[] = [
         question: 'What should the retention team take from this?',
         choices: [
           { text: 'Churn risk is constant, so timing doesn’t matter', correct: false, feedback: 'The curve shows the opposite: risk is concentrated right after the finale and again at renewal.' },
-          { text: 'Act early: give finale fans something new to watch in the first two weeks, and before renewal', correct: true, feedback: 'The hazard is highest early and at renewal, so that’s when interventions have the most to save.' },
+          { text: 'Act early: give finale fans something new to watch in the first two weeks, and before renewal', correct: true, feedback: 'The risk of cancelling is highest early on and at renewal, so that’s when acting can save the most.' },
           { text: 'Wait until week 8 to act', correct: false, feedback: 'By then most people who were going to leave have gone.' },
         ],
         takeaway: 'Survival curves show when risk peaks, which tells you when to act.',
@@ -126,10 +126,10 @@ export const moreCases: CaseFile[] = [
         question: 'What’s the most likely explanation?',
         choices: [
           { text: 'Surveys are unreliable', correct: false, feedback: 'Surveys and cancellations agree with each other. Dismissing both is risky.' },
-          { text: 'The model learned to push long, binge-friendly content people don’t value, because watch time was the target', correct: true, feedback: 'Goodhart’s law: when a measure becomes a target, it stops being a good measure. Watch time was a proxy for value, and the model optimised the proxy.' },
+          { text: 'The model learned to push long, binge-friendly content people don’t value, because watch time was the target', correct: true, feedback: 'This is Goodhart’s law: when a measure becomes a target, it stops being a good measure. Watch time stood in for value, and the model pushed the stand-in, not the value.' },
           { text: 'A coincidence', correct: false, feedback: 'The timing and direction line up with the change. Investigate before calling it chance.' },
         ],
-        takeaway: 'Optimising a proxy can drift away from what you actually care about.',
+        takeaway: 'Pushing a stand-in number can drift away from what you actually care about.',
         concepts: ['goodhart'],
       },
       {
@@ -137,9 +137,9 @@ export const moreCases: CaseFile[] = [
         situation: ['You’re asked to choose what the next version should optimise.'],
         question: 'What’s the best approach?',
         choices: [
-          { text: 'Keep watch time, just add more data', correct: false, feedback: 'More data optimises the same proxy harder.' },
+          { text: 'Keep watch time, just add more data', correct: false, feedback: 'More data just pushes the same stand-in number harder.' },
           { text: 'Combine metrics closer to long-term value (completion, return visits, retention) and keep guardrails like satisfaction', correct: true, feedback: 'A balanced target plus guardrails makes it harder to game any one number.' },
-          { text: 'Optimise satisfaction surveys only', correct: false, feedback: 'Surveys are sparse and can be gamed too: one proxy swapped for another.' },
+          { text: 'Optimise satisfaction surveys only', correct: false, feedback: 'Few people answer surveys, and they can be gamed too. That swaps one stand-in for another.' },
         ],
         takeaway: 'Choose targets close to long-term value and protect them with guardrail metrics.',
         concepts: ['goodhart'],
@@ -163,10 +163,10 @@ export const moreCases: CaseFile[] = [
         question: 'How can both be true?',
         choices: [
           { text: 'The data must be wrong', correct: false, feedback: 'Both figures are correct. This is a famous real example.' },
-          { text: 'Women applied more to competitive departments with low admission rates for everyone', correct: true, feedback: 'Department choice was a confounder: it affected both who applied and the chance of admission. Combining departments hid that.' },
+          { text: 'Women applied more to competitive departments with low admission rates for everyone', correct: true, feedback: 'Which department people applied to affected their chance of admission, and differed between men and women. Adding all the departments together hid that.' },
           { text: 'Men applied to more departments', correct: false, feedback: 'What matters is which departments, and how selective they were.' },
         ],
-        takeaway: 'Simpson’s paradox: a trend in combined data can reverse within every group when a confounder is unevenly spread.',
+        takeaway: 'This is Simpson’s paradox. A pattern in the combined data can reverse inside every group, when the groups are mixed unevenly.',
         concepts: ['simpsons-paradox'],
       },
       {
@@ -177,11 +177,11 @@ export const moreCases: CaseFile[] = [
         ],
         question: 'Which comparison should you trust?',
         choices: [
-          { text: 'The overall rate: it uses all the data', correct: false, feedback: 'The overall rate is distorted by device mix: the new design simply got more high-completing TV users.' },
-          { text: 'The within-device comparisons, because device affects both exposure and completion', correct: true, feedback: 'Device is a confounder. Compare like with like, then combine using the same weights for both designs.' },
-          { text: 'Neither: discard the test', correct: false, feedback: 'The data is useful; it just needs analysing by device.' },
+          { text: 'The overall rate: it uses all the data', correct: false, feedback: 'The overall rate is skewed by the mix of devices. The new design simply got more TV users, who finish more anyway.' },
+          { text: 'The within-device comparisons, because device affects both exposure and completion', correct: true, feedback: 'Device affects both which design people saw and how much they finish. Compare like with like, then combine using the same device mix for both designs.' },
+          { text: 'Neither: discard the test', correct: false, feedback: 'The data is useful. It just needs analysing device by device.' },
         ],
-        takeaway: 'When a confounder is unevenly spread, compare within groups. Better still, randomise so it can’t be.',
+        takeaway: 'When groups are mixed unevenly, compare within each group. Better still, randomise, so they can’t be.',
         concepts: ['simpsons-paradox', 'dags'],
       },
     ],
@@ -206,7 +206,7 @@ export const moreCases: CaseFile[] = [
           { text: 'The engines, where returning planes have few holes', correct: true, feedback: 'Planes hit in the engines mostly didn’t return, so they’re missing from the data. The statistician Abraham Wald made this point.' },
           { text: 'Spread it evenly', correct: false, feedback: 'The data does tell you something, just not what it first seems to.' },
         ],
-        takeaway: 'Survivorship bias: if you only see the survivors, the missing cases may hold the real answer.',
+        takeaway: 'This is survivorship bias. If you only see the survivors, the missing cases may hold the real answer.',
         concepts: ['survivorship-bias'],
       },
       {
@@ -240,7 +240,7 @@ export const moreCases: CaseFile[] = [
         question: 'What’s the best way to get one consistent set?',
         choices: [
           { text: 'Use finance’s total and ignore the rest', correct: false, feedback: 'That gives one number but no breakdown, and throws away the detail the title forecasts contain.' },
-          { text: 'Reconcile: adjust all levels together so they add up, using each level’s information', correct: true, feedback: 'Reconciliation (for example MinT) combines forecasts from every level and adjusts them to be coherent. It’s usually more accurate than any single level alone.' },
+          { text: 'Reconcile: adjust all levels together so they add up, using each level’s information', correct: true, feedback: 'Reconciliation combines the forecasts from every level and adjusts them so they add up. It’s usually more accurate than trusting any one level.' },
           { text: 'Average the three totals and leave the breakdowns as they are', correct: false, feedback: 'The breakdowns still won’t add up to the new total.' },
         ],
         takeaway: 'Forecasts at different levels rarely add up on their own. Reconcile them rather than picking a winner.',
@@ -255,8 +255,8 @@ export const moreCases: CaseFile[] = [
         question: 'What’s the main risk of pure bottom-up here?',
         choices: [
           { text: 'None: adding is exact', correct: false, feedback: 'The adding is exact, but the inputs are noisy.' },
-          { text: 'Noisy small-title forecasts miss patterns that are clear at the genre or total level, like holiday effects', correct: true, feedback: 'Aggregates are smoother, so seasonal and trend signals show up better there. Reconciliation lets those signals flow down to titles.' },
-          { text: 'It takes too long to run', correct: false, feedback: 'Speed isn’t the issue; accuracy is.' },
+          { text: 'Noisy small-title forecasts miss patterns that are clear at the genre or total level, like holiday effects', correct: true, feedback: 'Totals are smoother, so patterns like holidays and growth show up more clearly there. Reconciliation passes those patterns down to the titles.' },
+          { text: 'It takes too long to run', correct: false, feedback: 'Speed isn’t the problem. Accuracy is.' },
         ],
         takeaway: 'Each level sees different patterns. Good hierarchies use them all.',
         concepts: ['hierarchical-forecasting'],
@@ -267,10 +267,10 @@ export const moreCases: CaseFile[] = [
         question: 'What evidence should you bring?',
         choices: [
           { text: 'Last week’s numbers, where it happened to be closer', correct: false, feedback: 'One week is noise.' },
-          { text: 'A rolling-origin backtest over the past year, comparing errors at every level against the current approach', correct: true, feedback: 'Repeated "train on the past, forecast the next weeks" tests show whether it’s reliably better, and at which levels.' },
+          { text: 'A test replaying the past year week by week, comparing misses at every level with the current approach', correct: true, feedback: 'Repeated "train on the past, forecast the next weeks" tests show whether it’s reliably better, and at which levels.' },
           { text: 'A paper showing reconciliation works in retail', correct: false, feedback: 'Useful background, but your data is what matters.' },
         ],
-        takeaway: 'Prove forecast changes with backtests on your own history.',
+        takeaway: 'Prove a forecasting change by replaying your own history.',
         concepts: ['backtesting'],
       },
     ],
@@ -292,7 +292,7 @@ export const moreCases: CaseFile[] = [
         question: 'What was the main statistical risk in how terms were chosen?',
         choices: [
           { text: 'Too little data', correct: false, feedback: 'There was enormous data. The risk came from how much searching was done.' },
-          { text: 'Testing millions of terms guarantees some match flu by chance or only through seasonality', correct: true, feedback: 'With that many candidates, coincidental and season-only matches are inevitable. It’s the multiple comparisons problem at scale.' },
+          { text: 'Testing millions of terms guarantees some match flu by chance or only through seasonality', correct: true, feedback: 'With that many candidates, some will match by coincidence, or just because they also peak in winter. It’s the problem of testing too many things, on a huge scale.' },
           { text: 'Search data is always private', correct: false, feedback: 'Privacy matters, but it doesn’t explain the poor predictions.' },
         ],
         takeaway: 'Search through enough features and some will fit the past by luck.',
@@ -307,8 +307,8 @@ export const moreCases: CaseFile[] = [
         question: 'What went wrong?',
         choices: [
           { text: 'There really was twice as much flu', correct: false, feedback: 'Official surveillance data showed otherwise.' },
-          { text: 'The link between searches and flu shifted: behaviour and the search engine changed, but the model assumed the old relationship', correct: true, feedback: 'That’s distribution shift. The model learned a correlation, not a cause, so when people searched for other reasons, it broke.' },
-          { text: 'The model was too simple', correct: false, feedback: 'Complexity wasn’t the issue. Reliance on an unstable correlation was.' },
+          { text: 'The link between searches and flu shifted: behaviour and the search engine changed, but the model assumed the old relationship', correct: true, feedback: 'The world shifted under the model. It had learned a link, not a cause, so when people searched for other reasons, it broke.' },
+          { text: 'The model was too simple', correct: false, feedback: 'Complexity wasn’t the problem. Relying on a link that could change was.' },
         ],
         takeaway: 'Correlations learned from the past can break when behaviour or measurement changes.',
         concepts: ['distribution-shift', 'overfitting'],
@@ -319,10 +319,10 @@ export const moreCases: CaseFile[] = [
         question: 'What protects you most from a Flu Trends-style failure?',
         choices: [
           { text: 'Adding more buzz features', correct: false, feedback: 'More features make it easier to fit the past by chance.' },
-          { text: 'Monitoring live accuracy, combining buzz with stable signals, and watching for shifts like marketing pushes or platform changes', correct: true, feedback: 'Buzz can be driven by things other than real interest. Blend it with steadier inputs and watch for drift.' },
+          { text: 'Monitoring live accuracy, combining buzz with stable signals, and watching for shifts like marketing pushes or platform changes', correct: true, feedback: 'Buzz can be driven by things other than real interest. Blend it with steadier inputs, and watch for changes.' },
           { text: 'Trusting the backtest', correct: false, feedback: 'Flu Trends also looked great on past data.' },
         ],
-        takeaway: 'Treat noisy proxies with suspicion: combine, monitor, and expect drift.',
+        takeaway: 'Treat noisy stand-ins with suspicion. Combine them with steadier signals, keep checking, and expect them to drift.',
         concepts: ['distribution-shift'],
       },
     ],
