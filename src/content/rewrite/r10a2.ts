@@ -140,11 +140,11 @@ export const r10a2: Record<string, Rewrite> = {
       mechanics: 'Weight each person by 1 divided by their chance of getting what they actually got. That\'s the formula below. People who got an unlikely treatment count for more, which rebuilds a balanced comparison.',
       purpose: 'It reweights data so the groups look as if they were randomised.',
       steps: ['Model each person\'s chance of being treated.', 'Work out the weights.', 'Cap or tone down extreme weights.', 'Compare the weighted outcomes.'],
-      choices: ['"Doubly robust" methods combine weighting with a model of the outcome, and are right if either part is right.'],
+      choices: ['Combined methods add a model of the outcome to the weighting. They give the right answer if either part is right.'],
       tradeoffs: ['It uses everyone, but extreme weights make the estimate very noisy.'],
       evaluate: ['Check the groups are balanced after weighting, and how many people the weighted data is effectively worth.'],
       assumptions: ["There are no confounders you didn't measure, and nobody's chance is too close to 0 or 1."],
-      practice: ['Prefer doubly robust methods where you can.'],
+      practice: ['Prefer the combined methods where you can.'],
     },
   },
 
