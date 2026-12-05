@@ -11,6 +11,7 @@ import { r3a } from './r3a.ts';
 import { r3b } from './r3b.ts';
 import { r4a } from './r4a.ts';
 import { r4b } from './r4b.ts';
+import { r5 } from './r5.ts';
 
 /** Rewritten concept text, by concept id (docs/voice.md). Applied over the original content. */
-export const rewrites: Record<string, Rewrite> = { ...r0, ...r1, ...r2a, ...r2b1, ...r2b2, ...r2c1, ...r2c2, ...r2d, ...r3a, ...r3b, ...r4a, ...r4b };
+export const rewrites: Record<string, Rewrite> = { ...r0, ...r1, ...r2a, ...r2b1, ...r2b2, ...r2c1, ...r2c2, ...r2d, ...r3a, ...r3b, ...r4a, ...r4b, ...r5 };
