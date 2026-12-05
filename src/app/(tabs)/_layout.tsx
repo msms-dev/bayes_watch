@@ -1,8 +1,11 @@
-import { Tabs } from 'expo-router';
+import { Redirect, Tabs } from 'expo-router';
+import { useProgress } from '../../engine/progress.tsx';
 import { AtlasIcon, CasesIcon, GymIcon, HomeIcon, MeIcon } from '../../components/icons.tsx';
 import { colors, fonts } from '../../theme/tokens.ts';
 
 export default function TabLayout() {
+  const { state, ready } = useProgress();
+  if (ready && !state.onboarding.introDone) return <Redirect href="/welcome" />;
   return (
     <Tabs
       screenOptions={{

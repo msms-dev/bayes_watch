@@ -1,3 +1,4 @@
+import { useRouter } from 'expo-router';
 import React from 'react';
 import { Alert, Platform, View } from 'react-native';
 import { useProgress } from '../../engine/progress.tsx';
@@ -31,7 +32,8 @@ function SettingRow({ label, help, children }: { label: string; help?: string; c
 }
 
 export default function Me() {
-  const { state, now, updateSettings, resetAll } = useProgress();
+  const { state, now, updateSettings, resetAll, replayIntro } = useProgress();
+  const router = useRouter();
   const st = state.settings;
   const counts = statusCounts(state, now);
   const activeDays = new Set(Object.keys(state.activity).filter((k) => state.activity[k] > 0));
@@ -197,6 +199,10 @@ export default function Me() {
           <Toggle label="Reduce motion" value={st.reduceMotion} onChange={(reduceMotion) => updateSettings({ reduceMotion })} />
         </SettingRow>
       </Card>
+      <Button kind="secondary" label="Replay the introduction" onPress={() => {
+        replayIntro();
+        router.replace('/welcome');
+      }} />
       <Button kind="secondary" label="Reset all progress" onPress={confirmReset} />
       <Muted style={{ textAlign: 'center' }}>Bayes Watch · everything is stored on this phone</Muted>
     </Screen>

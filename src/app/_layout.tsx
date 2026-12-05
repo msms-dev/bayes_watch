@@ -37,6 +37,7 @@ export default function RootLayout() {
         <StatusBar style="light" />
         <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.bg } }}>
           <Stack.Screen name="(tabs)" />
+          <Stack.Screen name="welcome" options={{ gestureEnabled: false, animation: 'fade' }} />
           <Stack.Screen name="concept/[id]/index" />
           <Stack.Screen name="concept/[id]/see" />
           <Stack.Screen name="concept/[id]/try" />

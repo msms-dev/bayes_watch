@@ -25,7 +25,17 @@ export interface AppState {
   reviews: { t: number; correct: boolean }[];
   settings: Settings;
   lastConcept?: string;
+  onboarding: Onboarding;
 }
+
+/** First-run state: the intro, the Home pointer, and one-time tips per step. */
+export interface Onboarding {
+  introDone: boolean;
+  pointer: boolean;
+  tips: string[];
+}
+
+export const initialOnboarding: Onboarding = { introDone: false, pointer: false, tips: [] };
 
 export const defaultSettings: Settings = {
   goal: 15,
@@ -44,6 +54,7 @@ export const initialState: AppState = {
   activity: {},
   reviews: [],
   settings: defaultSettings,
+  onboarding: initialOnboarding,
 };
 
 export type ConceptStatus = 'new' | 'learning' | 'mastered' | 'fading';
@@ -73,6 +84,8 @@ export function markStep(state: AppState, id: string, step: StepId, now: number,
     lastConcept: id,
     concepts: { ...state.concepts, [id]: { ...prev, steps: { ...prev.steps, [step]: now } } },
     activity: addActivity(state, minutes, now),
+    // Starting a lesson retires the "try your first lesson" pointer on Home.
+    onboarding: state.onboarding.pointer ? { ...state.onboarding, pointer: false } : state.onboarding,
   };
 }
 
@@ -147,5 +160,6 @@ export function migrate(raw: unknown): AppState {
     reviews: Array.isArray(r.reviews) ? r.reviews : [],
     settings,
     lastConcept: r.lastConcept,
+    onboarding: { ...initialOnboarding, ...(r.onboarding ?? {}) },
   };
 }

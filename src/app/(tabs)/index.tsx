@@ -9,6 +9,7 @@ import { bands, searchConcepts } from '../../content/index.ts';
 import { cases } from '../../content/cases.ts';
 import { Bar, Body, Button, Card, H1, Kicker, Label, Mono, Muted, Screen } from '../../components/ui.tsx';
 import { CheckIcon, ChevronIcon, FlameIcon, SearchIcon } from '../../components/icons.tsx';
+import { FirstLessonPointer } from '../../components/guide.tsx';
 import { colors, fonts, radius } from '../../theme/tokens.ts';
 
 function greeting(now: number): string {
@@ -91,7 +92,7 @@ const workPrompts: { id: string; prompt: string }[] = [
 ];
 
 export default function Home() {
-  const { state, now } = useProgress();
+  const { state, now, dismissPointer } = useProgress();
   const router = useRouter();
   const [q, setQ] = useState('');
   const results = useMemo(() => searchConcepts(q), [q]);
@@ -161,6 +162,17 @@ export default function Home() {
         </Card>
       ) : null}
 
+      {state.onboarding.pointer && !q.trim() && (next || cont) ? (
+        <FirstLessonPointer
+          title={(cont ?? next)!.title}
+          onStart={() => {
+            dismissPointer();
+            router.push(`/concept/${(cont ?? next)!.id}` as never);
+          }}
+          onDismiss={dismissPointer}
+        />
+      ) : null}
+
       {didToday && !q.trim() ? <DoneToday t={today} goal={state.settings.goal} onOpen={(h) => router.push(h as never)} /> : null}
 
       <Card tone={colors.accent}>
@@ -169,7 +181,10 @@ export default function Home() {
           <Mono style={{ fontSize: 12, color: colors.muted }}>~{state.settings.goal} min</Mono>
         </View>
         {rows.length ? rows : <Muted>All caught up. Open the Atlas to pick something new.</Muted>}
-        <Button label={didToday ? 'Start next session →' : 'Start session →'} onPress={() => router.push(startHref as never)} />
+        <Button label={didToday ? 'Start next session →' : 'Start session →'} onPress={() => {
+          dismissPointer();
+          router.push(startHref as never);
+        }} />
       </Card>
 
       {fading.length ? (

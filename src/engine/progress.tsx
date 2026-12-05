@@ -25,6 +25,10 @@ interface Ctx {
   openChapter: (caseId: string, chapter: number) => void;
   updateSettings: (patch: Partial<Settings>) => void;
   resetAll: () => void;
+  finishIntro: () => void;
+  replayIntro: () => void;
+  dismissPointer: () => void;
+  seeTip: (key: string) => void;
 }
 
 const ProgressContext = createContext<Ctx | null>(null);
@@ -74,10 +78,17 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     setState((s) => ({ ...s, settings: { ...s.settings, ...patch } }));
   }, []);
   const resetAll = useCallback(() => setState(initialState), []);
+  const finishIntro = useCallback(() => setState((s) => ({ ...s, onboarding: { ...s.onboarding, introDone: true, pointer: true } })), []);
+  const replayIntro = useCallback(() => setState((s) => ({ ...s, onboarding: { ...s.onboarding, introDone: false } })), []);
+  const dismissPointer = useCallback(() => setState((s) => (s.onboarding.pointer ? { ...s, onboarding: { ...s.onboarding, pointer: false } } : s)), []);
+  const seeTip = useCallback(
+    (key: string) => setState((s) => (s.onboarding.tips.includes(key) ? s : { ...s, onboarding: { ...s.onboarding, tips: [...s.onboarding.tips, key] } })),
+    [],
+  );
 
   const value = useMemo(
-    () => ({ state, ready, now, completeStep, rate, chooseInCase, openChapter, updateSettings, resetAll }),
-    [state, ready, now, completeStep, rate, chooseInCase, openChapter, updateSettings, resetAll],
+    () => ({ state, ready, now, completeStep, rate, chooseInCase, openChapter, updateSettings, resetAll, finishIntro, replayIntro, dismissPointer, seeTip }),
+    [state, ready, now, completeStep, rate, chooseInCase, openChapter, updateSettings, resetAll, finishIntro, replayIntro, dismissPointer, seeTip],
   );
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
 }

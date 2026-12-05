@@ -4,6 +4,7 @@ import { useLocalSearchParams, type Href } from 'expo-router';
 import type { Concept, StepId } from '../engine/types.ts';
 import { conceptById } from '../content/index.ts';
 import { availableSteps, crumbFor, stepMeta } from '../engine/selectors.ts';
+import { StepTip } from './guide.tsx';
 import { useProgress } from '../engine/progress.tsx';
 import { BackHeader, Body, Button, H1, Kicker, Screen, Soft } from './ui.tsx';
 
@@ -61,6 +62,7 @@ export function StepScreen({
         <H1>{title}</H1>
         {intro ? <Soft>{intro}</Soft> : null}
       </View>
+      <StepTip step={step} />
       {children}
     </Screen>
   );
