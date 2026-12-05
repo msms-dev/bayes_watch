@@ -506,7 +506,7 @@ export const r12: Record<string, Rewrite> = {
     hook: 'Automatic checks on a production line',
     oneLiner: 'Automatic checks before anything reaches production.',
     plain: [
-      "Every time someone changes the code, automatic checks run. For machine learning, that means three kinds: tests on the code, tests on the data, and a check that the new model is at least as good as the current one on a fixed test set. Changes that pass get released automatically.",
+      "Every time someone changes the code, automatic checks run. For machine learning, there are three kinds. Tests on the code, tests on the data, and a check that the new model is at least as good as the current one on a fixed test set. Changes that pass get released automatically.",
       "It's a production line with quality control at every station. The names for it are continuous integration and continuous delivery, or CI/CD.",
     ],
     useWhen: ['A model gets updated more than occasionally.'],
