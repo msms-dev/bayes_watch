@@ -28,7 +28,7 @@ export function MeanMedian({ concept }: { concept: Concept }) {
           </View>
         }
       />
-      <Plot title="// salaries in the room (£k)" h={H} label="Five salaries on a line with the mean and median marked" legend={[{ color: colors.param, text: 'mean' }, { color: colors.hyper, text: 'median' }]}>
+      <Plot title="salaries in the room (£k)" h={H} label="Five salaries on a line with the mean and median marked" legend={[{ color: colors.param, text: 'mean' }, { color: colors.hyper, text: 'median' }]}>
         <Line x1={X(0)} x2={X(1000)} y1={70} y2={70} stroke={colors.borderStrong} />
         {xs.map((v, i) => (
           <Circle key={i} cx={Xz(v)} cy={70} r={6} fill={colors.ink} opacity={0.85} />
@@ -59,7 +59,7 @@ export function Spread({ concept }: { concept: Concept }) {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers formula={concept.formula} numbers={<NumLine tokens={[tok('σ', 'param'), tok(' ≈ '), tok(fmt(sigma), 'param'), tok(' min')]} />} />
-      <Plot title="// 40 journeys, average 10 min" h={H} label={`Forty journey times centred on 10 minutes, standard deviation about ${fmt(sigma, 1)}`} legend={[{ color: colors.hyper, text: 'mean' }, { color: colors.param, text: '± 1 standard deviation' }]}>
+      <Plot title="40 journeys, average 10 min" h={H} label={`Forty journey times centred on 10 minutes, standard deviation about ${fmt(sigma, 1)}`} legend={[{ color: colors.hyper, text: 'mean' }, { color: colors.param, text: '± 1 standard deviation' }]}>
         <Rect x={X(10 - sigma)} y={20} width={X(10 + sigma) - X(10 - sigma)} height={100} fill={colors.param} fillOpacity={0.12} />
         {xs.map((v, i) => (
           <Circle key={i} cx={X(v)} cy={40 + (i % 8) * 10} r={4} fill={colors.ink} opacity={0.8} />
@@ -93,7 +93,7 @@ export function Skew() {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers numbers={<NumLine tokens={[tok('mean '), tok(fmt(mn, 1), 'param'), tok('  vs  '), tok('median '), tok(fmt(med, 1), 'hyper')]} />} />
-      <Plot title="// minutes watched per session" h={H} label="A right-skewed distribution with the mean to the right of the median" legend={[{ color: colors.param, text: 'mean' }, { color: colors.hyper, text: 'median' }]}>
+      <Plot title="minutes watched per session" h={H} label="A right-skewed distribution with the mean to the right of the median" legend={[{ color: colors.param, text: 'mean' }, { color: colors.hyper, text: 'median' }]}>
         <Path d={pathOf(pts) + `L${X(xmax)} ${H - 18}L${X(0.5)} ${H - 18}Z`} fill={colors.accent} fillOpacity={0.12} stroke={colors.ink} strokeWidth={2} />
         <Line x1={X(Math.min(mn, xmax))} x2={X(Math.min(mn, xmax))} y1={10} y2={H - 18} stroke={colors.param} strokeWidth={2.5} />
         <Line x1={X(med)} x2={X(med)} y1={10} y2={H - 18} stroke={colors.hyper} strokeWidth={2.5} strokeDasharray="4 3" />
@@ -122,7 +122,7 @@ export function ZScore({ concept }: { concept: Concept }) {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers formula={concept.formula} numbers={<NumLine tokens={[tok(fmt(z)), tok(' = ('), tok(String(x), 'param'), tok(' − ', 'op'), tok(String(mu), 'hyper'), tok(') / '), tok(String(s), 'gradient')]} />} />
-      <Plot title="// exam marks" h={H} label={`Bell curve of marks with your mark at z equals ${fmt(z, 1)}`} legend={[{ color: colors.param, text: 'your mark' }, { color: colors.hyper, text: 'mean' }]}>
+      <Plot title="exam marks" h={H} label={`Bell curve of marks with your mark at z equals ${fmt(z, 1)}`} legend={[{ color: colors.param, text: 'your mark' }, { color: colors.hyper, text: 'mean' }]}>
         <Path d={pathOf(curve)} stroke={colors.ink} strokeWidth={2} fill="none" />
         {[-2, -1, 1, 2].map((k) => (
           <Line key={k} x1={X(mu + k * s)} x2={X(mu + k * s)} y1={Y(mu + k * s)} y2={H - 18} stroke={colors.borderStrong} strokeDasharray="3 3" />
@@ -156,7 +156,7 @@ export function Correlation({ concept }: { concept: Concept }) {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers formula={concept.formula} numbers={<NumLine tokens={[tok('r = '), tok(fmt(r), 'plain'), tok('   r² = '), tok(fmt(r * r), 'param')]} />} />
-      <Plot title="// 60 users" h={H} label={`Scatter plot of 60 points with correlation ${fmt(r)}`}>
+      <Plot title="60 users" h={H} label={`Scatter plot of 60 points with correlation ${fmt(r)}`}>
         <Line x1={X(-3)} x2={X(3)} y1={Y(0)} y2={Y(0)} stroke={colors.borderStrong} />
         <Line x1={X(0)} x2={X(0)} y1={Y(-3)} y2={Y(3)} stroke={colors.borderStrong} />
         {pts.map(([a, b], i) => (

@@ -7,7 +7,7 @@ const money = (v: number) => (v < 0 ? '−£' : '£') + Math.abs(Math.round(v)).
 
 export const labs4: Record<string, LabSpec> = {
   'data-types': {
-    title: '// one-hot columns for a category',
+    title: 'one-hot columns for a category',
     params: [{ k: 'k', label: 'number of categories', min: 2, max: 30, step: 1, init: 6, role: 'hyper', show: n0 }],
     numbers: (v) => [[n0(v.k), 'hyper'], [' categories → ', 'plain'], [n0(v.k - 1), 'param'], [' columns + a baseline', 'plain']],
     outputs: (v) => [
@@ -18,7 +18,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'A single number code tells the model that genre 4 is "twice" genre 2. One-hot gives each category its own column, so no false order is implied.',
   },
   'visualising-data': {
-    title: '// how a cut-off axis exaggerates',
+    title: 'how a cut-off axis exaggerates',
     params: [
       { k: 'base', label: 'where the y-axis starts', min: 0, max: 95, step: 1, init: 90, role: 'op', show: n0 },
       { k: 'b', label: 'second bar’s value (first is 92)', min: 92, max: 100, step: 0.5, init: 96, role: 'hyper', show: n1 },
@@ -32,7 +32,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'We judge bars by length, so bars must start at zero. A line chart, judged by position, can safely zoom in.',
   },
   'problem-framing': {
-    title: '// is the churn model worth it?',
+    title: 'is the churn model worth it?',
     params: [
       { k: 'found', label: 'extra churners correctly flagged', min: 0, max: 3000, step: 50, init: 1000, role: 'hyper', show: n0 },
       { k: 'wasted', label: 'offers sent to people who’d stay anyway', min: 0, max: 10000, step: 100, init: 4000, role: 'op', show: n0 },
@@ -44,7 +44,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'A retained customer is worth £60 and an offer costs £5 (illustrative). Framing the decision this way shows which lever matters most, often the offer itself rather than the model’s accuracy.',
   },
   goodhart: {
-    title: '// optimising a noisy proxy',
+    title: 'optimising a noisy proxy',
     params: [
       { k: 'noise', label: 'how noisy the proxy is (× real signal)', min: 0, max: 3, step: 0.1, init: 1, role: 'op', show: n1 },
       { k: 'top', label: 'pick the top share by proxy', min: 0.01, max: 0.5, step: 0.01, init: 0.05, role: 'hyper', show: pct },
@@ -61,7 +61,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'The harder you select on a noisy proxy, the more of what you pick is selected for noise rather than value. When the measure becomes the target, it stops being a good measure.',
   },
   'missing-data': {
-    title: '// rows left after dropping incomplete ones',
+    title: 'rows left after dropping incomplete ones',
     params: [
       { k: 'p', label: 'chance each value is missing', min: 0, max: 0.3, step: 0.01, init: 0.05, role: 'op', show: pct },
       { k: 'k', label: 'number of columns', min: 1, max: 60, step: 1, init: 20, role: 'hyper', show: n0 },
@@ -72,7 +72,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Small per-column gaps compound across columns. And if values are missing for a reason linked to the outcome, dropping rows biases the result as well as shrinking it.',
   },
   'feature-engineering': {
-    title: '// target encoding with shrinkage',
+    title: 'target encoding with shrinkage',
     params: [
       { k: 'n', label: 'rows in this category', min: 1, max: 500, step: 1, init: 8, role: 'hyper', show: n0 },
       { k: 'rate', label: 'churn rate seen in this category', min: 0, max: 1, step: 0.01, init: 0.75, role: 'gradient', show: pct },
@@ -84,7 +84,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Rare categories are pulled towards the overall churn rate (20%), so a category with 8 rows can’t get an extreme value by luck.',
   },
   'survivorship-bias': {
-    title: '// holes seen on returning planes',
+    title: 'holes seen on returning planes',
     params: [
       { k: 'hit', label: 'share of hits that strike the engine', min: 0.05, max: 0.5, step: 0.01, init: 0.25, role: 'hyper', show: pct },
       { k: 'surv', label: 'chance a plane survives an engine hit', min: 0, max: 1, step: 0.05, init: 0.2, role: 'op', show: pct },
@@ -98,7 +98,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Planes hit elsewhere return 90% of the time. The deadlier engine hits are, the fewer engine holes you see on survivors: absence of evidence is the evidence.',
   },
   'experiment-design': {
-    title: '// CUPED: using last month to cut noise',
+    title: 'CUPED: using last month to cut noise',
     params: [{ k: 'r', label: 'correlation of pre- and post-period metric', min: 0, max: 0.95, step: 0.05, init: 0.7, role: 'hyper', show: n2 }],
     numbers: (v) => [['variance × (1 − ', 'plain'], [n2(v.r), 'hyper'], ['²) = ', 'plain'], [pct(1 - v.r * v.r), 'param']],
     outputs: (v) => [
@@ -109,7 +109,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Subtracting what each user’s history already predicts removes noise that has nothing to do with the treatment. Strong pre/post correlation can halve the test length.',
   },
   drift: {
-    title: '// population stability index for two bins',
+    title: 'population stability index for two bins',
     params: [
       { k: 'e', label: 'training share in bin 1', min: 0.05, max: 0.95, step: 0.05, init: 0.5, role: 'gradient', show: pct },
       { k: 'a', label: 'today’s share in bin 1', min: 0.05, max: 0.95, step: 0.05, init: 0.7, role: 'hyper', show: pct },
@@ -120,7 +120,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: (v) => (psi(v.a, v.e) < 0.1 ? 'Below 0.1: stable.' : psi(v.a, v.e) < 0.25 ? 'Between 0.1 and 0.25: worth watching.' : 'Above 0.25: the inputs have shifted a lot; check the model’s live performance.'),
   },
   fairness: {
-    title: '// selection rates for two groups',
+    title: 'selection rates for two groups',
     params: [
       { k: 'a', label: 'selection rate, group A', min: 0.05, max: 0.9, step: 0.01, init: 0.5, role: 'hyper', show: pct },
       { k: 'b', label: 'selection rate, group B', min: 0.05, max: 0.9, step: 0.01, init: 0.3, role: 'gradient', show: pct },
@@ -131,7 +131,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Below 0.8 is a common red flag, not a verdict. Different fairness definitions can’t all hold at once when base rates differ, so choose the one that fits the decision.',
   },
   'communicating-uncertainty': {
-    title: '// turning a standard error into a range',
+    title: 'turning a standard error into a range',
     params: [
       { k: 'est', label: 'estimate (millions)', min: 0.5, max: 3, step: 0.1, init: 1.4, role: 'param', show: n1 },
       { k: 'se', label: 'standard error (millions)', min: 0.05, max: 1, step: 0.05, init: 0.35, role: 'op', show: n2 },
@@ -146,7 +146,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'A single number hides the spread. "About X, likely between A and B" lets people plan for the downside and the upside.',
   },
   'when-not-ml': {
-    title: '// does the model beat the simple rule?',
+    title: 'does the model beat the simple rule?',
     params: [
       { k: 'rule', label: 'value captured by a simple rule', min: 0, max: 1, step: 0.05, init: 0.8, role: 'gradient', show: pct },
       { k: 'cost', label: 'model’s yearly cost ÷ total value at stake', min: 0, max: 0.5, step: 0.01, init: 0.1, role: 'op', show: pct },
@@ -157,7 +157,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Assume the model captures 80% of whatever the rule misses. When a rule already gets most of the value, the model’s running costs can easily outweigh what’s left.',
   },
   sql: {
-    title: '// join fan-out inflates totals',
+    title: 'join fan-out inflates totals',
     params: [
       { k: 'sess', label: 'sessions per user', min: 1, max: 20, step: 1, init: 3, role: 'op', show: n0 },
       { k: 'users', label: 'users', min: 1, max: 1000, step: 1, init: 100, role: 'hyper', show: n0 },
@@ -172,7 +172,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Each user row is repeated once per session, so summing a user-level column counts it that many times. Aggregate to one row per user before joining.',
   },
   'data-modelling': {
-    title: '// summing an attribute at the wrong grain',
+    title: 'summing an attribute at the wrong grain',
     params: [{ k: 'days', label: 'days a user was active this month', min: 1, max: 31, step: 1, init: 20, role: 'op', show: n0 }],
     numbers: (v) => [['plan price counted ', 'plain'], [n0(v.days), 'op'], [' times = ', 'plain'], [money(v.days * 9.99), 'param']],
     outputs: (v) => [
@@ -183,7 +183,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'The table’s grain is one row per user per day, so a per-user attribute repeats on every row. Keep facts at their grain and look attributes up from a user dimension.',
   },
   pipelines: {
-    title: '// chance the nightly pipeline completes',
+    title: 'chance the nightly pipeline completes',
     params: [
       { k: 'p', label: 'each step’s success rate', min: 0.9, max: 0.9999, step: 0.0005, init: 0.99, role: 'hyper', show: (x) => pct(x, 2) },
       { k: 'n', label: 'steps', min: 1, max: 50, step: 1, init: 10, role: 'gradient', show: n0 },
@@ -197,7 +197,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Reliability multiplies along a chain. Retries for flaky steps and alerts for real failures matter more as pipelines grow.',
   },
   'data-quality': {
-    title: '// is today’s row count normal?',
+    title: 'is today’s row count normal?',
     params: [
       { k: 'mean', label: 'usual daily rows (thousands)', min: 10, max: 500, step: 10, init: 100, role: 'gradient', show: n0 },
       { k: 'today', label: 'today’s rows (thousands)', min: 10, max: 600, step: 1, init: 105, role: 'hyper', show: n0 },
@@ -209,7 +209,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: (v) => (Math.abs((v.today - v.mean) / v.sd) > 4 ? 'Far outside normal: likely duplicated or missing events. Stop the pipeline before dashboards use it.' : 'Within the normal range for this table.'),
   },
   warehouses: {
-    title: '// data read by a one-column query',
+    title: 'data read by a one-column query',
     params: [
       { k: 'cols', label: 'columns in the table', min: 2, max: 300, step: 1, init: 100, role: 'hyper', show: n0 },
       { k: 'used', label: 'columns the query needs', min: 1, max: 20, step: 1, init: 2, role: 'gradient', show: n0 },
@@ -223,7 +223,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Analytics queries touch a few columns of wide tables. Column storage reads only those, and compresses them well, which is why warehouses are fast for this.',
   },
   spark: {
-    title: '// a skewed key slows the whole job',
+    title: 'a skewed key slows the whole job',
     params: [
       { k: 'w', label: 'workers', min: 2, max: 200, step: 1, init: 50, role: 'hyper', show: n0 },
       { k: 'hot', label: 'share of rows with the hottest key', min: 0, max: 0.5, step: 0.01, init: 0.2, role: 'op', show: pct },
@@ -234,7 +234,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'One worker gets the whole hot key while others finish and wait. Adding workers doesn’t help; salting the hot key into several sub-keys does.',
   },
   reproducibility: {
-    title: '// how many runs differ without a fixed seed?',
+    title: 'how many runs differ without a fixed seed?',
     params: [
       { k: 'sd', label: 'score spread between random seeds', min: 0, max: 0.03, step: 0.001, init: 0.008, role: 'op', show: (x) => x.toFixed(3) },
       { k: 'gain', label: 'claimed improvement', min: 0, max: 0.05, step: 0.001, init: 0.01, role: 'hyper', show: (x) => x.toFixed(3) },
@@ -245,7 +245,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'If rerunning with another seed moves the score as much as your "improvement", you can’t tell them apart. Fix seeds, record versions, and compare over several runs.',
   },
   'feature-stores': {
-    title: '// a "latest value" join leaks the future',
+    title: 'a "latest value" join leaks the future',
     params: [{ k: 'lag', label: 'days between prediction date and feature snapshot', min: -30, max: 30, step: 1, init: 7, role: 'op', show: n0 }],
     numbers: (v) => [[v.lag > 0 ? `uses ${n0(v.lag)} days of the future` : 'uses only the past', v.lag > 0 ? 'op' : 'gradient']],
     outputs: (v) => [
@@ -256,7 +256,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Joining today’s feature values onto last month’s labels lets the model peek ahead. Point-in-time joins use only values known at each prediction date, so validation matches live.',
   },
   serving: {
-    title: '// requests in flight (Little’s law)',
+    title: 'requests in flight (Little’s law)',
     params: [
       { k: 'rps', label: 'requests per second', min: 10, max: 5000, step: 10, init: 1000, role: 'hyper', show: n0 },
       { k: 'lat', label: 'latency (ms)', min: 5, max: 1000, step: 5, init: 100, role: 'gradient', show: n0 },
@@ -267,7 +267,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Halve the latency and you halve the capacity you need. That’s why smaller or cached models can be cheaper to serve as well as faster.',
   },
   'ci-cd-ml': {
-    title: '// is the new model really better?',
+    title: 'is the new model really better?',
     params: [
       { k: 'wins', label: 'cases only the new model gets right', min: 0, max: 200, step: 1, init: 60, role: 'gradient', show: n0 },
       { k: 'losses', label: 'cases only the old model gets right', min: 0, max: 200, step: 1, init: 40, role: 'op', show: n0 },
@@ -278,7 +278,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Only the cases where the models disagree carry information. A release gate can require z above about 2 before promoting the new model.',
   },
   monitoring: {
-    title: '// false alarms from many checks',
+    title: 'false alarms from many checks',
     params: [
       { k: 'metrics', label: 'metrics monitored', min: 1, max: 500, step: 1, init: 100, role: 'hyper', show: n0 },
       { k: 'z', label: 'alert threshold (SDs)', min: 2, max: 5, step: 0.1, init: 3, role: 'gradient', show: n1 },
@@ -289,7 +289,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Lots of metrics with loose thresholds bury real problems in noise, and people stop reading alerts. Monitor fewer, better-chosen metrics with stricter thresholds.',
   },
   retraining: {
-    title: '// how often should you retrain?',
+    title: 'how often should you retrain?',
     params: [
       { k: 'C', label: 'cost of one retrain (£k)', min: 1, max: 50, step: 1, init: 8, role: 'op', show: n0 },
       { k: 'd', label: 'value lost per week of decay, growing weekly (£k)', min: 0.1, max: 5, step: 0.1, init: 1, role: 'hyper', show: n1 },
@@ -304,7 +304,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Retraining often costs effort; retraining rarely lets performance decay. The sweet spot balances the two. Faster drift means retrain more often.',
   },
   'cost-latency': {
-    title: '// cost per correct answer',
+    title: 'cost per correct answer',
     params: [
       { k: 'c', label: 'cost per call (pence)', min: 0.1, max: 10, step: 0.1, init: 1, role: 'op', show: n1 },
       { k: 'acc', label: 'accuracy', min: 0.5, max: 0.99, step: 0.01, init: 0.8, role: 'gradient', show: pct },
@@ -315,7 +315,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'A cheap model at 80% and a pricier one at 95% can be compared on cost per correct answer, then against what a correct answer is worth to you.',
   },
   'what-is-agent': {
-    title: '// a loop that stops when done or out of budget',
+    title: 'a loop that stops when done or out of budget',
     params: [
       { k: 'q', label: 'chance each loop finishes the task', min: 0.05, max: 0.9, step: 0.05, init: 0.3, role: 'gradient', show: pct },
       { k: 'k', label: 'step budget', min: 1, max: 30, step: 1, init: 8, role: 'hyper', show: n0 },
@@ -329,7 +329,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'An agent keeps thinking, acting and observing until the goal is met or the budget runs out. The budget trades cost against the chance of finishing.',
   },
   prompting: {
-    title: '// examples in the prompt (illustrative)',
+    title: 'examples in the prompt (illustrative)',
     params: [{ k: 'k', label: 'labelled examples included', min: 0, max: 20, step: 1, init: 3, role: 'hyper', show: n0 }],
     numbers: (v) => [['accuracy ≈ 0.95 − 0.25 × 0.7^', 'plain'], [n0(v.k), 'hyper'], [' = ', 'plain'], [pct(0.95 - 0.25 * 0.7 ** v.k), 'param']],
     outputs: (v) => [{ label: 'tagging accuracy', value: (0.95 - 0.25 * 0.7 ** v.k) * 100, dp: 1, suffix: '%', role: 'param' }],
@@ -337,7 +337,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'A typical pattern, not a law: the first few good examples help a lot, then returns diminish. Measure it on your own eval set rather than assuming.',
   },
   'tool-use': {
-    title: '// answering from memory vs with a tool',
+    title: 'answering from memory vs with a tool',
     params: [
       { k: 'mem', label: 'accuracy recalling a figure from memory', min: 0.3, max: 0.99, step: 0.01, init: 0.7, role: 'op', show: pct },
       { k: 'call', label: 'accuracy choosing the right tool call', min: 0.5, max: 0.999, step: 0.005, init: 0.97, role: 'gradient', show: (x) => pct(x, 1) },
@@ -352,7 +352,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Tools return exact values, so the model only has to choose the right call. The more figures an answer needs, the bigger the advantage.',
   },
   rag: {
-    title: '// retrieval caps answer quality',
+    title: 'retrieval caps answer quality',
     params: [
       { k: 'r', label: 'chance the right passage is retrieved', min: 0.1, max: 1, step: 0.01, init: 0.7, role: 'hyper', show: pct },
       { k: 'a', label: 'chance the model answers right given it', min: 0.5, max: 1, step: 0.01, init: 0.95, role: 'gradient', show: pct },
@@ -363,7 +363,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'If the right text never reaches the prompt, the best model can’t use it. Improving retrieval usually beats swapping in a bigger model.',
   },
   'vector-search': {
-    title: '// exact vs approximate search effort',
+    title: 'exact vs approximate search effort',
     params: [{ k: 'N', label: 'chunks in the index (thousands)', min: 1, max: 10000, step: 1, init: 1000, role: 'hyper', show: n0 }],
     numbers: (v) => [['exact: ', 'plain'], [n0(v.N) + 'k', 'op'], ['   approximate: ~', 'plain'], [n0(40 * Math.log2(v.N * 1000)), 'param'], [' comparisons', 'plain']],
     outputs: (v) => [
@@ -374,7 +374,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Comparing a query with every chunk grows with the index. Approximate indexes hop through a graph of neighbours, so effort grows roughly with log N, at the cost of occasionally missing a match.',
   },
   'agent-loops': {
-    title: '// how often a step limit cuts the agent off',
+    title: 'how often a step limit cuts the agent off',
     params: [
       { k: 'q', label: 'chance each loop finishes', min: 0.05, max: 0.9, step: 0.05, init: 0.2, role: 'gradient', show: pct },
       { k: 'k', label: 'step limit', min: 1, max: 40, step: 1, init: 10, role: 'hyper', show: n0 },
@@ -388,7 +388,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'A higher limit cuts off fewer tasks but lets stuck agents burn more steps. Pick it from what a failure costs versus what extra steps cost.',
   },
   'agent-memory': {
-    title: '// a memory only helps if it’s retrieved',
+    title: 'a memory only helps if it’s retrieved',
     params: [
       { k: 'rec', label: 'chance the relevant memory is retrieved', min: 0, max: 1, step: 0.05, init: 0.6, role: 'hyper', show: pct },
       { k: 'stale', label: 'share of stored memories that are out of date', min: 0, max: 0.5, step: 0.05, init: 0.1, role: 'op', show: pct },
@@ -402,7 +402,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Better retrieval brings back stale memories too. Letting users review, update and expire memories matters as much as storing them.',
   },
   'multi-agent': {
-    title: '// speed-up from parallel agents (Amdahl’s law)',
+    title: 'speed-up from parallel agents (Amdahl’s law)',
     params: [
       { k: 'f', label: 'share of the work that can be split', min: 0, max: 1, step: 0.05, init: 0.8, role: 'hyper', show: pct },
       { k: 'k', label: 'agents', min: 1, max: 32, step: 1, init: 4, role: 'gradient', show: n0 },
@@ -416,7 +416,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'The part that can’t be split (planning, merging) caps the gain, before counting coordination overhead. More agents help less than you’d hope.',
   },
   'agent-evals': {
-    title: '// margin of error on a pass rate',
+    title: 'margin of error on a pass rate',
     params: [
       { k: 'p', label: 'pass rate', min: 0.5, max: 0.99, step: 0.01, init: 0.8, role: 'gradient', show: pct },
       { k: 'n', label: 'eval cases', min: 20, max: 2000, step: 10, init: 100, role: 'hyper', show: n0 },
@@ -427,7 +427,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Small eval sets can’t separate prompts that differ by a few points. Size the set for the smallest difference you care about.',
   },
   guardrails: {
-    title: '// independent layers of defence',
+    title: 'independent layers of defence',
     params: [
       { k: 'a', label: 'attack gets past the input filter', min: 0, max: 1, step: 0.05, init: 0.1, role: 'op', show: pct },
       { k: 'b', label: 'gets past the model’s judgement', min: 0, max: 1, step: 0.05, init: 0.2, role: 'op', show: pct },
@@ -439,7 +439,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Independent layers multiply. Even a strong model benefits from tight permissions, because they limit what any slip can actually do.',
   },
   'agent-cost': {
-    title: '// whole-task success over many steps',
+    title: 'whole-task success over many steps',
     params: [
       { k: 'p', label: 'per-step success', min: 0.8, max: 0.999, step: 0.001, init: 0.95, role: 'hyper', show: (x) => pct(x, 1) },
       { k: 'n', label: 'steps', min: 1, max: 50, step: 1, init: 10, role: 'gradient', show: n0 },
@@ -457,7 +457,7 @@ export const labs4: Record<string, LabSpec> = {
     insight: () => 'Reliability compounds downwards over long tasks. Detecting and retrying failed steps changes the picture dramatically.',
   },
   'agents-for-ds': {
-    title: '// how much checking catches',
+    title: 'how much checking catches',
     params: [
       { k: 'acc', label: 'agent’s query is right', min: 0.5, max: 0.99, step: 0.01, init: 0.85, role: 'gradient', show: pct },
       { k: 'catch', label: 'share of wrong queries your check catches', min: 0, max: 1, step: 0.05, init: 0.8, role: 'hyper', show: pct },

@@ -90,14 +90,14 @@ export function Overfit() {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers numbers={<NumLine tokens={[tok('train '), tok(fmt(cur.train, 3), 'gradient'), tok('   test '), tok(fmt(cur.test, 3), 'param')]} />} />
-      <Plot title={`// a degree-${deg} curve through ${nTrain} points`} h={H} label={`Polynomial of degree ${deg} fitted to ${nTrain} noisy points`} legend={[{ color: colors.param, text: 'model' }, { color: colors.muted, text: 'true pattern', dashed: true }]}>
+      <Plot title={`a degree-${deg} curve through ${nTrain} points`} h={H} label={`Polynomial of degree ${deg} fitted to ${nTrain} noisy points`} legend={[{ color: colors.param, text: 'model' }, { color: colors.muted, text: 'true pattern', dashed: true }]}>
         <Path d={pathOf(truePath)} stroke={colors.muted} strokeWidth={1.5} strokeDasharray="5 4" fill="none" />
         {tr.map(([x, y], i) => (
           <Circle key={i} cx={X(x)} cy={Y(y)} r={4} fill={colors.ink} />
         ))}
         <Path d={pathOf(fitPath)} stroke={colors.param} strokeWidth={2.5} fill="none" />
       </Plot>
-      <Plot title="// error vs complexity" h={H2} label="Training error falls with complexity while test error falls then rises" legend={[{ color: colors.gradient, text: 'training error' }, { color: colors.param, text: 'test error' }]}>
+      <Plot title="error vs complexity" h={H2} label="Training error falls with complexity while test error falls then rises" legend={[{ color: colors.gradient, text: 'training error' }, { color: colors.param, text: 'test error' }]}>
         <Path d={pathOf(curves.map((c, d) => [Xd(d), Ye(c.train)]))} stroke={colors.gradient} strokeWidth={2} fill="none" />
         <Path d={pathOf(curves.map((c, d) => [Xd(d), Ye(c.test)]))} stroke={colors.param} strokeWidth={2} fill="none" />
         <Line x1={Xd(deg)} x2={Xd(deg)} y1={8} y2={H2 - 18} stroke={colors.hyper} strokeDasharray="3 3" />
@@ -174,14 +174,14 @@ export function Threshold({ concept }: { concept: Concept }) {
           </View>
         }
       />
-      <Plot title="// model scores" h={H} label="Score distributions for negatives and positives with a threshold line" legend={[{ color: colors.muted, text: 'negatives' }, { color: colors.param, text: 'positives' }, { color: colors.hyper, text: 'threshold' }]}>
+      <Plot title="model scores" h={H} label="Score distributions for negatives and positives with a threshold line" legend={[{ color: colors.muted, text: 'negatives' }, { color: colors.param, text: 'positives' }, { color: colors.hyper, text: 'threshold' }]}>
         <Path d={pathOf(neg)} stroke={colors.muted} strokeWidth={2} fill="none" />
         <Path d={pathOf(pos)} stroke={colors.param} strokeWidth={2} fill="none" />
         <Line x1={X(t)} x2={X(t)} y1={8} y2={H - 18} stroke={colors.hyper} strokeWidth={2} />
         <AxisLabel x={X(0)} y={H - 4} text="score 0" anchor="start" />
         <AxisLabel x={X(1)} y={H - 4} text="1" anchor="end" />
       </Plot>
-      <Plot title="// confusion matrix & ROC" h={R + 34} label={`Confusion matrix: ${TP} true positives, ${FP} false positives, ${FN} false negatives, ${TN} true negatives; ROC curve with the current point`}>
+      <Plot title="confusion matrix & ROC" h={R + 34} label={`Confusion matrix: ${TP} true positives, ${FP} false positives, ${FN} false negatives, ${TN} true negatives; ROC curve with the current point`}>
         <Path d={pathOf([[Xr(0), Yr(0)], [Xr(1), Yr(1)]])} stroke={colors.border} strokeDasharray="3 3" />
         <Path d={pathOf(roc)} stroke={colors.param} strokeWidth={2} fill="none" />
         <Rect x={Xr(0)} y={Yr(1)} width={R} height={R} fill="none" stroke={colors.borderStrong} />
@@ -257,7 +257,7 @@ export function KMeans() {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers numbers={<NumLine tokens={[tok('total squared distance '), tok(fmt(sse, 1), 'param'), tok(`  · step ${iter}`, 'hyper')]} />} />
-      <Plot title={`// k = ${k} clusters`} h={H} label={`k-means with ${k} clusters after ${iter} steps`}>
+      <Plot title={`k = ${k} clusters`} h={H} label={`k-means with ${k} clusters after ${iter} steps`}>
         {pts.map(([x, y], i) => (
           <Circle key={i} cx={X(x)} cy={Y(y)} r={3.5} fill={clusterColors[step.assign[i] % clusterColors.length]} opacity={0.75} />
         ))}

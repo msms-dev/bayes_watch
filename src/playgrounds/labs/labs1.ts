@@ -15,7 +15,7 @@ const choose = (n: number, k: number) => {
 
 export const labs1: Record<string, LabSpec> = {
   functions: {
-    title: '// f(x) = a·x + b, then squared',
+    title: 'f(x) = a·x + b, then squared',
     params: [
       { k: 'x', label: 'input x', min: -5, max: 5, step: 0.5, init: 3, role: 'hyper' },
       { k: 'a', label: 'a (multiply by)', min: -3, max: 3, step: 0.5, init: 2, role: 'param' },
@@ -31,7 +31,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `Composing in a different order gives a different answer: g(f(${n1(v.x)})) = ${n1((v.a * v.x + v.b) ** 2)} but f(g(${n1(v.x)})) = ${n1(v.a * v.x * v.x + v.b)}. Neural networks are long chains like this.`,
   },
   sigma: {
-    title: '// Σ i from 1 to n',
+    title: 'Σ i from 1 to n',
     params: [{ k: 'n', label: 'n (how many terms)', min: 1, max: 100, step: 1, init: 10, role: 'hyper', show: n0 }],
     numbers: (v) => [['Σ i = 1 + 2 + … + ', 'plain'], [n0(v.n), 'hyper'], [' = ', 'plain'], [n0((v.n * (v.n + 1)) / 2), 'param']],
     outputs: (v) => [
@@ -43,7 +43,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `Pair the first and last terms: each pair adds to ${n0(v.n + 1)}, and there are ${n1(v.n / 2)} pairs, giving ${n0((v.n * (v.n + 1)) / 2)}. The sum grows like n², not n.`,
   },
   'counting-sets': {
-    title: '// |A or B| = |A| + |B| − |both|',
+    title: '|A or B| = |A| + |B| − |both|',
     params: [
       { k: 'a', label: 'watched drama |A|', min: 0, max: 1000, step: 10, init: 600, role: 'hyper', show: n0 },
       { k: 'b', label: 'watched comedy |B|', min: 0, max: 1000, step: 10, init: 400, role: 'gradient', show: n0 },
@@ -62,7 +62,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `Simply adding ${n0(v.a)} and ${n0(v.b)} counts the ${n0(Math.min(v.both, v.a, v.b))} people in both groups twice. The bigger the overlap, the smaller the true total.`,
   },
   percentiles: {
-    title: '// percentiles of a skewed sample',
+    title: 'percentiles of a skewed sample',
     params: [
       { k: 'p', label: 'percentile p', min: 1, max: 99, step: 1, init: 50, role: 'hyper', show: n0 },
       { k: 'out', label: 'size of the biggest value', min: 50, max: 1000, step: 10, init: 100, role: 'op', show: n0 },
@@ -84,7 +84,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `Drag the biggest value: the median and IQR don’t move, because percentiles only depend on order. The mean, now ${n1(sample(v.out).reduce((s, x) => s + x, 0) / 20)}, is dragged along.`,
   },
   'simpsons-paradox': {
-    title: '// overall rate depends on the mix',
+    title: 'overall rate depends on the mix',
     params: [
       { k: 'mix', label: 'share of A’s cases that are hard', min: 0, max: 1, step: 0.05, init: 0.75, role: 'hyper', show: pct },
       { k: 'easyA', label: 'A’s success on easy cases', min: 0.5, max: 1, step: 0.01, init: 0.93, role: 'param', show: pct },
@@ -104,7 +104,7 @@ export const labs1: Record<string, LabSpec> = {
     },
   },
   'probability-rules': {
-    title: '// at least one success in n tries',
+    title: 'at least one success in n tries',
     params: [
       { k: 'p', label: 'chance on each try', min: 0.01, max: 0.5, step: 0.01, init: 0.1, role: 'hyper', show: pct },
       { k: 'n', label: 'number of tries', min: 1, max: 30, step: 1, init: 4, role: 'gradient', show: n0 },
@@ -118,7 +118,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `Adding the chances gives ${pct(v.n * v.p)}, which overcounts the times you’d succeed more than once (and can exceed 100%). The complement rule gives the right answer: ${pct(1 - (1 - v.p) ** v.n, 1)}.`,
   },
   combinatorics: {
-    title: '// choosing k titles from n',
+    title: 'choosing k titles from n',
     params: [
       { k: 'n', label: 'n titles', min: 2, max: 20, step: 1, init: 10, role: 'hyper', show: n0 },
       { k: 'k', label: 'k picked', min: 1, max: 10, step: 1, init: 3, role: 'gradient', show: n0 },
@@ -139,7 +139,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `Combinations peak when you pick about half (k ≈ ${n0(v.n / 2)}). Every combination can be ordered k! ways, which is the only difference between the two counts.`,
   },
   'conditional-probability': {
-    title: '// zooming in on mobile users',
+    title: 'zooming in on mobile users',
     params: [
       { k: 'mob', label: 'mobile users', min: 50, max: 900, step: 10, init: 400, role: 'gradient', show: n0 },
       { k: 'conv', label: 'mobile users who converted', min: 0, max: 200, step: 1, init: 40, role: 'hyper', show: n0 },
@@ -153,7 +153,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `Conditioning shrinks the world to the ${n0(v.mob)} mobile users. The same ${n0(Math.min(v.conv, v.mob))} conversions are a bigger share of a smaller group.`,
   },
   independence: {
-    title: '// is P(A and B) = P(A) × P(B)?',
+    title: 'is P(A and B) = P(A) × P(B)?',
     params: [
       { k: 'pa', label: 'P(on TV)', min: 0.05, max: 0.95, step: 0.05, init: 0.3, role: 'hyper', show: pct },
       { k: 'pb', label: 'P(finishes season)', min: 0.05, max: 0.95, step: 0.05, init: 0.2, role: 'gradient', show: pct },
@@ -172,7 +172,7 @@ export const labs1: Record<string, LabSpec> = {
     },
   },
   'total-probability': {
-    title: '// finish rate across devices',
+    title: 'finish rate across devices',
     params: [
       { k: 'tv', label: 'share on TV', min: 0, max: 1, step: 0.05, init: 0.4, role: 'hyper', show: pct },
       { k: 'ftv', label: 'finish rate on TV', min: 0, max: 1, step: 0.05, init: 0.7, role: 'gradient', show: pct },
@@ -184,7 +184,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'The overall rate is a weighted average of the scenario rates, so it always lies between them. Shifting the device mix moves it, even if neither device’s rate changes.',
   },
   'joint-marginal': {
-    title: '// one table, three probabilities',
+    title: 'one table, three probabilities',
     params: [
       { k: 'mc', label: 'mobile & converted (of 1,000)', min: 0, max: 200, step: 5, init: 40, role: 'hyper', show: n0 },
       { k: 'dc', label: 'desktop & converted', min: 0, max: 200, step: 5, init: 90, role: 'hyper', show: n0 },
@@ -201,7 +201,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'Same cell, different denominators. Dividing by the mobile row answers one question; dividing by the converted column answers a completely different one.',
   },
   'sample-spaces': {
-    title: '// two dice: chance of each total',
+    title: 'two dice: chance of each total',
     params: [{ k: 't', label: 'target total', min: 2, max: 12, step: 1, init: 7, role: 'hyper', show: n0 }],
     numbers: (v) => [['P(total = ', 'plain'], [n0(v.t), 'hyper'], [') = ', 'plain'], [n0(6 - Math.abs(v.t - 7)), 'param'], [' ÷ 36 = ', 'plain'], [n2((6 - Math.abs(v.t - 7)) / 36), 'gradient']],
     outputs: (v) => [
@@ -213,7 +213,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `There are 36 equally likely ordered pairs, and ${n0(6 - Math.abs(v.t - 7))} of them make ${n0(v.t)}. Totals aren’t equally likely; ordered pairs are.`,
   },
   'inverse-conditional': {
-    title: '// P(hit | big budget) from P(big | hit)',
+    title: 'P(hit | big budget) from P(big | hit)',
     params: [
       { k: 'bh', label: 'P(big budget | hit)', min: 0.1, max: 1, step: 0.05, init: 0.85, role: 'gradient', show: pct },
       { k: 'h', label: 'P(hit)', min: 0.01, max: 0.5, step: 0.01, init: 0.1, role: 'hyper', show: pct },
@@ -225,7 +225,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `Most hits had big budgets (${pct(v.bh)}), but only ${pct(Math.min(1, (v.bh * v.h) / v.b))} of big budgets became hits. The two only match when P(hit) = P(big).`,
   },
   'bayes-odds': {
-    title: '// prior odds × likelihood ratio',
+    title: 'prior odds × likelihood ratio',
     params: [
       { k: 'prior', label: 'prior probability', min: 0.01, max: 0.99, step: 0.01, init: 0.2, role: 'hyper', show: pct },
       { k: 'lr', label: 'likelihood ratio of the evidence', min: 0.1, max: 20, step: 0.1, init: 6, role: 'gradient', show: n1 },
@@ -245,7 +245,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => (v.lr > 1 ? `Evidence ${n1(v.lr)} times more likely under the hypothesis multiplies the odds by ${n1(v.lr)}. It moves a sceptic further, in percentage points, than someone already convinced.` : 'A likelihood ratio below 1 is evidence against the hypothesis: it shrinks the odds.'),
   },
   'sequential-updating': {
-    title: '// belief after each batch of data',
+    title: 'belief after each batch of data',
     params: [
       { k: 'batches', label: 'batches seen', min: 0, max: 10, step: 1, init: 3, role: 'hyper', show: n0 },
       { k: 'rate', label: 'true click rate', min: 0.05, max: 0.6, step: 0.01, init: 0.3, role: 'gradient', show: pct },
@@ -271,7 +271,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'Each batch’s posterior becomes the next prior. Uncertainty shrinks fast at first, then slowly: it falls with the square root of the total data.',
   },
   'thompson-sampling': {
-    title: '// how often each artwork gets shown',
+    title: 'how often each artwork gets shown',
     params: [
       { k: 'na', label: 'views of A so far', min: 2, max: 500, step: 2, init: 20, role: 'hyper', show: n0 },
       { k: 'nb', label: 'views of B so far', min: 2, max: 500, step: 2, init: 20, role: 'gradient', show: n0 },
@@ -286,7 +286,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `With little data the draws overlap a lot, so both artworks keep being tried. As evidence piles up, the better one wins nearly every draw. Right now B is shown ${pct(pB(v))} of the time.`,
   },
   'bayesian-networks': {
-    title: '// explaining away: rain, sprinkler, wet grass',
+    title: 'explaining away: rain, sprinkler, wet grass',
     params: [
       { k: 'pr', label: 'P(rain)', min: 0.05, max: 0.8, step: 0.05, init: 0.2, role: 'hyper', show: pct },
       { k: 'ps', label: 'P(sprinkler on)', min: 0.05, max: 0.8, step: 0.05, init: 0.3, role: 'gradient', show: pct },
@@ -301,7 +301,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'Wet grass raises the chance the sprinkler was on. Learning it also rained pulls it back down: the rain already explains the wet grass. (Grass is wet 90% of the time with either cause, 99% with both, 1% with neither.)',
   },
   'random-variables': {
-    title: '// X = heads in n coin flips',
+    title: 'X = heads in n coin flips',
     params: [
       { k: 'n', label: 'flips n', min: 1, max: 20, step: 1, init: 2, role: 'hyper', show: n0 },
       { k: 'k', label: 'value x', min: 0, max: 20, step: 1, init: 1, role: 'gradient', show: n0 },
@@ -316,7 +316,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `E[X²] = ${n2(v.n / 4 + (v.n / 2) ** 2)} but (E[X])² = ${n2((v.n / 2) ** 2)}. Applying a function to the average isn’t the same as averaging the function.`,
   },
   'expected-value': {
-    title: '// expected value of a bet',
+    title: 'expected value of a bet',
     params: [
       { k: 'p', label: 'chance of winning', min: 0, max: 1, step: 0.01, init: 0.2, role: 'hyper', show: pct },
       { k: 'win', label: 'payout if you win (£)', min: 0, max: 50, step: 1, init: 10, role: 'gradient', show: n0 },
@@ -331,7 +331,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => (v.p * v.win - v.cost >= 0 ? `On average you gain £${n2(v.p * v.win - v.cost)} per play. Any single play is still a gamble; the average only shows up over many.` : `On average you lose £${n2(v.cost - v.p * v.win)} per play. Break-even needs a win chance of ${pct(v.cost / Math.max(1e-9, v.win))}.`),
   },
   'variance-rv': {
-    title: '// spread of aX + b',
+    title: 'spread of aX + b',
     params: [
       { k: 'a', label: 'multiply by a', min: -3, max: 3, step: 0.5, init: 2, role: 'param' },
       { k: 'b', label: 'add b', min: -10, max: 10, step: 1, init: 5, role: 'hyper' },
@@ -346,7 +346,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'Adding b slides every value along, so the spread doesn’t change. Multiplying by a stretches distances by |a| and squared distances by a².',
   },
   'linearity-expectation': {
-    title: '// expected songs left in place after a shuffle',
+    title: 'expected songs left in place after a shuffle',
     params: [{ k: 'n', label: 'songs in the playlist', min: 1, max: 200, step: 1, init: 50, role: 'hyper', show: n0 }],
     numbers: (v) => [['E[fixed] = ', 'plain'], [n0(v.n), 'hyper'], [' × 1/', 'plain'], [n0(v.n), 'hyper'], [' = ', 'plain'], ['1', 'param']],
     outputs: (v) => [
@@ -357,7 +357,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'Each song has a 1/n chance of staying put, and there are n songs. The indicators are dependent, but expectations add anyway, so the answer is always exactly 1.',
   },
   geometric: {
-    title: '// tries until the first success',
+    title: 'tries until the first success',
     params: [
       { k: 'p', label: 'success chance per try', min: 0.02, max: 0.9, step: 0.01, init: 0.25, role: 'hyper', show: pct },
       { k: 'k', label: 'try number k', min: 1, max: 20, step: 1, init: 2, role: 'gradient', show: n0 },
@@ -372,7 +372,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `The single most likely try is always the first, yet the average is ${n1(1 / v.p)} tries: a long tail of unlucky waits pulls it up.`,
   },
   uniform: {
-    title: '// waiting for a bus that comes in the next b minutes',
+    title: 'waiting for a bus that comes in the next b minutes',
     params: [
       { k: 'b', label: 'range: 0 to b minutes', min: 2, max: 30, step: 1, init: 10, role: 'hyper', show: n0 },
       { k: 't', label: 'wait less than t', min: 0, max: 30, step: 1, init: 3, role: 'gradient', show: n0 },
@@ -387,7 +387,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'Flat density means probability is just length: the CDF is a straight line up to b, then flat at 1.',
   },
   'exponential-dist': {
-    title: '// waiting time between events',
+    title: 'waiting time between events',
     params: [
       { k: 'lam', label: 'rate λ (per hour)', min: 0.2, max: 6, step: 0.1, init: 2, role: 'hyper', show: n1 },
       { k: 't', label: 'time t (hours)', min: 0, max: 3, step: 0.05, init: 1, role: 'gradient', show: n2 },
@@ -401,7 +401,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'Each extra stretch of waiting multiplies the chance of still waiting by the same factor, so how long you’ve already waited doesn’t matter: the memoryless property.',
   },
   mixtures: {
-    title: '// a blend of casual and binge viewers',
+    title: 'a blend of casual and binge viewers',
     params: [
       { k: 'pi', label: 'share casual π', min: 0, max: 1, step: 0.05, init: 0.7, role: 'hyper', show: pct },
       { k: 'm1', label: 'casual mean (min)', min: 5, max: 60, step: 5, init: 20, role: 'gradient', show: n0 },
@@ -416,7 +416,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `The mean of ${n0(v.pi * v.m1 + (1 - v.pi) * v.m2)} minutes sits between the two groups and describes almost nobody. Report the groups separately.`,
   },
   'regression-to-mean': {
-    title: '// predicting season two from season one',
+    title: 'predicting season two from season one',
     params: [
       { k: 'x', label: 'season one score', min: 0, max: 100, step: 1, init: 90, role: 'hyper', show: n0 },
       { k: 'r', label: 'r (share that is skill)', min: 0, max: 1, step: 0.05, init: 0.5, role: 'gradient', show: n2 },
@@ -427,7 +427,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `Only the skill share (${pct(v.r)}) of an extreme result carries over; the luck doesn’t repeat. A "slump" from ${n0(v.x)} to ${n0(50 + v.r * (v.x - 50))} needs no explanation.`,
   },
   'markov-chains': {
-    title: '// watching ↔ left, step by step',
+    title: 'watching ↔ left, step by step',
     params: [
       { k: 'a', label: 'P(watching → left)', min: 0.05, max: 0.95, step: 0.05, init: 0.3, role: 'op', show: pct },
       { k: 'b', label: 'P(left → watching)', min: 0.05, max: 0.95, step: 0.05, init: 0.4, role: 'gradient', show: pct },
@@ -442,7 +442,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'Wherever you start, the chain settles to the same mix, set only by the transition probabilities.',
   },
   entropy: {
-    title: '// uncertainty of a yes/no outcome',
+    title: 'uncertainty of a yes/no outcome',
     params: [{ k: 'p', label: 'P(yes)', min: 0.01, max: 0.99, step: 0.01, init: 0.5, role: 'hyper', show: pct }],
     numbers: (v) => [['H = −', 'plain'], [n2(v.p), 'hyper'], [' log₂ ', 'gradient'], [n2(v.p), 'hyper'], [' − ', 'op'], [n2(1 - v.p), 'hyper'], [' log₂ ', 'gradient'], [n2(1 - v.p), 'hyper'], [' = ', 'plain'], [n2(h2(v.p)), 'param']],
     outputs: (v) => [{ label: 'entropy (bits)', value: h2(v.p), dp: 3, role: 'param' }],
@@ -450,7 +450,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => (Math.abs(v.p - 0.5) < 0.02 ? 'A 50/50 outcome is as uncertain as it gets: exactly 1 bit.' : `At ${pct(v.p)} you can usually guess right, so there’s only ${n2(h2(v.p))} bits of surprise on average.`),
   },
   'cross-entropy-kl': {
-    title: '// log-loss for one prediction',
+    title: 'log-loss for one prediction',
     params: [
       { k: 'q', label: 'predicted P(positive)', min: 0.01, max: 0.99, step: 0.01, init: 0.8, role: 'hyper', show: n2 },
       { k: 'y', label: 'actual outcome (1 = positive)', min: 0, max: 1, step: 1, init: 1, role: 'gradient', show: n0 },
@@ -461,7 +461,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'The loss is gentle for mild mistakes and explodes for confident ones. That’s why cross-entropy punishes overconfidence.',
   },
   'sampling-bias': {
-    title: '// survey with response rates that differ',
+    title: 'survey with response rates that differ',
     params: [
       { k: 'ry', label: 'response rate, happy users', min: 0.05, max: 1, step: 0.05, init: 0.6, role: 'hyper', show: pct },
       { k: 'ru', label: 'response rate, unhappy users', min: 0.05, max: 1, step: 0.05, init: 0.2, role: 'op', show: pct },
@@ -477,7 +477,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'Whenever response depends on the answer, the survey is biased, and surveying more people only makes you more confident in the wrong number.',
   },
   mle: {
-    title: '// likelihood of k heads in n flips',
+    title: 'likelihood of k heads in n flips',
     params: [
       { k: 'p', label: 'candidate p', min: 0.01, max: 0.99, step: 0.01, init: 0.5, role: 'hyper', show: n2 },
       { k: 'k', label: 'heads observed k', min: 0, max: 20, step: 1, init: 7, role: 'gradient', show: n0 },
@@ -491,7 +491,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `The likelihood peaks at p = ${n2(v.k / 20)}, the observed share. Move the candidate p away and the data becomes less probable.`,
   },
   'errors-power': {
-    title: '// power to detect an effect',
+    title: 'power to detect an effect',
     params: [
       { k: 'd', label: 'true effect ÷ standard error', min: 0, max: 5, step: 0.1, init: 2.8, role: 'hyper', show: n1 },
       { k: 'a', label: 'significance level α', min: 0.01, max: 0.2, step: 0.01, init: 0.05, role: 'op', show: n2 },
@@ -506,7 +506,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `To get 80% power the effect must be about ${n1(zcrit(v.a) + 0.84)} standard errors. Since SE shrinks with √n, halving the effect you want to detect needs four times the sample.`,
   },
   'common-tests': {
-    title: '// t = difference ÷ standard error',
+    title: 't = difference ÷ standard error',
     params: [
       { k: 'd', label: 'difference in means', min: 0, max: 2, step: 0.05, init: 0.6, role: 'hyper', show: n2 },
       { k: 's', label: 'SD within each group', min: 1, max: 20, step: 0.5, init: 10, role: 'op', show: n1 },
@@ -527,7 +527,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'Same difference, more data: the standard error shrinks and the statistic grows. Every common test is signal over noise.',
   },
   bootstrapping: {
-    title: '// where the 95% interval cuts fall',
+    title: 'where the 95% interval cuts fall',
     params: [{ k: 'B', label: 'number of resamples B', min: 200, max: 10000, step: 100, init: 1000, role: 'hyper', show: n0 }],
     numbers: (v) => [['positions ', 'plain'], [n0(v.B * 0.025), 'param'], [' and ', 'plain'], [n0(v.B * 0.975), 'param'], [' of ', 'plain'], [n0(v.B), 'hyper']],
     outputs: (v) => [
@@ -539,7 +539,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: () => 'More resamples make the interval’s edges less wobbly, because each tail holds more draws. They can’t fix a sample that wasn’t representative in the first place.',
   },
   'bayesian-inference': {
-    title: '// fair coin or biased (80% heads)?',
+    title: 'fair coin or biased (80% heads)?',
     params: [
       { k: 'prior', label: 'prior P(biased)', min: 0.01, max: 0.99, step: 0.01, init: 0.5, role: 'hyper', show: pct },
       { k: 'heads', label: 'heads in a row', min: 0, max: 15, step: 1, init: 3, role: 'gradient', show: n0 },
@@ -550,7 +550,7 @@ export const labs1: Record<string, LabSpec> = {
     insight: (v) => `Each head multiplies the odds of "biased" by 0.8 ÷ 0.5 = 1.6. Even a sceptical prior of ${pct(v.prior)} gets overwhelmed after enough heads.`,
   },
   'frequentist-vs-bayesian': {
-    title: '// p-value vs probability of an effect',
+    title: 'p-value vs probability of an effect',
     params: [
       { k: 'z', label: 'observed z-score', min: 0, max: 4, step: 0.1, init: 2, role: 'hyper', show: n1 },
       { k: 'prior', label: 'prior P(real effect)', min: 0.05, max: 0.95, step: 0.05, init: 0.5, role: 'gradient', show: pct },

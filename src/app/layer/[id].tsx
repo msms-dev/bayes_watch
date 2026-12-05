@@ -17,7 +17,7 @@ export default function LayerScreen() {
   if (!layer) {
     return (
       <Screen>
-        <BackHeader crumb="atlas" />
+        <BackHeader crumb="Atlas" />
         <H1>Layer not found</H1>
       </Screen>
     );
@@ -26,7 +26,7 @@ export default function LayerScreen() {
   const items = conceptsInLayer(layer.id);
   return (
     <Screen>
-      <BackHeader crumb={`atlas / layer ${layer.id.toLowerCase()}`} />
+      <BackHeader crumb="Atlas" />
       <View style={{ gap: 6 }}>
         <Kicker>
           LAYER {layer.id} · {p.done}/{p.total} MASTERED

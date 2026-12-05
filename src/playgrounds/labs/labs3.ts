@@ -5,7 +5,7 @@ import { n0, n1, n2, pct } from './labs1.ts';
 
 export const labs3: Record<string, LabSpec> = {
   'potential-outcomes': {
-    title: '// naive difference = effect + selection bias',
+    title: 'naive difference = effect + selection bias',
     params: [
       { k: 'tau', label: 'true effect of the offer', min: -5, max: 10, step: 0.5, init: 2, role: 'param', show: n1 },
       { k: 'b', label: 'how much better the treated would have done anyway', min: -5, max: 10, step: 0.5, init: 4, role: 'op', show: n1 },
@@ -19,7 +19,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: (v) => (Math.abs(v.b) < 0.25 ? 'With no selection bias (as in a randomised test), the naive comparison is the causal effect.' : `The treated group would have scored ${n1(v.b)} higher anyway, so the naive comparison credits the offer with ${n1(v.tau + v.b)} instead of ${n1(v.tau)}.`),
   },
   'ate-att-cate': {
-    title: '// when people who benefit most opt in',
+    title: 'when people who benefit most opt in',
     params: [
       { k: 'ph', label: 'opt-in rate among high-benefit users', min: 0.05, max: 1, step: 0.05, init: 0.8, role: 'hyper', show: pct },
       { k: 'eh', label: 'effect for high-benefit users', min: 0, max: 20, step: 0.5, init: 10, role: 'gradient', show: n1 },
@@ -33,7 +33,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => '30% of users are high-benefit; the rest gain 2 and opt in 20% of the time. When high-benefit users opt in more, the effect on the treated (ATT) exceeds the effect if you rolled it out to everyone (ATE).',
   },
   dags: {
-    title: '// a confounder biases the raw slope',
+    title: 'a confounder biases the raw slope',
     params: [
       { k: 'tau', label: 'true effect of T on Y', min: -2, max: 2, step: 0.1, init: 0.5, role: 'param', show: n1 },
       { k: 'a', label: 'Z → T strength', min: -2, max: 2, step: 0.1, init: 1, role: 'op', show: n1 },
@@ -48,7 +48,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'The backdoor path T ← Z → Y adds association that isn’t causation. Adjusting for Z blocks it, leaving the true effect. Set either arrow to 0 and the bias disappears.',
   },
   'propensity-matching': {
-    title: '// matching removes measured bias only',
+    title: 'matching removes measured bias only',
     params: [
       { k: 'tau', label: 'true effect', min: 0, max: 10, step: 0.5, init: 3, role: 'param', show: n1 },
       { k: 'bx', label: 'bias from measured confounders', min: 0, max: 10, step: 0.5, init: 5, role: 'hyper', show: n1 },
@@ -64,7 +64,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Matching on the propensity score removes the bias from everything you measured. Whatever you didn’t measure is still there; run a sensitivity analysis.',
   },
   cem: {
-    title: '// combining bucket comparisons',
+    title: 'combining bucket comparisons',
     params: [
       { k: 'w', label: 'share of treated users who are new', min: 0, max: 1, step: 0.05, init: 0.25, role: 'hyper', show: pct },
       { k: 'd1', label: 'difference among new users', min: -5, max: 10, step: 0.5, init: 4, role: 'gradient', show: n1 },
@@ -76,7 +76,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Within each bucket, treated and untreated users match on the coarsened variables, so each difference is like-for-like. The overall answer weights buckets by where the treated users are.',
   },
   ipw: {
-    title: '// weight for a treated user',
+    title: 'weight for a treated user',
     params: [{ k: 'e', label: 'their propensity e(x)', min: 0.01, max: 0.99, step: 0.01, init: 0.25, role: 'hyper', show: n2 }],
     numbers: (v) => [['weight = 1 ÷ ', 'plain'], [n2(v.e), 'hyper'], [' = ', 'plain'], [n1(1 / v.e), 'param']],
     outputs: (v) => [
@@ -87,7 +87,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: (v) => (v.e < 0.1 ? 'A user who was very unlikely to be treated gets a huge weight: one person can swing the estimate. Trimming or stabilising weights trades a little bias for much less noise.' : 'Treated people who looked unlikely to be treated get bigger weights, rebuilding a population where treatment is unrelated to the measured confounders.'),
   },
   'synthetic-control': {
-    title: '// blending two donor markets',
+    title: 'blending two donor markets',
     params: [
       { k: 'w', label: 'weight on donor A', min: 0, max: 1, step: 0.05, init: 0.5, role: 'hyper', show: n2 },
       { k: 'post', label: 'treated market after launch', min: 120, max: 220, step: 1, init: 170, role: 'gradient', show: n0 },
@@ -106,7 +106,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: (v) => (Math.abs(100 * v.w + 200 * (1 - v.w) - 150) < 3 ? 'The blend matches the treated market before launch, so its post-launch path is a credible "what would have happened". The gap afterwards is the effect.' : 'Choose the weight that makes the blend match the treated market before launch (error near 0). Only then is the gap afterwards believable.'),
   },
   rdd: {
-    title: '// choosing the bandwidth',
+    title: 'choosing the bandwidth',
     params: [
       { k: 'h', label: 'bandwidth h (points either side)', min: 1, max: 30, step: 1, init: 8, role: 'hyper', show: n0 },
       { k: 'c', label: 'how curved the outcome is', min: 0, max: 0.5, step: 0.01, init: 0.1, role: 'op', show: n2 },
@@ -121,7 +121,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'A narrow window compares nearly identical people but has little data. A wide one has more data but straight lines miss the curve. The best bandwidth balances the two (an illustrative model).',
   },
   'instrumental-variables': {
-    title: '// weak instruments blow up',
+    title: 'weak instruments blow up',
     params: [
       { k: 'rf', label: 'instrument’s effect on outcome (min)', min: 0, max: 15, step: 0.5, init: 6, role: 'gradient', show: n1 },
       { k: 'f', label: 'instrument’s effect on treatment', min: 0.02, max: 1, step: 0.01, init: 0.2, role: 'hyper', show: pct },
@@ -135,7 +135,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Dividing by a small first stage magnifies every bit of noise in the numerator. A weak instrument gives estimates too uncertain to use, even with lots of data.',
   },
   'double-ml': {
-    title: '// raw regression vs residual-on-residual',
+    title: 'raw regression vs residual-on-residual',
     params: [
       { k: 'tau', label: 'true effect θ', min: -1, max: 2, step: 0.1, init: 0.5, role: 'param', show: n1 },
       { k: 'a', label: 'how strongly confounders drive treatment', min: 0, max: 3, step: 0.1, init: 1.5, role: 'op', show: n1 },
@@ -149,7 +149,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Double ML uses flexible models to strip out what the confounders explain from both treatment and outcome, then regresses the leftovers. With good nuisance models, the confounding bias disappears.',
   },
   'heterogeneous-effects': {
-    title: '// how many users should get the offer?',
+    title: 'how many users should get the offer?',
     params: [
       { k: 'q', label: 'share targeted (highest predicted uplift first)', min: 0.05, max: 1, step: 0.05, init: 0.4, role: 'hyper', show: pct },
       { k: 'emax', label: 'uplift for the most responsive users', min: 0.02, max: 0.3, step: 0.01, init: 0.12, role: 'gradient', show: pct },
@@ -164,7 +164,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Uplift falls as you go down the ranking. Stop targeting where the next user’s uplift no longer covers the cost of the offer.',
   },
   uplift: {
-    title: '// who you reach when you contact everyone',
+    title: 'who you reach when you contact everyone',
     params: [
       { k: 'pers', label: 'share persuadable', min: 0, max: 0.4, step: 0.01, init: 0.1, role: 'gradient', show: pct },
       { k: 'dogs', label: 'share sleeping dogs', min: 0, max: 0.4, step: 0.01, init: 0.04, role: 'op', show: pct },
@@ -178,7 +178,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Sure things and lost causes don’t change, so contacting them only costs money. Sleeping dogs actively get worse. An uplift model targets the persuadables and leaves the rest alone.',
   },
   'sensitivity-analysis': {
-    title: '// how strong would a hidden confounder need to be?',
+    title: 'how strong would a hidden confounder need to be?',
     params: [{ k: 'rr', label: 'observed risk ratio', min: 1, max: 6, step: 0.05, init: 2, role: 'hyper', show: n2 }],
     numbers: (v) => [['E = ', 'plain'], [n2(v.rr), 'hyper'], [' + √(', 'plain'], [n2(v.rr), 'hyper'], ['×', 'op'], [n2(v.rr - 1), 'hyper'], [') = ', 'plain'], [n2(v.rr + Math.sqrt(v.rr * (v.rr - 1))), 'param']],
     outputs: (v) => [{ label: 'E-value', value: v.rr + Math.sqrt(v.rr * (v.rr - 1)), dp: 2, role: 'param' }],
@@ -186,7 +186,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: (v) => `A hidden confounder would need a risk ratio of at least ${n2(v.rr + Math.sqrt(v.rr * (v.rr - 1)))} with both treatment and outcome to explain this away. Compare that with your strongest measured confounder.`,
   },
   stationarity: {
-    title: '// a random walk wanders more and more',
+    title: 'a random walk wanders more and more',
     params: [
       { k: 't', label: 'steps t', min: 1, max: 365, step: 1, init: 30, role: 'hyper', show: n0 },
       { k: 's', label: 'daily step size σ', min: 0.5, max: 10, step: 0.5, init: 2, role: 'gradient', show: n1 },
@@ -200,7 +200,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'The level’s spread keeps growing, so averages from one period don’t describe the next. The differences have a fixed spread: that’s why we model changes.',
   },
   'ts-baselines': {
-    title: '// naive forecast error grows with horizon',
+    title: 'naive forecast error grows with horizon',
     params: [
       { k: 'h', label: 'days ahead h', min: 1, max: 60, step: 1, init: 7, role: 'hyper', show: n0 },
       { k: 's', label: 'daily wobble σ', min: 1, max: 20, step: 1, init: 5, role: 'gradient', show: n0 },
@@ -211,7 +211,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'For a random walk, "same as today" is the best forecast possible, and its error grows with the square root of the horizon. Any model must beat this.',
   },
   arima: {
-    title: '// AR(1) forecasts glide back to the mean',
+    title: 'AR(1) forecasts glide back to the mean',
     params: [
       { k: 'phi', label: 'memory φ', min: -0.95, max: 0.99, step: 0.01, init: 0.7, role: 'hyper', show: n2 },
       { k: 'y', label: 'today’s value (mean is 100)', min: 50, max: 150, step: 1, init: 130, role: 'gradient', show: n0 },
@@ -223,7 +223,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: (v) => (v.phi < 0 ? 'Negative φ makes forecasts zig-zag around the mean while shrinking.' : `Each step keeps ${pct(v.phi)} of today’s distance from the mean. High φ means long memory; low φ snaps back fast.`),
   },
   'ml-forecasting': {
-    title: '// feeding predictions back in (recursive forecasting)',
+    title: 'feeding predictions back in (recursive forecasting)',
     params: [
       { k: 'phi', label: 'weight on yesterday’s value', min: 0, max: 1, step: 0.05, init: 0.8, role: 'hyper', show: n2 },
       { k: 'h', label: 'days ahead', min: 1, max: 30, step: 1, init: 7, role: 'gradient', show: n0 },
@@ -234,7 +234,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Each predicted value becomes an input for the next, so errors accumulate. Direct models (one per horizon) avoid feeding errors back, at the cost of training more models.',
   },
   'global-local': {
-    title: '// one model per series or one for all?',
+    title: 'one model per series or one for all?',
     params: [
       { k: 'n', label: 'weeks of history for this title', min: 2, max: 200, step: 1, init: 12, role: 'hyper', show: n0 },
       { k: 'b', label: 'how different this title is from the rest', min: 0, max: 1, step: 0.05, init: 0.3, role: 'op', show: n2 },
@@ -248,7 +248,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Short histories are noisy, so borrowing patterns from other series wins. Long, unusual series can afford their own model. Global models with series features get the best of both.',
   },
   'hierarchical-forecasting': {
-    title: '// adding up correlated title errors',
+    title: 'adding up correlated title errors',
     params: [
       { k: 'k', label: 'titles summed', min: 1, max: 50, step: 1, init: 10, role: 'hyper', show: n0 },
       { k: 'rho', label: 'correlation of their errors', min: -0.05, max: 1, step: 0.05, init: 0.2, role: 'op', show: n2 },
@@ -262,7 +262,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Independent errors partly cancel when added; correlated ones (a missed holiday effect hits every title) pile up. Reconciliation uses the top-level forecast to catch these shared errors.',
   },
   'probabilistic-forecasts': {
-    title: '// prediction interval width',
+    title: 'prediction interval width',
     params: [
       { k: 'cov', label: 'coverage', min: 0.5, max: 0.99, step: 0.01, init: 0.8, role: 'hyper', show: pct },
       { k: 'h', label: 'weeks ahead', min: 1, max: 26, step: 1, init: 4, role: 'gradient', show: n0 },
@@ -273,7 +273,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Ranges widen with the horizon and with the coverage you want. An 80% range is often more useful for planning than a very wide 99% one.',
   },
   'forecast-evaluation': {
-    title: '// MASE: compared with the naive forecast',
+    title: 'MASE: compared with the naive forecast',
     params: [
       { k: 'm', label: 'your model’s MAE', min: 1, max: 40, step: 0.5, init: 10, role: 'hyper', show: n1 },
       { k: 'nv', label: 'naive forecast’s MAE', min: 5, max: 40, step: 0.5, init: 20, role: 'gradient', show: n1 },
@@ -284,7 +284,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: (v) => (v.m < v.nv ? `Your model removes ${pct(1 - v.m / v.nv)} of the naive forecast’s error.` : 'Your model is no better than "same as last period". Back to the drawing board, or ship the baseline.'),
   },
   backtesting: {
-    title: '// how many honest tests do you get?',
+    title: 'how many honest tests do you get?',
     params: [
       { k: 'N', label: 'weeks of history', min: 52, max: 260, step: 1, init: 104, role: 'hyper', show: n0 },
       { k: 'init', label: 'first training window', min: 26, max: 104, step: 1, init: 52, role: 'gradient', show: n0 },
@@ -296,7 +296,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'More folds give a steadier estimate of forecast error. Every fold trains only on the past and tests on what came next, just like live use.',
   },
   changepoints: {
-    title: '// can you detect a shift in the average?',
+    title: 'can you detect a shift in the average?',
     params: [
       { k: 'd', label: 'size of the shift', min: 0, max: 20, step: 0.5, init: 5, role: 'hyper', show: n1 },
       { k: 's', label: 'day-to-day noise σ', min: 1, max: 30, step: 1, init: 10, role: 'op', show: n0 },
@@ -308,7 +308,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Small shifts in noisy data need many days on each side before they stand out. That’s why changepoint methods confirm shifts with a delay.',
   },
   nowcasting: {
-    title: '// estimating the weekend total on Saturday morning',
+    title: 'estimating the weekend total on Saturday morning',
     params: [
       { k: 'p', label: 'views so far (thousands)', min: 5, max: 100, step: 1, init: 42, role: 'hyper', show: n0 },
       { k: 'c', label: 'usual share in by now', min: 0.1, max: 0.9, step: 0.01, init: 0.35, role: 'gradient', show: pct },
@@ -322,7 +322,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Early in the period the share is small, so a small error in it swings the nowcast a lot. Nowcasts sharpen as more of the data arrives.',
   },
   'deep-forecasting': {
-    title: '// pinball loss for a quantile forecast',
+    title: 'pinball loss for a quantile forecast',
     params: [
       { k: 'q', label: 'quantile q', min: 0.05, max: 0.95, step: 0.05, init: 0.9, role: 'hyper', show: n2 },
       { k: 'f', label: 'your forecast (actual = 100)', min: 50, max: 150, step: 1, init: 110, role: 'gradient', show: n0 },
@@ -333,7 +333,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: (v) => `For the ${n0(v.q * 100)}th percentile, forecasting too low costs ${n2(v.q / (1 - v.q))}× as much as too high, so the loss pushes the forecast up to where ${pct(v.q)} of outcomes fall below it.`,
   },
   mcmc: {
-    title: '// proposal size vs acceptance rate',
+    title: 'proposal size vs acceptance rate',
     params: [{ k: 's', label: 'proposal step size (× posterior SD)', min: 0.1, max: 10, step: 0.1, init: 2.4, role: 'hyper', show: n1 }],
     numbers: (v) => [['accept ≈ (2/π) arctan(2 / ', 'plain'], [n1(v.s), 'hyper'], [') = ', 'plain'], [pct((2 / Math.PI) * Math.atan(2 / v.s)), 'param']],
     outputs: (v) => [{ label: 'share of proposals accepted', value: (2 / Math.PI) * Math.atan(2 / v.s) * 100, dp: 1, suffix: '%', role: 'param' }],
@@ -341,7 +341,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: (v) => (v.s < 0.8 ? 'Tiny steps are almost always accepted but crawl, so the chain explores slowly.' : v.s > 5 ? 'Huge steps are usually rejected, so the chain sits still.' : 'Moderate steps balance moving far with being accepted. For a 1D normal posterior, about 2.4 SDs works well.'),
   },
   'collaborative-filtering': {
-    title: '// predicted interest = taste · title',
+    title: 'predicted interest = taste · title',
     params: [
       { k: 'u1', label: 'your taste for action', min: -2, max: 2, step: 0.1, init: 1, role: 'hyper', show: n1 },
       { k: 'u2', label: 'your taste for drama', min: -2, max: 2, step: 0.1, init: 2, role: 'hyper', show: n1 },
@@ -353,7 +353,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Both vectors are learned from viewing data alone. Titles whose factors line up with your taste vector score highest and get recommended.',
   },
   'content-based': {
-    title: '// similarity from shared tags',
+    title: 'similarity from shared tags',
     params: [
       { k: 'k', label: 'tags shared with what you watched', min: 0, max: 5, step: 1, init: 3, role: 'hyper', show: n0 },
       { k: 'n', label: 'tags on the new title', min: 1, max: 10, step: 1, init: 5, role: 'gradient', show: n0 },
@@ -364,7 +364,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Your profile has 5 tags. A new title is scored the moment it’s tagged, with no viewing data needed: that’s how content-based methods handle new releases.',
   },
   bandits: {
-    title: '// UCB exploration bonus',
+    title: 'UCB exploration bonus',
     params: [
       { k: 't', label: 'total plays so far', min: 10, max: 10000, step: 10, init: 1000, role: 'hyper', show: n0 },
       { k: 'n', label: 'plays of this option', min: 1, max: 1000, step: 1, init: 20, role: 'gradient', show: n0 },
@@ -375,7 +375,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Rarely tried options get a big bonus, so they get explored; the bonus fades as evidence builds. A clearly worse option stops being chosen once its bonus can’t close the gap.',
   },
   'nlp-basics': {
-    title: '// TF-IDF of a word',
+    title: 'TF-IDF of a word',
     params: [
       { k: 'tf', label: 'times in this review', min: 1, max: 10, step: 1, init: 3, role: 'hyper', show: n0 },
       { k: 'df', label: 'reviews containing it (of 1,000)', min: 1, max: 1000, step: 1, init: 10, role: 'gradient', show: n0 },
@@ -386,7 +386,7 @@ export const labs3: Record<string, LabSpec> = {
     insight: () => 'Rare words that appear repeatedly in a review get high weights; words found everywhere score zero, however often they appear.',
   },
   'survival-analysis': {
-    title: '// share still subscribed under a constant hazard',
+    title: 'share still subscribed under a constant hazard',
     params: [
       { k: 'h', label: 'monthly cancellation hazard', min: 0.01, max: 0.5, step: 0.01, init: 0.1, role: 'hyper', show: pct },
       { k: 't', label: 'months', min: 0, max: 36, step: 1, init: 12, role: 'gradient', show: n0 },

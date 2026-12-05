@@ -4,7 +4,7 @@ import Svg, { Path } from 'react-native-svg';
 import { useProgress } from '../engine/progress.tsx';
 import type { StepId } from '../engine/types.ts';
 import { colors, fonts } from '../theme/tokens.ts';
-import { Body, Mono } from './ui.tsx';
+import { Body, Mono, Muted } from './ui.tsx';
 
 /** One-line explanations shown the first time someone reaches each step. */
 const stepTips: Record<StepId, string> = {
@@ -20,10 +20,10 @@ export function StepTip({ step }: { step: StepId }) {
   if (state.onboarding.tips.includes(step)) return null;
   return (
     <View style={{ flexDirection: 'row', gap: 10, alignItems: 'flex-start', padding: 12, borderRadius: 10, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.bg }}>
-      <Mono style={{ fontSize: 12, color: colors.accent, fontFamily: fonts.monoBold, marginTop: 2 }}>TIP</Mono>
+      <Mono style={{ fontSize: 12, color: colors.accent, fontFamily: fonts.sansSemi, letterSpacing: 0.8, marginTop: 2 }}>TIP</Mono>
       <Body style={{ flex: 1, fontSize: 14 }}>{stepTips[step]}</Body>
       <Pressable accessibilityRole="button" accessibilityLabel="Got it, hide tip" onPress={() => seeTip(step)} style={{ minHeight: 32, minWidth: 44, alignItems: 'flex-end' }}>
-        <Mono style={{ fontSize: 12, color: colors.accent }}>Got it</Mono>
+        <Muted style={{ color: colors.accent, fontFamily: fonts.sansSemi }}>Got it</Muted>
       </Pressable>
     </View>
   );
@@ -53,11 +53,11 @@ export function FirstLessonPointer({ title, onStart, onDismiss }: { title: strin
         accessibilityRole="button"
         accessibilityLabel={`Try your first lesson now: ${title}`}
         onPress={onStart}
-        style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderRadius: 12, backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.accent }}
+        style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 4, paddingVertical: 2 }}
       >
         <View style={{ flex: 1, gap: 2 }}>
-          <Mono style={{ fontSize: 12, color: colors.accent, fontFamily: fonts.monoBold }}>TRY YOUR FIRST LESSON NOW</Mono>
-          <Body style={{ fontSize: 14 }}>{title} · about 10 minutes. Tap here, or the first item below.</Body>
+          <Mono style={{ fontSize: 12, color: colors.accent, fontFamily: fonts.sansSemi, letterSpacing: 0.8 }}>TRY YOUR FIRST LESSON NOW</Mono>
+          <Body style={{ fontSize: 14, color: colors.inkSoft }}>Start with {title}. It takes about 10 minutes.</Body>
         </View>
         <Pressable accessibilityRole="button" accessibilityLabel="Dismiss" onPress={onDismiss} hitSlop={10} style={{ minWidth: 28, minHeight: 28, alignItems: 'center', justifyContent: 'center' }}>
           <Mono style={{ fontSize: 16, color: colors.muted }}>×</Mono>

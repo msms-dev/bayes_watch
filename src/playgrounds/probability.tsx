@@ -48,7 +48,7 @@ export function BayesGrid({ concept }: { concept: Concept }) {
         }
       />
       <Plot
-        title="// 1,000 people tested"
+        title="1,000 people tested"
         h={H}
         label={`${tp} true positives in green and ${fp} false positives in red among 1,000 people`}
         legend={[
@@ -111,7 +111,7 @@ export function BetaBinomial({ concept }: { concept: Concept }) {
           </View>
         }
       />
-      <Plot title="// belief about the play rate" h={H} label="Prior curve and narrower posterior curve for the play rate" legend={[{ color: colors.hyper, text: 'prior', dashed: true }, { color: colors.param, text: 'posterior' }]}>
+      <Plot title="belief about the play rate" h={H} label="Prior curve and narrower posterior curve for the play rate" legend={[{ color: colors.hyper, text: 'prior', dashed: true }, { color: colors.param, text: 'posterior' }]}>
         <Rect x={X(Math.max(0, mean - 2 * sd))} y={10} width={X(Math.min(1, mean + 2 * sd)) - X(Math.max(0, mean - 2 * sd))} height={H - 28} fill={colors.param} fillOpacity={0.1} />
         <Path d={pathOf(grid.map((p, i) => [X(p), Y(prior[i])]))} stroke={colors.hyper} strokeWidth={2} strokeDasharray="5 4" fill="none" />
         <Path d={pathOf(grid.map((p, i) => [X(p), Y(post[i])]))} stroke={colors.param} strokeWidth={2.5} fill="none" />
@@ -152,7 +152,7 @@ export function Binomial({ concept }: { concept: Concept }) {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers formula={concept.formula} numbers={<NumLine tokens={[tok(`P(${kk})`, 'param'), tok(' = '), tok(fmt(probs[kk], 3), 'param'), tok('   mean = '), tok(fmt(n * p, 1), 'hyper')]} />} />
-      <Plot title="// successes out of n" h={H} label={`Binomial distribution with n ${n} and p ${fmt(p)}`} legend={[{ color: colors.param, text: `exactly ${kk}` }]}>
+      <Plot title="successes out of n" h={H} label={`Binomial distribution with n ${n} and p ${fmt(p)}`} legend={[{ color: colors.param, text: `exactly ${kk}` }]}>
         {probs.map((v, i) => (
           <Rect key={i} x={12 + i * bw + 1} y={H - 18 - (v / ymax) * (H - 34)} width={Math.max(1, bw - 2)} height={(v / ymax) * (H - 34)} fill={i === kk ? colors.param : colors.borderStrong} />
         ))}
@@ -180,7 +180,7 @@ export function Poisson({ concept }: { concept: Concept }) {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers formula={concept.formula} numbers={<NumLine tokens={[tok(`P(${k})`, 'param'), tok(' = '), tok(fmt(probs[k], 3), 'param'), tok('   λ = '), tok(fmt(lam, 1), 'hyper')]} />} />
-      <Plot title="// events per hour" h={H} label={`Poisson distribution with rate ${fmt(lam, 1)}`} legend={[{ color: colors.param, text: `exactly ${k}` }]}>
+      <Plot title="events per hour" h={H} label={`Poisson distribution with rate ${fmt(lam, 1)}`} legend={[{ color: colors.param, text: `exactly ${k}` }]}>
         {probs.map((v, i) => (
           <Rect key={i} x={12 + i * bw + 1} y={H - 18 - (v / ymax) * (H - 34)} width={bw - 2} height={(v / ymax) * (H - 34)} fill={i === k ? colors.param : colors.borderStrong} />
         ))}
@@ -215,7 +215,7 @@ export function Normal({ concept }: { concept: Concept }) {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers formula={concept.formula} numbers={<NumLine tokens={[tok(`${fmt(share * 100, 1)}%`, 'param'), tok(' within '), tok(`μ ± ${fmt(k, 1)}σ`, 'gradient')]} />} />
-      <Plot title="// heights (cm)" h={H} label={`Normal curve with mean ${mu} and sd ${s}, shading ${fmt(share * 100, 0)} percent`}>
+      <Plot title="heights (cm)" h={H} label={`Normal curve with mean ${mu} and sd ${s}, shading ${fmt(share * 100, 0)} percent`}>
         <Path d={pathOf(shade) + 'Z'} fill={colors.param} fillOpacity={0.22} />
         <Path d={pathOf(curve)} stroke={colors.ink} strokeWidth={2} fill="none" />
         <Line x1={X(mu)} x2={X(mu)} y1={Y(mu)} y2={H - 18} stroke={colors.hyper} strokeWidth={2} />
@@ -252,7 +252,7 @@ export function LawLargeNumbers() {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers numbers={<NumLine tokens={[tok('share of heads = '), tok(fmt(running[running.length - 1] * 100, 1) + '%', 'param'), tok(`  after ${n}`)]} />} />
-      <Plot title="// running share of heads" h={H} label="Running proportion of heads settling towards 50 percent">
+      <Plot title="running share of heads" h={H} label="Running proportion of heads settling towards 50 percent">
         <Line x1={X(1)} x2={X(Math.max(2, n))} y1={Y(0.5)} y2={Y(0.5)} stroke={colors.hyper} strokeDasharray="4 4" />
         <Path d={pathOf(running.map((v, i) => [X(i + 1), Y(v)]))} stroke={colors.param} strokeWidth={2} fill="none" />
         <AxisLabel x={14} y={Y(0.5) - 4} text="50%" anchor="start" />
@@ -302,7 +302,7 @@ export function CentralLimit({ concept }: { concept: Concept }) {
           { value: 'die', label: 'Flat (a die)' },
         ]}
       />
-      <Plot title={`// 1,500 averages of ${n}`} h={H} label={`Histogram of 1,500 sample averages of size ${n}`}>
+      <Plot title={`1,500 averages of ${n}`} h={H} label={`Histogram of 1,500 sample averages of size ${n}`}>
         {counts.map((c, i) => (
           <Rect key={i} x={12 + i * bw + 0.5} y={H - 18 - (c / cmax) * (H - 34)} width={bw - 1} height={(c / cmax) * (H - 34)} fill={colors.param} opacity={0.85} />
         ))}
@@ -329,7 +329,7 @@ export function Birthday() {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers numbers={<NumLine tokens={[tok(`${n} people → `), tok(fmt(p * 100, 1) + '%', 'param'), tok(` · ${(n * (n - 1)) / 2} pairs`, 'hyper')]} />} />
-      <Plot title="// chance of a shared birthday" h={H} label={`Probability of a shared birthday rising with group size; ${n} people gives ${fmt(p * 100, 0)} percent`}>
+      <Plot title="chance of a shared birthday" h={H} label={`Probability of a shared birthday rising with group size; ${n} people gives ${fmt(p * 100, 0)} percent`}>
         <Line x1={X(1)} x2={X(70)} y1={Y(0.5)} y2={Y(0.5)} stroke={colors.border} strokeDasharray="4 4" />
         <Path d={pathOf(pts)} stroke={colors.ink} strokeWidth={2} fill="none" />
         <Circle cx={X(n)} cy={Y(p)} r={6} fill={colors.param} />

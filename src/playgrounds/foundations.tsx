@@ -27,7 +27,7 @@ export function StraightLine({ concept }: { concept: Concept }) {
           </View>
         }
       />
-      <Plot title="// fare vs miles" h={H} label={`Straight line with slope ${fmt(m)} and intercept ${fmt(c)}`} legend={[{ color: colors.gradient, text: 'the line' }, { color: colors.param, text: 'your trip' }]}>
+      <Plot title="fare vs miles" h={H} label={`Straight line with slope ${fmt(m)} and intercept ${fmt(c)}`} legend={[{ color: colors.gradient, text: 'the line' }, { color: colors.param, text: 'your trip' }]}>
         <Line x1={X(0)} x2={X(20)} y1={Y(0)} y2={Y(0)} stroke={colors.borderStrong} />
         <Line x1={X(0)} x2={X(0)} y1={Y(0)} y2={Y(60)} stroke={colors.borderStrong} />
         <Path d={pathOf([[X(0), Y(c)], [X(xEnd), Y(m * xEnd + c)]])} stroke={colors.gradient} strokeWidth={2.5} />
@@ -70,7 +70,7 @@ export function Tangent({ concept }: { concept: Concept }) {
           </View>
         }
       />
-      <Plot title="// slope on a curve" h={H} label="A curve with a secant line between two points and the tangent at the first point" legend={[{ color: colors.gradient, text: 'average slope (secant)' }, { color: colors.hyper, text: 'slope at the point' }]}>
+      <Plot title="slope on a curve" h={H} label="A curve with a secant line between two points and the tangent at the first point" legend={[{ color: colors.gradient, text: 'average slope (secant)' }, { color: colors.hyper, text: 'slope at the point' }]}>
         <Path d={curve} stroke={colors.ink} strokeWidth={2} fill="none" />
         <Path d={line(tangent)} stroke={colors.hyper} strokeWidth={1.5} strokeDasharray="5 4" />
         <Path d={line(secant)} stroke={colors.gradient} strokeWidth={2} />
@@ -120,7 +120,7 @@ export function Area() {
           </View>
         }
       />
-      <Plot title="// speed over 10 seconds" h={H} label={`Speed rising to ${top} metres per second, with ${n} rectangles under the line`} legend={[{ color: colors.ink, text: 'speed' }, { color: colors.param, text: 'rectangle estimate' }]}>
+      <Plot title="speed over 10 seconds" h={H} label={`Speed rising to ${top} metres per second, with ${n} rectangles under the line`} legend={[{ color: colors.ink, text: 'speed' }, { color: colors.param, text: 'rectangle estimate' }]}>
         {rects}
         <Path d={pathOf([[X(0), Y(0)], [X(T), Y(top)]])} stroke={colors.ink} strokeWidth={2.5} />
         <Line x1={X(0)} x2={X(T)} y1={Y(0)} y2={Y(0)} stroke={colors.borderStrong} />
@@ -152,7 +152,7 @@ export function Compound({ concept }: { concept: Concept }) {
         formula={concept.formula}
         numbers={<NumLine tokens={[tok(`£${fmt(A)}`), tok(' = '), tok(fmt(P, 0), 'param'), tok(' × ', 'op'), tok(fmt(1 + r / 100, 2), 'hyper'), tok(` ^ ${n}`, 'gradient')]} />}
       />
-      <Plot title="// growth over 30 years" h={H} label="Compound growth curving upwards above a straight line of simple growth" legend={[{ color: colors.hyper, text: 'compound (multiply)' }, { color: colors.muted, text: 'simple (add)', dashed: true }]}>
+      <Plot title="growth over 30 years" h={H} label="Compound growth curving upwards above a straight line of simple growth" legend={[{ color: colors.hyper, text: 'compound (multiply)' }, { color: colors.muted, text: 'simple (add)', dashed: true }]}>
         <Path d={simple} stroke={colors.muted} strokeWidth={1.5} strokeDasharray="5 4" fill="none" />
         <Path d={comp} stroke={colors.hyper} strokeWidth={2.5} fill="none" />
         <Circle cx={X(n)} cy={Y(A)} r={6} fill={colors.param} />
@@ -186,7 +186,7 @@ export function LogScale({ concept }: { concept: Concept }) {
           </View>
         }
       />
-      <Plot title="// a log scale" h={H} label="A number line where each step multiplies by 10">
+      <Plot title="a log scale" h={H} label="A number line where each step multiplies by 10">
         <Line x1={X(-2)} x2={X(6)} y1={60} y2={60} stroke={colors.ink} strokeWidth={2} />
         {ticks.map((k) => (
           <React.Fragment key={k}>
@@ -223,7 +223,7 @@ export function Distance({ concept }: { concept: Concept }) {
           </View>
         }
       />
-      <Plot title="// two routes" h={H} label="Straight-line route and city-grid route between two points" legend={[{ color: colors.param, text: 'as the crow flies' }, { color: colors.hyper, text: 'along the streets' }]}>
+      <Plot title="two routes" h={H} label="Straight-line route and city-grid route between two points" legend={[{ color: colors.param, text: 'as the crow flies' }, { color: colors.hyper, text: 'along the streets' }]}>
         <Path d={pathOf([[X(1), Y(1)], [X(1 + dx), Y(1)], [X(1 + dx), Y(1 + dy)]])} stroke={colors.hyper} strokeWidth={2.5} fill="none" />
         <Path d={pathOf([[X(1), Y(1)], [X(1 + dx), Y(1 + dy)]])} stroke={colors.param} strokeWidth={2.5} />
         <Circle cx={X(1)} cy={Y(1)} r={6} fill={colors.ink} />

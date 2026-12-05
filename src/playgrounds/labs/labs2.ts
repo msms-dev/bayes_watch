@@ -10,7 +10,7 @@ const rad = (d: number) => (d * Math.PI) / 180;
 
 export const labs2: Record<string, LabSpec> = {
   'matrices-data': {
-    title: '// one row of X times the weights',
+    title: 'one row of X times the weights',
     params: [
       { k: 'x1', label: 'tenure (months)', min: 0, max: 36, step: 1, init: 12, role: 'hyper', show: n0 },
       { k: 'x2', label: 'hours last week', min: 0, max: 30, step: 1, init: 5, role: 'hyper', show: n0 },
@@ -23,7 +23,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Each row is multiplied by the same weights. Doing it for every row at once is the matrix product Xw.',
   },
   'matrix-multiplication': {
-    title: '// one entry = row · column',
+    title: 'one entry = row · column',
     params: [
       { k: 'a', label: 'row: a₁', min: -3, max: 3, step: 0.5, init: 2, role: 'hyper', show: n1 },
       { k: 'b', label: 'row: a₂', min: -3, max: 3, step: 0.5, init: 1, role: 'hyper', show: n1 },
@@ -36,7 +36,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Every entry of a matrix product is a dot product: one row of the first matrix with one column of the second.',
   },
   rank: {
-    title: '// near-duplicate features make weights wobble',
+    title: 'near-duplicate features make weights wobble',
     params: [{ k: 'r', label: 'correlation between two features', min: 0, max: 0.99, step: 0.01, init: 0.9, role: 'hyper', show: n2 }],
     numbers: (v) => [['VIF = 1 ÷ (1 − ', 'plain'], [n2(v.r), 'hyper'], ['²) = ', 'plain'], [n1(1 / (1 - v.r * v.r)), 'param']],
     outputs: (v) => [
@@ -47,7 +47,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: (v) => (v.r > 0.95 ? 'The two columns are almost the same direction: the matrix is close to losing rank, and the model can barely tell their weights apart.' : 'As features become more correlated, coefficient uncertainty grows like 1 ÷ (1 − r²). At r = 1 the rank drops and the weights aren’t defined.'),
   },
   projections: {
-    title: '// shadow of b on a line at angle θ',
+    title: 'shadow of b on a line at angle θ',
     params: [
       { k: 't', label: 'line angle θ (degrees)', min: 0, max: 180, step: 5, init: 30, role: 'hyper', show: n0 },
       { k: 'bx', label: 'b across', min: -4, max: 4, step: 0.5, init: 3, role: 'gradient', show: n1 },
@@ -65,7 +65,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: (v) => `The shadow is longest when the line points the same way as b (θ ≈ ${n0((deg(Math.atan2(v.by, v.bx)) + 360) % 180)}°) and zero when they’re perpendicular. Regression projects y onto the space of the features in exactly this way.`,
   },
   svd: {
-    title: '// keeping the top k layers',
+    title: 'keeping the top k layers',
     params: [
       { k: 'k', label: 'layers kept k', min: 1, max: 20, step: 1, init: 3, role: 'hyper', show: n0 },
       { k: 'dec', label: 'how fast singular values fall', min: 0.3, max: 0.95, step: 0.05, init: 0.6, role: 'gradient', show: n2 },
@@ -76,7 +76,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'When singular values fall quickly, a handful of layers capture almost everything. That’s why recommender factors and image compression work.',
   },
   gradient: {
-    title: '// slope of f = x² + 3y²',
+    title: 'slope of f = x² + 3y²',
     params: [
       { k: 'x', label: 'x', min: -3, max: 3, step: 0.1, init: 1, role: 'hyper', show: n1 },
       { k: 'y', label: 'y', min: -3, max: 3, step: 0.1, init: 1, role: 'hyper', show: n1 },
@@ -91,7 +91,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'The y-direction is three times as steep for the same distance, so the gradient leans towards y. At the bottom (0, 0) it’s zero: nowhere left to go downhill.',
   },
   'chain-rule': {
-    title: '// y = (m·x + 1)²',
+    title: 'y = (m·x + 1)²',
     params: [
       { k: 'x', label: 'x', min: -2, max: 2, step: 0.1, init: 1, role: 'hyper', show: n1 },
       { k: 'm', label: 'inner slope m', min: -4, max: 4, step: 0.5, init: 3, role: 'gradient', show: n1 },
@@ -106,7 +106,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'A small nudge in x is scaled by the inner slope, then scaled again by the outer slope. Slopes along a chain multiply, which is all backpropagation does.',
   },
   convexity: {
-    title: '// f(x) = x² + c·sin(3x)',
+    title: 'f(x) = x² + c·sin(3x)',
     params: [
       { k: 'c', label: 'bumpiness c', min: 0, max: 2, step: 0.05, init: 0.1, role: 'hyper', show: n2 },
       { k: 'x', label: 'x', min: -3, max: 3, step: 0.1, init: 1, role: 'gradient', show: n1 },
@@ -121,7 +121,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: (v) => (v.c <= 2 / 9 ? 'Curvature never goes negative, so there’s one valley and gradient descent can’t get stuck.' : 'Past c = 0.22 the curve gains dips. Gradient descent can now settle in a local minimum that isn’t the lowest.'),
   },
   'what-is-learning': {
-    title: '// training vs new-data error as data grows',
+    title: 'training vs new-data error as data grows',
     params: [
       { k: 'n', label: 'training examples n', min: 20, max: 2000, step: 10, init: 200, role: 'hyper', show: n0 },
       { k: 'p', label: 'model parameters p', min: 1, max: 100, step: 1, init: 20, role: 'gradient', show: n0 },
@@ -135,7 +135,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Training error flatters the model; error on new data is what counts. Both converge to the noise level as examples outnumber parameters.',
   },
   'learning-types': {
-    title: '// reinforcement: value of future rewards',
+    title: 'reinforcement: value of future rewards',
     params: [
       { k: 'g', label: 'discount γ', min: 0, max: 0.99, step: 0.01, init: 0.9, role: 'hyper', show: n2 },
       { k: 'T', label: 'steps ahead', min: 1, max: 100, step: 1, init: 20, role: 'gradient', show: n0 },
@@ -146,7 +146,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: (v) => `A reinforcement learner maximises discounted reward. With γ = ${n2(v.g)}, rewards beyond about ${n0(1 / Math.max(0.01, 1 - v.g))} steps barely count.`,
   },
   'features-labels': {
-    title: '// how much a feature can explain',
+    title: 'how much a feature can explain',
     params: [{ k: 'r', label: 'correlation of feature with label', min: 0, max: 1, step: 0.01, init: 0.5, role: 'hyper', show: n2 }],
     numbers: (v) => [['R² = ', 'plain'], [n2(v.r), 'hyper'], ['² = ', 'plain'], [n2(v.r * v.r), 'param']],
     outputs: (v) => [
@@ -157,7 +157,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'A feature with r = 0.5 explains only 25% of the variance. Good features matter more than clever algorithms.',
   },
   'loss-functions': {
-    title: '// best single guess for 2, 3, 4, 5, X',
+    title: 'best single guess for 2, 3, 4, 5, X',
     params: [
       { k: 'out', label: 'the last value X', min: 5, max: 100, step: 1, init: 40, role: 'op', show: n0 },
       { k: 'c', label: 'your guess c', min: 0, max: 50, step: 0.5, init: 4, role: 'hyper', show: n1 },
@@ -176,7 +176,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Push X up: the squared-loss minimum (the mean) chases it, while the absolute-loss minimum (the median) stays at 4.',
   },
   'train-test': {
-    title: '// how precise is a test-set score?',
+    title: 'how precise is a test-set score?',
     params: [
       { k: 'n', label: 'test set size', min: 50, max: 10000, step: 50, init: 500, role: 'hyper', show: n0 },
       { k: 'acc', label: 'accuracy', min: 0.5, max: 0.99, step: 0.01, init: 0.85, role: 'gradient', show: pct },
@@ -187,7 +187,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: (v) => `With ${n0(v.n)} test examples, two models within ${pct(1.96 * Math.sqrt((v.acc * (1 - v.acc)) / v.n), 1)} of each other may not really differ.`,
   },
   regularisation: {
-    title: '// ridge shrinks a weight towards zero',
+    title: 'ridge shrinks a weight towards zero',
     params: [
       { k: 'lam', label: 'penalty λ', min: 0, max: 200, step: 1, init: 20, role: 'hyper', show: n0 },
       { k: 'sxx', label: 'how much data supports it (Σx²)', min: 10, max: 500, step: 10, init: 100, role: 'gradient', show: n0 },
@@ -201,7 +201,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'The penalty acts like extra data saying "the weight is zero". Weights backed by lots of data barely move; weakly supported ones shrink a lot.',
   },
   'curse-dimensionality': {
-    title: '// how wide is a "local" neighbourhood?',
+    title: 'how wide is a "local" neighbourhood?',
     params: [
       { k: 'd', label: 'number of features d', min: 1, max: 100, step: 1, init: 10, role: 'hyper', show: n0 },
       { k: 'f', label: 'share of data to capture', min: 0.01, max: 0.5, step: 0.01, init: 0.1, role: 'gradient', show: pct },
@@ -212,7 +212,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: (v) => `To hold ${pct(v.f)} of the data in ${n0(v.d)} dimensions you need ${pct(v.f ** (1 / v.d))} of every feature’s range. "Nearby" stops meaning anything.`,
   },
   'no-free-lunch': {
-    title: '// two models on two kinds of problem',
+    title: 'two models on two kinds of problem',
     params: [{ k: 'mix', label: 'share of problems that are smooth', min: 0, max: 1, step: 0.05, init: 0.5, role: 'hyper', show: pct }],
     numbers: (v) => [['linear: ', 'plain'], [pct(0.9 * v.mix + 0.6 * (1 - v.mix)), 'gradient'], ['   trees: ', 'plain'], [pct(0.75 * v.mix + 0.75 * (1 - v.mix)), 'param']],
     outputs: (v) => [
@@ -223,7 +223,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Which model wins depends entirely on which problems you face. An illustration with made-up accuracies: there’s no winner across every possible problem.',
   },
   'distribution-shift': {
-    title: '// error when the device mix shifts',
+    title: 'error when the device mix shifts',
     params: [
       { k: 'live', label: 'share of mobile users today', min: 0, max: 1, step: 0.05, init: 0.7, role: 'hyper', show: pct },
       { k: 'em', label: 'model error on mobile', min: 0.02, max: 0.4, step: 0.01, init: 0.2, role: 'op', show: pct },
@@ -238,7 +238,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'The model didn’t change, but the mix did. Reweighting training rows by live share ÷ training share makes validation reflect today.',
   },
   knn: {
-    title: '// choosing k: noise vs blur',
+    title: 'choosing k: noise vs blur',
     params: [
       { k: 'k', label: 'neighbours k', min: 1, max: 50, step: 1, init: 5, role: 'hyper', show: n0 },
       { k: 's', label: 'label noise σ', min: 0.1, max: 2, step: 0.1, init: 1, role: 'op', show: n1 },
@@ -254,7 +254,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: (v) => `Small k copies noisy neighbours; large k averages over points too far away. The best k here is about ${n0(Math.cbrt((v.s * v.s) / (2 * v.c * v.c + 1e-9)))}.`,
   },
   'naive-bayes': {
-    title: '// spam score as suspicious words pile up',
+    title: 'spam score as suspicious words pile up',
     params: [
       { k: 'prior', label: 'prior P(spam)', min: 0.01, max: 0.9, step: 0.01, init: 0.2, role: 'hyper', show: pct },
       { k: 'lr', label: 'each word is this many times likelier in spam', min: 1, max: 20, step: 0.5, init: 10, role: 'gradient', show: n1 },
@@ -269,7 +269,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Naive Bayes treats each word as independent evidence, so likelihood ratios multiply. That’s also why it’s often overconfident: real words aren’t independent.',
   },
   'decision-trees': {
-    title: '// how good is this split?',
+    title: 'how good is this split?',
     params: [
       { k: 'a', label: 'churn rate in the left branch', min: 0, max: 1, step: 0.05, init: 0.8, role: 'hyper', show: pct },
       { k: 'b', label: 'churn rate in the right branch', min: 0, max: 1, step: 0.05, init: 0.2, role: 'gradient', show: pct },
@@ -291,7 +291,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'The more the split separates churners from stayers, the more impurity it removes. The tree tries every split and keeps the best.',
   },
   'random-forests': {
-    title: '// variance of an average of trees',
+    title: 'variance of an average of trees',
     params: [
       { k: 'rho', label: 'correlation between trees ρ', min: 0, max: 1, step: 0.05, init: 0.3, role: 'hyper', show: n2 },
       { k: 'B', label: 'number of trees B', min: 1, max: 500, step: 1, init: 100, role: 'gradient', show: n0 },
@@ -302,7 +302,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Adding trees only removes the second term. The floor is set by how alike the trees are, which is why forests randomise features at each split.',
   },
   'gradient-boosting': {
-    title: '// residual left after m boosting rounds',
+    title: 'residual left after m boosting rounds',
     params: [
       { k: 'eta', label: 'learning rate η', min: 0.01, max: 1, step: 0.01, init: 0.1, role: 'hyper', show: n2 },
       { k: 'f', label: 'share of residual each tree can fit', min: 0.1, max: 1, step: 0.05, init: 0.6, role: 'gradient', show: pct },
@@ -314,7 +314,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Each tree fixes part of what’s left. A small learning rate needs more rounds but takes cautious steps that generalise better; use early stopping on validation data to pick m.',
   },
   'class-imbalance': {
-    title: '// balanced class weights',
+    title: 'balanced class weights',
     params: [{ k: 'p', label: 'share of positives', min: 0.005, max: 0.5, step: 0.005, init: 0.02, role: 'hyper', show: (x) => pct(x, 1) }],
     numbers: (v) => [['positive weight = 1 ÷ (2 × ', 'plain'], [n2(v.p), 'hyper'], [') = ', 'plain'], [n1(1 / (2 * v.p)), 'param']],
     outputs: (v) => [
@@ -326,7 +326,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: (v) => `"Always no" scores ${pct(1 - v.p, 1)} accuracy and catches nothing. Weighting makes each positive count ${n0(1 / (2 * v.p) / (1 / (2 * (1 - v.p))))}× a negative, so both classes matter equally.`,
   },
   baselines: {
-    title: '// skill over "always predict the majority"',
+    title: 'skill over "always predict the majority"',
     params: [
       { k: 'rate', label: 'share of positives', min: 0.01, max: 0.5, step: 0.01, init: 0.05, role: 'hyper', show: pct },
       { k: 'err', label: 'model error rate', min: 0, max: 0.5, step: 0.005, init: 0.04, role: 'gradient', show: (x) => pct(x, 1) },
@@ -341,7 +341,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: (v) => `${pct(1 - v.err, 1)} accuracy sounds great, but the baseline already gets ${pct(1 - v.rate, 1)}. The skill score shows how much of the baseline’s error the model actually removes.`,
   },
   'regression-metrics': {
-    title: '// one big miss among small ones',
+    title: 'one big miss among small ones',
     params: [
       { k: 'E', label: 'size of the big miss', min: 1, max: 50, step: 1, init: 9, role: 'op', show: n0 },
       { k: 'n', label: 'number of predictions', min: 2, max: 50, step: 1, init: 4, role: 'hyper', show: n0 },
@@ -355,7 +355,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'All the other errors are 1. RMSE squares before averaging, so one big miss dominates it; MAE treats every unit of error the same.',
   },
   calibration: {
-    title: '// an overconfident model',
+    title: 'an overconfident model',
     params: [
       { k: 's', label: 'overconfidence (1 = calibrated)', min: 0.5, max: 3, step: 0.1, init: 2, role: 'op', show: n1 },
       { k: 'p', label: 'predicted probability', min: 0.01, max: 0.99, step: 0.01, init: 0.9, role: 'hyper', show: n2 },
@@ -366,7 +366,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: (v) => (v.s > 1.05 ? 'The curve is flatter than the diagonal: when the model says 90%, it happens less often. Platt scaling would fit exactly this curve and undo it.' : v.s < 0.95 ? 'Underconfident: the model hedges towards 50% more than it should.' : 'Calibrated: predicted and observed rates match.'),
   },
   'cross-validation': {
-    title: '// k-fold: data used vs effort',
+    title: 'k-fold: data used vs effort',
     params: [
       { k: 'k', label: 'folds k', min: 2, max: 20, step: 1, init: 5, role: 'hyper', show: n0 },
       { k: 'n', label: 'rows', min: 100, max: 10000, step: 100, init: 1000, role: 'gradient', show: n0 },
@@ -381,7 +381,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'More folds means each model sees more data (less pessimistic estimates) but costs more training runs. 5 or 10 is the usual compromise.',
   },
   'data-leakage': {
-    title: '// a leaked feature inflates validation',
+    title: 'a leaked feature inflates validation',
     params: [
       { k: 'f', label: 'share of validation rows with the leak', min: 0, max: 1, step: 0.05, init: 0.4, role: 'op', show: pct },
       { k: 'a', label: 'honest model accuracy', min: 0.5, max: 0.95, step: 0.01, init: 0.72, role: 'gradient', show: pct },
@@ -395,7 +395,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'The leaked feature (say, a cancellation date) gives the answer away wherever it’s filled in. Validation looks brilliant; live performance doesn’t change.',
   },
   interpretability: {
-    title: '// one feature’s SHAP push',
+    title: 'one feature’s SHAP push',
     params: [
       { k: 'w', label: 'model weight on tenure', min: -0.05, max: 0.05, step: 0.001, init: -0.01, role: 'gradient', show: (x) => x.toFixed(3) },
       { k: 'x', label: 'this user’s tenure (months)', min: 0, max: 48, step: 1, init: 3, role: 'hyper', show: n0 },
@@ -409,7 +409,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'For a linear model, a feature’s SHAP value is its weight times how far this user is from average (here 18 months). It explains the model, not what would happen if tenure changed.',
   },
   'hierarchical-clustering': {
-    title: '// Ward’s cost of merging two clusters',
+    title: 'Ward’s cost of merging two clusters',
     params: [
       { k: 'na', label: 'size of cluster A', min: 1, max: 100, step: 1, init: 10, role: 'hyper', show: n0 },
       { k: 'nb', label: 'size of cluster B', min: 1, max: 100, step: 1, init: 10, role: 'hyper', show: n0 },
@@ -421,7 +421,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Merging is cheap for small, close clusters and expensive for big, distant ones, so Ward’s method builds compact groups and joins the far-apart ones last.',
   },
   dbscan: {
-    title: '// is a point a core point?',
+    title: 'is a point a core point?',
     params: [
       { k: 'eps', label: 'radius ε', min: 0.05, max: 1, step: 0.01, init: 0.3, role: 'hyper', show: n2 },
       { k: 'rho', label: 'points per unit area', min: 5, max: 200, step: 5, init: 40, role: 'gradient', show: n0 },
@@ -436,7 +436,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Neighbour counts grow with the square of ε. Too small and everything is noise; too big and separate clusters merge. One ε can’t suit regions of very different density.',
   },
   'tsne-umap': {
-    title: '// why t-SNE pushes far points further',
+    title: 'why t-SNE pushes far points further',
     params: [{ k: 'd', label: 'distance between two points', min: 0, max: 5, step: 0.1, init: 2, role: 'hyper', show: n1 }],
     numbers: (v) => [['Gaussian ', 'plain'], [n2(Math.exp(-v.d * v.d)), 'gradient'], ['   t-dist ', 'plain'], [n2(1 / (1 + v.d * v.d)), 'param']],
     outputs: (v) => [
@@ -447,7 +447,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'The t-distribution’s heavy tail means moderately distant points must be placed much further apart in 2D to match. Clusters separate clearly, but gaps between them are exaggerated and not to scale.',
   },
   'association-rules': {
-    title: '// support, confidence and lift',
+    title: 'support, confidence and lift',
     params: [
       { k: 'pa', label: 'P(watched A)', min: 0.05, max: 0.8, step: 0.01, init: 0.2, role: 'hyper', show: pct },
       { k: 'pb', label: 'P(watched B)', min: 0.05, max: 0.8, step: 0.01, init: 0.25, role: 'gradient', show: pct },
@@ -469,7 +469,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Confidence can look high just because B is popular. Lift compares with B’s normal rate: above 1 means A viewers really are more likely to watch B.',
   },
   perceptron: {
-    title: '// a perceptron’s decision',
+    title: 'a perceptron’s decision',
     params: [
       { k: 'x1', label: 'input x₁', min: -3, max: 3, step: 0.1, init: 1, role: 'hyper', show: n1 },
       { k: 'w1', label: 'weight w₁', min: -2, max: 2, step: 0.1, init: 1, role: 'gradient', show: n1 },
@@ -484,7 +484,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'A perceptron draws one straight boundary: weights tilt it, the bias shifts it. Anything needing a curved boundary needs more layers.',
   },
   mlp: {
-    title: '// two ReLUs make a bump',
+    title: 'two ReLUs make a bump',
     params: [
       { k: 'c', label: 'bump centre', min: -2, max: 2, step: 0.1, init: 0, role: 'hyper', show: n1 },
       { k: 'w', label: 'bump half-width', min: 0.2, max: 2, step: 0.1, init: 1, role: 'gradient', show: n1 },
@@ -496,7 +496,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Three ReLU neurons combine into a tent-shaped bump you can place anywhere. Add enough bumps and you can trace any curve: the idea behind universal approximation.',
   },
   backprop: {
-    title: '// gradient after passing back through L layers',
+    title: 'gradient after passing back through L layers',
     params: [
       { k: 's', label: 'slope per layer', min: 0.1, max: 1.5, step: 0.05, init: 0.25, role: 'gradient', show: n2 },
       { k: 'L', label: 'layers L', min: 1, max: 30, step: 1, init: 10, role: 'hyper', show: n0 },
@@ -507,7 +507,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: (v) => (v.s < 0.95 ? `Each layer multiplies the gradient by ${n2(v.s)}. Sigmoid’s slope is at most 0.25, so deep sigmoid networks barely train early layers: vanishing gradients.` : v.s > 1.05 ? 'Slopes above 1 make the gradient explode instead. Careful initialisation, normalisation and clipping keep it near 1.' : 'A slope near 1 (like an active ReLU) passes the gradient back intact.'),
   },
   rnns: {
-    title: '// how much of an early word is remembered',
+    title: 'how much of an early word is remembered',
     params: [
       { k: 'f', label: 'share kept per step', min: 0.5, max: 0.99, step: 0.01, init: 0.8, role: 'gradient', show: n2 },
       { k: 'k', label: 'steps later', min: 1, max: 50, step: 1, init: 10, role: 'hyper', show: n0 },
@@ -518,7 +518,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Memory fades geometrically. LSTM forget gates can learn to keep almost everything (close to 1) for long-range dependencies; transformers skip the chain entirely with attention.',
   },
   embeddings: {
-    title: '// cosine similarity of two vectors',
+    title: 'cosine similarity of two vectors',
     params: [
       { k: 't', label: 'angle between them (degrees)', min: 0, max: 180, step: 1, init: 30, role: 'hyper', show: n0 },
       { k: 'L', label: 'length of the second vector', min: 0.2, max: 5, step: 0.1, init: 2, role: 'gradient', show: n1 },
@@ -532,7 +532,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Cosine depends only on direction; the raw dot product also grows with length. That’s why embeddings are usually compared by cosine.',
   },
   transformers: {
-    title: '// attention on the best-matching token',
+    title: 'attention on the best-matching token',
     params: [
       { k: 's', label: 'raw match score of the best token', min: 0, max: 40, step: 0.5, init: 8, role: 'hyper', show: n1 },
       { k: 'd', label: 'vector size d', min: 1, max: 256, step: 1, init: 64, role: 'gradient', show: n0 },
@@ -546,7 +546,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Dot products of long vectors are large. Without dividing by √d, softmax snaps to 100% on one token and gradients vanish; scaling keeps attention soft and trainable.',
   },
   llms: {
-    title: '// temperature and the top token',
+    title: 'temperature and the top token',
     params: [{ k: 'T', label: 'temperature T', min: 0.1, max: 3, step: 0.05, init: 1, role: 'hyper', show: n2 }],
     numbers: (v) => [['P(top) = e^(2/', 'plain'], [n2(v.T), 'hyper'], [') ÷ Σ = ', 'plain'], [pct(soft([2, 1, 0], v.T)[0], 1), 'param']],
     outputs: (v) => {
@@ -561,7 +561,7 @@ export const labs2: Record<string, LabSpec> = {
     insight: () => 'Low temperature makes the model nearly always pick its top word (focused, repetitive). High temperature spreads probability to less likely words (varied, riskier).',
   },
   'generative-models': {
-    title: '// diffusion: how much signal survives the noise',
+    title: 'diffusion: how much signal survives the noise',
     params: [
       { k: 'beta', label: 'noise added per step β', min: 0.001, max: 0.05, step: 0.001, init: 0.01, role: 'hyper', show: (x) => x.toFixed(3) },
       { k: 't', label: 'step t', min: 0, max: 500, step: 5, init: 100, role: 'gradient', show: n0 },

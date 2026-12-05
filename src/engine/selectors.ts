@@ -93,7 +93,7 @@ export function statusCounts(state: AppState, now: number): Record<ConceptStatus
   return out;
 }
 
-export const crumbFor = (c: Concept): string => `atlas / layer ${c.layer.toLowerCase()} / ${c.title.toLowerCase()}`;
+export const crumbFor = (c: Concept): string => `${c.layer} · ${layerById[c.layer]?.title ?? 'Atlas'}`;
 
 export { bands, layerById };
 

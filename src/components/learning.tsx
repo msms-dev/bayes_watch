@@ -184,7 +184,7 @@ export function RatingRow({ memory, now, onRate, chosen }: { memory?: Memory; no
             onPress={() => onRate(r)}
             style={{ flex: 1, minHeight: 56, borderRadius: radius.sm, borderWidth: 1, borderColor: on ? c : colors.border, backgroundColor: on ? c : 'transparent', alignItems: 'center', justifyContent: 'center', gap: 2 }}
           >
-            <Text style={{ fontFamily: fonts.monoBold, fontSize: 13, color: on ? colors.onAccent : c }}>{label}</Text>
+            <Text style={{ fontFamily: fonts.sansSemi, fontSize: 14, color: on ? colors.onAccent : c }}>{label}</Text>
             <Text style={{ fontFamily: fonts.mono, fontSize: 10, color: on ? colors.onAccent : c, opacity: 0.85 }}>{nextLabel(memory, r, now)}</Text>
           </Pressable>
         );
@@ -222,7 +222,7 @@ export function TryItBlock({ tryIt, onSolved }: { tryIt: TryIt; onSolved: () => 
   return (
     <View style={{ gap: 14 }}>
       <Card>
-        <Label>// the setup</Label>
+        <Label>the setup</Label>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
           {tryIt.setup.map((x, i) => (
             <Inset key={i} style={{ flexGrow: 1, minWidth: 96 }}>
@@ -234,7 +234,7 @@ export function TryItBlock({ tryIt, onSolved }: { tryIt: TryIt; onSolved: () => 
         {tryIt.note ? <Soft>{tryIt.note}</Soft> : null}
       </Card>
       <Card>
-        <Label>// {tryIt.worked.title.toLowerCase()}</Label>
+        <Label>{tryIt.worked.title.toLowerCase()}</Label>
         {tryIt.worked.steps.map((st, i) => (
           <View key={i} style={{ flexDirection: 'row', gap: 10 }}>
             <Mono style={{ color: colors.muted, fontSize: 13 }}>{i + 1}.</Mono>
@@ -246,7 +246,7 @@ export function TryItBlock({ tryIt, onSolved }: { tryIt: TryIt; onSolved: () => 
         </Inset>
       </Card>
       <Card tone={colors.accent}>
-        <Label color={colors.accent}>// your turn</Label>
+        <Label color={colors.accent}>your turn</Label>
         <Body style={{ fontSize: 14 }}>{tryIt.yourTurn.prompt}</Body>
         {tryIt.yourTurn.fields.map((f, i) => (
           <View key={i} style={{ gap: 6 }}>

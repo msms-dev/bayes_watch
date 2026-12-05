@@ -42,7 +42,7 @@ export function DotProduct({ concept }: { concept: Concept }) {
           </View>
         }
       />
-      <Plot title="// two arrows" h={H} label={`Two vectors with dot product ${fmt(dot)}`} legend={[{ color: colors.hyper, text: 'a (length 2)' }, { color: colors.gradient, text: 'b' }]}>
+      <Plot title="two arrows" h={H} label={`Two vectors with dot product ${fmt(dot)}`} legend={[{ color: colors.hyper, text: 'a (length 2)' }, { color: colors.gradient, text: 'b' }]}>
         <Line x1={X(-3)} x2={X(3)} y1={Y(0)} y2={Y(0)} stroke={colors.borderStrong} />
         <Line x1={X(0)} x2={X(0)} y1={Y(-3)} y2={Y(3)} stroke={colors.borderStrong} />
         <Arrow id="arr-a" x1={X(0)} y1={Y(0)} x2={X(a[0])} y2={Y(a[1])} color={colors.hyper} />
@@ -103,7 +103,7 @@ export function MatrixTransform() {
           </View>
         }
       />
-      <Plot title="// what the matrix does to a square" h={H} label="Unit square transformed by the matrix, with eigenvector directions" legend={[{ color: colors.muted, text: 'before', dashed: true }, { color: colors.param, text: 'after' }, { color: colors.hyper, text: 'eigenvectors' }]}>
+      <Plot title="what the matrix does to a square" h={H} label="Unit square transformed by the matrix, with eigenvector directions" legend={[{ color: colors.muted, text: 'before', dashed: true }, { color: colors.param, text: 'after' }, { color: colors.hyper, text: 'eigenvectors' }]}>
         <Line x1={X(-4)} x2={X(4)} y1={Y(0)} y2={Y(0)} stroke={colors.borderStrong} />
         <Line x1={X(0)} x2={X(0)} y1={Y(-4)} y2={Y(4)} stroke={colors.borderStrong} />
         {eig

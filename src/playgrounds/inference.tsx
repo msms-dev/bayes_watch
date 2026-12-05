@@ -31,7 +31,7 @@ export function CiCoverage({ concept }: { concept: Concept }) {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers formula={concept.formula} numbers={<NumLine tokens={[tok('SE = √(0.3 × 0.7 / '), tok(String(n), 'hyper'), tok(') = '), tok(fmt(se, 3), 'gradient')]} />} />
-      <Plot title="// 40 polls of the same population" h={H} label={`Forty 95% intervals, ${miss} of which miss the true value`} legend={[{ color: colors.hyper, text: 'true value 30%' }, { color: colors.param, text: 'interval catches it' }, { color: colors.bad, text: 'misses' }]}>
+      <Plot title="40 polls of the same population" h={H} label={`Forty 95% intervals, ${miss} of which miss the true value`} legend={[{ color: colors.hyper, text: 'true value 30%' }, { color: colors.param, text: 'interval catches it' }, { color: colors.bad, text: 'misses' }]}>
         <Line x1={X(p)} x2={X(p)} y1={4} y2={H - 16} stroke={colors.hyper} strokeWidth={1.5} strokeDasharray="4 3" />
         {polls.map((q, i) => {
           const y = 8 + i * ((H - 28) / 40);
@@ -92,7 +92,7 @@ export function AbTest({ concept }: { concept: Concept }) {
         }
       />
       <Plot
-        title="// where z lands"
+        title="where z lands"
         status={pval < 0.05 ? 'SIGNIFICANT' : 'NOT SIGNIFICANT'}
         statusColor={pval < 0.05 ? colors.good : colors.warn}
         h={H}
@@ -141,7 +141,7 @@ export function MultipleTesting({ concept }: { concept: Concept }) {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers formula={concept.formula} numbers={<NumLine tokens={[tok(fmt(fw * 100, 1) + '%', 'param'), tok(' = 1 − ', 'op'), tok(`(1 − ${fmt(alpha)})`, 'hyper'), tok(`^${m}`, 'gradient')]} />} />
-      <Plot title="// chance of at least one false alarm" h={H} label={`With ${m} tests, the chance of a false alarm is ${fmt(fw * 100, 0)} percent`} legend={[{ color: colors.param, text: 'no correction' }, { color: colors.good, text: 'Bonferroni' }]}>
+      <Plot title="chance of at least one false alarm" h={H} label={`With ${m} tests, the chance of a false alarm is ${fmt(fw * 100, 0)} percent`} legend={[{ color: colors.param, text: 'no correction' }, { color: colors.good, text: 'Bonferroni' }]}>
         <Path d={pathOf(pts)} stroke={colors.param} strokeWidth={2.5} fill="none" />
         <Path d={pathOf(bonf)} stroke={colors.good} strokeWidth={2} strokeDasharray="5 4" fill="none" />
         <Circle cx={X(m)} cy={Y(fw)} r={6} fill={colors.param} />

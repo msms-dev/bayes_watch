@@ -16,7 +16,7 @@ export function useConceptParam(): Concept | undefined {
 export function NotFound() {
   return (
     <Screen>
-      <BackHeader crumb="atlas" />
+      <BackHeader crumb="Atlas" />
       <H1>Concept not found</H1>
       <Body>This concept isn't in the syllabus. Head back to the Atlas.</Body>
     </Screen>

@@ -10,7 +10,7 @@ export function SymbolsOrNumbers({ formula, numbers, initial = 'numbers' }: { fo
   return (
     <Card>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
-        <Label>// formula</Label>
+        <Label>formula</Label>
         {formula ? (
           <View style={{ width: 170 }}>
             <Segmented

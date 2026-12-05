@@ -19,7 +19,7 @@ export default function CaseScreen() {
   if (!cf) {
     return (
       <Screen>
-        <BackHeader crumb="cases" />
+        <BackHeader crumb="Cases" />
         <H1>Case not found</H1>
       </Screen>
     );
@@ -46,7 +46,7 @@ export default function CaseScreen() {
         ) : undefined
       }
     >
-      <BackHeader crumb={`cases / ${cf.collection}`} />
+      <BackHeader crumb={`Cases · ${cf.collection}`} />
       <View style={{ gap: 6 }}>
         <Kicker>
           CHAPTER {chapter + 1} OF {cf.chapters.length} · {ch.title.toUpperCase()}
@@ -64,14 +64,14 @@ export default function CaseScreen() {
         })}
       </View>
       <Card>
-        <Label>// the situation</Label>
+        <Label>the situation</Label>
         {ch.situation.map((p, i) => (
           <Body key={i}>{p}</Body>
         ))}
         {ch.visual ? <CaseVisual id={ch.visual} revealed={answered} /> : null}
       </Card>
       <Card tone={colors.accent}>
-        <Label color={colors.accent}>// your call</Label>
+        <Label color={colors.accent}>your call</Label>
         <Body>{ch.question}</Body>
         {shuffled(ch.choices.map((_, i) => i), `${cf.id}:${chapter}`).map((i, pos) => {
           const o = ch.choices[i];
@@ -101,7 +101,7 @@ export default function CaseScreen() {
       {answered ? (
         <>
           <Card>
-            <Label>// takeaway</Label>
+            <Label>takeaway</Label>
             <Body style={{ fontSize: 14, fontFamily: fonts.sansMedium }}>{ch.takeaway}</Body>
           </Card>
           <View style={{ gap: 8 }}>

@@ -43,13 +43,13 @@ export default function LockItIn() {
     >
       {cards.map((card, i) => (
         <Card key={i}>
-          <Label>// {i + 1} · {(card.label ?? 'question').toLowerCase()}</Label>
+          <Label>{i + 1} · {(card.label ?? 'question').toLowerCase()}</Label>
           <McqBlock card={card} onAnswered={(ok) => setResults((r) => ({ ...r, [i]: ok }))} />
         </Card>
       ))}
       {c.explain ? (
         <Card>
-          <Label>// {cards.length + 1} · explain it back</Label>
+          <Label>{cards.length + 1} · explain it back</Label>
           <Body>{c.explain.prompt}</Body>
           <TextInput
             accessibilityLabel={c.explain.prompt}
@@ -72,7 +72,7 @@ export default function LockItIn() {
         </Card>
       ) : null}
       <Card>
-        <Label>// how did that feel?</Label>
+        <Label>how did that feel?</Label>
         <RatingRow memory={rated ? memoryBefore : memory} now={now} onRate={onRate} chosen={rated} />
         <Mono style={{ fontSize: 12, color: colors.muted }}>
           {rated ? `next review in ${ratedLabel} · added to your Gym` : 'your answer sets the next review'}

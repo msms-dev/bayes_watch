@@ -71,7 +71,7 @@ export function Achievement({ title, detail, stats, tone = colors.good }: { titl
         />
       </Svg>
       <Animated.View style={{ flex: 1, gap: 4, opacity: text, transform: [{ translateY: translate }] }}>
-        <Mono style={{ fontSize: 12, color: tone, letterSpacing: 1.2, fontFamily: fonts.monoBold }}>{title.toUpperCase()}</Mono>
+        <Mono style={{ fontSize: 12, color: tone, letterSpacing: 0.8, fontFamily: fonts.sansSemi }}>{title.toUpperCase()}</Mono>
         {detail ? <Body style={{ fontSize: 14 }}>{detail}</Body> : null}
         {stats?.length ? (
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 14, marginTop: 2 }}>

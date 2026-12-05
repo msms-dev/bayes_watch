@@ -30,7 +30,7 @@ function SessionRow({ n, color, title, sub, mins, onPress }: { n: number; color:
         <Body style={{ fontFamily: fonts.sansSemi }}>{title}</Body>
         <Muted>{sub}</Muted>
       </View>
-      <Mono style={{ fontSize: 12, color: colors.muted }}>{mins}</Mono>
+      <Muted>{mins}</Muted>
     </Pressable>
   );
 }
@@ -39,7 +39,7 @@ function DoneToday({ t, goal, onOpen }: { t: TodaySummary; goal: number; onOpen:
   return (
     <Card tone={colors.good}>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-        <Label color={colors.good}>// done today</Label>
+        <Label color={colors.good}>done today</Label>
         <Mono style={{ fontSize: 12, color: colors.muted }}>
           {t.minutes} of {goal} min
         </Mono>
@@ -95,6 +95,7 @@ export default function Home() {
   const { state, now, dismissPointer } = useProgress();
   const router = useRouter();
   const [q, setQ] = useState('');
+  const [searchOpen, setSearchOpen] = useState(false);
   const results = useMemo(() => searchConcepts(q), [q]);
   const activeDays = new Set(Object.keys(state.activity).filter((k) => state.activity[k] > 0));
   const days = streak(activeDays, now);
@@ -120,6 +121,7 @@ export default function Home() {
   const today = todaySummary(state, now);
   const didToday = didSomethingToday(today);
   const work = workPrompts[Math.floor(now / 86400000) % workPrompts.length];
+  const mapRows = bands.map((b) => ({ b, p: bandProgress(state, b.id, now) })).filter((r) => r.p > 0);
   const startHref = due.length ? '/gym' : cont ? `/concept/${cont.id}` : next ? `/concept/${next.id}` : '/atlas';
 
   return (
@@ -129,24 +131,40 @@ export default function Home() {
           <Kicker>{greeting(now)}</Kicker>
           <H1>{didToday ? (today.minutes >= state.settings.goal ? 'Goal met for today' : 'Good progress today') : Object.keys(state.concepts).length ? `Ready for ${state.settings.goal} minutes?` : 'Welcome to Bayes Watch'}</H1>
         </View>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, height: 32, paddingHorizontal: 10, borderWidth: 1, borderColor: colors.border, borderRadius: 8 }}>
-          <FlameIcon color={colors.warn} />
-          <Mono style={{ fontSize: 12, color: colors.warn, fontFamily: fonts.monoBold }}>{days} {days === 1 ? 'day' : 'days'}</Mono>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, height: 36, paddingHorizontal: 10, borderRadius: 18, backgroundColor: colors.surface }}>
+            <FlameIcon color={colors.warn} />
+            <Mono style={{ fontSize: 12, color: colors.warn, fontFamily: fonts.monoBold }}>{days}</Mono>
+          </View>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={searchOpen ? 'Close search' : 'Search concepts'}
+            onPress={() => {
+              if (searchOpen) setQ('');
+              setSearchOpen(!searchOpen);
+            }}
+            style={{ width: 36, height: 36, borderRadius: 18, alignItems: 'center', justifyContent: 'center', backgroundColor: searchOpen ? colors.borderStrong : colors.surface }}
+          >
+            <SearchIcon color={searchOpen ? colors.ink : colors.muted} />
+          </Pressable>
         </View>
       </View>
 
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, height: 46, paddingHorizontal: 12, backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border, borderRadius: radius.md }}>
-        <SearchIcon color={colors.muted} />
-        <TextInput
-          accessibilityLabel="Search concepts"
-          value={q}
-          onChangeText={setQ}
-          placeholder="A concept, or a tool you use (e.g. SHAP)"
-          placeholderTextColor={colors.muted}
-          style={{ flex: 1, color: colors.ink, fontFamily: fonts.sans, fontSize: 15, height: 44 }}
-          returnKeyType="search"
-        />
-      </View>
+      {searchOpen ? (
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, height: 46, paddingHorizontal: 12, backgroundColor: colors.surface, borderRadius: radius.md }}>
+          <SearchIcon color={colors.muted} />
+          <TextInput
+            accessibilityLabel="Search concepts"
+            autoFocus
+            value={q}
+            onChangeText={setQ}
+            placeholder="A concept, or a tool you use (e.g. SHAP)"
+            placeholderTextColor={colors.muted}
+            style={{ flex: 1, color: colors.ink, fontFamily: fonts.sans, fontSize: 15, height: 44 }}
+            returnKeyType="search"
+          />
+        </View>
+      ) : null}
       {q.trim() ? (
         <Card style={{ paddingVertical: 4, gap: 0 }}>
           {results.length === 0 ? (
@@ -177,8 +195,8 @@ export default function Home() {
 
       <Card tone={colors.accent}>
         <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-          <Label color={colors.accent}>{didToday ? '// next session' : "// today's session"}</Label>
-          <Mono style={{ fontSize: 12, color: colors.muted }}>~{state.settings.goal} min</Mono>
+          <Label color={colors.accent}>{didToday ? 'Next session' : "Today's session"}</Label>
+          <Muted>~{state.settings.goal} min</Muted>
         </View>
         {rows.length ? rows : <Muted>All caught up. Open the Atlas to pick something new.</Muted>}
         <Button label={didToday ? 'Start next session →' : 'Start session →'} onPress={() => {
@@ -190,9 +208,9 @@ export default function Home() {
       {fading.length ? (
         <Card>
           <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-            <Label color={colors.warn}>! fading</Label>
+            <Label color={colors.warn}>Fading</Label>
             <Pressable accessibilityRole="button" onPress={() => router.push('/atlas')}>
-              <Mono style={{ fontSize: 12, color: colors.accent }}>see on Atlas →</Mono>
+              <Muted style={{ color: colors.accent }}>See on Atlas →</Muted>
             </Pressable>
           </View>
           {fading.map((c) => {
@@ -211,24 +229,25 @@ export default function Home() {
         </Card>
       ) : null}
 
-      <Card>
-        <Label>// your map so far</Label>
-        {bands.map((b) => {
-          const p = bandProgress(state, b.id, now);
-          return (
-            <View key={b.id} style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-              <Body style={{ width: 96, fontSize: 13 }}>{b.title}</Body>
-              <Bar value={p} color={colors.good} height={8} />
-              <Mono style={{ width: 40, textAlign: 'right', fontSize: 12, color: colors.muted }}>{Math.round(p * 100)}%</Mono>
-            </View>
-          );
-        })}
-      </Card>
+      {mapRows.length ? (
+        <Pressable accessibilityRole="button" onPress={() => router.push('/atlas')}>
+          <Card>
+            <Label>Your map so far</Label>
+            {mapRows.map(({ b, p }) => (
+              <View key={b.id} style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                <Body style={{ width: 96, fontSize: 13 }}>{b.title}</Body>
+                <Bar value={p} color={colors.good} height={6} />
+                <Mono style={{ width: 40, textAlign: 'right', fontSize: 12, color: colors.muted }}>{Math.round(p * 100)}%</Mono>
+              </View>
+            ))}
+          </Card>
+        </Pressable>
+      ) : null}
 
       <Pressable accessibilityRole="button" onPress={() => router.push(`/concept/${work.id}`)}>
         <Card style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <View style={{ flex: 1, gap: 4 }}>
-            <Label>// from your work</Label>
+            <Label>From your work</Label>
             <Body style={{ fontSize: 14 }}>{work.prompt}</Body>
           </View>
           <ChevronIcon color={colors.accent} />

@@ -23,14 +23,14 @@ export default function SeeIt() {
     <StepScreen concept={c} step="see" title={c.title} intro={c.oneLiner} footer={<NextButton concept={c} step="see" onPress={() => completeStep(c.id, 'see')} />}>
       <ConceptVisual id={c.visual} conceptId={c.id} playground={c.playground} hook={c.hook} />
       <Card>
-        <Label>// plain english</Label>
+        <Label>plain english</Label>
         {plain.map((p, i) => (
           <Body key={i}>{p}</Body>
         ))}
       </Card>
       {c.formula ? (
         <Card>
-          <Label>// formula</Label>
+          <Label>formula</Label>
           <FormulaExplorer formula={c.formula} />
         </Card>
       ) : null}
@@ -61,7 +61,7 @@ export default function SeeIt() {
       ) : null}
       {c.inWork ? (
         <Card>
-          <Label>// in your work</Label>
+          <Label>in your work</Label>
           <Body style={{ fontSize: 14 }}>{c.inWork}</Body>
         </Card>
       ) : null}

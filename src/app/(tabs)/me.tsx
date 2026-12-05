@@ -76,7 +76,7 @@ export default function Me() {
       </View>
 
       <Card>
-        <Label>// all {totalConcepts} concepts</Label>
+        <Label>all {totalConcepts} concepts</Label>
         <View style={{ flexDirection: 'row', height: 14, borderRadius: 4, overflow: 'hidden', gap: 2 }}>
           {counts.mastered ? <View style={{ flex: counts.mastered, backgroundColor: colors.good }} /> : null}
           {counts.learning ? <View style={{ flex: counts.learning, backgroundColor: colors.accent }} /> : null}
@@ -93,7 +93,7 @@ export default function Me() {
 
       <Card>
         <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-          <Label>// last 5 weeks</Label>
+          <Label>last 5 weeks</Label>
           <Mono style={{ fontSize: 11, color: colors.muted }}>minutes a day</Mono>
         </View>
         <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
@@ -116,7 +116,7 @@ export default function Me() {
       </Card>
 
       <Card>
-        <Label>// by layer</Label>
+        <Label>by layer</Label>
         {layers.map((l) => {
           const p = layerProgress(state, l.id, now);
           const v = p.total ? p.done / p.total : 0;
@@ -133,7 +133,7 @@ export default function Me() {
       </Card>
 
       <Card style={{ gap: 0 }}>
-        <Label>// settings</Label>
+        <Label>settings</Label>
         <View style={{ gap: 8, paddingVertical: 12, borderBottomWidth: 1, borderBottomColor: colors.border }}>
           <Body style={{ fontSize: 14, fontFamily: fonts.sansMedium }}>Daily goal</Body>
           <Segmented

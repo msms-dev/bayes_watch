@@ -80,7 +80,7 @@ export default function GradientDescent({ concept }: { concept: Concept }) {
         }
       />
       <Plot
-        title="// the loss curve"
+        title="the loss curve"
         status={st.status}
         statusColor={st.color}
         h={H}

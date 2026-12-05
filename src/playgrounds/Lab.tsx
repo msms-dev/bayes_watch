@@ -88,7 +88,7 @@ export function Lab({ concept, spec }: { concept: Concept; spec: LabSpec }) {
         <AxisLabel x={20} y={10} text={spec.chart.yLabel} anchor="start" />
       </Plot>
       <Card>
-        <Label>// result</Label>
+        <Label>result</Label>
         <View style={{ gap: 6 }}>
           {outs.map((o) => (
             <View key={o.label} style={{ flexDirection: 'row', justifyContent: 'space-between', gap: 10 }}>

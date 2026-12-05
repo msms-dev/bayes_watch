@@ -40,7 +40,7 @@ export function Regression({ concept }: { concept: Concept }) {
   return (
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers formula={concept.formula} numbers={<NumLine tokens={[tok('ŷ', 'param'), tok(' = '), tok(fmt(b0, 1), 'hyper'), tok(' + ', 'op'), tok(fmt(b1, 2), 'gradient'), tok(' × size')]} />} />
-      <Plot title="// price vs size" h={H} label={`Best-fit line with slope ${fmt(b1, 2)} through 21 points, residuals drawn`} legend={[{ color: colors.gradient, text: 'least-squares line' }, { color: colors.op, text: 'residuals' }, { color: colors.muted, text: 'true line', dashed: true }]}>
+      <Plot title="price vs size" h={H} label={`Best-fit line with slope ${fmt(b1, 2)} through 21 points, residuals drawn`} legend={[{ color: colors.gradient, text: 'least-squares line' }, { color: colors.op, text: 'residuals' }, { color: colors.muted, text: 'true line', dashed: true }]}>
         <Path d={pathOf([[X(0), Y(50)], [X(11), Y(83)]])} stroke={colors.muted} strokeDasharray="5 4" />
         {data.map(([x, y], i) => (
           <Line key={'r' + i} x1={X(x)} x2={X(x)} y1={Y(cl(y))} y2={Y(cl(b0 + b1 * x))} stroke={colors.op} strokeWidth={1} opacity={0.7} />
@@ -86,7 +86,7 @@ export function Logistic({ concept }: { concept: Concept }) {
           </View>
         }
       />
-      <Plot title="// chance of renewing vs hours watched" h={H} label={`S-shaped curve; at ${fmt(x, 1)} hours the probability is ${fmt(p * 100, 0)} percent`}>
+      <Plot title="chance of renewing vs hours watched" h={H} label={`S-shaped curve; at ${fmt(x, 1)} hours the probability is ${fmt(p * 100, 0)} percent`}>
         <Line x1={X(0)} x2={X(12)} y1={Y(0.5)} y2={Y(0.5)} stroke={colors.border} strokeDasharray="4 4" />
         <Path d={pathOf(curve)} stroke={colors.ink} strokeWidth={2.5} fill="none" />
         <Line x1={X(x)} x2={X(x)} y1={Y(0)} y2={Y(p)} stroke={colors.param} strokeDasharray="3 3" />
@@ -135,7 +135,7 @@ export function DiffInDiff({ concept }: { concept: Concept }) {
           />
         }
       />
-      <Plot title="// subscribers (thousands)" h={H} label="Treated and control lines before and after a launch, with the counterfactual dashed" legend={[{ color: colors.hyper, text: 'treated market' }, { color: colors.gradient, text: 'control market' }, { color: colors.muted, text: 'treated without launch', dashed: true }]}>
+      <Plot title="subscribers (thousands)" h={H} label="Treated and control lines before and after a launch, with the counterfactual dashed" legend={[{ color: colors.hyper, text: 'treated market' }, { color: colors.gradient, text: 'control market' }, { color: colors.muted, text: 'treated without launch', dashed: true }]}>
         <Line x1={X(launch - 0.5)} x2={X(launch - 0.5)} y1={8} y2={H - 14} stroke={colors.op} strokeDasharray="4 4" />
         <AxisLabel x={X(launch - 0.5) + 4} y={20} text="launch" anchor="start" />
         <Path d={line(cf, launch - 1)} stroke={colors.muted} strokeDasharray="5 4" strokeWidth={1.5} fill="none" />
@@ -181,7 +181,7 @@ export function Seasonality() {
     <View style={{ gap: 14 }}>
       <SymbolsOrNumbers numbers={<NumLine tokens={[tok('views = '), tok('trend', 'gradient'), tok(' + ', 'op'), tok('season', 'hyper'), tok(' + ', 'op'), tok('noise', 'param')]} />} />
       <Segmented label="View" value={show} onChange={setShow} options={[{ value: 'total', label: 'What you see' }, { value: 'parts', label: 'The parts' }]} />
-      <Plot title="// daily views over 8 weeks" h={H} label="Daily views combining a trend, a weekend pattern and noise">
+      <Plot title="daily views over 8 weeks" h={H} label="Daily views combining a trend, a weekend pattern and noise">
         {show === 'total' ? (
           <>
             <Path d={pathOf(Array.from({ length: days }, (_, d) => [X(d), Y(Math.max(lo, Math.min(hi, y(d))))]))} stroke={colors.ink} strokeWidth={2} fill="none" />

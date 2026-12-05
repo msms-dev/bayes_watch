@@ -80,7 +80,7 @@ export default function ConceptOverview() {
       {status !== 'new' ? (
         <Card>
           <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-            <Label>// memory</Label>
+            <Label>memory</Label>
             <Mono style={{ fontSize: 11, color: statusColor }}>{statusWord}</Mono>
           </View>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
@@ -91,7 +91,7 @@ export default function ConceptOverview() {
       ) : null}
 
       <Card>
-        <Label>// in your work</Label>
+        <Label>in your work</Label>
         <Body style={{ fontSize: 14 }}>{c.inWork ?? c.why + '.'}</Body>
       </Card>
 

@@ -50,7 +50,7 @@ export const Mono = ({ children, style, numberOfLines }: TxtProps) => (
   </Text>
 );
 export const Kicker = ({ children, style }: TxtProps) => <Text style={[s.kicker, style]}>{children}</Text>;
-/** Mono uppercase section label, e.g. "// formula". */
+/** Small uppercase section label, e.g. "Formula". */
 export const Label = ({ children, style, color }: TxtProps & { color?: string }) => (
   <Text accessibilityRole="header" style={[s.label, color ? { color } : null, style]}>
     {children}
@@ -67,7 +67,7 @@ export function KeyboardDoneBar() {
     <InputAccessoryView nativeID={KEYBOARD_DONE_ID} backgroundColor={colors.surface}>
       <View style={{ flexDirection: 'row', justifyContent: 'flex-end', borderTopWidth: 1, borderTopColor: colors.border, paddingHorizontal: 12 }}>
         <Pressable accessibilityRole="button" accessibilityLabel="Close keyboard" onPress={() => Keyboard.dismiss()} style={{ minHeight: 44, minWidth: 64, alignItems: 'flex-end', justifyContent: 'center' }}>
-          <Text style={{ color: colors.accent, fontFamily: fonts.monoBold, fontSize: 15 }}>Done</Text>
+          <Text style={{ color: colors.accent, fontFamily: fonts.sansSemi, fontSize: 16 }}>Done</Text>
         </Pressable>
       </View>
     </InputAccessoryView>
@@ -192,9 +192,9 @@ export function BackHeader({ crumb, onBack }: { crumb: string; onBack?: () => vo
           <Path d="M15 18l-6-6 6-6" />
         </Svg>
       </Pressable>
-      <Mono style={{ fontSize: 12, color: colors.muted, flex: 1, textAlign: 'center' }} numberOfLines={1}>
+      <Text style={[s.muted, { flex: 1, textAlign: 'center' }]} numberOfLines={1}>
         {crumb}
-      </Mono>
+      </Text>
       <Pressable accessibilityRole="button" accessibilityLabel="Home" onPress={() => router.navigate('/')} style={[s.iconBtn, { alignItems: 'flex-end' }]}>
         <Svg width={22} height={22} viewBox="0 0 24 24" fill="none" stroke={colors.ink} strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round">
           <Path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" />
@@ -306,20 +306,20 @@ export const s = StyleSheet.create({
   body: { fontFamily: fonts.sans, fontSize: 15, lineHeight: 22, color: colors.ink },
   muted: { fontFamily: fonts.sans, fontSize: 13, lineHeight: 19, color: colors.muted },
   mono: { fontFamily: fonts.mono, fontSize: 14, lineHeight: 21, color: colors.ink },
-  kicker: { fontFamily: fonts.monoBold, fontSize: 11, letterSpacing: 1.2, color: colors.accent },
-  label: { fontFamily: fonts.monoBold, fontSize: 12, letterSpacing: 1.2, color: colors.muted, textTransform: 'uppercase' },
+  kicker: { fontFamily: fonts.sansSemi, fontSize: 12, letterSpacing: 0.8, color: colors.accent },
+  label: { fontFamily: fonts.sansSemi, fontSize: 12, letterSpacing: 0.8, color: colors.muted, textTransform: 'uppercase' },
   card: { backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border, borderRadius: radius.md, padding: space.card, gap: 10 },
   inset: { backgroundColor: colors.surfaceInset, borderWidth: 1, borderColor: colors.border, borderRadius: radius.sm, padding: 12, gap: 6 },
   button: { minHeight: 52, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 16 },
   buttonPrimary: { backgroundColor: colors.accent },
   buttonSecondary: { borderWidth: 1, borderColor: colors.border, minHeight: 44, borderRadius: radius.sm },
   buttonGhost: { minHeight: 44 },
-  buttonText: { fontFamily: fonts.monoBold, fontSize: 15 },
+  buttonText: { fontFamily: fonts.sansSemi, fontSize: 16 },
   header: { flexDirection: 'row', alignItems: 'center', height: 44 },
   iconBtn: { width: 44, height: 44, justifyContent: 'center' },
   segmented: { flexDirection: 'row', borderWidth: 1, borderColor: colors.border, borderRadius: radius.sm, overflow: 'hidden' },
   segment: { flex: 1, minHeight: 36, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8 },
-  segmentText: { fontFamily: fonts.monoBold, fontSize: 12 },
+  segmentText: { fontFamily: fonts.sansMedium, fontSize: 13 },
   toggle: { width: 50, height: 30, borderRadius: 15, borderWidth: 1 },
   knob: { position: 'absolute', top: 3, width: 22, height: 22, borderRadius: 11 },
   chip: { paddingHorizontal: 12, paddingVertical: 8, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.border },

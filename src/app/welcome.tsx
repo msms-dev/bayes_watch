@@ -176,14 +176,14 @@ export default function Welcome() {
           <Kicker>4 OF 4 · MAKE IT YOURS</Kicker>
           <H1>A quick setup</H1>
           <Body style={{ color: colors.inkSoft }}>You can change any of this later in Me.</Body>
-          <Label>// daily goal</Label>
+          <Label>daily goal</Label>
           <Segmented
             label="Daily goal"
             value={st.goal}
             onChange={(goal) => updateSettings({ goal })}
             options={[10, 15, 20, 30].map((m) => ({ value: m as 10 | 15 | 20 | 30, label: `${m} min` }))}
           />
-          <Label>// start each concept at</Label>
+          <Label>start each concept at</Label>
           <Segmented
             label="Start each concept at"
             value={st.startAt}
@@ -194,7 +194,7 @@ export default function Welcome() {
             ]}
           />
           <Muted>"Try it" skips straight to the worked example, if you prefer learning by doing.</Muted>
-          <Label>// daily reminder</Label>
+          <Label>daily reminder</Label>
           <Segmented
             label="Daily reminder"
             value={st.reminder}

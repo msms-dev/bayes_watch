@@ -13,7 +13,7 @@ export default function TabLayout() {
         tabBarActiveTintColor: colors.accent,
         tabBarInactiveTintColor: colors.muted,
         tabBarStyle: { backgroundColor: colors.bg, borderTopColor: colors.border },
-        tabBarLabelStyle: { fontFamily: fonts.monoBold, fontSize: 10, letterSpacing: 0.5 },
+        tabBarLabelStyle: { fontFamily: fonts.sansMedium, fontSize: 11 },
         sceneStyle: { backgroundColor: colors.bg },
       }}
     >

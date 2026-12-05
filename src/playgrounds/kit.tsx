@@ -147,7 +147,7 @@ export function Insight({ text, footer }: { text: string; footer?: string }) {
 export function Controls({ children }: { children: React.ReactNode }) {
   return (
     <Card>
-      <Label>// change the numbers</Label>
+      <Label>change the numbers</Label>
       <View style={{ gap: 10 }}>{children}</View>
     </Card>
   );
