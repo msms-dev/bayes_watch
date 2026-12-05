@@ -204,7 +204,7 @@ export const r10b2: Record<string, Rewrite> = {
     },
     detail: {
       mechanics: 'Turn the series into a table. Each row is a date, with features describing what came before, such as past values, rolling averages and the calendar. A model such as boosted trees learns to predict the value from those features.',
-      purpose: 'It uses powerful table-based models for forecasting, including across many series at once.',
+      purpose: 'It uses strong table-based models for forecasting, including across many series at once.',
       steps: ['Create past-value and rolling-average features, using only the past.', 'Add calendar and driver features.', 'Train and test with time-ordered splits.', 'Forecast one step at a time, or with one model per distance ahead.'],
       choices: ['Feed predictions back in step by step, or train a separate model for each distance ahead.'],
       tradeoffs: ["Flexible and scales to many series, but tree models can't forecast beyond the highest values they have seen."],
