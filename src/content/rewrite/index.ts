@@ -7,6 +7,7 @@ import { r2b2 } from './r2b2.ts';
 import { r2c1 } from './r2c1.ts';
 import { r2c2 } from './r2c2.ts';
 import { r2d } from './r2d.ts';
+import { r3a } from './r3a.ts';
 
 /** Rewritten concept text, by concept id (docs/voice.md). Applied over the original content. */
-export const rewrites: Record<string, Rewrite> = { ...r0, ...r1, ...r2a, ...r2b1, ...r2b2, ...r2c1, ...r2c2, ...r2d };
+export const rewrites: Record<string, Rewrite> = { ...r0, ...r1, ...r2a, ...r2b1, ...r2b2, ...r2c1, ...r2c2, ...r2d, ...r3a };
