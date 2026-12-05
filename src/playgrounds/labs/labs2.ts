@@ -132,7 +132,7 @@ export const labs2: Record<string, LabSpec> = {
       { label: 'new-data error (× noise)', value: 1 + v.p / v.n, dp: 3, role: 'param' },
     ],
     chart: { x: 'n', xLabel: 'examples', yLabel: 'error ÷ noise', series: [{ label: 'new data', role: 'param', y: (n, v) => 1 + v.p / n }, { label: 'training', role: 'gradient', dashed: true, y: (n, v) => Math.max(0, 1 - v.p / n) }], yMin: 0, yMax: 2 },
-    insight: () => 'Training error flatters the model; error on new data is what counts. Both converge to the noise level as examples outnumber parameters.',
+    insight: () => 'Training error flatters the model. Error on new data is what counts. Both converge to the noise level as examples outnumber parameters.',
   },
   'learning-types': {
     title: 'reinforcement: value of future rewards',
@@ -198,7 +198,7 @@ export const labs2: Record<string, LabSpec> = {
       { label: 'shrunk by', value: (v.lam / (v.sxx + v.lam)) * 100, dp: 0, suffix: '%' },
     ],
     chart: { x: 'lam', xLabel: 'λ', yLabel: 'weight', series: [{ label: 'ridge weight', role: 'param', y: (l, v) => (2 * v.sxx) / (v.sxx + l) }], yMin: 0, yMax: 2.2, ref: { y: 2, label: 'least squares' } },
-    insight: () => 'The penalty acts like extra data saying "the weight is zero". Weights backed by lots of data barely move; weakly supported ones shrink a lot.',
+    insight: () => 'The penalty acts like extra data saying "the weight is zero". Weights backed by lots of data barely move. Weakly supported ones shrink a lot.',
   },
   'curse-dimensionality': {
     title: 'how wide is a "local" neighbourhood?',
@@ -251,7 +251,7 @@ export const labs2: Record<string, LabSpec> = {
       { label: 'total', value: (v.s * v.s) / v.k + (v.c * v.k) ** 2, dp: 3, role: 'param' },
     ],
     chart: { x: 'k', xLabel: 'k', yLabel: 'error', series: [{ label: 'total', role: 'param', y: (k, v) => (v.s * v.s) / k + (v.c * k) ** 2 }, { label: 'variance', role: 'op', dashed: true, y: (k, v) => (v.s * v.s) / k }], yMin: 0, yMax: 2 },
-    insight: (v) => `Small k copies noisy neighbours; large k averages over points too far away. The best k here is about ${n0(Math.cbrt((v.s * v.s) / (2 * v.c * v.c + 1e-9)))}.`,
+    insight: (v) => `Small k copies noisy neighbours. Large k averages over points too far away. The best k here is about ${n0(Math.cbrt((v.s * v.s) / (2 * v.c * v.c + 1e-9)))}.`,
   },
   'naive-bayes': {
     title: 'spam score as suspicious words pile up',
@@ -311,7 +311,7 @@ export const labs2: Record<string, LabSpec> = {
     numbers: (v) => [['left = (1 − ', 'plain'], [n2(v.eta), 'hyper'], ['×', 'op'], [n2(v.f), 'gradient'], [')^', 'plain'], [n0(v.m), 'op'], [' = ', 'plain'], [pct((1 - v.eta * v.f) ** v.m, 1), 'param']],
     outputs: (v) => [{ label: 'training residual left', value: (1 - v.eta * v.f) ** v.m * 100, dp: 1, suffix: '%', role: 'param' }],
     chart: { x: 'm', xLabel: 'rounds', yLabel: 'residual left', series: [{ label: 'remaining', role: 'param', y: (m, v) => (1 - v.eta * v.f) ** m }], yMin: 0, yMax: 1 },
-    insight: () => 'Each tree fixes part of what’s left. A small learning rate needs more rounds but takes cautious steps that generalise better; use early stopping on validation data to pick m.',
+    insight: () => 'Each tree fixes part of what’s left. A small learning rate needs more rounds but takes cautious steps that generalise better. Use early stopping on validation data to pick m.',
   },
   'class-imbalance': {
     title: 'balanced class weights',
@@ -352,7 +352,7 @@ export const labs2: Record<string, LabSpec> = {
       { label: 'RMSE', value: Math.sqrt((v.n - 1 + v.E * v.E) / v.n), dp: 2, role: 'param' },
     ],
     chart: { x: 'E', xLabel: 'big miss', yLabel: 'error', series: [{ label: 'RMSE', role: 'param', y: (E, v) => Math.sqrt((v.n - 1 + E * E) / v.n) }, { label: 'MAE', role: 'gradient', dashed: true, y: (E, v) => (v.n - 1 + E) / v.n }], yMin: 0 },
-    insight: () => 'All the other errors are 1. RMSE squares before averaging, so one big miss dominates it; MAE treats every unit of error the same.',
+    insight: () => 'All the other errors are 1. RMSE squares before averaging, so one big miss dominates it. MAE treats every unit of error the same.',
   },
   calibration: {
     title: 'an overconfident model',
@@ -392,7 +392,7 @@ export const labs2: Record<string, LabSpec> = {
       { label: 'live accuracy (no leak)', value: v.a * 100, dp: 1, suffix: '%', role: 'gradient' },
     ],
     chart: { x: 'f', xLabel: 'rows with the leak', yLabel: 'accuracy', series: [{ label: 'validation', role: 'param', y: (f, v) => f + (1 - f) * v.a }, { label: 'live', role: 'gradient', dashed: true, y: (_f, v) => v.a }], yMin: 0.5, yMax: 1 },
-    insight: () => 'The leaked feature (say, a cancellation date) gives the answer away wherever it’s filled in. Validation looks brilliant; live performance doesn’t change.',
+    insight: () => 'The leaked feature (say, a cancellation date) gives the answer away wherever it’s filled in. Validation looks brilliant. Live performance doesn’t change.',
   },
   interpretability: {
     title: 'one feature’s SHAP push',
@@ -433,7 +433,7 @@ export const labs2: Record<string, LabSpec> = {
       { label: 'typical point is core?', value: v.rho * Math.PI * v.eps * v.eps >= v.m ? 1 : 0, dp: 0, suffix: v.rho * Math.PI * v.eps * v.eps >= v.m ? ' (yes)' : ' (no: noise)' },
     ],
     chart: { x: 'eps', xLabel: 'ε', yLabel: 'neighbours', series: [{ label: 'expected neighbours', role: 'param', y: (e, v) => v.rho * Math.PI * e * e }], yMin: 0, ref: { y: (v) => v.m, label: 'm' } },
-    insight: () => 'Neighbour counts grow with the square of ε. Too small and everything is noise; too big and separate clusters merge. One ε can’t suit regions of very different density.',
+    insight: () => 'Neighbour counts grow with the square of ε. Too small and everything is noise. Too big and separate clusters merge. One ε can’t suit regions of very different density.',
   },
   'tsne-umap': {
     title: 'why t-SNE pushes far points further',
@@ -515,7 +515,7 @@ export const labs2: Record<string, LabSpec> = {
     numbers: (v) => [['memory = ', 'plain'], [n2(v.f), 'gradient'], ['^', 'op'], [n0(v.k), 'hyper'], [' = ', 'plain'], [pct(v.f ** v.k, 1), 'param']],
     outputs: (v) => [{ label: 'influence left', value: v.f ** v.k * 100, dp: 2, suffix: '%', role: 'param' }],
     chart: { x: 'k', xLabel: 'steps later', yLabel: 'memory', series: [{ label: 'share remembered', role: 'param', y: (k, v) => v.f ** k }], yMin: 0, yMax: 1 },
-    insight: () => 'Memory fades geometrically. LSTM forget gates can learn to keep almost everything (close to 1) for long-range dependencies; transformers skip the chain entirely with attention.',
+    insight: () => 'Memory fades geometrically. LSTM forget gates can learn to keep almost everything (close to 1) for long-range dependencies. Transformers skip the chain entirely with attention.',
   },
   embeddings: {
     title: 'cosine similarity of two vectors',
@@ -529,7 +529,7 @@ export const labs2: Record<string, LabSpec> = {
       { label: 'dot product (length 1 × L)', value: v.L * Math.cos(rad(v.t)), dp: 3, role: 'gradient' },
     ],
     chart: { x: 't', xLabel: 'angle', yLabel: 'similarity', series: [{ label: 'cosine', role: 'param', y: (t) => Math.cos(rad(t)) }], yMin: -1, yMax: 1, ref: { y: 0, label: 'unrelated' } },
-    insight: () => 'Cosine depends only on direction; the raw dot product also grows with length. That’s why embeddings are usually compared by cosine.',
+    insight: () => 'Cosine depends only on direction. The raw dot product also grows with length. That’s why embeddings are usually compared by cosine.',
   },
   transformers: {
     title: 'attention on the best-matching token',
@@ -543,7 +543,7 @@ export const labs2: Record<string, LabSpec> = {
       { label: 'without dividing by √d', value: att(v.s, 1) * 100, dp: 1, suffix: '%', role: 'op' },
     ],
     chart: { x: 's', xLabel: 'raw score', yLabel: 'attention', series: [{ label: 'scaled', role: 'param', y: (s, v) => att(s, v.d) }, { label: 'unscaled', role: 'op', dashed: true, y: (s) => att(s, 1) }], yMin: 0, yMax: 1 },
-    insight: () => 'Dot products of long vectors are large. Without dividing by √d, softmax snaps to 100% on one token and gradients vanish; scaling keeps attention soft and trainable.',
+    insight: () => 'Dot products of long vectors are large. Without dividing by √d, softmax snaps to 100% on one token and gradients vanish. Scaling keeps attention soft and trainable.',
   },
   llms: {
     title: 'temperature and the top token',

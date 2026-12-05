@@ -30,7 +30,7 @@ export const labs3: Record<string, LabSpec> = {
       { label: 'ATT (those who opted in)', value: att(v.ph, v.eh), dp: 2, role: 'hyper' },
     ],
     chart: { x: 'ph', xLabel: 'opt-in rate, high-benefit', yLabel: 'effect', series: [{ label: 'ATT', role: 'hyper', y: (p, v) => att(p, v.eh) }, { label: 'ATE', role: 'param', dashed: true, y: (_p, v) => 0.3 * v.eh + 1.4 }], yMin: 0 },
-    insight: () => '30% of users are high-benefit; the rest gain 2 and opt in 20% of the time. When high-benefit users opt in more, the effect on the treated (ATT) exceeds the effect if you rolled it out to everyone (ATE).',
+    insight: () => '30% of users are high-benefit. The rest gain 2 and opt in 20% of the time. When high-benefit users opt in more, the effect on the treated (ATT) exceeds the effect if you rolled it out to everyone (ATE).',
   },
   dags: {
     title: 'a confounder biases the raw slope',
@@ -61,7 +61,7 @@ export const labs3: Record<string, LabSpec> = {
       { label: 'truth', value: v.tau, dp: 1, role: 'param' },
     ],
     chart: { x: 'bu', xLabel: 'unmeasured bias', yLabel: 'estimate', series: [{ label: 'matched', role: 'gradient', y: (u, v) => v.tau + u }, { label: 'naive', role: 'plain', dashed: true, y: (u, v) => v.tau + v.bx + u }] },
-    insight: () => 'Matching on the propensity score removes the bias from everything you measured. Whatever you didn’t measure is still there; run a sensitivity analysis.',
+    insight: () => 'Matching on the propensity score removes the bias from everything you measured. Whatever you didn’t measure is still there. Run a sensitivity analysis.',
   },
   cem: {
     title: 'combining bucket comparisons',
@@ -220,7 +220,7 @@ export const labs3: Record<string, LabSpec> = {
     numbers: (v) => [['ŷ = 100 + ', 'plain'], [n2(v.phi), 'hyper'], ['^', 'op'], [n0(v.h), 'op'], [' × (', 'plain'], [n0(v.y), 'gradient'], [' − 100) = ', 'plain'], [n1(100 + v.phi ** v.h * (v.y - 100)), 'param']],
     outputs: (v) => [{ label: `forecast ${n0(v.h)} steps ahead`, value: 100 + v.phi ** v.h * (v.y - 100), dp: 1, role: 'param' }],
     chart: { x: 'h', xLabel: 'steps ahead', yLabel: 'forecast', series: [{ label: 'forecast', role: 'param', y: (h, v) => 100 + v.phi ** Math.round(h) * (v.y - 100) }], yMin: 50, yMax: 150, ref: { y: 100, label: 'mean' } },
-    insight: (v) => (v.phi < 0 ? 'Negative φ makes forecasts zig-zag around the mean while shrinking.' : `Each step keeps ${pct(v.phi)} of today’s distance from the mean. High φ means long memory; low φ snaps back fast.`),
+    insight: (v) => (v.phi < 0 ? 'Negative φ makes forecasts zig-zag around the mean while shrinking.' : `Each step keeps ${pct(v.phi)} of today’s distance from the mean. High φ means long memory. Low φ snaps back fast.`),
   },
   'ml-forecasting': {
     title: 'feeding predictions back in (recursive forecasting)',
@@ -259,7 +259,7 @@ export const labs3: Record<string, LabSpec> = {
       { label: 'if errors were independent', value: Math.sqrt(v.k), dp: 2 },
     ],
     chart: { x: 'rho', xLabel: 'error correlation', yLabel: 'SD of total', series: [{ label: 'bottom-up error', role: 'param', y: (r, v) => sdSum(v.k, r) }], yMin: 0 },
-    insight: () => 'Independent errors partly cancel when added; correlated ones (a missed holiday effect hits every title) pile up. Reconciliation uses the top-level forecast to catch these shared errors.',
+    insight: () => 'Independent errors partly cancel when added. Correlated ones (a missed holiday effect hits every title) pile up. Reconciliation uses the top-level forecast to catch these shared errors.',
   },
   'probabilistic-forecasts': {
     title: 'prediction interval width',
@@ -330,7 +330,7 @@ export const labs3: Record<string, LabSpec> = {
     numbers: (v) => [['loss = ', 'plain'], [v.f >= 100 ? n2(1 - v.q) : n2(v.q), 'hyper'], [' × |100 − ', 'plain'], [n0(v.f), 'gradient'], ['| = ', 'plain'], [n1(pin(v.q, v.f)), 'param']],
     outputs: (v) => [{ label: 'pinball loss', value: pin(v.q, v.f), dp: 2, role: 'param' }],
     chart: { x: 'f', xLabel: 'forecast', yLabel: 'loss', series: [{ label: 'pinball loss', role: 'param', y: (f, v) => pin(v.q, f) }], yMin: 0 },
-    insight: (v) => `For the ${n0(v.q * 100)}th percentile, forecasting too low costs ${n2(v.q / (1 - v.q))}× as much as too high, so the loss pushes the forecast up to where ${pct(v.q)} of outcomes fall below it.`,
+    insight: (v) => `For the ${n0(v.q * 100)}th percentile, forecasting too low costs ${n2(v.q / (1 - v.q))}× as much as too high. So the loss pushes the forecast up to where ${pct(v.q)} of outcomes fall below it.`,
   },
   mcmc: {
     title: 'proposal size vs acceptance rate',
@@ -372,7 +372,7 @@ export const labs3: Record<string, LabSpec> = {
     numbers: (v) => [['bonus = √(2 ln ', 'plain'], [n0(v.t), 'hyper'], [' ÷ ', 'op'], [n0(v.n), 'gradient'], [') = ', 'plain'], [n2(Math.sqrt((2 * Math.log(v.t)) / v.n)), 'param']],
     outputs: (v) => [{ label: 'optimism added to this option’s estimate', value: Math.sqrt((2 * Math.log(v.t)) / v.n), dp: 3, role: 'param' }],
     chart: { x: 'n', xLabel: 'plays of this option', yLabel: 'bonus', series: [{ label: 'exploration bonus', role: 'param', y: (n, v) => Math.sqrt((2 * Math.log(v.t)) / n) }], yMin: 0, yMax: 1.5 },
-    insight: () => 'Rarely tried options get a big bonus, so they get explored; the bonus fades as evidence builds. A clearly worse option stops being chosen once its bonus can’t close the gap.',
+    insight: () => 'Rarely tried options get a big bonus, so they get explored. The bonus fades as evidence builds. A clearly worse option stops being chosen once its bonus can’t close the gap.',
   },
   'nlp-basics': {
     title: 'TF-IDF of a word',
@@ -383,7 +383,7 @@ export const labs3: Record<string, LabSpec> = {
     numbers: (v) => [[n0(v.tf), 'hyper'], [' × log₁₀(1,000 ÷ ', 'plain'], [n0(v.df), 'gradient'], [') = ', 'plain'], [n2(v.tf * Math.log10(1000 / v.df)), 'param']],
     outputs: (v) => [{ label: 'TF-IDF weight', value: v.tf * Math.log10(1000 / v.df), dp: 2, role: 'param' }],
     chart: { x: 'df', xLabel: 'reviews containing the word', yLabel: 'weight', series: [{ label: 'TF-IDF', role: 'param', y: (d, v) => v.tf * Math.log10(1000 / d) }], yMin: 0 },
-    insight: () => 'Rare words that appear repeatedly in a review get high weights; words found everywhere score zero, however often they appear.',
+    insight: () => 'Rare words that appear repeatedly in a review get high weights. Words found everywhere score zero, however often they appear.',
   },
   'survival-analysis': {
     title: 'share still subscribed under a constant hazard',

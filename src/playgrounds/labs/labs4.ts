@@ -117,7 +117,7 @@ export const labs4: Record<string, LabSpec> = {
     numbers: (v) => [['PSI = ', 'plain'], [n2(psi(v.a, v.e)), 'param']],
     outputs: (v) => [{ label: 'PSI', value: psi(v.a, v.e), dp: 3, role: 'param' }],
     chart: { x: 'a', xLabel: 'today’s share', yLabel: 'PSI', series: [{ label: 'PSI', role: 'param', y: (a, v) => psi(a, v.e) }], yMin: 0, yMax: 1, ref: { y: 0.25, label: 'investigate' } },
-    insight: (v) => (psi(v.a, v.e) < 0.1 ? 'Below 0.1: stable.' : psi(v.a, v.e) < 0.25 ? 'Between 0.1 and 0.25: worth watching.' : 'Above 0.25: the inputs have shifted a lot; check the model’s live performance.'),
+    insight: (v) => (psi(v.a, v.e) < 0.1 ? 'Below 0.1: stable.' : psi(v.a, v.e) < 0.25 ? 'Between 0.1 and 0.25: worth watching.' : 'Above 0.25: the inputs have shifted a lot. Check the model’s live performance.'),
   },
   fairness: {
     title: 'selection rates for two groups',
@@ -231,7 +231,7 @@ export const labs4: Record<string, LabSpec> = {
     numbers: (v) => [['run time ∝ max(1/', 'plain'], [n0(v.w), 'hyper'], [', ', 'plain'], [n2(v.hot), 'op'], [') = ', 'plain'], [n2(Math.max(1 / v.w, v.hot) * v.w), 'param'], ['× ideal', 'plain']],
     outputs: (v) => [{ label: 'slower than a perfect split by', value: Math.max(1 / v.w, v.hot) * v.w, dp: 1, suffix: '×', role: 'param' }],
     chart: { x: 'w', xLabel: 'workers', yLabel: 'slowdown', series: [{ label: 'vs perfect split', role: 'param', y: (w, v) => Math.max(1 / w, v.hot) * w }], yMin: 0 },
-    insight: () => 'One worker gets the whole hot key while others finish and wait. Adding workers doesn’t help; salting the hot key into several sub-keys does.',
+    insight: () => 'One worker gets the whole hot key while others finish and wait. Adding workers doesn’t help. Salting the hot key into several sub-keys does.',
   },
   reproducibility: {
     title: 'how many runs differ without a fixed seed?',
@@ -301,7 +301,7 @@ export const labs4: Record<string, LabSpec> = {
       { label: 'best interval √(2C/d) (weeks)', value: Math.sqrt((2 * v.C) / v.d), dp: 1, role: 'gradient' },
     ],
     chart: { x: 'T', xLabel: 'weeks between retrains', yLabel: 'weekly cost', series: [{ label: 'total', role: 'param', y: (T, v) => v.C / T + (v.d * T) / 2 }], yMin: 0 },
-    insight: () => 'Retraining often costs effort; retraining rarely lets performance decay. The sweet spot balances the two. Faster drift means retrain more often.',
+    insight: () => 'Retraining often costs effort. Retraining rarely lets performance decay. The sweet spot balances the two. Faster drift means retrain more often.',
   },
   'cost-latency': {
     title: 'cost per correct answer',

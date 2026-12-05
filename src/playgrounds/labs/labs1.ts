@@ -198,7 +198,7 @@ export const labs1: Record<string, LabSpec> = {
       { label: 'conditional P(mobile | converted)', value: v.mc / Math.max(1, v.mc + v.dc), dp: 3 },
     ],
     chart: { x: 'mc', xLabel: 'mobile & converted', yLabel: 'probability', series: [{ label: 'P(conv | mobile)', role: 'gradient', y: (m, v) => m / v.mob }, { label: 'P(mobile | conv)', role: 'plain', dashed: true, y: (m, v) => m / Math.max(1, m + v.dc) }], yMin: 0, yMax: 1 },
-    insight: () => 'Same cell, different denominators. Dividing by the mobile row answers one question; dividing by the converted column answers a completely different one.',
+    insight: () => 'Same cell, different denominators. Dividing by the mobile row answers one question. Dividing by the converted column answers a completely different one.',
   },
   'sample-spaces': {
     title: 'two dice: chance of each total',
@@ -210,7 +210,7 @@ export const labs1: Record<string, LabSpec> = {
       { label: 'if totals were equally likely (wrong)', value: 100 / 11, dp: 1, suffix: '%', role: 'op' },
     ],
     chart: { x: 't', xLabel: 'total', yLabel: 'probability', series: [{ label: 'correct', role: 'gradient', y: (t) => (6 - Math.abs(Math.round(t) - 7)) / 36 }, { label: '1/11 (wrong)', role: 'op', dashed: true, y: () => 1 / 11 }], yMin: 0, yMax: 0.2 },
-    insight: (v) => `There are 36 equally likely ordered pairs, and ${n0(6 - Math.abs(v.t - 7))} of them make ${n0(v.t)}. Totals aren’t equally likely; ordered pairs are.`,
+    insight: (v) => `There are 36 equally likely ordered pairs, and ${n0(6 - Math.abs(v.t - 7))} of them make ${n0(v.t)}. Totals aren’t equally likely. Ordered pairs are.`,
   },
   'inverse-conditional': {
     title: 'P(hit | big budget) from P(big | hit)',
@@ -328,7 +328,7 @@ export const labs1: Record<string, LabSpec> = {
       { label: 'over 1,000 plays (£)', value: (v.p * v.win - v.cost) * 1000, dp: 0 },
     ],
     chart: { x: 'p', xLabel: 'chance of winning', yLabel: 'expected gain', series: [{ label: 'E[gain]', role: 'param', y: (p, v) => p * v.win - v.cost }], ref: { y: 0, label: 'break even' } },
-    insight: (v) => (v.p * v.win - v.cost >= 0 ? `On average you gain £${n2(v.p * v.win - v.cost)} per play. Any single play is still a gamble; the average only shows up over many.` : `On average you lose £${n2(v.cost - v.p * v.win)} per play. Break-even needs a win chance of ${pct(v.cost / Math.max(1e-9, v.win))}.`),
+    insight: (v) => (v.p * v.win - v.cost >= 0 ? `On average you gain £${n2(v.p * v.win - v.cost)} per play. Any single play is still a gamble. The average only shows up over many.` : `On average you lose £${n2(v.cost - v.p * v.win)} per play. Break-even needs a win chance of ${pct(v.cost / Math.max(1e-9, v.win))}.`),
   },
   'variance-rv': {
     title: 'spread of aX + b',
@@ -424,7 +424,7 @@ export const labs1: Record<string, LabSpec> = {
     numbers: (v) => [['50 + ', 'plain'], [n2(v.r), 'gradient'], [' × (', 'plain'], [n0(v.x), 'hyper'], [' − 50) = ', 'plain'], [n1(50 + v.r * (v.x - 50)), 'param']],
     outputs: (v) => [{ label: 'expected season two', value: 50 + v.r * (v.x - 50), dp: 1, role: 'param' }],
     chart: { x: 'x', xLabel: 'season one', yLabel: 'expected season two', series: [{ label: 'prediction', role: 'param', y: (x, v) => 50 + v.r * (x - 50) }, { label: 'no regression (r = 1)', role: 'plain', dashed: true, y: (x) => x }], yMin: 0, yMax: 100 },
-    insight: (v) => `Only the skill share (${pct(v.r)}) of an extreme result carries over; the luck doesn’t repeat. A "slump" from ${n0(v.x)} to ${n0(50 + v.r * (v.x - 50))} needs no explanation.`,
+    insight: (v) => `Only the skill share (${pct(v.r)}) of an extreme result carries over. The luck doesn’t repeat. A "slump" from ${n0(v.x)} to ${n0(50 + v.r * (v.x - 50))} needs no explanation.`,
   },
   'markov-chains': {
     title: 'watching ↔ left, step by step',
