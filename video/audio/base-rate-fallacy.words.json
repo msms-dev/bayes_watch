@@ -1,0 +1,1132 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 81.967,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Everyday example",
+   "start": 12.701
+  },
+  {
+   "title": "3 · Build: the real case",
+   "start": 21.85
+  },
+  {
+   "title": "4 · Build: the false alarms",
+   "start": 24.636
+  },
+  {
+   "title": "5 · Build: count the positives",
+   "start": 39.067
+  },
+  {
+   "title": "6 · Name it",
+   "start": 48.321
+  },
+  {
+   "title": "7 · Payoff",
+   "start": 71.053
+  }
+ ],
+ "words": [
+  {
+   "text": "A",
+   "start": 0,
+   "end": 0.093
+  },
+  {
+   "text": "test",
+   "start": 0.186,
+   "end": 0.464
+  },
+  {
+   "text": "is",
+   "start": 0.522,
+   "end": 0.615
+  },
+  {
+   "text": "ninety-nine",
+   "start": 0.697,
+   "end": 1.161
+  },
+  {
+   "text": "percent",
+   "start": 1.184,
+   "end": 1.44
+  },
+  {
+   "text": "accurate.",
+   "start": 1.486,
+   "end": 2.055
+  },
+  {
+   "text": "It",
+   "start": 2.392,
+   "end": 2.531
+  },
+  {
+   "text": "says",
+   "start": 2.577,
+   "end": 2.798
+  },
+  {
+   "text": "you",
+   "start": 2.879,
+   "end": 2.995
+  },
+  {
+   "text": "have",
+   "start": 3.077,
+   "end": 3.228
+  },
+  {
+   "text": "a",
+   "start": 3.251,
+   "end": 3.286
+  },
+  {
+   "text": "rare",
+   "start": 3.367,
+   "end": 3.553
+  },
+  {
+   "text": "disease.",
+   "start": 3.599,
+   "end": 4.284
+  },
+  {
+   "text": "So",
+   "start": 4.911,
+   "end": 5.05
+  },
+  {
+   "text": "what",
+   "start": 5.108,
+   "end": 5.236
+  },
+  {
+   "text": "are",
+   "start": 5.259,
+   "end": 5.329
+  },
+  {
+   "text": "the",
+   "start": 5.352,
+   "end": 5.422
+  },
+  {
+   "text": "chances",
+   "start": 5.457,
+   "end": 5.817
+  },
+  {
+   "text": "you",
+   "start": 5.886,
+   "end": 5.991
+  },
+  {
+   "text": "actually",
+   "start": 6.107,
+   "end": 6.525
+  },
+  {
+   "text": "have",
+   "start": 6.583,
+   "end": 6.769
+  },
+  {
+   "text": "it?",
+   "start": 6.803,
+   "end": 7.047
+  },
+  {
+   "text": "Most",
+   "start": 7.883,
+   "end": 8.115
+  },
+  {
+   "text": "people",
+   "start": 8.15,
+   "end": 8.394
+  },
+  {
+   "text": "say",
+   "start": 8.429,
+   "end": 8.661
+  },
+  {
+   "text": "ninety-nine",
+   "start": 8.789,
+   "end": 9.311
+  },
+  {
+   "text": "percent.",
+   "start": 9.346,
+   "end": 9.903
+  },
+  {
+   "text": "The",
+   "start": 10.298,
+   "end": 10.426
+  },
+  {
+   "text": "real",
+   "start": 10.472,
+   "end": 10.658
+  },
+  {
+   "text": "answer",
+   "start": 10.716,
+   "end": 11.041
+  },
+  {
+   "text": "is",
+   "start": 11.157,
+   "end": 11.238
+  },
+  {
+   "text": "about",
+   "start": 11.285,
+   "end": 11.517
+  },
+  {
+   "text": "nine.",
+   "start": 11.575,
+   "end": 12.04
+  },
+  {
+   "text": "Let's",
+   "start": 12.701,
+   "end": 12.91
+  },
+  {
+   "text": "see",
+   "start": 12.945,
+   "end": 13.084
+  },
+  {
+   "text": "why,",
+   "start": 13.131,
+   "end": 13.514
+  },
+  {
+   "text": "with",
+   "start": 13.549,
+   "end": 13.677
+  },
+  {
+   "text": "a",
+   "start": 13.711,
+   "end": 13.735
+  },
+  {
+   "text": "thousand",
+   "start": 13.793,
+   "end": 14.199
+  },
+  {
+   "text": "people.",
+   "start": 14.257,
+   "end": 14.721
+  },
+  {
+   "text": "The",
+   "start": 15.348,
+   "end": 15.476
+  },
+  {
+   "text": "disease",
+   "start": 15.534,
+   "end": 15.859
+  },
+  {
+   "text": "is",
+   "start": 15.894,
+   "end": 15.975
+  },
+  {
+   "text": "rare.",
+   "start": 16.056,
+   "end": 16.486
+  },
+  {
+   "text": "Just",
+   "start": 16.822,
+   "end": 17.055
+  },
+  {
+   "text": "one",
+   "start": 17.124,
+   "end": 17.345
+  },
+  {
+   "text": "in",
+   "start": 17.38,
+   "end": 17.438
+  },
+  {
+   "text": "a",
+   "start": 17.484,
+   "end": 17.507
+  },
+  {
+   "text": "thousand",
+   "start": 17.589,
+   "end": 17.983
+  },
+  {
+   "text": "people",
+   "start": 18.03,
+   "end": 18.308
+  },
+  {
+   "text": "has",
+   "start": 18.355,
+   "end": 18.529
+  },
+  {
+   "text": "it.",
+   "start": 18.587,
+   "end": 18.831
+  },
+  {
+   "text": "So",
+   "start": 19.458,
+   "end": 19.609
+  },
+  {
+   "text": "here,",
+   "start": 19.702,
+   "end": 19.992
+  },
+  {
+   "text": "one",
+   "start": 20.108,
+   "end": 20.329
+  },
+  {
+   "text": "person",
+   "start": 20.363,
+   "end": 20.654
+  },
+  {
+   "text": "is",
+   "start": 20.7,
+   "end": 20.77
+  },
+  {
+   "text": "ill.",
+   "start": 20.839,
+   "end": 21.211
+  },
+  {
+   "text": "The",
+   "start": 21.85,
+   "end": 21.966
+  },
+  {
+   "text": "test",
+   "start": 22.024,
+   "end": 22.256
+  },
+  {
+   "text": "is",
+   "start": 22.302,
+   "end": 22.384
+  },
+  {
+   "text": "good,",
+   "start": 22.453,
+   "end": 22.767
+  },
+  {
+   "text": "so",
+   "start": 22.79,
+   "end": 22.883
+  },
+  {
+   "text": "it",
+   "start": 22.952,
+   "end": 23.022
+  },
+  {
+   "text": "catches",
+   "start": 23.069,
+   "end": 23.394
+  },
+  {
+   "text": "them.",
+   "start": 23.44,
+   "end": 23.73
+  },
+  {
+   "text": "Now",
+   "start": 24.636,
+   "end": 24.81
+  },
+  {
+   "text": "look",
+   "start": 24.868,
+   "end": 25.019
+  },
+  {
+   "text": "at",
+   "start": 25.054,
+   "end": 25.1
+  },
+  {
+   "text": "the",
+   "start": 25.135,
+   "end": 25.205
+  },
+  {
+   "text": "other",
+   "start": 25.263,
+   "end": 25.449
+  },
+  {
+   "text": "nine",
+   "start": 25.53,
+   "end": 25.75
+  },
+  {
+   "text": "hundred",
+   "start": 25.785,
+   "end": 26.041
+  },
+  {
+   "text": "and",
+   "start": 26.076,
+   "end": 26.145
+  },
+  {
+   "text": "ninety-nine",
+   "start": 26.215,
+   "end": 26.714
+  },
+  {
+   "text": "people,",
+   "start": 26.749,
+   "end": 27.074
+  },
+  {
+   "text": "who",
+   "start": 27.097,
+   "end": 27.202
+  },
+  {
+   "text": "are",
+   "start": 27.26,
+   "end": 27.387
+  },
+  {
+   "text": "healthy.",
+   "start": 27.422,
+   "end": 27.991
+  },
+  {
+   "text": "The",
+   "start": 28.711,
+   "end": 28.827
+  },
+  {
+   "text": "test",
+   "start": 28.885,
+   "end": 29.106
+  },
+  {
+   "text": "gets",
+   "start": 29.152,
+   "end": 29.315
+  },
+  {
+   "text": "it",
+   "start": 29.361,
+   "end": 29.431
+  },
+  {
+   "text": "wrong",
+   "start": 29.477,
+   "end": 29.814
+  },
+  {
+   "text": "one",
+   "start": 29.93,
+   "end": 30.162
+  },
+  {
+   "text": "percent",
+   "start": 30.209,
+   "end": 30.476
+  },
+  {
+   "text": "of",
+   "start": 30.511,
+   "end": 30.557
+  },
+  {
+   "text": "the",
+   "start": 30.592,
+   "end": 30.662
+  },
+  {
+   "text": "time.",
+   "start": 30.696,
+   "end": 31.172
+  },
+  {
+   "text": "One",
+   "start": 31.799,
+   "end": 32.032
+  },
+  {
+   "text": "percent",
+   "start": 32.078,
+   "end": 32.438
+  },
+  {
+   "text": "of",
+   "start": 32.496,
+   "end": 32.566
+  },
+  {
+   "text": "nine",
+   "start": 32.682,
+   "end": 32.949
+  },
+  {
+   "text": "hundred",
+   "start": 32.984,
+   "end": 33.227
+  },
+  {
+   "text": "and",
+   "start": 33.251,
+   "end": 33.32
+  },
+  {
+   "text": "ninety-nine",
+   "start": 33.378,
+   "end": 33.877
+  },
+  {
+   "text": "is",
+   "start": 33.924,
+   "end": 34.005
+  },
+  {
+   "text": "about",
+   "start": 34.052,
+   "end": 34.272
+  },
+  {
+   "text": "ten.",
+   "start": 34.33,
+   "end": 34.795
+  },
+  {
+   "text": "So",
+   "start": 35.514,
+   "end": 35.7
+  },
+  {
+   "text": "ten",
+   "start": 35.874,
+   "end": 36.258
+  },
+  {
+   "text": "healthy",
+   "start": 36.374,
+   "end": 36.71
+  },
+  {
+   "text": "people",
+   "start": 36.768,
+   "end": 37.07
+  },
+  {
+   "text": "test",
+   "start": 37.117,
+   "end": 37.36
+  },
+  {
+   "text": "positive",
+   "start": 37.43,
+   "end": 37.906
+  },
+  {
+   "text": "too.",
+   "start": 37.941,
+   "end": 38.394
+  },
+  {
+   "text": "Gather",
+   "start": 39.067,
+   "end": 39.439
+  },
+  {
+   "text": "everyone",
+   "start": 39.52,
+   "end": 39.95
+  },
+  {
+   "text": "who",
+   "start": 39.973,
+   "end": 40.066
+  },
+  {
+   "text": "tested",
+   "start": 40.112,
+   "end": 40.402
+  },
+  {
+   "text": "positive.",
+   "start": 40.46,
+   "end": 41.11
+  },
+  {
+   "text": "That's",
+   "start": 41.238,
+   "end": 41.47
+  },
+  {
+   "text": "eleven",
+   "start": 41.517,
+   "end": 41.795
+  },
+  {
+   "text": "people.",
+   "start": 41.854,
+   "end": 42.318
+  },
+  {
+   "text": "Only",
+   "start": 43.305,
+   "end": 43.537
+  },
+  {
+   "text": "one",
+   "start": 43.607,
+   "end": 43.758
+  },
+  {
+   "text": "of",
+   "start": 43.792,
+   "end": 43.839
+  },
+  {
+   "text": "them",
+   "start": 43.874,
+   "end": 43.99
+  },
+  {
+   "text": "is",
+   "start": 44.036,
+   "end": 44.106
+  },
+  {
+   "text": "actually",
+   "start": 44.164,
+   "end": 44.501
+  },
+  {
+   "text": "ill.",
+   "start": 44.582,
+   "end": 45.035
+  },
+  {
+   "text": "One",
+   "start": 45.209,
+   "end": 45.418
+  },
+  {
+   "text": "in",
+   "start": 45.453,
+   "end": 45.511
+  },
+  {
+   "text": "eleven.",
+   "start": 45.569,
+   "end": 46.033
+  },
+  {
+   "text": "About",
+   "start": 46.486,
+   "end": 46.8
+  },
+  {
+   "text": "nine",
+   "start": 46.869,
+   "end": 47.032
+  },
+  {
+   "text": "percent.",
+   "start": 47.067,
+   "end": 47.636
+  },
+  {
+   "text": "The",
+   "start": 48.321,
+   "end": 48.448
+  },
+  {
+   "text": "test",
+   "start": 48.495,
+   "end": 48.715
+  },
+  {
+   "text": "didn't",
+   "start": 48.762,
+   "end": 48.959
+  },
+  {
+   "text": "fail.",
+   "start": 49.006,
+   "end": 49.435
+  },
+  {
+   "text": "Healthy",
+   "start": 50.062,
+   "end": 50.387
+  },
+  {
+   "text": "people",
+   "start": 50.445,
+   "end": 50.735
+  },
+  {
+   "text": "simply",
+   "start": 50.782,
+   "end": 51.095
+  },
+  {
+   "text": "outnumber",
+   "start": 51.165,
+   "end": 51.641
+  },
+  {
+   "text": "ill",
+   "start": 51.722,
+   "end": 51.931
+  },
+  {
+   "text": "people",
+   "start": 52.013,
+   "end": 52.326
+  },
+  {
+   "text": "so",
+   "start": 52.384,
+   "end": 52.57
+  },
+  {
+   "text": "heavily",
+   "start": 52.651,
+   "end": 53.023
+  },
+  {
+   "text": "that",
+   "start": 53.278,
+   "end": 53.464
+  },
+  {
+   "text": "even",
+   "start": 53.522,
+   "end": 53.719
+  },
+  {
+   "text": "a",
+   "start": 53.754,
+   "end": 53.777
+  },
+  {
+   "text": "small",
+   "start": 53.847,
+   "end": 54.172
+  },
+  {
+   "text": "error",
+   "start": 54.265,
+   "end": 54.486
+  },
+  {
+   "text": "rate",
+   "start": 54.555,
+   "end": 54.776
+  },
+  {
+   "text": "makes",
+   "start": 54.822,
+   "end": 55.02
+  },
+  {
+   "text": "more",
+   "start": 55.089,
+   "end": 55.287
+  },
+  {
+   "text": "false",
+   "start": 55.356,
+   "end": 55.623
+  },
+  {
+   "text": "alarms",
+   "start": 55.658,
+   "end": 56.006
+  },
+  {
+   "text": "than",
+   "start": 56.041,
+   "end": 56.157
+  },
+  {
+   "text": "real",
+   "start": 56.215,
+   "end": 56.39
+  },
+  {
+   "text": "cases.",
+   "start": 56.448,
+   "end": 57.063
+  },
+  {
+   "text": "This",
+   "start": 57.458,
+   "end": 57.667
+  },
+  {
+   "text": "is",
+   "start": 57.736,
+   "end": 57.829
+  },
+  {
+   "text": "Bayes'",
+   "start": 57.91,
+   "end": 58.352
+  },
+  {
+   "text": "theorem",
+   "start": 58.386,
+   "end": 58.7
+  },
+  {
+   "text": "in",
+   "start": 58.746,
+   "end": 58.804
+  },
+  {
+   "text": "action.",
+   "start": 58.862,
+   "end": 59.443
+  },
+  {
+   "text": "The",
+   "start": 60.163,
+   "end": 60.29
+  },
+  {
+   "text": "chance",
+   "start": 60.349,
+   "end": 60.604
+  },
+  {
+   "text": "you're",
+   "start": 60.627,
+   "end": 60.778
+  },
+  {
+   "text": "ill,",
+   "start": 60.836,
+   "end": 61.115
+  },
+  {
+   "text": "given",
+   "start": 61.15,
+   "end": 61.371
+  },
+  {
+   "text": "a",
+   "start": 61.405,
+   "end": 61.429
+  },
+  {
+   "text": "positive,",
+   "start": 61.475,
+   "end": 62.09
+  },
+  {
+   "text": "is",
+   "start": 62.114,
+   "end": 62.218
+  },
+  {
+   "text": "the",
+   "start": 62.288,
+   "end": 62.357
+  },
+  {
+   "text": "real",
+   "start": 62.439,
+   "end": 62.671
+  },
+  {
+   "text": "positives",
+   "start": 62.752,
+   "end": 63.275
+  },
+  {
+   "text": "divided",
+   "start": 63.321,
+   "end": 63.693
+  },
+  {
+   "text": "by",
+   "start": 63.739,
+   "end": 63.855
+  },
+  {
+   "text": "all",
+   "start": 63.936,
+   "end": 64.157
+  },
+  {
+   "text": "the",
+   "start": 64.227,
+   "end": 64.296
+  },
+  {
+   "text": "positives.",
+   "start": 64.343,
+   "end": 65.039
+  },
+  {
+   "text": "And",
+   "start": 65.434,
+   "end": 65.573
+  },
+  {
+   "text": "how",
+   "start": 65.62,
+   "end": 65.713
+  },
+  {
+   "text": "common",
+   "start": 65.782,
+   "end": 66.061
+  },
+  {
+   "text": "something",
+   "start": 66.107,
+   "end": 66.374
+  },
+  {
+   "text": "is",
+   "start": 66.421,
+   "end": 66.502
+  },
+  {
+   "text": "to",
+   "start": 66.56,
+   "end": 66.607
+  },
+  {
+   "text": "begin",
+   "start": 66.665,
+   "end": 66.909
+  },
+  {
+   "text": "with,",
+   "start": 66.967,
+   "end": 67.21
+  },
+  {
+   "text": "called",
+   "start": 67.28,
+   "end": 67.524
+  },
+  {
+   "text": "the",
+   "start": 67.605,
+   "end": 67.698
+  },
+  {
+   "text": "base",
+   "start": 67.756,
+   "end": 68.035
+  },
+  {
+   "text": "rate,",
+   "start": 68.081,
+   "end": 68.487
+  },
+  {
+   "text": "matters",
+   "start": 68.882,
+   "end": 69.219
+  },
+  {
+   "text": "as",
+   "start": 69.265,
+   "end": 69.323
+  },
+  {
+   "text": "much",
+   "start": 69.381,
+   "end": 69.567
+  },
+  {
+   "text": "as",
+   "start": 69.602,
+   "end": 69.672
+  },
+  {
+   "text": "the",
+   "start": 69.718,
+   "end": 69.788
+  },
+  {
+   "text": "test.",
+   "start": 69.834,
+   "end": 70.415
+  },
+  {
+   "text": "You'll",
+   "start": 71.053,
+   "end": 71.262
+  },
+  {
+   "text": "see",
+   "start": 71.309,
+   "end": 71.436
+  },
+  {
+   "text": "this",
+   "start": 71.471,
+   "end": 71.611
+  },
+  {
+   "text": "everywhere",
+   "start": 71.727,
+   "end": 72.354
+  },
+  {
+   "text": "in",
+   "start": 72.505,
+   "end": 72.667
+  },
+  {
+   "text": "data",
+   "start": 72.737,
+   "end": 72.957
+  },
+  {
+   "text": "work.",
+   "start": 73.015,
+   "end": 73.422
+  },
+  {
+   "text": "Fraud",
+   "start": 73.874,
+   "end": 74.165
+  },
+  {
+   "text": "alerts,",
+   "start": 74.2,
+   "end": 74.664
+  },
+  {
+   "text": "churn",
+   "start": 74.78,
+   "end": 75.07
+  },
+  {
+   "text": "warnings,",
+   "start": 75.117,
+   "end": 75.639
+  },
+  {
+   "text": "spam",
+   "start": 75.721,
+   "end": 76.08
+  },
+  {
+   "text": "filters.",
+   "start": 76.15,
+   "end": 76.824
+  },
+  {
+   "text": "Whenever",
+   "start": 77.16,
+   "end": 77.508
+  },
+  {
+   "text": "something",
+   "start": 77.555,
+   "end": 77.834
+  },
+  {
+   "text": "rare",
+   "start": 77.903,
+   "end": 78.101
+  },
+  {
+   "text": "gets",
+   "start": 78.135,
+   "end": 78.286
+  },
+  {
+   "text": "flagged,",
+   "start": 78.344,
+   "end": 78.809
+  },
+  {
+   "text": "ask",
+   "start": 78.844,
+   "end": 79.122
+  },
+  {
+   "text": "first:",
+   "start": 79.192,
+   "end": 79.761
+  },
+  {
+   "text": "how",
+   "start": 80.098,
+   "end": 80.237
+  },
+  {
+   "text": "rare",
+   "start": 80.33,
+   "end": 80.539
+  },
+  {
+   "text": "was",
+   "start": 80.574,
+   "end": 80.69
+  },
+  {
+   "text": "it",
+   "start": 80.736,
+   "end": 80.794
+  },
+  {
+   "text": "to",
+   "start": 80.829,
+   "end": 80.875
+  },
+  {
+   "text": "begin",
+   "start": 80.922,
+   "end": 81.154
+  },
+  {
+   "text": "with?",
+   "start": 81.2,
+   "end": 81.967
+  }
+ ]
+}
