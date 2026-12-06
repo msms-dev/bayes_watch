@@ -12,9 +12,10 @@ Our videos must look like our own work. Never copy another creator's scenes, cha
 ## Format
 
 - 1080 × 1920 (9:16), 30 fps, H.264 MP4.
-- 60 to 90 seconds. About 150 spoken words a minute, so 150 to 230 words.
+- 80 to 92 seconds.
 - One master video per concept. It works in the app and on TikTok and Instagram. A shorter social cut, if needed, drops a middle section and keeps the hook and ending.
-- **Safe zones for social apps:** keep anything important out of the top 220 px and the bottom 420 px, and away from the right-hand 140 px, where the platforms put buttons.
+- **Safe zones for social apps:** keep anything important out of the top 220 px and the bottom 420 px. The platforms' like and share buttons sit on the right, low down, so keep the lower right clear too.
+- **Centre everything on x = 540.** The stage runs from y ≈ 340 to 1180.
 
 ## Look
 
@@ -48,8 +49,14 @@ Data points are small glowing dots (soft outer glow, 25% opacity). Two-class dat
   - Show 2 to 5 words at a time, in IBM Plex Sans SemiBold, 54 px.
   - The word being spoken is white, and the rest of the phrase is `#9AA3B2`.
   - Key terms take their colour role. For example, "learning rate" appears in amber.
-  - Captions show numbers as digits ("99%"), even when the narration spells them out.
 - **End card**, 2.5 s: the takeaway in one line, then the "Bayes Watch" wordmark with "Learn it properly. 5 minutes a concept."
+
+## Size
+
+The visuals should fill the stage. On a phone, small things get lost.
+
+- Dots have a radius of 13 to 18 px, labels are 34 to 42 px, and card text is 36 to 42 px. Headline terms are 60 px or more.
+- Captions stay at 56 px. Don't make them bigger, because the visuals should be the focus.
 
 ## Motion
 
@@ -73,11 +80,14 @@ Every script follows these beats. Timings are a guide.
 
 ## Narration
 
-- The voice is **Mark – Natural Conversations** (ElevenLabs voice `UgBBYS2sOqTuMpoF3BR0`), with model `eleven_multilingual_v2`.
-- Write the way the app is written (see `docs/voice.md`): example first, then the idea, then the name, then the symbol. Short sentences. Explain every number.
-- Speak to "you". Calm, curious and friendly, never hyped.
-- Spell out awkward numbers for the voice ("one in a thousand"). Captions convert them back to digits.
-- Leave a breath after the hook and before the formula, using a full stop or a new paragraph. Never write stage directions in the narration text.
+- The voice is **Mark – Casual, Relaxed and Light** (ElevenLabs voice `1SM7GgM6IMuvQlz2BwM3`), with model `eleven_multilingual_v2`, speed 1.07 and 0.4 s pauses between beats.
+- **Tell it as a story.** Each video follows one person with a real problem, such as "Meet Sam. Sam runs a small streaming service…". Each beat follows from the last, using story words like "So Sam tries…", "That got Sam wondering…", "There's just one catch…". The idea arrives as the answer to the character's problem.
+- **Sound like a curious friend, in the spirit of 3Blue1Brown.** Use "let's", "here's a lovely trick", "and look at that", and questions the viewer would ask. Admit when something is surprising. Never sound like an advert or a lecture.
+- Go light on the maths. Name the idea, and show at most one simple formula or score. The picture does the work.
+- Write the way the app is written (see `docs/voice.md`): example first, then the idea, then the name. Short sentences. Explain every number.
+- Write numbers as digits only where the voice reads them correctly ("100", "3 months"). Otherwise use words ("fifty-fifty", "a half").
+- Never write stage directions in the narration text.
+- Aim for 230 to 270 words, which comes to about 80 to 92 seconds.
 
 ## Script format
 
@@ -88,7 +98,6 @@ Each script lives in `video/scripts/<concept-id>.md`:
 concept: <concept-id>
 title: <title on the chip>
 takeaway: <one line for the end card>
-captionDigits: { "ninety-nine percent": "99%", ... }
 ---
 
 ## 1 · Hook

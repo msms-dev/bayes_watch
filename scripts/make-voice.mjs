@@ -3,9 +3,9 @@
 // Reads video/scripts/<id>.md and writes video/audio/<id>.mp3 and video/audio/<id>.words.json.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
-const VOICE_ID = 'UgBBYS2sOqTuMpoF3BR0'; // Mark – Natural Conversations
+const VOICE_ID = '1SM7GgM6IMuvQlz2BwM3'; // Mark – Casual, Relaxed and Light
 const MODEL_ID = 'eleven_multilingual_v2';
-const PAUSE = ' <break time="0.6s" /> ';
+const PAUSE = ' <break time="0.4s" /> ';
 
 const key = process.env.ELEVENLABS_API_KEY;
 if (!key) throw new Error('Set ELEVENLABS_API_KEY first.');
@@ -39,7 +39,7 @@ async function make(id) {
     body: JSON.stringify({
       text,
       model_id: MODEL_ID,
-      voice_settings: { stability: 0.5, similarity_boost: 0.75, style: 0, use_speaker_boost: true, speed: 0.97 },
+      voice_settings: { stability: 0.5, similarity_boost: 0.75, style: 0, use_speaker_boost: true, speed: 1.07 },
     }),
   });
   if (!res.ok) throw new Error(`${id}: ${res.status} ${await res.text()}`);

@@ -23,9 +23,9 @@
     return x;
   };
 
-  const VIEW3D = { cx: 500, cy: 930, scale: 165, yaw: 0.62, elev: 0.62 };
-  const VIEW2D = { cx: 500, cy: 1030, scale: 160, yaw: 0, elev: 0 };
-  const VIEWEQ = { cx: 500, cy: 1110, scale: 125, yaw: 0, elev: 0 };
+  const VIEW3D = { cx: 540, cy: 930, scale: 165, yaw: 0.62, elev: 0.62 };
+  const VIEW2D = { cx: 540, cy: 1030, scale: 160, yaw: 0, elev: 0 };
+  const VIEWEQ = { cx: 540, cy: 1110, scale: 125, yaw: 0, elev: 0 };
   const mix = (a, b, k) => Object.fromEntries(Object.keys(a).map((key) => [key, lerp(a[key], b[key], k)]));
 
   function viewAt(t) {
@@ -101,7 +101,7 @@
   }
 
   function stepPanel(ctx, t, i, label, rate, x0, t0, endT) {
-    const pw = 278, gap = 22, px = 500 - (3 * pw + 2 * gap) / 2 + i * (pw + gap), py = 520, ph = 560;
+    const pw = 290, gap = 22, px = 540 - (3 * pw + 2 * gap) / 2 + i * (pw + gap), py = 520, ph = 560;
     const a = Math.min(prog(t, t0 - 0.3, 0.5), 1 - prog(t, endT, 0.5));
     if (a <= 0) return;
     panel(ctx, px, py, pw, ph, { alpha: a });
@@ -133,7 +133,7 @@
     }
     const [sx, sy] = ballAt(cam, bx);
     dot(ctx, sx, sy - 16, 16, C.lav);
-    text(ctx, `slope = ${bx.toFixed(2)}`, 500, 560, { font: F.monoBold(54), color: C.teal, glow: 16, alpha: prog(t, T.b6, 0.5) });
+    text(ctx, `slope = ${bx.toFixed(2)}`, 540, 560, { font: F.monoBold(54), color: C.teal, glow: 16, alpha: prog(t, T.b6, 0.5) });
     // Flat tangent at the bottom.
     const kf = prog(t, T.flat, 0.6);
     if (kf > 0) { const [l, y] = cam(-0.9, 0, 0), [r] = cam(0.9, 0, 0); ctx.save(); ctx.strokeStyle = C.teal; ctx.lineWidth = 4; ctx.globalAlpha = kf; ctx.setLineDash([14, 10]); ctx.beginPath(); ctx.moveTo(l, y - 4); ctx.lineTo(r, y - 4); ctx.stroke(); ctx.restore(); }
@@ -154,10 +154,10 @@
       if (manyK > 0) {
         for (let r = 0; r < 4; r++) for (let c = 0; c < 3; c++) {
           if (r === 1 && c === 1) continue;
-          const mc = camera({ cx: 200 + c * 300, cy: 540 + r * 175, scale: 36, yaw: 0.6 + r * 0.3 + c * 0.2 + t * 0.1, elev: 0.6 });
+          const mc = camera({ cx: 240 + c * 300, cy: 540 + r * 175, scale: 36, yaw: 0.6 + r * 0.3 + c * 0.2 + t * 0.1, elev: 0.6 });
           surface(ctx, mc, 0, 0.6 * manyK);
         }
-        text(ctx, 'millions of weights', 500, 1170, { font: F.mono(40), color: C.lav, alpha: manyK, glow: 14 });
+        text(ctx, 'millions of weights', 540, 1170, { font: F.mono(40), color: C.lav, alpha: manyK, glow: 14 });
       }
 
       if (mainA > 0) {
@@ -195,7 +195,7 @@
       [['feel the slope', C.teal, T.feel3], ['step downhill', C.lav, T.step3], ['repeat', C.ink, T.repeat]].forEach(([s, col, t0], i) => {
         const k = prog(t, t0, 0.4, easeOut);
         if (k <= 0) return;
-        ctx.font = F.mono(32); const w = ctx.measureText(s).width + 44, x = [180, 500, 790][i];
+        ctx.font = F.mono(32); const w = ctx.measureText(s).width + 44, x = [215, 540, 835][i];
         ctx.save(); ctx.globalAlpha = k; E.roundRect(ctx, x - w / 2, 400 - 30 + (1 - k) * 16, w, 60, 30);
         ctx.fillStyle = col + '1A'; ctx.fill(); ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.stroke(); ctx.restore();
         text(ctx, s, x, 401 + (1 - k) * 16, { font: F.mono(32), color: col, alpha: k });

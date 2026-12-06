@@ -15,7 +15,7 @@
     monoBold: (px) => `700 ${px}px "MonoBold"`,
   };
   // Layout zones (social safe areas: top 220, bottom 420, right 140).
-  const Z = { chipY: 270, stageTop: 340, stageBottom: 1160, capY: 1290, cx: 500 };
+  const Z = { chipY: 270, stageTop: 340, stageBottom: 1160, capY: 1290, cx: 540 };
 
   const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
   const lerp = (a, b, k) => a + (b - a) * k;
@@ -56,9 +56,9 @@
 
   function chip(ctx, text, alpha = 1) {
     ctx.save(); ctx.globalAlpha = alpha;
-    ctx.font = F.mono(30); ctx.letterSpacing = '4px';
+    ctx.font = F.mono(34); ctx.letterSpacing = '4px';
     const label = text.toUpperCase(), w = ctx.measureText(label).width + 56;
-    roundRect(ctx, Z.cx - w / 2, Z.chipY - 30, w, 60, 30);
+    roundRect(ctx, Z.cx - w / 2, Z.chipY - 34, w, 68, 34);
     ctx.fillStyle = 'rgba(45,212,191,0.10)'; ctx.fill();
     ctx.strokeStyle = 'rgba(45,212,191,0.55)'; ctx.lineWidth = 2; ctx.stroke();
     ctx.fillStyle = C.teal; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -149,7 +149,7 @@
     const shown = ph.words.map((w) => ({ w, s: w.text.replace(/[.,;:]$/, '') }));
     let fs = 56; ctx.font = F.semi(fs);
     const total = () => shown.reduce((s, x) => s + ctx.measureText(x.s).width, 0) + 16 * (shown.length - 1);
-    while (total() > 880 && fs > 36) { fs -= 2; ctx.font = F.semi(fs); }
+    while (total() > 900 && fs > 36) { fs -= 2; ctx.font = F.semi(fs); }
     let x = Z.cx - total() / 2;
     for (const { w, s } of shown) {
       const wd = ctx.measureText(s).width, active = t >= w.start - 0.03;
