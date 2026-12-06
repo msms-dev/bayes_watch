@@ -55,11 +55,11 @@ links, add the ids and lengths to `src/content/videos.ts`, run tsc and the tests
 | 28 | 6 | counting-sets | a burrito bar | How many different burritos from the fillings, and overlaps between sets of customers | done |
 | 29 | 6 | distance | a courier firm | Straight-line vs street-grid distance between drops, and why distance drives similarity | done |
 | 30 | 6 | data-types | a vet clinic | Records with categories, counts and measurements, and what you can do with each | done |
-| 31 | 7 | mean-median-mode | an estate agent | One mansion drags the mean up; the median tells the real story | todo |
-| 32 | 7 | spread | a bike repair shop | Two mechanics with the same average time but very different consistency | todo |
-| 33 | 7 | percentiles | a delivery firm | Promising "95% within 40 minutes": percentiles instead of averages | todo |
-| 34 | 7 | distribution-shape | a cinema | Ticket sales per film: skew, long tails and what shape tells you | todo |
-| 35 | 7 | z-scores | a running club | Comparing a 5k time with a marathon time on one fair scale | todo |
+| 31 | 7 | mean-median-mode | an estate agent | One mansion drags the mean up; the median tells the real story | done |
+| 32 | 7 | spread | a bike repair shop | Two mechanics with the same average time but very different consistency | done |
+| 33 | 7 | percentiles | a delivery firm | Promising "95% within 40 minutes": percentiles instead of averages | done |
+| 34 | 7 | distribution-shape | a cinema | Ticket sales per film: skew, long tails and what shape tells you | done |
+| 35 | 7 | z-scores | a running club | Comparing a 5k time with a marathon time on one fair scale | done |
 | 36 | 8 | visualising-data | a hotel | The same numbers in a bad chart and a good one | todo |
 | 37 | 8 | sample-spaces | a board game café | Every outcome of two dice, laid out before asking any question | todo |
 | 38 | 8 | probability-rules | an insurance broker | AND, OR and NOT for claims, and the overlap you must not count twice | todo |

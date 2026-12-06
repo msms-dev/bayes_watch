@@ -1,0 +1,603 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 48.274286,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Two mechanics",
+   "start": 6.909
+  },
+  {
+   "title": "3 · The times",
+   "start": 13.91
+  },
+  {
+   "title": "4 · Standard deviation",
+   "start": 24.163
+  },
+  {
+   "title": "5 · The range",
+   "start": 35.297
+  },
+  {
+   "title": "6 · Why it matters",
+   "start": 42.16
+  }
+ ],
+ "words": [
+  {
+   "text": "Same",
+   "start": 0,
+   "end": 0.325
+  },
+  {
+   "text": "average,",
+   "start": 0.372,
+   "end": 0.824
+  },
+  {
+   "text": "very",
+   "start": 0.859,
+   "end": 1.08
+  },
+  {
+   "text": "different",
+   "start": 1.138,
+   "end": 1.416
+  },
+  {
+   "text": "experience?",
+   "start": 1.451,
+   "end": 2.241
+  },
+  {
+   "text": "Monty's",
+   "start": 3.193,
+   "end": 3.553
+  },
+  {
+   "text": "helping",
+   "start": 3.587,
+   "end": 3.82
+  },
+  {
+   "text": "a",
+   "start": 3.866,
+   "end": 3.889
+  },
+  {
+   "text": "bike",
+   "start": 3.947,
+   "end": 4.156
+  },
+  {
+   "text": "repair",
+   "start": 4.191,
+   "end": 4.458
+  },
+  {
+   "text": "shop",
+   "start": 4.516,
+   "end": 4.725
+  },
+  {
+   "text": "work",
+   "start": 4.783,
+   "end": 4.934
+  },
+  {
+   "text": "out",
+   "start": 4.992,
+   "end": 5.097
+  },
+  {
+   "text": "why.",
+   "start": 5.143,
+   "end": 6.409
+  },
+  {
+   "text": "Two",
+   "start": 6.909,
+   "end": 7.13
+  },
+  {
+   "text": "mechanics",
+   "start": 7.188,
+   "end": 7.617
+  },
+  {
+   "text": "both",
+   "start": 7.675,
+   "end": 7.861
+  },
+  {
+   "text": "fix",
+   "start": 7.919,
+   "end": 8.093
+  },
+  {
+   "text": "a",
+   "start": 8.151,
+   "end": 8.174
+  },
+  {
+   "text": "bike",
+   "start": 8.221,
+   "end": 8.43
+  },
+  {
+   "text": "in",
+   "start": 8.465,
+   "end": 8.523
+  },
+  {
+   "text": "3",
+   "start": 8.616,
+   "end": 8.79
+  },
+  {
+   "text": "days",
+   "start": 8.848,
+   "end": 9.045
+  },
+  {
+   "text": "on",
+   "start": 9.092,
+   "end": 9.161
+  },
+  {
+   "text": "average.",
+   "start": 9.219,
+   "end": 9.73
+  },
+  {
+   "text": "But",
+   "start": 10.241,
+   "end": 10.404
+  },
+  {
+   "text": "customers",
+   "start": 10.485,
+   "end": 10.938
+  },
+  {
+   "text": "only",
+   "start": 11.007,
+   "end": 11.263
+  },
+  {
+   "text": "complain",
+   "start": 11.321,
+   "end": 11.692
+  },
+  {
+   "text": "about",
+   "start": 11.739,
+   "end": 11.936
+  },
+  {
+   "text": "one",
+   "start": 11.994,
+   "end": 12.11
+  },
+  {
+   "text": "of",
+   "start": 12.133,
+   "end": 12.18
+  },
+  {
+   "text": "them.",
+   "start": 12.215,
+   "end": 13.411
+  },
+  {
+   "text": "Mechanic",
+   "start": 13.91,
+   "end": 14.351
+  },
+  {
+   "text": "A",
+   "start": 14.409,
+   "end": 14.467
+  },
+  {
+   "text": "takes",
+   "start": 14.537,
+   "end": 14.781
+  },
+  {
+   "text": "2,",
+   "start": 14.839,
+   "end": 15.083
+  },
+  {
+   "text": "3,",
+   "start": 15.199,
+   "end": 15.489
+  },
+  {
+   "text": "3,",
+   "start": 15.582,
+   "end": 15.849
+  },
+  {
+   "text": "3",
+   "start": 15.965,
+   "end": 16.174
+  },
+  {
+   "text": "and",
+   "start": 16.232,
+   "end": 16.302
+  },
+  {
+   "text": "4",
+   "start": 16.371,
+   "end": 16.545
+  },
+  {
+   "text": "days.",
+   "start": 16.604,
+   "end": 17.045
+  },
+  {
+   "text": "Mechanic",
+   "start": 17.486,
+   "end": 17.892
+  },
+  {
+   "text": "B",
+   "start": 17.95,
+   "end": 18.02
+  },
+  {
+   "text": "takes",
+   "start": 18.136,
+   "end": 18.368
+  },
+  {
+   "text": "1,",
+   "start": 18.438,
+   "end": 18.728
+  },
+  {
+   "text": "1,",
+   "start": 18.763,
+   "end": 18.984
+  },
+  {
+   "text": "3,",
+   "start": 19.065,
+   "end": 19.332
+  },
+  {
+   "text": "5",
+   "start": 19.402,
+   "end": 19.645
+  },
+  {
+   "text": "and",
+   "start": 19.703,
+   "end": 19.773
+  },
+  {
+   "text": "5.",
+   "start": 19.843,
+   "end": 20.33
+  },
+  {
+   "text": "Same",
+   "start": 21.143,
+   "end": 21.456
+  },
+  {
+   "text": "average,",
+   "start": 21.503,
+   "end": 21.909
+  },
+  {
+   "text": "very",
+   "start": 21.967,
+   "end": 22.234
+  },
+  {
+   "text": "different",
+   "start": 22.281,
+   "end": 22.525
+  },
+  {
+   "text": "promises.",
+   "start": 22.548,
+   "end": 23.662
+  },
+  {
+   "text": "Spread",
+   "start": 24.163,
+   "end": 24.511
+  },
+  {
+   "text": "measures",
+   "start": 24.581,
+   "end": 24.906
+  },
+  {
+   "text": "how",
+   "start": 24.952,
+   "end": 25.092
+  },
+  {
+   "text": "far",
+   "start": 25.208,
+   "end": 25.394
+  },
+  {
+   "text": "times",
+   "start": 25.463,
+   "end": 25.765
+  },
+  {
+   "text": "wander",
+   "start": 25.823,
+   "end": 26.125
+  },
+  {
+   "text": "from",
+   "start": 26.172,
+   "end": 26.299
+  },
+  {
+   "text": "the",
+   "start": 26.334,
+   "end": 26.404
+  },
+  {
+   "text": "average.",
+   "start": 26.462,
+   "end": 26.996
+  },
+  {
+   "text": "A's",
+   "start": 28.11,
+   "end": 28.343
+  },
+  {
+   "text": "typical",
+   "start": 28.389,
+   "end": 28.714
+  },
+  {
+   "text": "gap",
+   "start": 28.772,
+   "end": 28.97
+  },
+  {
+   "text": "is",
+   "start": 29.028,
+   "end": 29.097
+  },
+  {
+   "text": "about",
+   "start": 29.144,
+   "end": 29.364
+  },
+  {
+   "text": "0.6",
+   "start": 29.48,
+   "end": 30.281
+  },
+  {
+   "text": "days.",
+   "start": 30.363,
+   "end": 30.862
+  },
+  {
+   "text": "B's",
+   "start": 31.141,
+   "end": 31.466
+  },
+  {
+   "text": "is",
+   "start": 31.524,
+   "end": 31.605
+  },
+  {
+   "text": "about",
+   "start": 31.651,
+   "end": 31.884
+  },
+  {
+   "text": "1.8.",
+   "start": 31.942,
+   "end": 32.824
+  },
+  {
+   "text": "That's",
+   "start": 32.859,
+   "end": 33.068
+  },
+  {
+   "text": "the",
+   "start": 33.114,
+   "end": 33.184
+  },
+  {
+   "text": "standard",
+   "start": 33.23,
+   "end": 33.59
+  },
+  {
+   "text": "deviation.",
+   "start": 33.625,
+   "end": 34.798
+  },
+  {
+   "text": "The",
+   "start": 35.297,
+   "end": 35.46
+  },
+  {
+   "text": "quick",
+   "start": 35.541,
+   "end": 35.727
+  },
+  {
+   "text": "version",
+   "start": 35.785,
+   "end": 36.098
+  },
+  {
+   "text": "is",
+   "start": 36.179,
+   "end": 36.342
+  },
+  {
+   "text": "the",
+   "start": 36.388,
+   "end": 36.47
+  },
+  {
+   "text": "range,",
+   "start": 36.539,
+   "end": 37.038
+  },
+  {
+   "text": "biggest",
+   "start": 37.108,
+   "end": 37.445
+  },
+  {
+   "text": "minus",
+   "start": 37.526,
+   "end": 37.828
+  },
+  {
+   "text": "smallest.",
+   "start": 37.944,
+   "end": 38.652
+  },
+  {
+   "text": "2",
+   "start": 39.465,
+   "end": 39.616
+  },
+  {
+   "text": "days",
+   "start": 39.662,
+   "end": 39.871
+  },
+  {
+   "text": "for",
+   "start": 39.929,
+   "end": 40.034
+  },
+  {
+   "text": "A,",
+   "start": 40.115,
+   "end": 40.382
+  },
+  {
+   "text": "4",
+   "start": 40.463,
+   "end": 40.638
+  },
+  {
+   "text": "for",
+   "start": 40.707,
+   "end": 40.823
+  },
+  {
+   "text": "B.",
+   "start": 40.87,
+   "end": 41.659
+  },
+  {
+   "text": "An",
+   "start": 42.16,
+   "end": 42.334
+  },
+  {
+   "text": "average",
+   "start": 42.404,
+   "end": 42.845
+  },
+  {
+   "text": "alone",
+   "start": 42.891,
+   "end": 43.298
+  },
+  {
+   "text": "hides",
+   "start": 43.344,
+   "end": 43.588
+  },
+  {
+   "text": "the",
+   "start": 43.623,
+   "end": 43.693
+  },
+  {
+   "text": "risk.",
+   "start": 43.751,
+   "end": 44.18
+  },
+  {
+   "text": "Quote",
+   "start": 44.621,
+   "end": 44.935
+  },
+  {
+   "text": "the",
+   "start": 44.97,
+   "end": 45.051
+  },
+  {
+   "text": "spread",
+   "start": 45.109,
+   "end": 45.434
+  },
+  {
+   "text": "beside",
+   "start": 45.492,
+   "end": 45.875
+  },
+  {
+   "text": "it,",
+   "start": 45.91,
+   "end": 46.107
+  },
+  {
+   "text": "and",
+   "start": 46.282,
+   "end": 46.432
+  },
+  {
+   "text": "customers",
+   "start": 46.514,
+   "end": 46.99
+  },
+  {
+   "text": "know",
+   "start": 47.048,
+   "end": 47.199
+  },
+  {
+   "text": "what",
+   "start": 47.245,
+   "end": 47.373
+  },
+  {
+   "text": "to",
+   "start": 47.408,
+   "end": 47.466
+  },
+  {
+   "text": "expect.",
+   "start": 47.535,
+   "end": 48.244
+  }
+ ]
+}

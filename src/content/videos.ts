@@ -37,6 +37,11 @@ export const videoSeconds: Record<string, number> = {
   'counting-sets': 56,
   'distance': 50,
   'data-types': 47,
+  'mean-median-mode': 53,
+  'spread': 52,
+  'percentiles': 47,
+  'distribution-shape': 52,
+  'z-scores': 55,
 };
 
 export const hasVideo = (id: string) => id in videoSeconds;

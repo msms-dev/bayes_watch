@@ -1,0 +1,653 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 49.162449,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The street",
+   "start": 6.166
+  },
+  {
+   "title": "3 · The mean",
+   "start": 16.882
+  },
+  {
+   "title": "4 · The median",
+   "start": 26.299
+  },
+  {
+   "title": "5 · The mode",
+   "start": 33.997
+  },
+  {
+   "title": "6 · Which to use",
+   "start": 42.067
+  }
+ ],
+ "words": [
+  {
+   "text": "What's",
+   "start": 0,
+   "end": 0.279
+  },
+  {
+   "text": "a",
+   "start": 0.313,
+   "end": 0.337
+  },
+  {
+   "text": "typical",
+   "start": 0.406,
+   "end": 0.766
+  },
+  {
+   "text": "house",
+   "start": 0.824,
+   "end": 1.033
+  },
+  {
+   "text": "price",
+   "start": 1.068,
+   "end": 1.324
+  },
+  {
+   "text": "on",
+   "start": 1.37,
+   "end": 1.451
+  },
+  {
+   "text": "one",
+   "start": 1.521,
+   "end": 1.672
+  },
+  {
+   "text": "street?",
+   "start": 1.707,
+   "end": 2.159
+  },
+  {
+   "text": "Monty's",
+   "start": 2.972,
+   "end": 3.344
+  },
+  {
+   "text": "helping",
+   "start": 3.379,
+   "end": 3.622
+  },
+  {
+   "text": "an",
+   "start": 3.669,
+   "end": 3.715
+  },
+  {
+   "text": "estate",
+   "start": 3.762,
+   "end": 4.052
+  },
+  {
+   "text": "agent",
+   "start": 4.087,
+   "end": 4.342
+  },
+  {
+   "text": "answer",
+   "start": 4.377,
+   "end": 4.609
+  },
+  {
+   "text": "that.",
+   "start": 4.656,
+   "end": 5.666
+  },
+  {
+   "text": "Five",
+   "start": 6.166,
+   "end": 6.514
+  },
+  {
+   "text": "houses",
+   "start": 6.549,
+   "end": 6.886
+  },
+  {
+   "text": "sold",
+   "start": 6.921,
+   "end": 7.141
+  },
+  {
+   "text": "this",
+   "start": 7.176,
+   "end": 7.304
+  },
+  {
+   "text": "year,",
+   "start": 7.362,
+   "end": 7.594
+  },
+  {
+   "text": "for",
+   "start": 7.64,
+   "end": 7.757
+  },
+  {
+   "text": "200,",
+   "start": 7.815,
+   "end": 8.476
+  },
+  {
+   "text": "220,",
+   "start": 8.72,
+   "end": 9.684
+  },
+  {
+   "text": "240,",
+   "start": 10.067,
+   "end": 11.24
+  },
+  {
+   "text": "240",
+   "start": 11.298,
+   "end": 12.11
+  },
+  {
+   "text": "and",
+   "start": 12.203,
+   "end": 12.273
+  },
+  {
+   "text": "1,100",
+   "start": 12.331,
+   "end": 13.016
+  },
+  {
+   "text": "thousand",
+   "start": 13.074,
+   "end": 13.422
+  },
+  {
+   "text": "pounds.",
+   "start": 13.48,
+   "end": 14.061
+  },
+  {
+   "text": "That",
+   "start": 14.444,
+   "end": 14.63
+  },
+  {
+   "text": "last",
+   "start": 14.688,
+   "end": 14.908
+  },
+  {
+   "text": "one",
+   "start": 14.955,
+   "end": 15.071
+  },
+  {
+   "text": "is",
+   "start": 15.094,
+   "end": 15.164
+  },
+  {
+   "text": "a",
+   "start": 15.199,
+   "end": 15.222
+  },
+  {
+   "text": "mansion.",
+   "start": 15.28,
+   "end": 16.383
+  },
+  {
+   "text": "Add",
+   "start": 16.882,
+   "end": 17.126
+  },
+  {
+   "text": "them",
+   "start": 17.161,
+   "end": 17.277
+  },
+  {
+   "text": "up",
+   "start": 17.346,
+   "end": 17.474
+  },
+  {
+   "text": "and",
+   "start": 17.521,
+   "end": 17.59
+  },
+  {
+   "text": "divide",
+   "start": 17.625,
+   "end": 17.904
+  },
+  {
+   "text": "by",
+   "start": 17.939,
+   "end": 18.043
+  },
+  {
+   "text": "5,",
+   "start": 18.136,
+   "end": 18.67
+  },
+  {
+   "text": "and",
+   "start": 18.693,
+   "end": 18.763
+  },
+  {
+   "text": "the",
+   "start": 18.809,
+   "end": 18.879
+  },
+  {
+   "text": "mean",
+   "start": 18.925,
+   "end": 19.123
+  },
+  {
+   "text": "is",
+   "start": 19.181,
+   "end": 19.262
+  },
+  {
+   "text": "400",
+   "start": 19.355,
+   "end": 19.831
+  },
+  {
+   "text": "thousand.",
+   "start": 19.877,
+   "end": 20.458
+  },
+  {
+   "text": "But",
+   "start": 20.969,
+   "end": 21.131
+  },
+  {
+   "text": "four",
+   "start": 21.201,
+   "end": 21.422
+  },
+  {
+   "text": "of",
+   "start": 21.456,
+   "end": 21.503
+  },
+  {
+   "text": "the",
+   "start": 21.549,
+   "end": 21.619
+  },
+  {
+   "text": "five",
+   "start": 21.677,
+   "end": 21.956
+  },
+  {
+   "text": "houses",
+   "start": 21.99,
+   "end": 22.362
+  },
+  {
+   "text": "sold",
+   "start": 22.42,
+   "end": 22.664
+  },
+  {
+   "text": "for",
+   "start": 22.71,
+   "end": 22.815
+  },
+  {
+   "text": "much",
+   "start": 22.873,
+   "end": 23.059
+  },
+  {
+   "text": "less.",
+   "start": 23.14,
+   "end": 23.465
+  },
+  {
+   "text": "One",
+   "start": 23.523,
+   "end": 23.709
+  },
+  {
+   "text": "mansion",
+   "start": 23.743,
+   "end": 24.08
+  },
+  {
+   "text": "dragged",
+   "start": 24.405,
+   "end": 24.754
+  },
+  {
+   "text": "it",
+   "start": 24.788,
+   "end": 24.858
+  },
+  {
+   "text": "up.",
+   "start": 24.916,
+   "end": 25.798
+  },
+  {
+   "text": "Line",
+   "start": 26.299,
+   "end": 26.589
+  },
+  {
+   "text": "them",
+   "start": 26.624,
+   "end": 26.74
+  },
+  {
+   "text": "up",
+   "start": 26.798,
+   "end": 26.903
+  },
+  {
+   "text": "and",
+   "start": 26.961,
+   "end": 27.03
+  },
+  {
+   "text": "take",
+   "start": 27.077,
+   "end": 27.251
+  },
+  {
+   "text": "the",
+   "start": 27.286,
+   "end": 27.356
+  },
+  {
+   "text": "middle",
+   "start": 27.39,
+   "end": 27.599
+  },
+  {
+   "text": "one,",
+   "start": 27.646,
+   "end": 27.936
+  },
+  {
+   "text": "and",
+   "start": 28.18,
+   "end": 28.331
+  },
+  {
+   "text": "the",
+   "start": 28.377,
+   "end": 28.447
+  },
+  {
+   "text": "median",
+   "start": 28.505,
+   "end": 28.842
+  },
+  {
+   "text": "is",
+   "start": 28.9,
+   "end": 28.981
+  },
+  {
+   "text": "240",
+   "start": 29.051,
+   "end": 29.828
+  },
+  {
+   "text": "thousand.",
+   "start": 29.886,
+   "end": 30.479
+  },
+  {
+   "text": "The",
+   "start": 31.175,
+   "end": 31.291
+  },
+  {
+   "text": "mansion",
+   "start": 31.349,
+   "end": 31.663
+  },
+  {
+   "text": "can't",
+   "start": 31.721,
+   "end": 31.965
+  },
+  {
+   "text": "drag",
+   "start": 32.011,
+   "end": 32.243
+  },
+  {
+   "text": "it",
+   "start": 32.29,
+   "end": 32.359
+  },
+  {
+   "text": "anywhere.",
+   "start": 32.429,
+   "end": 33.497
+  },
+  {
+   "text": "The",
+   "start": 33.997,
+   "end": 34.136
+  },
+  {
+   "text": "mode",
+   "start": 34.206,
+   "end": 34.427
+  },
+  {
+   "text": "is",
+   "start": 34.45,
+   "end": 34.519
+  },
+  {
+   "text": "the",
+   "start": 34.566,
+   "end": 34.636
+  },
+  {
+   "text": "most",
+   "start": 34.682,
+   "end": 34.879
+  },
+  {
+   "text": "common",
+   "start": 34.937,
+   "end": 35.239
+  },
+  {
+   "text": "price,",
+   "start": 35.297,
+   "end": 35.808
+  },
+  {
+   "text": "240",
+   "start": 35.866,
+   "end": 36.667
+  },
+  {
+   "text": "thousand",
+   "start": 36.725,
+   "end": 37.062
+  },
+  {
+   "text": "again.",
+   "start": 37.097,
+   "end": 37.526
+  },
+  {
+   "text": "It's",
+   "start": 38.223,
+   "end": 38.42
+  },
+  {
+   "text": "handy",
+   "start": 38.467,
+   "end": 38.687
+  },
+  {
+   "text": "for",
+   "start": 38.734,
+   "end": 38.827
+  },
+  {
+   "text": "things",
+   "start": 38.885,
+   "end": 39.105
+  },
+  {
+   "text": "like",
+   "start": 39.152,
+   "end": 39.314
+  },
+  {
+   "text": "the",
+   "start": 39.349,
+   "end": 39.419
+  },
+  {
+   "text": "most",
+   "start": 39.465,
+   "end": 39.639
+  },
+  {
+   "text": "popular",
+   "start": 39.709,
+   "end": 40.174
+  },
+  {
+   "text": "house",
+   "start": 40.232,
+   "end": 40.452
+  },
+  {
+   "text": "size.",
+   "start": 40.475,
+   "end": 41.567
+  },
+  {
+   "text": "So",
+   "start": 42.067,
+   "end": 42.218
+  },
+  {
+   "text": "when",
+   "start": 42.264,
+   "end": 42.38
+  },
+  {
+   "text": "prices",
+   "start": 42.439,
+   "end": 42.787
+  },
+  {
+   "text": "are",
+   "start": 42.822,
+   "end": 42.926
+  },
+  {
+   "text": "lopsided,",
+   "start": 42.961,
+   "end": 43.541
+  },
+  {
+   "text": "the",
+   "start": 43.565,
+   "end": 43.634
+  },
+  {
+   "text": "median",
+   "start": 43.704,
+   "end": 44.029
+  },
+  {
+   "text": "tells",
+   "start": 44.076,
+   "end": 44.308
+  },
+  {
+   "text": "buyers",
+   "start": 44.377,
+   "end": 44.726
+  },
+  {
+   "text": "more.",
+   "start": 44.795,
+   "end": 45.167
+  },
+  {
+   "text": "That's",
+   "start": 45.55,
+   "end": 45.794
+  },
+  {
+   "text": "why",
+   "start": 45.829,
+   "end": 45.945
+  },
+  {
+   "text": "house",
+   "start": 46.014,
+   "end": 46.235
+  },
+  {
+   "text": "prices",
+   "start": 46.27,
+   "end": 46.641
+  },
+  {
+   "text": "and",
+   "start": 46.688,
+   "end": 46.769
+  },
+  {
+   "text": "salaries",
+   "start": 46.827,
+   "end": 47.28
+  },
+  {
+   "text": "are",
+   "start": 47.315,
+   "end": 47.419
+  },
+  {
+   "text": "usually",
+   "start": 47.477,
+   "end": 47.767
+  },
+  {
+   "text": "quoted",
+   "start": 47.826,
+   "end": 48.127
+  },
+  {
+   "text": "as",
+   "start": 48.162,
+   "end": 48.244
+  },
+  {
+   "text": "medians.",
+   "start": 48.313,
+   "end": 49.126
+  }
+ ]
+}

@@ -1,0 +1,638 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 48.74449,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Make a shape",
+   "start": 4.772
+  },
+  {
+   "title": "3 · Balanced",
+   "start": 12.471
+  },
+  {
+   "title": "4 · Lopsided",
+   "start": 22.026
+  },
+  {
+   "title": "5 · Two humps",
+   "start": 32.232
+  },
+  {
+   "title": "6 · Look first",
+   "start": 42.345
+  }
+ ],
+ "words": [
+  {
+   "text": "What",
+   "start": 0,
+   "end": 0.209
+  },
+  {
+   "text": "shape",
+   "start": 0.267,
+   "end": 0.522
+  },
+  {
+   "text": "is",
+   "start": 0.557,
+   "end": 0.615
+  },
+  {
+   "text": "your",
+   "start": 0.65,
+   "end": 0.755
+  },
+  {
+   "text": "data?",
+   "start": 0.801,
+   "end": 1.231
+  },
+  {
+   "text": "Monty's",
+   "start": 2.043,
+   "end": 2.403
+  },
+  {
+   "text": "helping",
+   "start": 2.45,
+   "end": 2.682
+  },
+  {
+   "text": "a",
+   "start": 2.728,
+   "end": 2.752
+  },
+  {
+   "text": "cinema",
+   "start": 2.81,
+   "end": 3.123
+  },
+  {
+   "text": "find",
+   "start": 3.181,
+   "end": 3.402
+  },
+  {
+   "text": "out.",
+   "start": 3.46,
+   "end": 4.272
+  },
+  {
+   "text": "Count",
+   "start": 4.772,
+   "end": 5.062
+  },
+  {
+   "text": "how",
+   "start": 5.109,
+   "end": 5.213
+  },
+  {
+   "text": "often",
+   "start": 5.294,
+   "end": 5.55
+  },
+  {
+   "text": "each",
+   "start": 5.608,
+   "end": 5.817
+  },
+  {
+   "text": "value",
+   "start": 5.875,
+   "end": 6.165
+  },
+  {
+   "text": "happens,",
+   "start": 6.212,
+   "end": 6.746
+  },
+  {
+   "text": "stack",
+   "start": 6.955,
+   "end": 7.233
+  },
+  {
+   "text": "them",
+   "start": 7.291,
+   "end": 7.407
+  },
+  {
+   "text": "into",
+   "start": 7.442,
+   "end": 7.57
+  },
+  {
+   "text": "columns,",
+   "start": 7.628,
+   "end": 8.116
+  },
+  {
+   "text": "and",
+   "start": 8.139,
+   "end": 8.255
+  },
+  {
+   "text": "you",
+   "start": 8.313,
+   "end": 8.383
+  },
+  {
+   "text": "get",
+   "start": 8.452,
+   "end": 8.557
+  },
+  {
+   "text": "a",
+   "start": 8.592,
+   "end": 8.627
+  },
+  {
+   "text": "shape.",
+   "start": 8.673,
+   "end": 9.149
+  },
+  {
+   "text": "It's",
+   "start": 9.59,
+   "end": 9.799
+  },
+  {
+   "text": "called",
+   "start": 9.834,
+   "end": 10.043
+  },
+  {
+   "text": "a",
+   "start": 10.066,
+   "end": 10.089
+  },
+  {
+   "text": "histogram.",
+   "start": 10.147,
+   "end": 11.97
+  },
+  {
+   "text": "Audience",
+   "start": 12.471,
+   "end": 12.947
+  },
+  {
+   "text": "ages",
+   "start": 12.993,
+   "end": 13.307
+  },
+  {
+   "text": "are",
+   "start": 13.353,
+   "end": 13.458
+  },
+  {
+   "text": "balanced.",
+   "start": 13.504,
+   "end": 14.12
+  },
+  {
+   "text": "Most",
+   "start": 14.503,
+   "end": 14.793
+  },
+  {
+   "text": "are",
+   "start": 14.828,
+   "end": 14.921
+  },
+  {
+   "text": "near",
+   "start": 14.956,
+   "end": 15.083
+  },
+  {
+   "text": "35,",
+   "start": 15.141,
+   "end": 15.757
+  },
+  {
+   "text": "and",
+   "start": 15.78,
+   "end": 15.861
+  },
+  {
+   "text": "the",
+   "start": 15.896,
+   "end": 15.966
+  },
+  {
+   "text": "rest",
+   "start": 16.012,
+   "end": 16.233
+  },
+  {
+   "text": "thin",
+   "start": 16.349,
+   "end": 16.558
+  },
+  {
+   "text": "out",
+   "start": 16.616,
+   "end": 16.778
+  },
+  {
+   "text": "evenly",
+   "start": 16.894,
+   "end": 17.359
+  },
+  {
+   "text": "either",
+   "start": 17.417,
+   "end": 17.637
+  },
+  {
+   "text": "side.",
+   "start": 17.684,
+   "end": 18.148
+  },
+  {
+   "text": "The",
+   "start": 18.589,
+   "end": 18.717
+  },
+  {
+   "text": "mean",
+   "start": 18.787,
+   "end": 19.054
+  },
+  {
+   "text": "and",
+   "start": 19.124,
+   "end": 19.228
+  },
+  {
+   "text": "median",
+   "start": 19.298,
+   "end": 19.669
+  },
+  {
+   "text": "sit",
+   "start": 19.75,
+   "end": 19.971
+  },
+  {
+   "text": "together.",
+   "start": 20.017,
+   "end": 21.527
+  },
+  {
+   "text": "Tickets",
+   "start": 22.026,
+   "end": 22.421
+  },
+  {
+   "text": "per",
+   "start": 22.467,
+   "end": 22.583
+  },
+  {
+   "text": "film",
+   "start": 22.641,
+   "end": 22.92
+  },
+  {
+   "text": "is",
+   "start": 22.978,
+   "end": 23.059
+  },
+  {
+   "text": "lopsided.",
+   "start": 23.141,
+   "end": 23.895
+  },
+  {
+   "text": "Most",
+   "start": 24.336,
+   "end": 24.58
+  },
+  {
+   "text": "films",
+   "start": 24.615,
+   "end": 24.882
+  },
+  {
+   "text": "sell",
+   "start": 24.905,
+   "end": 25.068
+  },
+  {
+   "text": "a",
+   "start": 25.114,
+   "end": 25.137
+  },
+  {
+   "text": "few",
+   "start": 25.196,
+   "end": 25.312
+  },
+  {
+   "text": "dozen,",
+   "start": 25.37,
+   "end": 25.73
+  },
+  {
+   "text": "but",
+   "start": 25.753,
+   "end": 25.857
+  },
+  {
+   "text": "a",
+   "start": 25.892,
+   "end": 25.915
+  },
+  {
+   "text": "blockbuster",
+   "start": 25.962,
+   "end": 26.554
+  },
+  {
+   "text": "sells",
+   "start": 26.612,
+   "end": 26.844
+  },
+  {
+   "text": "hundreds.",
+   "start": 26.902,
+   "end": 27.518
+  },
+  {
+   "text": "That",
+   "start": 28.121,
+   "end": 28.353
+  },
+  {
+   "text": "long",
+   "start": 28.423,
+   "end": 28.655
+  },
+  {
+   "text": "tail",
+   "start": 28.713,
+   "end": 28.98
+  },
+  {
+   "text": "drags",
+   "start": 29.062,
+   "end": 29.398
+  },
+  {
+   "text": "the",
+   "start": 29.445,
+   "end": 29.514
+  },
+  {
+   "text": "mean",
+   "start": 29.584,
+   "end": 29.805
+  },
+  {
+   "text": "past",
+   "start": 29.898,
+   "end": 30.199
+  },
+  {
+   "text": "the",
+   "start": 30.234,
+   "end": 30.304
+  },
+  {
+   "text": "median.",
+   "start": 30.35,
+   "end": 31.732
+  },
+  {
+   "text": "Snack",
+   "start": 32.232,
+   "end": 32.58
+  },
+  {
+   "text": "spending",
+   "start": 32.627,
+   "end": 32.952
+  },
+  {
+   "text": "has",
+   "start": 32.998,
+   "end": 33.114
+  },
+  {
+   "text": "two",
+   "start": 33.184,
+   "end": 33.37
+  },
+  {
+   "text": "humps.",
+   "start": 33.439,
+   "end": 33.973
+  },
+  {
+   "text": "People",
+   "start": 34.415,
+   "end": 34.717
+  },
+  {
+   "text": "who",
+   "start": 34.74,
+   "end": 34.856
+  },
+  {
+   "text": "buy",
+   "start": 34.926,
+   "end": 35.088
+  },
+  {
+   "text": "nothing,",
+   "start": 35.169,
+   "end": 35.576
+  },
+  {
+   "text": "and",
+   "start": 35.599,
+   "end": 35.738
+  },
+  {
+   "text": "people",
+   "start": 35.796,
+   "end": 36.052
+  },
+  {
+   "text": "who",
+   "start": 36.075,
+   "end": 36.168
+  },
+  {
+   "text": "buy",
+   "start": 36.226,
+   "end": 36.377
+  },
+  {
+   "text": "a",
+   "start": 36.423,
+   "end": 36.458
+  },
+  {
+   "text": "big",
+   "start": 36.516,
+   "end": 36.702
+  },
+  {
+   "text": "combo.",
+   "start": 36.772,
+   "end": 37.375
+  },
+  {
+   "text": "The",
+   "start": 38.072,
+   "end": 38.2
+  },
+  {
+   "text": "average,",
+   "start": 38.269,
+   "end": 38.734
+  },
+  {
+   "text": "in",
+   "start": 38.768,
+   "end": 38.873
+  },
+  {
+   "text": "between,",
+   "start": 38.931,
+   "end": 39.372
+  },
+  {
+   "text": "describes",
+   "start": 39.407,
+   "end": 39.871
+  },
+  {
+   "text": "almost",
+   "start": 39.929,
+   "end": 40.429
+  },
+  {
+   "text": "nobody.",
+   "start": 40.58,
+   "end": 41.845
+  },
+  {
+   "text": "So",
+   "start": 42.345,
+   "end": 42.531
+  },
+  {
+   "text": "look",
+   "start": 42.612,
+   "end": 42.763
+  },
+  {
+   "text": "at",
+   "start": 42.798,
+   "end": 42.844
+  },
+  {
+   "text": "the",
+   "start": 42.879,
+   "end": 42.949
+  },
+  {
+   "text": "shape",
+   "start": 42.984,
+   "end": 43.227
+  },
+  {
+   "text": "before",
+   "start": 43.251,
+   "end": 43.448
+  },
+  {
+   "text": "you",
+   "start": 43.483,
+   "end": 43.552
+  },
+  {
+   "text": "trust",
+   "start": 43.61,
+   "end": 43.878
+  },
+  {
+   "text": "an",
+   "start": 43.924,
+   "end": 43.982
+  },
+  {
+   "text": "average.",
+   "start": 44.028,
+   "end": 44.563
+  },
+  {
+   "text": "A",
+   "start": 45.259,
+   "end": 45.34
+  },
+  {
+   "text": "quick",
+   "start": 45.433,
+   "end": 45.642
+  },
+  {
+   "text": "histogram",
+   "start": 45.689,
+   "end": 46.176
+  },
+  {
+   "text": "takes",
+   "start": 46.234,
+   "end": 46.455
+  },
+  {
+   "text": "seconds,",
+   "start": 46.501,
+   "end": 46.977
+  },
+  {
+   "text": "and",
+   "start": 47.001,
+   "end": 47.082
+  },
+  {
+   "text": "can",
+   "start": 47.14,
+   "end": 47.256
+  },
+  {
+   "text": "save",
+   "start": 47.326,
+   "end": 47.558
+  },
+  {
+   "text": "a",
+   "start": 47.593,
+   "end": 47.628
+  },
+  {
+   "text": "bad",
+   "start": 47.686,
+   "end": 47.918
+  },
+  {
+   "text": "decision.",
+   "start": 47.976,
+   "end": 48.707
+  }
+ ]
+}
