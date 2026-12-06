@@ -1,10 +1,13 @@
 // App state shape and pure reducers. Persisted to the phone by progress.tsx.
 import type { StepId } from './types.ts';
 import { dayKey, review, strength, type Memory, type Rating } from './srs.ts';
+import type { Profile } from './profile.ts';
 
 export interface ConceptProgress {
   steps: Partial<Record<StepId, number>>; // step → ms timestamp when completed
   memory?: Memory;
+  /** Marked known from the learner's self-rating (not learned here). The Gym still reviews it. */
+  known?: boolean;
 }
 
 export interface Settings {
@@ -27,6 +30,8 @@ export interface AppState {
   settings: Settings;
   lastConcept?: string;
   onboarding: Onboarding;
+  /** Goal, self-rated level and interests. Absent until the learner builds their path. */
+  profile?: Profile;
 }
 
 /** First-run state: the intro, the Home pointer, and one-time tips per step. */
@@ -163,5 +168,23 @@ export function migrate(raw: unknown): AppState {
     settings,
     lastConcept: r.lastConcept,
     onboarding: { ...initialOnboarding, ...(r.onboarding ?? {}) },
+    profile: r.profile,
   };
+}
+
+/**
+ * Save a profile. Concepts in areas rated "confident" are marked known with a fresh memory, so they
+ * leave the path but still come up in the Gym. Known marks from an earlier profile that no longer
+ * apply are removed, as long as nothing was actually learned on them.
+ */
+export function setProfile(state: AppState, profile: Profile, knownIds: Set<string>, now: number): AppState {
+  const next: Record<string, ConceptProgress> = { ...state.concepts };
+  for (const [id, p] of Object.entries(next)) {
+    if (p.known && !knownIds.has(id) && Object.keys(p.steps).length === 0) delete next[id];
+  }
+  for (const id of knownIds) {
+    const p = next[id];
+    if (!p) next[id] = { steps: {}, memory: review(undefined, 'good', now), known: true };
+  }
+  return { ...state, concepts: next, profile };
 }

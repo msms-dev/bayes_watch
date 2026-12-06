@@ -4,6 +4,7 @@ import { dayKey, strength } from './srs.ts';
 import { caseById } from '../content/cases.ts';
 import { bands, concepts, conceptById, layerById, layers, prereqsOf } from '../content/index.ts';
 import { hasVideo } from '../content/videos.ts';
+import { pathFor } from './path.ts';
 
 export const stepOrder: StepId[] = ['watch', 'see', 'try', 'play', 'prove', 'lock'];
 
@@ -57,6 +58,11 @@ export function fadingConcepts(state: AppState, now: number, limit = 3): Concept
 
 /** The next concept to start: first in syllabus order that is new and whose prerequisites are underway. */
 export function upNext(state: AppState, now: number, limit = 1, preferFull = true): Concept[] {
+  // With a profile, the learner's path comes first; the rest of the syllabus follows once it's done.
+  if (state.profile) {
+    const onPath = pathFor(state.profile).filter((c) => conceptStatus(state, c.id, now) === 'new');
+    if (onPath.length) return onPath.slice(0, limit);
+  }
   const ready = concepts.filter((c) => {
     if (conceptStatus(state, c.id, now) !== 'new') return false;
     return prereqsOf(c.id).every((p) => conceptStatus(state, p, now) !== 'new');

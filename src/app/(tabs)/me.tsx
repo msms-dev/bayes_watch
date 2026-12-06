@@ -206,6 +206,7 @@ export default function Me() {
           <Toggle label="Reduce motion" value={st.reduceMotion} onChange={(reduceMotion) => updateSettings({ reduceMotion })} />
         </SettingRow>
       </Card>
+      <Button kind="secondary" label={state.profile ? 'Edit my path' : 'Build my path'} onPress={() => router.push('/profile')} />
       <Button kind="secondary" label="Replay the introduction" onPress={() => {
         replayIntro();
         router.replace('/welcome');

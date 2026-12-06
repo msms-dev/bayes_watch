@@ -9,6 +9,8 @@ import { applyReminder, reminderTimes } from '../engine/reminders.ts';
 import { Body, Button, H1, Kicker, Label, Mono, Muted, Segmented, GridPaper } from '../components/ui.tsx';
 import { colors, fonts, roleColor } from '../theme/tokens.ts';
 import { Monty, MontySays } from '../components/monty.tsx';
+import { GoalPicker, InterestPicker, LevelPicker, PathPreview } from '../components/profileQuestions.tsx';
+import type { Profile } from '../engine/profile.ts';
 
 const steps = [
   { name: 'Watch it', sub: 'a short video with Monty, where there is one', color: colors.gradient },
@@ -146,21 +148,40 @@ function Hello({ active, still }: { active: boolean; still: boolean }) {
 export default function Welcome() {
   const router = useRouter();
   const { width } = useWindowDimensions();
-  const { state, updateSettings, finishIntro } = useProgress();
+  const { state, updateSettings, finishIntro, saveProfile } = useProgress();
   const [page, setPage] = useState(0);
   const scroller = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const st = state.settings;
-  const pages = 5;
+  // The answers so far. Unanswered questions fall back to "just curious" and "a bit of everything".
+  const [draft, setDraft] = useState<Profile>(() => state.profile ?? { goal: 'curious', level: 'basics', interests: [], at: 0 });
+  const [goalChosen, setGoalChosen] = useState(!!state.profile);
+  const finalProfile = (): Profile => ({ ...draft, interests: draft.interests.length ? draft.interests : ['everything'], at: Date.now() });
+
+  // Pages: 0 hello · 1–3 the tour · 4–7 about you · 8 setup · 9 your path.
+  const pages = 10;
+  const parts = [
+    { name: 'Tour', from: 1, to: 3 },
+    { name: 'About you', from: 4, to: 7 },
+    { name: 'Set up', from: 8, to: 9 },
+  ];
+  const part = parts.find((pt) => page >= pt.from && page <= pt.to);
 
   const go = (p: number) => {
+    if (page === 7 && p === 8) saveProfile(finalProfile());
     scroller.current?.scrollTo({ x: p * width, animated: true });
     setPage(p);
   };
-  const finish = () => {
+  const finish = (save: boolean) => {
+    if (save) saveProfile(finalProfile());
     finishIntro();
     router.replace('/');
   };
 
+  const pageScroll = (children: React.ReactNode) => (
+    <ScrollView style={{ width }} contentContainerStyle={{ paddingHorizontal: 20, gap: 16, paddingTop: 8, paddingBottom: 24 }}>
+      {children}
+    </ScrollView>
+  );
   const slide = (kicker: string, title: string, body: string, visual: React.ReactNode, inner = false) => (
     <View style={inner ? { gap: 16 } : { width, paddingHorizontal: 20, gap: 16, paddingTop: 8 }}>
       <Kicker>{kicker}</Kicker>
@@ -169,38 +190,61 @@ export default function Welcome() {
       {visual}
     </View>
   );
+  const label = page === 0 ? 'Hi Monty →' : page === 4 ? 'Let’s do it →' : page === 7 ? 'Build my path →' : page < pages - 1 ? 'Next' : 'Start learning →';
 
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg }}>
-        <GridPaper />
+      <GridPaper />
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingHorizontal: 20, height: 48 }}>
-        <Mono style={{ fontSize: 12, color: colors.muted, opacity: page === 0 ? 0 : 1 }}>MONTY</Mono>
-        {page < pages - 1 ? (
-          <Pressable accessibilityRole="button" onPress={finish} style={{ minHeight: 44, justifyContent: 'center', paddingLeft: 16 }}>
+        {page > 0 ? (
+          <Pressable accessibilityRole="button" accessibilityLabel="Back" onPress={() => go(page - 1)} style={{ minHeight: 44, minWidth: 44, justifyContent: 'center' }}>
+            <Mono style={{ fontSize: 13, color: colors.muted }}>‹ Back</Mono>
+          </Pressable>
+        ) : <View />}
+        {page < 8 ? (
+          <Pressable accessibilityRole="button" onPress={() => finish(goalChosen)} style={{ minHeight: 44, justifyContent: 'center', paddingLeft: 16 }}>
             <Mono style={{ fontSize: 13, color: colors.muted }}>Skip</Mono>
           </Pressable>
         ) : null}
       </View>
+      {/* Progress: three parts, so it's clear how much is left. */}
+      {page > 0 ? (
+        <View style={{ paddingHorizontal: 20, paddingBottom: 8, gap: 6 }} accessibilityLabel={`${part?.name}, page ${page} of ${pages - 1}`}>
+          <View style={{ flexDirection: 'row', gap: 6 }}>
+            {parts.map((pt) => {
+              const f = page > pt.to ? 1 : page < pt.from ? 0 : (page - pt.from + 1) / (pt.to - pt.from + 1);
+              return (
+                <View key={pt.name} style={{ flex: pt.to - pt.from + 1, gap: 4 }}>
+                  <View style={{ height: 5, borderRadius: 3, backgroundColor: colors.border, overflow: 'hidden' }}>
+                    <View style={{ width: `${f * 100}%`, height: 5, backgroundColor: colors.accent }} />
+                  </View>
+                  <Mono style={{ fontSize: 10, letterSpacing: 0.6, color: part?.name === pt.name ? colors.accent : colors.muted }}>{pt.name.toUpperCase()}</Mono>
+                </View>
+              );
+            })}
+          </View>
+        </View>
+      ) : null}
       <ScrollView
         ref={scroller}
         horizontal
         pagingEnabled
+        scrollEnabled={false}
         showsHorizontalScrollIndicator={false}
-        onMomentumScrollEnd={(e) => setPage(Math.round(e.nativeEvent.contentOffset.x / width))}
         style={{ flex: 1 }}
       >
         <Hello active={page === 0} still={st.reduceMotion} />
-        <ScrollView style={{ width }} contentContainerStyle={{ paddingHorizontal: 20, gap: 16, paddingTop: 8, paddingBottom: 24 }}>
-          {slide(
-          '1 OF 4 · HOW IT WORKS',
-          'Six steps to really understand',
-          'Every concept, from the average to AI models, follows the same steps: a short video, the idea unpacked, then hands-on practice. Go as deep as you like.',
-          <Ladder active={page === 1} still={st.reduceMotion} />,
-          true,
+        {pageScroll(
+          slide(
+            'THE TOUR · HOW IT WORKS',
+            'Six steps to really understand',
+            'Every concept, from the average to AI models, follows the same steps: a short video, the idea unpacked, then hands-on practice. Go as deep as you like.',
+            <Ladder active={page === 1} still={st.reduceMotion} />,
+            true,
+          ),
         )}
-        </ScrollView>
         {slide(
-          '2 OF 4 · THE GYM',
+          'THE TOUR · THE GYM',
           'Remember it, not just learn it',
           'Memory fades. The Gym brings each concept back just before you’d forget it, and every review makes it stick for longer. A few minutes a day is enough.',
           <View style={{ gap: 12 }}>
@@ -209,57 +253,103 @@ export default function Welcome() {
           </View>,
         )}
         {slide(
-          '3 OF 4 · ATLAS AND CASES',
+          'THE TOUR · ATLAS AND CASES',
           'A map of everything, and real stories',
           `The Atlas shows all ${totalConcepts} concepts and how they connect, coloured by how well you know them. Case files use them to make real decisions, step by step.`,
           <MapAndCases />,
         )}
-        <ScrollView style={{ width }} contentContainerStyle={{ paddingHorizontal: 20, gap: 16, paddingTop: 8, paddingBottom: 24 }}>
-          <Kicker>4 OF 4 · MAKE IT YOURS</Kicker>
-          <H1>A quick setup</H1>
-          <Body style={{ color: colors.inkSoft }}>You can change any of this later in Me.</Body>
-          <Label>daily goal</Label>
-          <MontySays mood={st.goal >= 30 ? 'cheer' : st.goal >= 20 ? 'proud' : 'happy'} size={40}>
-            {st.goal >= 30 ? 'Thirty minutes. Ambitious, I like it.' : st.goal >= 20 ? 'Twenty minutes a day adds up fast.' : st.goal >= 15 ? 'Fifteen minutes is a good, steady pace.' : 'Ten minutes is plenty to start. Little and often wins.'}
-          </MontySays>
-          <Segmented
-            label="Daily goal"
-            value={st.goal}
-            onChange={(goal) => updateSettings({ goal })}
-            options={[10, 15, 20, 30].map((m) => ({ value: m as 10 | 15 | 20 | 30, label: `${m} min` }))}
-          />
-          <Label>start each concept at</Label>
-          <Segmented
-            label="Start each concept at"
-            value={st.startAt}
-            onChange={(startAt) => updateSettings({ startAt })}
-            options={[
-              { value: 'see', label: 'The beginning' },
-              { value: 'try', label: 'Try it' },
-            ]}
-          />
-          <Muted>The beginning means Watch it (where there's a video), then Unpack it. "Try it" skips straight to the worked example, if you prefer learning by doing.</Muted>
-          <Label>daily reminder</Label>
-          <Segmented
-            label="Daily reminder"
-            value={st.reminder}
-            onChange={(reminder) => {
-              updateSettings({ reminder });
-              applyReminder(reminder).then((ok) => {
-                if (!ok) updateSettings({ reminder: 'off' });
-              });
-            }}
-            options={reminderTimes.map((t) => ({ value: t as string, label: t === 'off' ? 'Off' : t }))}
-          />
-        </ScrollView>
+        {pageScroll(
+          <>
+            <Kicker>ABOUT YOU</Kicker>
+            <H1>Tell me a bit about you</H1>
+            <MontySays mood="curious" size={56}>Three quick questions, so I can build a path that fits you.</MontySays>
+            {[
+              ['Where you want to get to', 'so your path leads somewhere useful.'],
+              ['What you already know', 'so I skip it, and don’t make you sit through the basics twice.'],
+              ['What you’re into', 'so the case files and examples are about things you care about.'],
+            ].map(([a, b]) => (
+              <View key={a} style={{ flexDirection: 'row', gap: 10 }}>
+                <Mono style={{ color: colors.accent, fontFamily: fonts.monoBold }}>→</Mono>
+                <Body style={{ flex: 1 }}><Body style={{ fontFamily: fonts.sansSemi }}>{a}</Body>, {b}</Body>
+              </View>
+            ))}
+            <Muted>It takes about a minute, stays on your phone, and you can change it any time in Me.</Muted>
+          </>,
+        )}
+        {pageScroll(
+          <>
+            <Kicker>ABOUT YOU · 1 OF 3</Kicker>
+            <H1>Where do you want to get to?</H1>
+            <GoalPicker value={goalChosen ? draft.goal : undefined} onChange={(goal) => { setDraft((d) => ({ ...d, goal })); setGoalChosen(true); }} />
+          </>,
+        )}
+        {pageScroll(
+          <>
+            <Kicker>ABOUT YOU · 2 OF 3</Kicker>
+            <H1>What do you already know?</H1>
+            <Body style={{ color: colors.inkSoft }}>Areas you’re confident in come off your path. The Gym still checks them now and then, so any gaps show up.</Body>
+            <LevelPicker value={draft.level} onChange={(level) => setDraft((d) => ({ ...d, level }))} />
+          </>,
+        )}
+        {pageScroll(
+          <>
+            <Kicker>ABOUT YOU · 3 OF 3</Kicker>
+            <H1>What are you into?</H1>
+            <Body style={{ color: colors.inkSoft }}>Pick any. Case files about these come first.</Body>
+            <InterestPicker value={draft.interests} onChange={(interests) => setDraft((d) => ({ ...d, interests }))} />
+          </>,
+        )}
+        {pageScroll(
+          <>
+            <Kicker>SET UP</Kicker>
+            <H1>A quick setup</H1>
+            <Body style={{ color: colors.inkSoft }}>You can change any of this later in Me.</Body>
+            <Label>daily goal</Label>
+            <MontySays mood={st.goal >= 30 ? 'cheer' : st.goal >= 20 ? 'proud' : 'happy'} size={40}>
+              {st.goal >= 30 ? 'Thirty minutes. Ambitious, I like it.' : st.goal >= 20 ? 'Twenty minutes a day adds up fast.' : st.goal >= 15 ? 'Fifteen minutes is a good, steady pace.' : 'Ten minutes is plenty to start. Little and often wins.'}
+            </MontySays>
+            <Segmented
+              label="Daily goal"
+              value={st.goal}
+              onChange={(goal) => updateSettings({ goal })}
+              options={[10, 15, 20, 30].map((m) => ({ value: m as 10 | 15 | 20 | 30, label: `${m} min` }))}
+            />
+            <Label>start each concept at</Label>
+            <Segmented
+              label="Start each concept at"
+              value={st.startAt}
+              onChange={(startAt) => updateSettings({ startAt })}
+              options={[
+                { value: 'see', label: 'The beginning' },
+                { value: 'try', label: 'Try it' },
+              ]}
+            />
+            <Muted>The beginning means Watch it (where there's a video), then Unpack it. "Try it" skips straight to the worked example, if you prefer learning by doing.</Muted>
+            <Label>daily reminder</Label>
+            <Segmented
+              label="Daily reminder"
+              value={st.reminder}
+              onChange={(reminder) => {
+                updateSettings({ reminder });
+                applyReminder(reminder).then((ok) => {
+                  if (!ok) updateSettings({ reminder: 'off' });
+                });
+              }}
+              options={reminderTimes.map((tm) => ({ value: tm as string, label: tm === 'off' ? 'Off' : tm }))}
+            />
+          </>,
+        )}
+        {pageScroll(
+          <>
+            <Kicker>ALL SET</Kicker>
+            <H1>Your path is ready</H1>
+            <MontySays mood="proud" size={56}>Here’s where we’re heading. I’ll show you the next step on Home each day.</MontySays>
+            <PathPreview profile={finalProfile()} />
+          </>,
+        )}
       </ScrollView>
-      <View style={{ paddingHorizontal: 20, paddingBottom: 12, gap: 14 }}>
-        <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 8 }} accessibilityLabel={`Page ${page + 1} of ${pages}`}>
-          {Array.from({ length: pages }, (_, i) => (
-            <View key={i} style={{ width: i === page ? 18 : 6, height: 6, borderRadius: 3, backgroundColor: i === page ? colors.accent : colors.border }} />
-          ))}
-        </View>
-        <Button label={page === 0 ? 'Hi Monty →' : page < pages - 1 ? 'Next' : 'Start learning →'} onPress={() => (page < pages - 1 ? go(page + 1) : finish())} />
+      <View style={{ paddingHorizontal: 20, paddingBottom: 12, paddingTop: 8 }}>
+        <Button label={label} onPress={() => (page < pages - 1 ? go(page + 1) : finish(true))} />
       </View>
     </SafeAreaView>
   );

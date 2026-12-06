@@ -4,10 +4,12 @@ import { useRouter } from 'expo-router';
 import { useProgress } from '../../engine/progress.tsx';
 import { bandProgress, continueConcept, didSomethingToday, fadingConcepts, nextStepFor, stepMeta, todaySummary, upNext, type TodaySummary } from '../../engine/selectors.ts';
 import { dueConcepts } from '../../engine/state.ts';
+import { pathSummary } from '../../engine/path.ts';
+import { goalById } from '../../engine/profile.ts';
 import { streak , strength } from '../../engine/srs.ts';
 import { Monty, MontySays, type MontyMood } from '../../components/monty.tsx';
 import { bands, searchConcepts } from '../../content/index.ts';
-import { cases } from '../../content/cases.ts';
+import { casesForYou } from '../../content/caseOrder.ts';
 import { Bar, Body, Button, Card, H1, Kicker, Label, Mono, Muted, Screen } from '../../components/ui.tsx';
 import { CheckIcon, ChevronIcon, FlameIcon, SearchIcon } from '../../components/icons.tsx';
 import { FirstLessonPointer } from '../../components/guide.tsx';
@@ -98,6 +100,53 @@ const workPrompts: { id: string; prompt: string }[] = [
   { id: 'confidence-intervals', prompt: 'Reporting a metric? Add an honest margin of error in one line.' },
 ];
 
+/** Your path: goal, progress, the next milestone and the next few concepts. Or an invitation to build one. */
+function PathCard({ onOpen }: { onOpen: (href: string) => void }) {
+  const { state, now } = useProgress();
+  const sum = pathSummary(state, now, 3);
+  if (!state.profile || !sum) {
+    return (
+      <Card tone={colors.accent}>
+        <Label color={colors.accent}>Your path</Label>
+        <View style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
+          {state.settings.monty ? <Monty size={52} mood="curious" /> : null}
+          <Body style={{ flex: 1, fontSize: 15 }}>Tell me where you want to get to and what you already know, and I’ll build a path that skips the bits you’ve done.</Body>
+        </View>
+        <Button label="Build my path →" onPress={() => onOpen('/profile')} />
+      </Card>
+    );
+  }
+  const goal = goalById[state.profile.goal];
+  const pct = sum.total ? sum.done / sum.total : 1;
+  return (
+    <Card>
+      <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Label color={colors.accent}>Your path</Label>
+        <Pressable accessibilityRole="button" accessibilityLabel="Edit your path" onPress={() => onOpen('/profile')} hitSlop={8}>
+          <Muted style={{ color: colors.accent, fontFamily: fonts.sansSemi }}>Edit</Muted>
+        </Pressable>
+      </View>
+      <Body style={{ fontFamily: fonts.sansSemi, fontSize: 17 }}>{goal.title}</Body>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Bar value={pct} color={colors.accent} height={8} />
+        <Mono style={{ fontSize: 12, color: colors.muted }}>{sum.done} of {sum.total}</Mono>
+      </View>
+      {sum.milestone ? (
+        <Muted>
+          Next milestone: <Muted style={{ fontFamily: fonts.sansSemi, color: colors.ink }}>{sum.milestone.title}</Muted> · {sum.milestone.done} of {sum.milestone.total} done
+        </Muted>
+      ) : <Muted>Path complete. The Atlas has plenty more whenever you’re ready.</Muted>}
+      {sum.next.map((c, i) => (
+        <Pressable key={c.id} accessibilityRole="button" onPress={() => onOpen(`/concept/${c.id}`)} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 40, borderTopWidth: 1, borderTopColor: colors.border, paddingTop: 8 }}>
+          <Mono style={{ width: 18, color: i === 0 ? colors.accent : colors.muted, fontFamily: fonts.monoBold }}>{i + 1}</Mono>
+          <Body style={{ flex: 1, fontSize: 14, fontFamily: i === 0 ? fonts.sansSemi : fonts.sans }} numberOfLines={1}>{c.title}</Body>
+          <Mono style={{ color: colors.muted }}>›</Mono>
+        </Pressable>
+      ))}
+    </Card>
+  );
+}
+
 export default function Home() {
   const { state, now, dismissPointer } = useProgress();
   const router = useRouter();
@@ -110,7 +159,7 @@ export default function Home() {
   const cont = continueConcept(state, now);
   const next = upNext(state, now, 1)[0];
   const fading = fadingConcepts(state, now, 3);
-  const openCase = cases.find((cf) => {
+  const openCase = casesForYou(state).find((cf) => {
     const p = state.cases[cf.id];
     return !p || Object.keys(p.answers).length < cf.chapters.length;
   });
@@ -232,6 +281,8 @@ export default function Home() {
           router.push(startHref as never);
         }} />
       </Card>
+
+      {!q.trim() && state.onboarding.introDone ? <PathCard onOpen={(h) => router.push(h as never)} /> : null}
 
       {fading.length ? (
         <Card>

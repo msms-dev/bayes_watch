@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
+import { pathFor } from '../../engine/path.ts';
 import { useProgress } from '../../engine/progress.tsx';
 import { conceptStatus, conceptStrength, layerProgress, upNext } from '../../engine/selectors.ts';
 import { bands, conceptById, concepts, isFull, layers, prereqsOf, totalConcepts, unlocksOf } from '../../content/index.ts';
@@ -24,7 +25,7 @@ class MapGuard extends React.Component<{ onFail: () => void; children: React.Rea
   }
 }
 
-type Filter = 'all' | 'next' | 'fading' | 'learning';
+type Filter = 'all' | 'path' | 'next' | 'fading' | 'learning';
 
 const look: Record<ConceptStatus, { border: string; bg: string; text: string; word: string; dashed?: boolean; width: number }> = {
   mastered: { border: colors.good, bg: colors.masteredFill, text: colors.ink, word: 'MASTERED', width: 1 },
@@ -40,9 +41,11 @@ export default function Atlas() {
   const [sel, setSel] = useState<string | null>(null);
   const [mode, setMode] = useState<'map' | 'list'>('map');
   const nextIds = useMemo(() => new Set(upNext(state, now, 12, false).map((c) => c.id)), [state, now]);
+  // Your path lights up and the rest fades back. Nothing is hidden from the map.
+  const pathIds = useMemo(() => new Set(pathFor(state.profile).map((c) => c.id)), [state.profile]);
   const statusMap = useMemo(() => Object.fromEntries(concepts.map((c) => [c.id, conceptStatus(state, c.id, now)])), [state, now]);
   const show = (id: string) =>
-    filter === 'all' || (filter === 'next' && nextIds.has(id)) || (filter === 'fading' && statusMap[id] === 'fading') || (filter === 'learning' && statusMap[id] === 'learning');
+    filter === 'all' || (filter === 'path' && pathIds.has(id)) || (filter === 'next' && nextIds.has(id)) || (filter === 'fading' && statusMap[id] === 'fading') || (filter === 'learning' && statusMap[id] === 'learning');
   const selected = sel ? conceptById[sel] : undefined;
   const selStatus = selected ? statusMap[selected.id] : 'new';
 
@@ -99,6 +102,7 @@ export default function Atlas() {
         onChange={setFilter}
         options={[
           { value: 'all', label: 'All' },
+          ...(state.profile ? [{ value: 'path' as Filter, label: 'My path' }] : []),
           { value: 'next', label: 'Up next' },
           { value: 'learning', label: 'Learning' },
           { value: 'fading', label: 'Fading' },

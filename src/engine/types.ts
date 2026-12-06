@@ -137,6 +137,8 @@ export interface CaseChapter {
 export interface CaseFile {
   id: string;
   collection: 'entertainment' | 'classic';
+  /** The interest it's about, for ordering "For you". Defaults from the collection: entertainment, or general. */
+  topic?: 'entertainment' | 'sport' | 'finance' | 'health' | 'shopping' | 'tech' | 'gaming' | 'general';
   title: string;
   summary: string;
   layers: string;

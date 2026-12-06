@@ -9,9 +9,12 @@ import {
   migrate,
   rateConcept,
   setCaseChapter,
+  setProfile,
   type AppState,
   type Settings,
 } from './state.ts';
+import type { Profile } from './profile.ts';
+import { knownByProfile } from './path.ts';
 
 const KEY = 'bayes-watch/state/v1';
 
@@ -29,6 +32,7 @@ interface Ctx {
   replayIntro: () => void;
   dismissPointer: () => void;
   seeTip: (key: string) => void;
+  saveProfile: (profile: Profile) => void;
 }
 
 const ProgressContext = createContext<Ctx | null>(null);
@@ -78,6 +82,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     setState((s) => ({ ...s, settings: { ...s.settings, ...patch } }));
   }, []);
   const resetAll = useCallback(() => setState(initialState), []);
+  const saveProfile = useCallback((profile: Profile) => setState((s) => setProfile(s, profile, knownByProfile(profile), Date.now())), []);
   const finishIntro = useCallback(() => setState((s) => ({ ...s, onboarding: { ...s.onboarding, introDone: true, pointer: true } })), []);
   const replayIntro = useCallback(() => setState((s) => ({ ...s, onboarding: { ...s.onboarding, introDone: false } })), []);
   const dismissPointer = useCallback(() => setState((s) => (s.onboarding.pointer ? { ...s, onboarding: { ...s.onboarding, pointer: false } } : s)), []);
@@ -87,8 +92,8 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
   );
 
   const value = useMemo(
-    () => ({ state, ready, now, completeStep, rate, chooseInCase, openChapter, updateSettings, resetAll, finishIntro, replayIntro, dismissPointer, seeTip }),
-    [state, ready, now, completeStep, rate, chooseInCase, openChapter, updateSettings, resetAll, finishIntro, replayIntro, dismissPointer, seeTip],
+    () => ({ state, ready, now, completeStep, rate, chooseInCase, openChapter, updateSettings, resetAll, finishIntro, replayIntro, dismissPointer, seeTip, saveProfile }),
+    [state, ready, now, completeStep, rate, chooseInCase, openChapter, updateSettings, resetAll, finishIntro, replayIntro, dismissPointer, seeTip, saveProfile],
   );
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
 }
