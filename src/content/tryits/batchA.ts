@@ -1,7 +1,7 @@
 import type { TryIt } from '../../engine/types.ts';
 
 // Try it for the concepts in the maths, statistics and core ML sections that didn't have one yet.
-// Numbers where the idea is a calculation; pick-one questions where the skill is a judgement call.
+// Numbers where the idea is a calculation, pick-one questions where the skill is a judgement call.
 export const batchA: Record<string, TryIt> = {
   'distribution-shape': {
     setup: [{ label: 'HOUSE PRICES (£100k)', value: '3, 4, 4, 5, 24' }],
@@ -138,7 +138,7 @@ export const batchA: Record<string, TryIt> = {
     worked: {
       title: 'Worked example',
       steps: ['Goals are whole numbers, so they’re discrete: each value has its own chance.', 'Minutes can be any value, so they’re continuous: you ask for chances over ranges.'],
-      result: 'countable → discrete; measured → continuous',
+      result: 'countable → discrete, measured → continuous',
     },
     yourTurn: {
       prompt: 'Classify, then finish the table.',
@@ -313,7 +313,7 @@ export const batchA: Record<string, TryIt> = {
         { label: 'the label here is', answer: 0, choices: ['The price it sold for', 'The number of bedrooms', 'The postcode'] },
       ],
       hints: ['100 + 50 × 3.', 'The label is what you’re trying to predict.'],
-      solution: '100 + 150 = £250k. Price is the label; bedrooms and postcode are features.',
+      solution: '100 + 150 = £250k. Price is the label. Bedrooms and postcode are features.',
       success: 'Features go in, the label comes out. The model is the rule in between.',
     },
   },
