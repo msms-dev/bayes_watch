@@ -49,7 +49,7 @@ Data points are small glowing dots (soft outer glow, 25% opacity). Two-class dat
   - Show 2 to 5 words at a time, in IBM Plex Sans SemiBold, 54 px.
   - The word being spoken is white, and the rest of the phrase is `#9AA3B2`.
   - Key terms take their colour role. For example, "learning rate" appears in amber.
-- **End card**, 2.5 s: the takeaway in one line, then the "Bayes Watch" wordmark with "Learn it properly. 5 minutes a concept."
+- **End card**, 2.5 s: the takeaway in one line, then the "Bayes Watch" wordmark. No tagline.
 
 ## Size
 
@@ -59,6 +59,18 @@ The visuals should fill the stage. On a phone, small things get lost.
 - Captions stay at 56 px. Don't make them bigger, because the visuals should be the focus.
 
 ## Motion
+
+Be creative. Every beat should have movement that shows the idea, in the spirit of 3Blue1Brown. The engine's tools for this are:
+
+- **Pop in.** Things spring into place with a slight overshoot (`back` easing): cards, rings, chips, gauges.
+- **Draw on.** Borders, branches, ticks, crosses and arrows draw themselves (`strokeOn`). Card text types in as it's spoken.
+- **Flow.** Crowds of dots travel along curves (`quad`), each starting a little after the last, and regroup into new shapes.
+- **Waves.** Reveal colour or labels as a wave sweeping across a crowd, rather than all at once.
+- **Camera.** Start close on the hook object and pull back. Push in a little on a key moment, and follow a moving object (`SCENE.camera`).
+- **Physical metaphors.** Show the story's objects behaving: a box shaking open, a coin flipping, a gauge needle swinging, bars racing, a tree sprouting twigs, votes flying into a ballot.
+- **Counters.** Numbers tick up to their value.
+- **Bursts and glows.** A small particle burst or glow pulse marks the payoff moment.
+
 
 - Things change smoothly, never cut. A number becomes a bar. A bar becomes a term in an equation. A dot moves to its group.
 - Ease in and out on every move. Moves last 0.4 to 0.8 s.
@@ -80,14 +92,15 @@ Every script follows these beats. Timings are a guide.
 
 ## Narration
 
-- The voice is **Mark – Casual, Relaxed and Light** (ElevenLabs voice `1SM7GgM6IMuvQlz2BwM3`), with model `eleven_multilingual_v2`, speed 1.07 and 0.4 s pauses between beats.
-- **Tell it as a story.** Each video follows one person with a real problem, such as "Meet Sam. Sam runs a small streaming service…". Each beat follows from the last, using story words like "So Sam tries…", "That got Sam wondering…", "There's just one catch…". The idea arrives as the answer to the character's problem.
+- The voice is **Mark – Natural Conversations** (ElevenLabs voice `UgBBYS2sOqTuMpoF3BR0`), with model `eleven_multilingual_v2` at speed 1.05.
+- Each beat is recorded separately, with its neighbours sent as context, then joined with 0.5 s of real silence. Never use pause tags or big speed changes: they cause small repeats and skips in the voice.
+- **Tell it as a story.** Each video follows one person with a real, relatable problem, such as "Meet Ava. Ava runs a Belgian chocolate subscription…". Use everyday businesses (chocolate boxes, bakeries, gyms, plant shops), not streaming. Use a different person and business for each video. Each beat follows from the last, using story words like "So Sam tries…", "That got Sam wondering…", "There's just one catch…". The idea arrives as the answer to the character's problem.
 - **Sound like a curious friend, in the spirit of 3Blue1Brown.** Use "let's", "here's a lovely trick", "and look at that", and questions the viewer would ask. Admit when something is surprising. Never sound like an advert or a lecture.
 - Go light on the maths. Name the idea, and show at most one simple formula or score. The picture does the work.
 - Write the way the app is written (see `docs/voice.md`): example first, then the idea, then the name. Short sentences. Explain every number.
 - Write numbers as digits only where the voice reads them correctly ("100", "3 months"). Otherwise use words ("fifty-fifty", "a half").
 - Never write stage directions in the narration text.
-- Aim for 230 to 270 words, which comes to about 80 to 92 seconds.
+- Aim for about 250 words, which comes to about 90 to 95 seconds with this voice.
 
 ## Script format
 

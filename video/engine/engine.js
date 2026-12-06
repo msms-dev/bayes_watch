@@ -21,6 +21,10 @@
   const lerp = (a, b, k) => a + (b - a) * k;
   const ease = (k) => { k = clamp(k); return k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; };
   const easeOut = (k) => 1 - Math.pow(1 - clamp(k), 3);
+  /** Overshoots slightly, then settles: things "pop" into place. */
+  const back = (k) => { k = clamp(k); const c = 1.9; return 1 + (c + 1) * Math.pow(k - 1, 3) + c * Math.pow(k - 1, 2); };
+  /** Point on a quadratic curve. */
+  const quad = (p0, p1, p2, k) => [(1 - k) ** 2 * p0[0] + 2 * (1 - k) * k * p1[0] + k * k * p2[0], (1 - k) ** 2 * p0[1] + 2 * (1 - k) * k * p1[1] + k * k * p2[1]];
   /** 0→1 over [start, start+dur], eased. */
   const prog = (t, start, dur = 0.6, fn = ease) => fn((t - start) / dur);
   /** Rises at `a`, falls at `b`. */
@@ -172,10 +176,9 @@
     lines.forEach((l, i) => text(ctx, l, Z.cx, 720 + i * 76 + (1 - k1) * 20, { font: F.semi(56), color: C.ink, alpha: k1 }));
     const y = 720 + lines.length * 78 + 140;
     text(ctx, 'BAYES WATCH', Z.cx, y, { font: F.monoBold(64), color: C.teal, alpha: k2, glow: 22, spacing: '8px' });
-    text(ctx, 'Learn it properly. 5 minutes a concept.', Z.cx, y + 74, { font: F.sans(38), color: C.muted, alpha: k2 });
   }
 
-  window.E = { W, H, C, F, Z, clamp, lerp, ease, easeOut, prog, window: window_, at, beat, norm, background, chip, text, dot, arrow, panel, camera, equation, captions, endCard, roundRect };
+  window.E = { W, H, C, F, Z, clamp, lerp, ease, easeOut, back, quad, prog, window: window_, at, beat, norm, background, chip, text, dot, arrow, panel, camera, equation, captions, endCard, roundRect };
   window.loadTiming = (data) => { WORDS = data.words; DURATION = data.duration; BEATS = data.beats; E.duration = DURATION; E.words = WORDS; };
 
   window.renderFrame = (t) => {
@@ -184,7 +187,11 @@
     background(ctx, t);
     const S = window.SCENE, end = DURATION + 0.5;
     if (t < end + 0.7) {
-      ctx.save(); S.draw(ctx, t, E); ctx.restore();
+      ctx.save();
+      // Optional camera: { x, y, z } is the world point shown at the stage centre, and the zoom.
+      const cam = S.camera?.(t);
+      if (cam) { ctx.translate(Z.cx, 760); ctx.scale(cam.z, cam.z); ctx.translate(-cam.x, -cam.y); }
+      S.draw(ctx, t, E); ctx.restore();
       chip(ctx, S.title);
       captions(ctx, t, S.keywords ?? {}, S.digits ?? {});
     }
