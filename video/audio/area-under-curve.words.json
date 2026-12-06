@@ -1,0 +1,828 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 62.641633,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Power through the day",
+   "start": 8.813
+  },
+  {
+   "title": "3 · Rectangles",
+   "start": 21.108
+  },
+  {
+   "title": "4 · Add them up",
+   "start": 35.355
+  },
+  {
+   "title": "5 · Integration",
+   "start": 45.096
+  },
+  {
+   "title": "6 · In data science",
+   "start": 54.652
+  }
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "start": 0,
+   "end": 0.209
+  },
+  {
+   "text": "would",
+   "start": 0.255,
+   "end": 0.406
+  },
+  {
+   "text": "you",
+   "start": 0.441,
+   "end": 0.511
+  },
+  {
+   "text": "ever",
+   "start": 0.58,
+   "end": 0.813
+  },
+  {
+   "text": "need",
+   "start": 0.871,
+   "end": 1.045
+  },
+  {
+   "text": "the",
+   "start": 1.08,
+   "end": 1.149
+  },
+  {
+   "text": "area",
+   "start": 1.207,
+   "end": 1.544
+  },
+  {
+   "text": "under",
+   "start": 1.625,
+   "end": 1.823
+  },
+  {
+   "text": "a",
+   "start": 1.881,
+   "end": 1.904
+  },
+  {
+   "text": "curve?",
+   "start": 1.974,
+   "end": 2.519
+  },
+  {
+   "text": "Monty's",
+   "start": 3.471,
+   "end": 3.866
+  },
+  {
+   "text": "helping",
+   "start": 3.901,
+   "end": 4.145
+  },
+  {
+   "text": "a",
+   "start": 4.191,
+   "end": 4.214
+  },
+  {
+   "text": "solar",
+   "start": 4.272,
+   "end": 4.551
+  },
+  {
+   "text": "panel",
+   "start": 4.598,
+   "end": 4.841
+  },
+  {
+   "text": "installer",
+   "start": 4.888,
+   "end": 5.283
+  },
+  {
+   "text": "show",
+   "start": 5.352,
+   "end": 5.503
+  },
+  {
+   "text": "a",
+   "start": 5.561,
+   "end": 5.584
+  },
+  {
+   "text": "customer",
+   "start": 5.642,
+   "end": 6.049
+  },
+  {
+   "text": "what",
+   "start": 6.095,
+   "end": 6.223
+  },
+  {
+   "text": "their",
+   "start": 6.258,
+   "end": 6.385
+  },
+  {
+   "text": "panels",
+   "start": 6.42,
+   "end": 6.745
+  },
+  {
+   "text": "make.",
+   "start": 6.803,
+   "end": 8.313
+  },
+  {
+   "text": "Through",
+   "start": 8.813,
+   "end": 9.126
+  },
+  {
+   "text": "the",
+   "start": 9.161,
+   "end": 9.231
+  },
+  {
+   "text": "day,",
+   "start": 9.277,
+   "end": 9.602
+  },
+  {
+   "text": "the",
+   "start": 9.637,
+   "end": 9.73
+  },
+  {
+   "text": "power",
+   "start": 9.8,
+   "end": 10.078
+  },
+  {
+   "text": "rises",
+   "start": 10.148,
+   "end": 10.578
+  },
+  {
+   "text": "from",
+   "start": 10.624,
+   "end": 10.763
+  },
+  {
+   "text": "nothing",
+   "start": 10.88,
+   "end": 11.216
+  },
+  {
+   "text": "at",
+   "start": 11.263,
+   "end": 11.332
+  },
+  {
+   "text": "sunrise,",
+   "start": 11.39,
+   "end": 12.099
+  },
+  {
+   "text": "peaks",
+   "start": 12.308,
+   "end": 12.621
+  },
+  {
+   "text": "at",
+   "start": 12.668,
+   "end": 12.737
+  },
+  {
+   "text": "midday,",
+   "start": 12.795,
+   "end": 13.434
+  },
+  {
+   "text": "and",
+   "start": 13.608,
+   "end": 13.759
+  },
+  {
+   "text": "falls",
+   "start": 13.829,
+   "end": 14.096
+  },
+  {
+   "text": "again",
+   "start": 14.13,
+   "end": 14.351
+  },
+  {
+   "text": "at",
+   "start": 14.397,
+   "end": 14.467
+  },
+  {
+   "text": "sunset.",
+   "start": 14.525,
+   "end": 15.164
+  },
+  {
+   "text": "That's",
+   "start": 15.976,
+   "end": 16.29
+  },
+  {
+   "text": "power:",
+   "start": 16.348,
+   "end": 16.905
+  },
+  {
+   "text": "how",
+   "start": 17.346,
+   "end": 17.497
+  },
+  {
+   "text": "fast",
+   "start": 17.613,
+   "end": 17.915
+  },
+  {
+   "text": "energy",
+   "start": 17.985,
+   "end": 18.264
+  },
+  {
+   "text": "is",
+   "start": 18.31,
+   "end": 18.391
+  },
+  {
+   "text": "made,",
+   "start": 18.449,
+   "end": 18.856
+  },
+  {
+   "text": "at",
+   "start": 19.007,
+   "end": 19.169
+  },
+  {
+   "text": "each",
+   "start": 19.216,
+   "end": 19.378
+  },
+  {
+   "text": "moment.",
+   "start": 19.436,
+   "end": 20.609
+  },
+  {
+   "text": "But",
+   "start": 21.108,
+   "end": 21.305
+  },
+  {
+   "text": "the",
+   "start": 21.34,
+   "end": 21.41
+  },
+  {
+   "text": "customer",
+   "start": 21.468,
+   "end": 21.839
+  },
+  {
+   "text": "wants",
+   "start": 21.897,
+   "end": 22.118
+  },
+  {
+   "text": "the",
+   "start": 22.165,
+   "end": 22.234
+  },
+  {
+   "text": "total",
+   "start": 22.304,
+   "end": 22.629
+  },
+  {
+   "text": "energy",
+   "start": 22.699,
+   "end": 23.012
+  },
+  {
+   "text": "for",
+   "start": 23.07,
+   "end": 23.163
+  },
+  {
+   "text": "the",
+   "start": 23.209,
+   "end": 23.279
+  },
+  {
+   "text": "day.",
+   "start": 23.326,
+   "end": 23.743
+  },
+  {
+   "text": "If",
+   "start": 24.347,
+   "end": 24.487
+  },
+  {
+   "text": "the",
+   "start": 24.533,
+   "end": 24.603
+  },
+  {
+   "text": "power",
+   "start": 24.649,
+   "end": 24.881
+  },
+  {
+   "text": "were",
+   "start": 24.928,
+   "end": 25.067
+  },
+  {
+   "text": "steady,",
+   "start": 25.102,
+   "end": 25.497
+  },
+  {
+   "text": "it's",
+   "start": 25.52,
+   "end": 25.648
+  },
+  {
+   "text": "just",
+   "start": 25.694,
+   "end": 25.88
+  },
+  {
+   "text": "power",
+   "start": 26.205,
+   "end": 26.576
+  },
+  {
+   "text": "times",
+   "start": 26.634,
+   "end": 26.936
+  },
+  {
+   "text": "time.",
+   "start": 26.983,
+   "end": 27.412
+  },
+  {
+   "text": "A",
+   "start": 28.016,
+   "end": 28.097
+  },
+  {
+   "text": "rectangle.",
+   "start": 28.213,
+   "end": 28.956
+  },
+  {
+   "text": "So",
+   "start": 29.398,
+   "end": 29.537
+  },
+  {
+   "text": "Monty",
+   "start": 29.607,
+   "end": 29.885
+  },
+  {
+   "text": "slices",
+   "start": 29.966,
+   "end": 30.384
+  },
+  {
+   "text": "the",
+   "start": 30.431,
+   "end": 30.5
+  },
+  {
+   "text": "day",
+   "start": 30.547,
+   "end": 30.733
+  },
+  {
+   "text": "into",
+   "start": 30.779,
+   "end": 30.953
+  },
+  {
+   "text": "hours,",
+   "start": 31.046,
+   "end": 31.522
+  },
+  {
+   "text": "and",
+   "start": 31.545,
+   "end": 31.65
+  },
+  {
+   "text": "treats",
+   "start": 31.708,
+   "end": 32.021
+  },
+  {
+   "text": "each",
+   "start": 32.091,
+   "end": 32.312
+  },
+  {
+   "text": "hour",
+   "start": 32.37,
+   "end": 32.625
+  },
+  {
+   "text": "as",
+   "start": 32.695,
+   "end": 32.776
+  },
+  {
+   "text": "a",
+   "start": 32.834,
+   "end": 32.857
+  },
+  {
+   "text": "thin",
+   "start": 32.927,
+   "end": 33.171
+  },
+  {
+   "text": "rectangle.",
+   "start": 33.287,
+   "end": 34.854
+  },
+  {
+   "text": "Add",
+   "start": 35.355,
+   "end": 35.61
+  },
+  {
+   "text": "up",
+   "start": 35.645,
+   "end": 35.738
+  },
+  {
+   "text": "all",
+   "start": 35.796,
+   "end": 35.912
+  },
+  {
+   "text": "the",
+   "start": 35.959,
+   "end": 36.028
+  },
+  {
+   "text": "rectangles.",
+   "start": 36.075,
+   "end": 36.795
+  },
+  {
+   "text": "Make",
+   "start": 37.12,
+   "end": 37.317
+  },
+  {
+   "text": "them",
+   "start": 37.352,
+   "end": 37.48
+  },
+  {
+   "text": "thinner",
+   "start": 37.561,
+   "end": 37.886
+  },
+  {
+   "text": "and",
+   "start": 37.967,
+   "end": 38.083
+  },
+  {
+   "text": "thinner,",
+   "start": 38.165,
+   "end": 38.617
+  },
+  {
+   "text": "and",
+   "start": 38.942,
+   "end": 39.082
+  },
+  {
+   "text": "the",
+   "start": 39.128,
+   "end": 39.198
+  },
+  {
+   "text": "total",
+   "start": 39.256,
+   "end": 39.535
+  },
+  {
+   "text": "gets",
+   "start": 39.593,
+   "end": 39.755
+  },
+  {
+   "text": "closer",
+   "start": 39.813,
+   "end": 40.15
+  },
+  {
+   "text": "to",
+   "start": 40.196,
+   "end": 40.243
+  },
+  {
+   "text": "the",
+   "start": 40.301,
+   "end": 40.371
+  },
+  {
+   "text": "true",
+   "start": 40.417,
+   "end": 40.661
+  },
+  {
+   "text": "area",
+   "start": 40.696,
+   "end": 41.009
+  },
+  {
+   "text": "under",
+   "start": 41.067,
+   "end": 41.218
+  },
+  {
+   "text": "the",
+   "start": 41.253,
+   "end": 41.323
+  },
+  {
+   "text": "curve.",
+   "start": 41.357,
+   "end": 41.88
+  },
+  {
+   "text": "About",
+   "start": 42.832,
+   "end": 43.122
+  },
+  {
+   "text": "20",
+   "start": 43.18,
+   "end": 43.447
+  },
+  {
+   "text": "kilowatt",
+   "start": 43.505,
+   "end": 43.923
+  },
+  {
+   "text": "hours.",
+   "start": 43.958,
+   "end": 44.597
+  },
+  {
+   "text": "That's",
+   "start": 45.096,
+   "end": 45.375
+  },
+  {
+   "text": "integration.",
+   "start": 45.409,
+   "end": 46.153
+  },
+  {
+   "text": "Area",
+   "start": 46.965,
+   "end": 47.337
+  },
+  {
+   "text": "under",
+   "start": 47.418,
+   "end": 47.627
+  },
+  {
+   "text": "a",
+   "start": 47.685,
+   "end": 47.708
+  },
+  {
+   "text": "rate",
+   "start": 47.778,
+   "end": 47.987
+  },
+  {
+   "text": "curve",
+   "start": 48.022,
+   "end": 48.312
+  },
+  {
+   "text": "gives",
+   "start": 48.347,
+   "end": 48.533
+  },
+  {
+   "text": "you",
+   "start": 48.579,
+   "end": 48.672
+  },
+  {
+   "text": "a",
+   "start": 48.73,
+   "end": 48.765
+  },
+  {
+   "text": "total.",
+   "start": 48.823,
+   "end": 49.368
+  },
+  {
+   "text": "Speed",
+   "start": 49.752,
+   "end": 50.112
+  },
+  {
+   "text": "gives",
+   "start": 50.17,
+   "end": 50.367
+  },
+  {
+   "text": "distance.",
+   "start": 50.425,
+   "end": 51.017
+  },
+  {
+   "text": "Spending",
+   "start": 51.4,
+   "end": 51.807
+  },
+  {
+   "text": "per",
+   "start": 51.876,
+   "end": 51.992
+  },
+  {
+   "text": "day",
+   "start": 52.05,
+   "end": 52.213
+  },
+  {
+   "text": "gives",
+   "start": 52.294,
+   "end": 52.503
+  },
+  {
+   "text": "the",
+   "start": 52.538,
+   "end": 52.608
+  },
+  {
+   "text": "month's",
+   "start": 52.654,
+   "end": 52.91
+  },
+  {
+   "text": "bill.",
+   "start": 52.956,
+   "end": 54.152
+  },
+  {
+   "text": "And",
+   "start": 54.652,
+   "end": 54.803
+  },
+  {
+   "text": "in",
+   "start": 54.849,
+   "end": 54.919
+  },
+  {
+   "text": "data",
+   "start": 54.977,
+   "end": 55.198
+  },
+  {
+   "text": "science,",
+   "start": 55.244,
+   "end": 55.778
+  },
+  {
+   "text": "the",
+   "start": 55.801,
+   "end": 55.883
+  },
+  {
+   "text": "area",
+   "start": 55.952,
+   "end": 56.254
+  },
+  {
+   "text": "under",
+   "start": 56.324,
+   "end": 56.521
+  },
+  {
+   "text": "a",
+   "start": 56.568,
+   "end": 56.591
+  },
+  {
+   "text": "probability",
+   "start": 56.637,
+   "end": 57.195
+  },
+  {
+   "text": "curve",
+   "start": 57.253,
+   "end": 57.52
+  },
+  {
+   "text": "gives",
+   "start": 57.566,
+   "end": 57.74
+  },
+  {
+   "text": "you",
+   "start": 57.787,
+   "end": 57.891
+  },
+  {
+   "text": "a",
+   "start": 57.961,
+   "end": 57.996
+  },
+  {
+   "text": "probability.",
+   "start": 58.042,
+   "end": 58.785
+  },
+  {
+   "text": "You'll",
+   "start": 59.296,
+   "end": 59.493
+  },
+  {
+   "text": "meet",
+   "start": 59.528,
+   "end": 59.656
+  },
+  {
+   "text": "it",
+   "start": 59.691,
+   "end": 59.749
+  },
+  {
+   "text": "again",
+   "start": 59.784,
+   "end": 60.004
+  },
+  {
+   "text": "in",
+   "start": 60.051,
+   "end": 60.109
+  },
+  {
+   "text": "AUC,",
+   "start": 60.178,
+   "end": 60.852
+  },
+  {
+   "text": "and",
+   "start": 61.026,
+   "end": 61.223
+  },
+  {
+   "text": "the",
+   "start": 61.27,
+   "end": 61.339
+  },
+  {
+   "text": "normal",
+   "start": 61.397,
+   "end": 61.653
+  },
+  {
+   "text": "distribution.",
+   "start": 61.711,
+   "end": 62.593
+  }
+ ]
+}

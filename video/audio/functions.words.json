@@ -1,0 +1,873 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 66.481633,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · A machine",
+   "start": 8.999
+  },
+  {
+   "title": "3 · The rule",
+   "start": 22.502
+  },
+  {
+   "title": "4 · The graph",
+   "start": 37.398
+  },
+  {
+   "title": "5 · One in, one out",
+   "start": 48.858
+  },
+  {
+   "title": "6 · Models are functions",
+   "start": 58.089
+  }
+ ],
+ "words": [
+  {
+   "text": "What",
+   "start": 0,
+   "end": 0.221
+  },
+  {
+   "text": "actually",
+   "start": 0.279,
+   "end": 0.708
+  },
+  {
+   "text": "is",
+   "start": 0.789,
+   "end": 0.952
+  },
+  {
+   "text": "a",
+   "start": 1.022,
+   "end": 1.045
+  },
+  {
+   "text": "function?",
+   "start": 1.103,
+   "end": 1.788
+  },
+  {
+   "text": "It's",
+   "start": 3.088,
+   "end": 3.274
+  },
+  {
+   "text": "a",
+   "start": 3.297,
+   "end": 3.32
+  },
+  {
+   "text": "machine.",
+   "start": 3.367,
+   "end": 3.959
+  },
+  {
+   "text": "Monty's",
+   "start": 4.656,
+   "end": 5.027
+  },
+  {
+   "text": "helping",
+   "start": 5.062,
+   "end": 5.294
+  },
+  {
+   "text": "a",
+   "start": 5.341,
+   "end": 5.364
+  },
+  {
+   "text": "taxi",
+   "start": 5.41,
+   "end": 5.759
+  },
+  {
+   "text": "firm",
+   "start": 5.817,
+   "end": 6.014
+  },
+  {
+   "text": "work",
+   "start": 6.06,
+   "end": 6.246
+  },
+  {
+   "text": "out",
+   "start": 6.304,
+   "end": 6.409
+  },
+  {
+   "text": "what",
+   "start": 6.444,
+   "end": 6.56
+  },
+  {
+   "text": "to",
+   "start": 6.594,
+   "end": 6.653
+  },
+  {
+   "text": "charge",
+   "start": 6.711,
+   "end": 6.989
+  },
+  {
+   "text": "for",
+   "start": 7.024,
+   "end": 7.129
+  },
+  {
+   "text": "any",
+   "start": 7.187,
+   "end": 7.314
+  },
+  {
+   "text": "trip.",
+   "start": 7.372,
+   "end": 8.499
+  },
+  {
+   "text": "A",
+   "start": 8.999,
+   "end": 9.103
+  },
+  {
+   "text": "function",
+   "start": 9.185,
+   "end": 9.51
+  },
+  {
+   "text": "takes",
+   "start": 9.568,
+   "end": 9.788
+  },
+  {
+   "text": "something",
+   "start": 9.823,
+   "end": 10.137
+  },
+  {
+   "text": "in,",
+   "start": 10.206,
+   "end": 10.555
+  },
+  {
+   "text": "and",
+   "start": 10.613,
+   "end": 10.764
+  },
+  {
+   "text": "gives",
+   "start": 10.822,
+   "end": 11.008
+  },
+  {
+   "text": "exactly",
+   "start": 11.066,
+   "end": 11.542
+  },
+  {
+   "text": "one",
+   "start": 11.623,
+   "end": 11.878
+  },
+  {
+   "text": "thing",
+   "start": 11.925,
+   "end": 12.11
+  },
+  {
+   "text": "out.",
+   "start": 12.18,
+   "end": 12.563
+  },
+  {
+   "text": "Here,",
+   "start": 13.26,
+   "end": 13.666
+  },
+  {
+   "text": "miles",
+   "start": 13.736,
+   "end": 14.061
+  },
+  {
+   "text": "go",
+   "start": 14.107,
+   "end": 14.223
+  },
+  {
+   "text": "in,",
+   "start": 14.305,
+   "end": 14.537
+  },
+  {
+   "text": "and",
+   "start": 14.56,
+   "end": 14.699
+  },
+  {
+   "text": "a",
+   "start": 14.746,
+   "end": 14.769
+  },
+  {
+   "text": "fare",
+   "start": 14.827,
+   "end": 15.059
+  },
+  {
+   "text": "comes",
+   "start": 15.106,
+   "end": 15.315
+  },
+  {
+   "text": "out.",
+   "start": 15.361,
+   "end": 15.744
+  },
+  {
+   "text": "Put",
+   "start": 16.557,
+   "end": 16.743
+  },
+  {
+   "text": "in",
+   "start": 16.789,
+   "end": 16.871
+  },
+  {
+   "text": "2",
+   "start": 16.952,
+   "end": 17.103
+  },
+  {
+   "text": "miles,",
+   "start": 17.184,
+   "end": 17.602
+  },
+  {
+   "text": "out",
+   "start": 17.648,
+   "end": 17.811
+  },
+  {
+   "text": "comes",
+   "start": 17.869,
+   "end": 18.078
+  },
+  {
+   "text": "8",
+   "start": 18.159,
+   "end": 18.31
+  },
+  {
+   "text": "pounds.",
+   "start": 18.368,
+   "end": 18.949
+  },
+  {
+   "text": "5",
+   "start": 19.552,
+   "end": 19.761
+  },
+  {
+   "text": "miles,",
+   "start": 19.831,
+   "end": 20.249
+  },
+  {
+   "text": "14",
+   "start": 20.272,
+   "end": 20.655
+  },
+  {
+   "text": "pounds.",
+   "start": 20.713,
+   "end": 22.002
+  },
+  {
+   "text": "Inside",
+   "start": 22.502,
+   "end": 22.943
+  },
+  {
+   "text": "the",
+   "start": 22.966,
+   "end": 23.036
+  },
+  {
+   "text": "machine",
+   "start": 23.071,
+   "end": 23.431
+  },
+  {
+   "text": "is",
+   "start": 23.489,
+   "end": 23.593
+  },
+  {
+   "text": "a",
+   "start": 23.64,
+   "end": 23.663
+  },
+  {
+   "text": "rule.",
+   "start": 23.733,
+   "end": 24.232
+  },
+  {
+   "text": "Fare",
+   "start": 24.836,
+   "end": 25.161
+  },
+  {
+   "text": "equals",
+   "start": 25.219,
+   "end": 25.544
+  },
+  {
+   "text": "4",
+   "start": 25.625,
+   "end": 25.834
+  },
+  {
+   "text": "pounds,",
+   "start": 25.904,
+   "end": 26.31
+  },
+  {
+   "text": "plus",
+   "start": 26.357,
+   "end": 26.635
+  },
+  {
+   "text": "2",
+   "start": 26.716,
+   "end": 26.96
+  },
+  {
+   "text": "pounds",
+   "start": 27.03,
+   "end": 27.297
+  },
+  {
+   "text": "a",
+   "start": 27.332,
+   "end": 27.355
+  },
+  {
+   "text": "mile.",
+   "start": 27.413,
+   "end": 27.935
+  },
+  {
+   "text": "Mathematicians",
+   "start": 28.748,
+   "end": 29.503
+  },
+  {
+   "text": "write",
+   "start": 29.538,
+   "end": 29.735
+  },
+  {
+   "text": "it",
+   "start": 29.758,
+   "end": 29.816
+  },
+  {
+   "text": "as",
+   "start": 29.863,
+   "end": 29.979
+  },
+  {
+   "text": "f",
+   "start": 30.06,
+   "end": 30.234
+  },
+  {
+   "text": "of",
+   "start": 30.304,
+   "end": 30.374
+  },
+  {
+   "text": "x",
+   "start": 30.548,
+   "end": 30.664
+  },
+  {
+   "text": "equals",
+   "start": 30.757,
+   "end": 31.082
+  },
+  {
+   "text": "4",
+   "start": 31.198,
+   "end": 31.407
+  },
+  {
+   "text": "plus",
+   "start": 31.477,
+   "end": 31.72
+  },
+  {
+   "text": "2",
+   "start": 31.802,
+   "end": 31.976
+  },
+  {
+   "text": "x.",
+   "start": 32.092,
+   "end": 32.475
+  },
+  {
+   "text": "x",
+   "start": 33.427,
+   "end": 33.578
+  },
+  {
+   "text": "is",
+   "start": 33.636,
+   "end": 33.717
+  },
+  {
+   "text": "the",
+   "start": 33.764,
+   "end": 33.833
+  },
+  {
+   "text": "input.",
+   "start": 33.903,
+   "end": 34.402
+  },
+  {
+   "text": "f",
+   "start": 34.843,
+   "end": 34.96
+  },
+  {
+   "text": "of",
+   "start": 35.018,
+   "end": 35.076
+  },
+  {
+   "text": "x",
+   "start": 35.227,
+   "end": 35.401
+  },
+  {
+   "text": "is",
+   "start": 35.459,
+   "end": 35.528
+  },
+  {
+   "text": "the",
+   "start": 35.575,
+   "end": 35.644
+  },
+  {
+   "text": "output.",
+   "start": 35.703,
+   "end": 36.898
+  },
+  {
+   "text": "Feed",
+   "start": 37.398,
+   "end": 37.7
+  },
+  {
+   "text": "in",
+   "start": 37.746,
+   "end": 37.804
+  },
+  {
+   "text": "every",
+   "start": 37.897,
+   "end": 38.187
+  },
+  {
+   "text": "distance,",
+   "start": 38.246,
+   "end": 38.733
+  },
+  {
+   "text": "and",
+   "start": 38.756,
+   "end": 38.872
+  },
+  {
+   "text": "plot",
+   "start": 38.931,
+   "end": 39.232
+  },
+  {
+   "text": "each",
+   "start": 39.314,
+   "end": 39.523
+  },
+  {
+   "text": "answer.",
+   "start": 39.581,
+   "end": 40.08
+  },
+  {
+   "text": "The",
+   "start": 41.194,
+   "end": 41.311
+  },
+  {
+   "text": "dots",
+   "start": 41.369,
+   "end": 41.647
+  },
+  {
+   "text": "join",
+   "start": 41.717,
+   "end": 41.914
+  },
+  {
+   "text": "up",
+   "start": 41.961,
+   "end": 42.054
+  },
+  {
+   "text": "into",
+   "start": 42.112,
+   "end": 42.263
+  },
+  {
+   "text": "a",
+   "start": 42.332,
+   "end": 42.355
+  },
+  {
+   "text": "line.",
+   "start": 42.414,
+   "end": 42.831
+  },
+  {
+   "text": "That's",
+   "start": 43.273,
+   "end": 43.563
+  },
+  {
+   "text": "the",
+   "start": 43.609,
+   "end": 43.679
+  },
+  {
+   "text": "graph",
+   "start": 43.725,
+   "end": 44.004
+  },
+  {
+   "text": "of",
+   "start": 44.039,
+   "end": 44.085
+  },
+  {
+   "text": "the",
+   "start": 44.12,
+   "end": 44.19
+  },
+  {
+   "text": "function.",
+   "start": 44.213,
+   "end": 44.782
+  },
+  {
+   "text": "Every",
+   "start": 45.293,
+   "end": 45.595
+  },
+  {
+   "text": "input",
+   "start": 45.653,
+   "end": 45.955
+  },
+  {
+   "text": "has",
+   "start": 46.001,
+   "end": 46.129
+  },
+  {
+   "text": "exactly",
+   "start": 46.198,
+   "end": 46.651
+  },
+  {
+   "text": "one",
+   "start": 46.767,
+   "end": 46.999
+  },
+  {
+   "text": "point",
+   "start": 47.057,
+   "end": 47.313
+  },
+  {
+   "text": "above",
+   "start": 47.359,
+   "end": 47.603
+  },
+  {
+   "text": "it.",
+   "start": 47.638,
+   "end": 48.358
+  },
+  {
+   "text": "If",
+   "start": 48.858,
+   "end": 49.055
+  },
+  {
+   "text": "one",
+   "start": 49.125,
+   "end": 49.264
+  },
+  {
+   "text": "input",
+   "start": 49.299,
+   "end": 49.555
+  },
+  {
+   "text": "could",
+   "start": 49.589,
+   "end": 49.717
+  },
+  {
+   "text": "give",
+   "start": 49.752,
+   "end": 49.915
+  },
+  {
+   "text": "two",
+   "start": 49.949,
+   "end": 50.123
+  },
+  {
+   "text": "different",
+   "start": 50.182,
+   "end": 50.472
+  },
+  {
+   "text": "fares,",
+   "start": 50.518,
+   "end": 50.89
+  },
+  {
+   "text": "the",
+   "start": 50.913,
+   "end": 50.983
+  },
+  {
+   "text": "customer",
+   "start": 51.041,
+   "end": 51.435
+  },
+  {
+   "text": "would",
+   "start": 51.47,
+   "end": 51.633
+  },
+  {
+   "text": "never",
+   "start": 51.702,
+   "end": 51.969
+  },
+  {
+   "text": "know",
+   "start": 52.028,
+   "end": 52.167
+  },
+  {
+   "text": "what",
+   "start": 52.213,
+   "end": 52.341
+  },
+  {
+   "text": "to",
+   "start": 52.376,
+   "end": 52.422
+  },
+  {
+   "text": "pay.",
+   "start": 52.492,
+   "end": 52.91
+  },
+  {
+   "text": "That's",
+   "start": 53.351,
+   "end": 53.595
+  },
+  {
+   "text": "not",
+   "start": 53.641,
+   "end": 53.757
+  },
+  {
+   "text": "a",
+   "start": 53.792,
+   "end": 53.827
+  },
+  {
+   "text": "function.",
+   "start": 53.874,
+   "end": 54.408
+  },
+  {
+   "text": "One",
+   "start": 54.849,
+   "end": 55.081
+  },
+  {
+   "text": "input,",
+   "start": 55.116,
+   "end": 55.569
+  },
+  {
+   "text": "one",
+   "start": 55.685,
+   "end": 55.905
+  },
+  {
+   "text": "output,",
+   "start": 55.94,
+   "end": 56.416
+  },
+  {
+   "text": "every",
+   "start": 56.532,
+   "end": 56.799
+  },
+  {
+   "text": "time.",
+   "start": 56.846,
+   "end": 57.589
+  },
+  {
+   "text": "And",
+   "start": 58.089,
+   "end": 58.31
+  },
+  {
+   "text": "machine",
+   "start": 58.391,
+   "end": 58.716
+  },
+  {
+   "text": "learning",
+   "start": 58.751,
+   "end": 58.995
+  },
+  {
+   "text": "models",
+   "start": 59.041,
+   "end": 59.331
+  },
+  {
+   "text": "are",
+   "start": 59.366,
+   "end": 59.459
+  },
+  {
+   "text": "just",
+   "start": 59.494,
+   "end": 59.633
+  },
+  {
+   "text": "functions",
+   "start": 59.68,
+   "end": 60.132
+  },
+  {
+   "text": "too.",
+   "start": 60.19,
+   "end": 60.62
+  },
+  {
+   "text": "Data",
+   "start": 61.317,
+   "end": 61.618
+  },
+  {
+   "text": "goes",
+   "start": 61.676,
+   "end": 61.874
+  },
+  {
+   "text": "in,",
+   "start": 61.944,
+   "end": 62.257
+  },
+  {
+   "text": "a",
+   "start": 62.315,
+   "end": 62.385
+  },
+  {
+   "text": "prediction",
+   "start": 62.454,
+   "end": 62.872
+  },
+  {
+   "text": "comes",
+   "start": 62.93,
+   "end": 63.163
+  },
+  {
+   "text": "out.",
+   "start": 63.221,
+   "end": 63.557
+  },
+  {
+   "text": "Training",
+   "start": 63.998,
+   "end": 64.416
+  },
+  {
+   "text": "is",
+   "start": 64.463,
+   "end": 64.533
+  },
+  {
+   "text": "finding",
+   "start": 64.602,
+   "end": 64.892
+  },
+  {
+   "text": "the",
+   "start": 64.939,
+   "end": 65.009
+  },
+  {
+   "text": "rule",
+   "start": 65.067,
+   "end": 65.31
+  },
+  {
+   "text": "inside",
+   "start": 65.345,
+   "end": 65.635
+  },
+  {
+   "text": "the",
+   "start": 65.659,
+   "end": 65.728
+  },
+  {
+   "text": "machine.",
+   "start": 65.763,
+   "end": 66.448
+  }
+ ]
+}

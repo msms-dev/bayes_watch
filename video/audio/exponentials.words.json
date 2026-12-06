@@ -1,0 +1,698 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 55.849796,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Two ways to grow",
+   "start": 7.002
+  },
+  {
+   "title": "3 · The race",
+   "start": 15.396
+  },
+  {
+   "title": "4 · The rule",
+   "start": 28.064
+  },
+  {
+   "title": "5 · Decay",
+   "start": 38.084
+  },
+  {
+   "title": "6 · Everywhere",
+   "start": 47.222
+  }
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "start": 0,
+   "end": 0.209
+  },
+  {
+   "text": "does",
+   "start": 0.255,
+   "end": 0.383
+  },
+  {
+   "text": "something",
+   "start": 0.418,
+   "end": 0.673
+  },
+  {
+   "text": "go",
+   "start": 0.708,
+   "end": 0.813
+  },
+  {
+   "text": "viral",
+   "start": 0.906,
+   "end": 1.265
+  },
+  {
+   "text": "so",
+   "start": 1.324,
+   "end": 1.428
+  },
+  {
+   "text": "suddenly?",
+   "start": 1.498,
+   "end": 2.043
+  },
+  {
+   "text": "Monty's",
+   "start": 3.344,
+   "end": 3.715
+  },
+  {
+   "text": "helping",
+   "start": 3.762,
+   "end": 4.005
+  },
+  {
+   "text": "a",
+   "start": 4.052,
+   "end": 4.075
+  },
+  {
+   "text": "nail",
+   "start": 4.145,
+   "end": 4.319
+  },
+  {
+   "text": "salon",
+   "start": 4.377,
+   "end": 4.656
+  },
+  {
+   "text": "whose",
+   "start": 4.69,
+   "end": 4.876
+  },
+  {
+   "text": "video",
+   "start": 4.911,
+   "end": 5.178
+  },
+  {
+   "text": "just",
+   "start": 5.236,
+   "end": 5.375
+  },
+  {
+   "text": "took",
+   "start": 5.41,
+   "end": 5.573
+  },
+  {
+   "text": "off.",
+   "start": 5.642,
+   "end": 6.502
+  },
+  {
+   "text": "Imagine",
+   "start": 7.002,
+   "end": 7.501
+  },
+  {
+   "text": "two",
+   "start": 7.536,
+   "end": 7.699
+  },
+  {
+   "text": "ways",
+   "start": 7.757,
+   "end": 7.966
+  },
+  {
+   "text": "to",
+   "start": 8.012,
+   "end": 8.07
+  },
+  {
+   "text": "grow.",
+   "start": 8.128,
+   "end": 8.569
+  },
+  {
+   "text": "One",
+   "start": 9.011,
+   "end": 9.243
+  },
+  {
+   "text": "gains",
+   "start": 9.289,
+   "end": 9.521
+  },
+  {
+   "text": "100",
+   "start": 9.591,
+   "end": 9.951
+  },
+  {
+   "text": "followers",
+   "start": 10.009,
+   "end": 10.369
+  },
+  {
+   "text": "every",
+   "start": 10.415,
+   "end": 10.589
+  },
+  {
+   "text": "week.",
+   "start": 10.636,
+   "end": 11.019
+  },
+  {
+   "text": "The",
+   "start": 11.298,
+   "end": 11.414
+  },
+  {
+   "text": "other",
+   "start": 11.46,
+   "end": 11.623
+  },
+  {
+   "text": "doubles",
+   "start": 11.692,
+   "end": 11.994
+  },
+  {
+   "text": "every",
+   "start": 12.041,
+   "end": 12.215
+  },
+  {
+   "text": "week,",
+   "start": 12.261,
+   "end": 12.598
+  },
+  {
+   "text": "starting",
+   "start": 12.842,
+   "end": 13.144
+  },
+  {
+   "text": "from",
+   "start": 13.179,
+   "end": 13.295
+  },
+  {
+   "text": "just",
+   "start": 13.353,
+   "end": 13.538
+  },
+  {
+   "text": "10.",
+   "start": 13.62,
+   "end": 14.897
+  },
+  {
+   "text": "At",
+   "start": 15.396,
+   "end": 15.582
+  },
+  {
+   "text": "first,",
+   "start": 15.651,
+   "end": 15.965
+  },
+  {
+   "text": "doubling",
+   "start": 16.046,
+   "end": 16.418
+  },
+  {
+   "text": "looks",
+   "start": 16.464,
+   "end": 16.65
+  },
+  {
+   "text": "pathetic.",
+   "start": 16.696,
+   "end": 17.242
+  },
+  {
+   "text": "10,",
+   "start": 17.939,
+   "end": 18.275
+  },
+  {
+   "text": "20,",
+   "start": 18.391,
+   "end": 18.775
+  },
+  {
+   "text": "40,",
+   "start": 18.833,
+   "end": 19.169
+  },
+  {
+   "text": "80.",
+   "start": 19.251,
+   "end": 19.692
+  },
+  {
+   "text": "Adding",
+   "start": 20.017,
+   "end": 20.284
+  },
+  {
+   "text": "100",
+   "start": 20.353,
+   "end": 20.76
+  },
+  {
+   "text": "is",
+   "start": 20.795,
+   "end": 20.864
+  },
+  {
+   "text": "way",
+   "start": 20.934,
+   "end": 21.178
+  },
+  {
+   "text": "ahead.",
+   "start": 21.224,
+   "end": 21.665
+  },
+  {
+   "text": "But",
+   "start": 21.909,
+   "end": 22.06
+  },
+  {
+   "text": "by",
+   "start": 22.095,
+   "end": 22.188
+  },
+  {
+   "text": "week",
+   "start": 22.257,
+   "end": 22.466
+  },
+  {
+   "text": "8,",
+   "start": 22.548,
+   "end": 22.78
+  },
+  {
+   "text": "doubling",
+   "start": 22.815,
+   "end": 23.151
+  },
+  {
+   "text": "hits",
+   "start": 23.21,
+   "end": 23.395
+  },
+  {
+   "text": "2,560.",
+   "start": 23.453,
+   "end": 24.858
+  },
+  {
+   "text": "By",
+   "start": 25.241,
+   "end": 25.404
+  },
+  {
+   "text": "week",
+   "start": 25.473,
+   "end": 25.659
+  },
+  {
+   "text": "10,",
+   "start": 25.717,
+   "end": 25.996
+  },
+  {
+   "text": "over",
+   "start": 26.066,
+   "end": 26.333
+  },
+  {
+   "text": "10,000.",
+   "start": 26.391,
+   "end": 27.563
+  },
+  {
+   "text": "That's",
+   "start": 28.064,
+   "end": 28.331
+  },
+  {
+   "text": "exponential",
+   "start": 28.389,
+   "end": 29.039
+  },
+  {
+   "text": "growth.",
+   "start": 29.097,
+   "end": 29.527
+  },
+  {
+   "text": "Multiply",
+   "start": 29.968,
+   "end": 30.421
+  },
+  {
+   "text": "by",
+   "start": 30.49,
+   "end": 30.56
+  },
+  {
+   "text": "the",
+   "start": 30.607,
+   "end": 30.676
+  },
+  {
+   "text": "same",
+   "start": 30.723,
+   "end": 30.908
+  },
+  {
+   "text": "amount",
+   "start": 30.932,
+   "end": 31.175
+  },
+  {
+   "text": "each",
+   "start": 31.234,
+   "end": 31.408
+  },
+  {
+   "text": "step.",
+   "start": 31.454,
+   "end": 31.907
+  },
+  {
+   "text": "10",
+   "start": 32.511,
+   "end": 32.778
+  },
+  {
+   "text": "times",
+   "start": 32.824,
+   "end": 33.091
+  },
+  {
+   "text": "2",
+   "start": 33.149,
+   "end": 33.323
+  },
+  {
+   "text": "to",
+   "start": 33.393,
+   "end": 33.439
+  },
+  {
+   "text": "the",
+   "start": 33.486,
+   "end": 33.556
+  },
+  {
+   "text": "power",
+   "start": 33.59,
+   "end": 33.834
+  },
+  {
+   "text": "of",
+   "start": 33.881,
+   "end": 33.927
+  },
+  {
+   "text": "weeks.",
+   "start": 33.997,
+   "end": 34.484
+  },
+  {
+   "text": "The",
+   "start": 34.867,
+   "end": 34.984
+  },
+  {
+   "text": "more",
+   "start": 35.03,
+   "end": 35.169
+  },
+  {
+   "text": "you",
+   "start": 35.204,
+   "end": 35.285
+  },
+  {
+   "text": "have,",
+   "start": 35.367,
+   "end": 35.785
+  },
+  {
+   "text": "the",
+   "start": 35.808,
+   "end": 35.878
+  },
+  {
+   "text": "faster",
+   "start": 35.936,
+   "end": 36.261
+  },
+  {
+   "text": "you",
+   "start": 36.319,
+   "end": 36.388
+  },
+  {
+   "text": "grow.",
+   "start": 36.446,
+   "end": 37.584
+  },
+  {
+   "text": "It",
+   "start": 38.084,
+   "end": 38.258
+  },
+  {
+   "text": "works",
+   "start": 38.293,
+   "end": 38.49
+  },
+  {
+   "text": "in",
+   "start": 38.525,
+   "end": 38.572
+  },
+  {
+   "text": "reverse",
+   "start": 38.63,
+   "end": 38.978
+  },
+  {
+   "text": "too.",
+   "start": 39.013,
+   "end": 39.431
+  },
+  {
+   "text": "If",
+   "start": 40.127,
+   "end": 40.267
+  },
+  {
+   "text": "half",
+   "start": 40.336,
+   "end": 40.499
+  },
+  {
+   "text": "the",
+   "start": 40.534,
+   "end": 40.603
+  },
+  {
+   "text": "interest",
+   "start": 40.65,
+   "end": 40.928
+  },
+  {
+   "text": "fades",
+   "start": 40.986,
+   "end": 41.288
+  },
+  {
+   "text": "each",
+   "start": 41.323,
+   "end": 41.521
+  },
+  {
+   "text": "week,",
+   "start": 41.59,
+   "end": 41.846
+  },
+  {
+   "text": "that's",
+   "start": 41.869,
+   "end": 42.089
+  },
+  {
+   "text": "exponential",
+   "start": 42.182,
+   "end": 42.902
+  },
+  {
+   "text": "decay.",
+   "start": 42.96,
+   "end": 43.552
+  },
+  {
+   "text": "Fast",
+   "start": 44.249,
+   "end": 44.539
+  },
+  {
+   "text": "at",
+   "start": 44.586,
+   "end": 44.644
+  },
+  {
+   "text": "first,",
+   "start": 44.702,
+   "end": 45.038
+  },
+  {
+   "text": "then",
+   "start": 45.062,
+   "end": 45.201
+  },
+  {
+   "text": "slower",
+   "start": 45.271,
+   "end": 45.607
+  },
+  {
+   "text": "and",
+   "start": 45.654,
+   "end": 45.723
+  },
+  {
+   "text": "slower.",
+   "start": 45.77,
+   "end": 46.722
+  },
+  {
+   "text": "You'll",
+   "start": 47.222,
+   "end": 47.501
+  },
+  {
+   "text": "see",
+   "start": 47.535,
+   "end": 47.64
+  },
+  {
+   "text": "it",
+   "start": 47.675,
+   "end": 47.733
+  },
+  {
+   "text": "in",
+   "start": 47.768,
+   "end": 47.814
+  },
+  {
+   "text": "compound",
+   "start": 47.884,
+   "end": 48.383
+  },
+  {
+   "text": "interest,",
+   "start": 48.441,
+   "end": 48.952
+  },
+  {
+   "text": "in",
+   "start": 48.998,
+   "end": 49.126
+  },
+  {
+   "text": "viruses",
+   "start": 49.196,
+   "end": 49.683
+  },
+  {
+   "text": "spreading,",
+   "start": 49.718,
+   "end": 50.252
+  },
+  {
+   "text": "and",
+   "start": 50.577,
+   "end": 50.717
+  },
+  {
+   "text": "in",
+   "start": 50.763,
+   "end": 50.809
+  },
+  {
+   "text": "the",
+   "start": 50.844,
+   "end": 50.914
+  },
+  {
+   "text": "curves",
+   "start": 50.96,
+   "end": 51.274
+  },
+  {
+   "text": "inside",
+   "start": 51.332,
+   "end": 51.75
+  },
+  {
+   "text": "machine",
+   "start": 51.785,
+   "end": 52.098
+  },
+  {
+   "text": "learning.",
+   "start": 52.133,
+   "end": 52.563
+  },
+  {
+   "text": "Small",
+   "start": 53.375,
+   "end": 53.689
+  },
+  {
+   "text": "at",
+   "start": 53.735,
+   "end": 53.793
+  },
+  {
+   "text": "first,",
+   "start": 53.851,
+   "end": 54.316
+  },
+  {
+   "text": "then",
+   "start": 54.432,
+   "end": 54.618
+  },
+  {
+   "text": "suddenly",
+   "start": 54.699,
+   "end": 55.105
+  },
+  {
+   "text": "huge.",
+   "start": 55.175,
+   "end": 55.813
+  }
+ ]
+}

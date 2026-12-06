@@ -1,0 +1,683 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 53.211429,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Two parts",
+   "start": 7.141
+  },
+  {
+   "title": "3 · Build the line",
+   "start": 13.307
+  },
+  {
+   "title": "4 · y = mx + c",
+   "start": 24.674
+  },
+  {
+   "title": "5 · Change them",
+   "start": 34.694
+  },
+  {
+   "title": "6 · Use it",
+   "start": 40.766
+  }
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "start": 0,
+   "end": 0.267
+  },
+  {
+   "text": "is",
+   "start": 0.337,
+   "end": 0.441
+  },
+  {
+   "text": "a",
+   "start": 0.499,
+   "end": 0.522
+  },
+  {
+   "text": "straight",
+   "start": 0.58,
+   "end": 0.859
+  },
+  {
+   "text": "line",
+   "start": 0.906,
+   "end": 1.138
+  },
+  {
+   "text": "the",
+   "start": 1.161,
+   "end": 1.231
+  },
+  {
+   "text": "most",
+   "start": 1.277,
+   "end": 1.544
+  },
+  {
+   "text": "useful",
+   "start": 1.66,
+   "end": 2.043
+  },
+  {
+   "text": "shape",
+   "start": 2.101,
+   "end": 2.357
+  },
+  {
+   "text": "in",
+   "start": 2.392,
+   "end": 2.45
+  },
+  {
+   "text": "data?",
+   "start": 2.508,
+   "end": 3.019
+  },
+  {
+   "text": "Monty's",
+   "start": 3.971,
+   "end": 4.354
+  },
+  {
+   "text": "helping",
+   "start": 4.4,
+   "end": 4.656
+  },
+  {
+   "text": "a",
+   "start": 4.702,
+   "end": 4.725
+  },
+  {
+   "text": "plumber",
+   "start": 4.783,
+   "end": 5.108
+  },
+  {
+   "text": "price",
+   "start": 5.178,
+   "end": 5.445
+  },
+  {
+   "text": "her",
+   "start": 5.468,
+   "end": 5.561
+  },
+  {
+   "text": "call-outs.",
+   "start": 5.619,
+   "end": 6.641
+  },
+  {
+   "text": "Every",
+   "start": 7.141,
+   "end": 7.431
+  },
+  {
+   "text": "job",
+   "start": 7.478,
+   "end": 7.687
+  },
+  {
+   "text": "costs",
+   "start": 7.756,
+   "end": 8.023
+  },
+  {
+   "text": "a",
+   "start": 8.058,
+   "end": 8.081
+  },
+  {
+   "text": "fixed",
+   "start": 8.174,
+   "end": 8.441
+  },
+  {
+   "text": "40",
+   "start": 8.499,
+   "end": 8.766
+  },
+  {
+   "text": "pounds",
+   "start": 8.836,
+   "end": 9.15
+  },
+  {
+   "text": "just",
+   "start": 9.196,
+   "end": 9.359
+  },
+  {
+   "text": "to",
+   "start": 9.382,
+   "end": 9.428
+  },
+  {
+   "text": "turn",
+   "start": 9.475,
+   "end": 9.66
+  },
+  {
+   "text": "up,",
+   "start": 9.718,
+   "end": 9.997
+  },
+  {
+   "text": "plus",
+   "start": 10.206,
+   "end": 10.461
+  },
+  {
+   "text": "30",
+   "start": 10.52,
+   "end": 10.763
+  },
+  {
+   "text": "pounds",
+   "start": 10.833,
+   "end": 11.112
+  },
+  {
+   "text": "for",
+   "start": 11.146,
+   "end": 11.251
+  },
+  {
+   "text": "each",
+   "start": 11.321,
+   "end": 11.53
+  },
+  {
+   "text": "hour",
+   "start": 11.588,
+   "end": 11.785
+  },
+  {
+   "text": "of",
+   "start": 11.843,
+   "end": 11.901
+  },
+  {
+   "text": "work.",
+   "start": 11.971,
+   "end": 12.807
+  },
+  {
+   "text": "Plot",
+   "start": 13.307,
+   "end": 13.679
+  },
+  {
+   "text": "it.",
+   "start": 13.725,
+   "end": 13.969
+  },
+  {
+   "text": "At",
+   "start": 14.572,
+   "end": 14.735
+  },
+  {
+   "text": "zero",
+   "start": 14.793,
+   "end": 15.095
+  },
+  {
+   "text": "hours,",
+   "start": 15.165,
+   "end": 15.513
+  },
+  {
+   "text": "it's",
+   "start": 15.548,
+   "end": 15.699
+  },
+  {
+   "text": "40",
+   "start": 15.768,
+   "end": 16.035
+  },
+  {
+   "text": "pounds.",
+   "start": 16.105,
+   "end": 16.662
+  },
+  {
+   "text": "That's",
+   "start": 17.103,
+   "end": 17.347
+  },
+  {
+   "text": "where",
+   "start": 17.37,
+   "end": 17.498
+  },
+  {
+   "text": "the",
+   "start": 17.521,
+   "end": 17.591
+  },
+  {
+   "text": "line",
+   "start": 17.638,
+   "end": 17.87
+  },
+  {
+   "text": "starts,",
+   "start": 17.905,
+   "end": 18.299
+  },
+  {
+   "text": "the",
+   "start": 18.323,
+   "end": 18.392
+  },
+  {
+   "text": "intercept.",
+   "start": 18.462,
+   "end": 19.1
+  },
+  {
+   "text": "Each",
+   "start": 19.704,
+   "end": 19.913
+  },
+  {
+   "text": "extra",
+   "start": 19.994,
+   "end": 20.319
+  },
+  {
+   "text": "hour",
+   "start": 20.377,
+   "end": 20.61
+  },
+  {
+   "text": "climbs",
+   "start": 20.679,
+   "end": 20.981
+  },
+  {
+   "text": "by",
+   "start": 21.028,
+   "end": 21.155
+  },
+  {
+   "text": "30.",
+   "start": 21.225,
+   "end": 21.701
+  },
+  {
+   "text": "That's",
+   "start": 22.398,
+   "end": 22.653
+  },
+  {
+   "text": "the",
+   "start": 22.699,
+   "end": 22.781
+  },
+  {
+   "text": "slope.",
+   "start": 22.827,
+   "end": 24.174
+  },
+  {
+   "text": "Together,",
+   "start": 24.674,
+   "end": 25.243
+  },
+  {
+   "text": "y",
+   "start": 25.278,
+   "end": 25.487
+  },
+  {
+   "text": "equals",
+   "start": 25.568,
+   "end": 25.893
+  },
+  {
+   "text": "m",
+   "start": 25.974,
+   "end": 26.125
+  },
+  {
+   "text": "x",
+   "start": 26.299,
+   "end": 26.415
+  },
+  {
+   "text": "plus",
+   "start": 26.485,
+   "end": 26.717
+  },
+  {
+   "text": "c.",
+   "start": 26.752,
+   "end": 27.077
+  },
+  {
+   "text": "m",
+   "start": 27.774,
+   "end": 27.89
+  },
+  {
+   "text": "is",
+   "start": 27.948,
+   "end": 28.018
+  },
+  {
+   "text": "the",
+   "start": 28.064,
+   "end": 28.134
+  },
+  {
+   "text": "slope,",
+   "start": 28.169,
+   "end": 28.645
+  },
+  {
+   "text": "30.",
+   "start": 28.923,
+   "end": 29.341
+  },
+  {
+   "text": "c",
+   "start": 29.666,
+   "end": 29.91
+  },
+  {
+   "text": "is",
+   "start": 29.98,
+   "end": 30.073
+  },
+  {
+   "text": "the",
+   "start": 30.119,
+   "end": 30.189
+  },
+  {
+   "text": "intercept,",
+   "start": 30.235,
+   "end": 30.746
+  },
+  {
+   "text": "40.",
+   "start": 30.955,
+   "end": 31.419
+  },
+  {
+   "text": "Two",
+   "start": 32.023,
+   "end": 32.209
+  },
+  {
+   "text": "numbers",
+   "start": 32.267,
+   "end": 32.569
+  },
+  {
+   "text": "describe",
+   "start": 32.627,
+   "end": 33.01
+  },
+  {
+   "text": "the",
+   "start": 33.033,
+   "end": 33.103
+  },
+  {
+   "text": "whole",
+   "start": 33.149,
+   "end": 33.323
+  },
+  {
+   "text": "line.",
+   "start": 33.358,
+   "end": 34.194
+  },
+  {
+   "text": "Raise",
+   "start": 34.694,
+   "end": 34.996
+  },
+  {
+   "text": "the",
+   "start": 35.031,
+   "end": 35.1
+  },
+  {
+   "text": "call-out",
+   "start": 35.147,
+   "end": 35.53
+  },
+  {
+   "text": "fee,",
+   "start": 35.576,
+   "end": 35.797
+  },
+  {
+   "text": "and",
+   "start": 35.832,
+   "end": 35.925
+  },
+  {
+   "text": "the",
+   "start": 35.959,
+   "end": 36.029
+  },
+  {
+   "text": "whole",
+   "start": 36.076,
+   "end": 36.273
+  },
+  {
+   "text": "line",
+   "start": 36.308,
+   "end": 36.575
+  },
+  {
+   "text": "shifts",
+   "start": 36.61,
+   "end": 36.888
+  },
+  {
+   "text": "up.",
+   "start": 36.958,
+   "end": 37.26
+  },
+  {
+   "text": "Raise",
+   "start": 37.643,
+   "end": 37.91
+  },
+  {
+   "text": "the",
+   "start": 37.945,
+   "end": 38.014
+  },
+  {
+   "text": "hourly",
+   "start": 38.061,
+   "end": 38.386
+  },
+  {
+   "text": "rate,",
+   "start": 38.456,
+   "end": 38.711
+  },
+  {
+   "text": "and",
+   "start": 38.734,
+   "end": 38.804
+  },
+  {
+   "text": "it",
+   "start": 38.85,
+   "end": 38.897
+  },
+  {
+   "text": "gets",
+   "start": 38.932,
+   "end": 39.106
+  },
+  {
+   "text": "steeper.",
+   "start": 39.141,
+   "end": 40.267
+  },
+  {
+   "text": "So",
+   "start": 40.766,
+   "end": 41.056
+  },
+  {
+   "text": "a",
+   "start": 41.172,
+   "end": 41.207
+  },
+  {
+   "text": "three",
+   "start": 41.265,
+   "end": 41.497
+  },
+  {
+   "text": "hour",
+   "start": 41.532,
+   "end": 41.706
+  },
+  {
+   "text": "job?",
+   "start": 41.776,
+   "end": 42.217
+  },
+  {
+   "text": "40,",
+   "start": 42.6,
+   "end": 43.1
+  },
+  {
+   "text": "plus",
+   "start": 43.169,
+   "end": 43.46
+  },
+  {
+   "text": "3",
+   "start": 43.576,
+   "end": 43.785
+  },
+  {
+   "text": "times",
+   "start": 43.854,
+   "end": 44.133
+  },
+  {
+   "text": "30.",
+   "start": 44.191,
+   "end": 44.69
+  },
+  {
+   "text": "130",
+   "start": 45.387,
+   "end": 46.025
+  },
+  {
+   "text": "pounds.",
+   "start": 46.095,
+   "end": 46.652
+  },
+  {
+   "text": "And",
+   "start": 47.256,
+   "end": 47.407
+  },
+  {
+   "text": "this",
+   "start": 47.453,
+   "end": 47.593
+  },
+  {
+   "text": "same",
+   "start": 47.639,
+   "end": 47.86
+  },
+  {
+   "text": "equation,",
+   "start": 47.883,
+   "end": 48.498
+  },
+  {
+   "text": "y",
+   "start": 48.823,
+   "end": 49.032
+  },
+  {
+   "text": "equals",
+   "start": 49.148,
+   "end": 49.508
+  },
+  {
+   "text": "m",
+   "start": 49.624,
+   "end": 49.799
+  },
+  {
+   "text": "x",
+   "start": 49.949,
+   "end": 50.042
+  },
+  {
+   "text": "plus",
+   "start": 50.089,
+   "end": 50.333
+  },
+  {
+   "text": "c,",
+   "start": 50.367,
+   "end": 50.809
+  },
+  {
+   "text": "is",
+   "start": 51.134,
+   "end": 51.296
+  },
+  {
+   "text": "the",
+   "start": 51.354,
+   "end": 51.424
+  },
+  {
+   "text": "heart",
+   "start": 51.494,
+   "end": 51.737
+  },
+  {
+   "text": "of",
+   "start": 51.807,
+   "end": 51.877
+  },
+  {
+   "text": "linear",
+   "start": 51.993,
+   "end": 52.295
+  },
+  {
+   "text": "regression.",
+   "start": 52.353,
+   "end": 53.165
+  }
+ ]
+}

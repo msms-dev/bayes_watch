@@ -1,0 +1,683 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 51.2,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · A year of members",
+   "start": 7.559
+  },
+  {
+   "title": "3 · Rise over run",
+   "start": 13.864
+  },
+  {
+   "title": "4 · Steep, flat, down",
+   "start": 25.602
+  },
+  {
+   "title": "5 · On a curve",
+   "start": 34.787
+  },
+  {
+   "title": "6 · How models learn",
+   "start": 44.11
+  }
+ ],
+ "words": [
+  {
+   "text": "What",
+   "start": 0,
+   "end": 0.197
+  },
+  {
+   "text": "does",
+   "start": 0.232,
+   "end": 0.36
+  },
+  {
+   "text": "slope",
+   "start": 0.406,
+   "end": 0.662
+  },
+  {
+   "text": "actually",
+   "start": 0.697,
+   "end": 1.022
+  },
+  {
+   "text": "measure?",
+   "start": 1.08,
+   "end": 1.509
+  },
+  {
+   "text": "How",
+   "start": 2.206,
+   "end": 2.357
+  },
+  {
+   "text": "fast",
+   "start": 2.426,
+   "end": 2.682
+  },
+  {
+   "text": "something",
+   "start": 2.717,
+   "end": 2.972
+  },
+  {
+   "text": "changes.",
+   "start": 3.019,
+   "end": 3.646
+  },
+  {
+   "text": "Monty's",
+   "start": 4.598,
+   "end": 4.946
+  },
+  {
+   "text": "helping",
+   "start": 4.981,
+   "end": 5.236
+  },
+  {
+   "text": "a",
+   "start": 5.283,
+   "end": 5.306
+  },
+  {
+   "text": "gym",
+   "start": 5.364,
+   "end": 5.538
+  },
+  {
+   "text": "track",
+   "start": 5.596,
+   "end": 5.805
+  },
+  {
+   "text": "its",
+   "start": 5.851,
+   "end": 5.956
+  },
+  {
+   "text": "membership.",
+   "start": 6.002,
+   "end": 7.059
+  },
+  {
+   "text": "Here's",
+   "start": 7.559,
+   "end": 7.849
+  },
+  {
+   "text": "a",
+   "start": 7.884,
+   "end": 7.907
+  },
+  {
+   "text": "year",
+   "start": 7.965,
+   "end": 8.093
+  },
+  {
+   "text": "of",
+   "start": 8.139,
+   "end": 8.186
+  },
+  {
+   "text": "member",
+   "start": 8.244,
+   "end": 8.465
+  },
+  {
+   "text": "numbers.",
+   "start": 8.523,
+   "end": 9.01
+  },
+  {
+   "text": "January",
+   "start": 9.335,
+   "end": 9.823
+  },
+  {
+   "text": "jumps",
+   "start": 9.881,
+   "end": 10.102
+  },
+  {
+   "text": "from",
+   "start": 10.125,
+   "end": 10.253
+  },
+  {
+   "text": "200",
+   "start": 10.322,
+   "end": 10.798
+  },
+  {
+   "text": "to",
+   "start": 10.833,
+   "end": 10.879
+  },
+  {
+   "text": "260.",
+   "start": 10.938,
+   "end": 11.622
+  },
+  {
+   "text": "Summer",
+   "start": 12.006,
+   "end": 12.307
+  },
+  {
+   "text": "is",
+   "start": 12.354,
+   "end": 12.424
+  },
+  {
+   "text": "flat.",
+   "start": 12.482,
+   "end": 13.364
+  },
+  {
+   "text": "Slope",
+   "start": 13.864,
+   "end": 14.236
+  },
+  {
+   "text": "is",
+   "start": 14.27,
+   "end": 14.352
+  },
+  {
+   "text": "rise",
+   "start": 14.433,
+   "end": 14.7
+  },
+  {
+   "text": "over",
+   "start": 14.735,
+   "end": 14.897
+  },
+  {
+   "text": "run.",
+   "start": 14.955,
+   "end": 15.338
+  },
+  {
+   "text": "In",
+   "start": 15.849,
+   "end": 15.989
+  },
+  {
+   "text": "January,",
+   "start": 16.058,
+   "end": 16.558
+  },
+  {
+   "text": "members",
+   "start": 16.592,
+   "end": 16.848
+  },
+  {
+   "text": "rose",
+   "start": 16.894,
+   "end": 17.092
+  },
+  {
+   "text": "by",
+   "start": 17.126,
+   "end": 17.243
+  },
+  {
+   "text": "60,",
+   "start": 17.335,
+   "end": 17.811
+  },
+  {
+   "text": "over",
+   "start": 17.846,
+   "end": 18.044
+  },
+  {
+   "text": "one",
+   "start": 18.136,
+   "end": 18.299
+  },
+  {
+   "text": "month.",
+   "start": 18.334,
+   "end": 18.74
+  },
+  {
+   "text": "A",
+   "start": 19.181,
+   "end": 19.251
+  },
+  {
+   "text": "slope",
+   "start": 19.332,
+   "end": 19.611
+  },
+  {
+   "text": "of",
+   "start": 19.646,
+   "end": 19.704
+  },
+  {
+   "text": "60",
+   "start": 19.785,
+   "end": 20.11
+  },
+  {
+   "text": "a",
+   "start": 20.168,
+   "end": 20.191
+  },
+  {
+   "text": "month.",
+   "start": 20.238,
+   "end": 20.621
+  },
+  {
+   "text": "In",
+   "start": 21.004,
+   "end": 21.143
+  },
+  {
+   "text": "July,",
+   "start": 21.202,
+   "end": 21.573
+  },
+  {
+   "text": "they",
+   "start": 21.596,
+   "end": 21.701
+  },
+  {
+   "text": "rose",
+   "start": 21.747,
+   "end": 21.956
+  },
+  {
+   "text": "by",
+   "start": 21.991,
+   "end": 22.095
+  },
+  {
+   "text": "0.",
+   "start": 22.177,
+   "end": 22.676
+  },
+  {
+   "text": "A",
+   "start": 23.059,
+   "end": 23.14
+  },
+  {
+   "text": "slope",
+   "start": 23.222,
+   "end": 23.558
+  },
+  {
+   "text": "of",
+   "start": 23.593,
+   "end": 23.651
+  },
+  {
+   "text": "zero.",
+   "start": 23.732,
+   "end": 25.102
+  },
+  {
+   "text": "Steep",
+   "start": 25.602,
+   "end": 25.997
+  },
+  {
+   "text": "means",
+   "start": 26.078,
+   "end": 26.333
+  },
+  {
+   "text": "fast",
+   "start": 26.403,
+   "end": 26.705
+  },
+  {
+   "text": "growth.",
+   "start": 26.763,
+   "end": 27.285
+  },
+  {
+   "text": "Flat",
+   "start": 27.669,
+   "end": 27.959
+  },
+  {
+   "text": "means",
+   "start": 28.028,
+   "end": 28.237
+  },
+  {
+   "text": "nothing's",
+   "start": 28.354,
+   "end": 28.713
+  },
+  {
+   "text": "changing.",
+   "start": 28.76,
+   "end": 29.306
+  },
+  {
+   "text": "And",
+   "start": 29.584,
+   "end": 29.724
+  },
+  {
+   "text": "when",
+   "start": 29.77,
+   "end": 29.874
+  },
+  {
+   "text": "people",
+   "start": 29.909,
+   "end": 30.153
+  },
+  {
+   "text": "cancel",
+   "start": 30.2,
+   "end": 30.548
+  },
+  {
+   "text": "in",
+   "start": 30.606,
+   "end": 30.652
+  },
+  {
+   "text": "December,",
+   "start": 30.699,
+   "end": 31.175
+  },
+  {
+   "text": "the",
+   "start": 31.198,
+   "end": 31.279
+  },
+  {
+   "text": "line",
+   "start": 31.349,
+   "end": 31.593
+  },
+  {
+   "text": "slopes",
+   "start": 31.628,
+   "end": 31.953
+  },
+  {
+   "text": "down.",
+   "start": 31.999,
+   "end": 32.475
+  },
+  {
+   "text": "A",
+   "start": 32.8,
+   "end": 32.881
+  },
+  {
+   "text": "negative",
+   "start": 32.998,
+   "end": 33.416
+  },
+  {
+   "text": "slope.",
+   "start": 33.439,
+   "end": 34.286
+  },
+  {
+   "text": "On",
+   "start": 34.787,
+   "end": 35.008
+  },
+  {
+   "text": "a",
+   "start": 35.054,
+   "end": 35.077
+  },
+  {
+   "text": "curve,",
+   "start": 35.147,
+   "end": 35.449
+  },
+  {
+   "text": "the",
+   "start": 35.472,
+   "end": 35.542
+  },
+  {
+   "text": "slope",
+   "start": 35.576,
+   "end": 35.855
+  },
+  {
+   "text": "keeps",
+   "start": 35.89,
+   "end": 36.111
+  },
+  {
+   "text": "changing.",
+   "start": 36.169,
+   "end": 36.691
+  },
+  {
+   "text": "So",
+   "start": 36.714,
+   "end": 36.807
+  },
+  {
+   "text": "you",
+   "start": 36.888,
+   "end": 36.97
+  },
+  {
+   "text": "zoom",
+   "start": 37.063,
+   "end": 37.306
+  },
+  {
+   "text": "in",
+   "start": 37.388,
+   "end": 37.469
+  },
+  {
+   "text": "on",
+   "start": 37.527,
+   "end": 37.608
+  },
+  {
+   "text": "one",
+   "start": 37.689,
+   "end": 37.887
+  },
+  {
+   "text": "point,",
+   "start": 37.945,
+   "end": 38.421
+  },
+  {
+   "text": "until",
+   "start": 38.63,
+   "end": 38.862
+  },
+  {
+   "text": "the",
+   "start": 38.909,
+   "end": 38.978
+  },
+  {
+   "text": "curve",
+   "start": 39.025,
+   "end": 39.268
+  },
+  {
+   "text": "looks",
+   "start": 39.303,
+   "end": 39.489
+  },
+  {
+   "text": "straight,",
+   "start": 39.524,
+   "end": 40.011
+  },
+  {
+   "text": "and",
+   "start": 40.22,
+   "end": 40.383
+  },
+  {
+   "text": "measure",
+   "start": 40.453,
+   "end": 40.731
+  },
+  {
+   "text": "the",
+   "start": 40.766,
+   "end": 40.836
+  },
+  {
+   "text": "slope",
+   "start": 40.871,
+   "end": 41.138
+  },
+  {
+   "text": "there.",
+   "start": 41.172,
+   "end": 41.556
+  },
+  {
+   "text": "That's",
+   "start": 42.066,
+   "end": 42.31
+  },
+  {
+   "text": "what",
+   "start": 42.333,
+   "end": 42.438
+  },
+  {
+   "text": "a",
+   "start": 42.473,
+   "end": 42.496
+  },
+  {
+   "text": "derivative",
+   "start": 42.542,
+   "end": 42.995
+  },
+  {
+   "text": "is.",
+   "start": 43.03,
+   "end": 43.611
+  },
+  {
+   "text": "And",
+   "start": 44.11,
+   "end": 44.307
+  },
+  {
+   "text": "in",
+   "start": 44.365,
+   "end": 44.412
+  },
+  {
+   "text": "machine",
+   "start": 44.458,
+   "end": 44.783
+  },
+  {
+   "text": "learning,",
+   "start": 44.818,
+   "end": 45.236
+  },
+  {
+   "text": "slope",
+   "start": 45.445,
+   "end": 45.817
+  },
+  {
+   "text": "is",
+   "start": 45.851,
+   "end": 45.921
+  },
+  {
+   "text": "how",
+   "start": 45.968,
+   "end": 46.06
+  },
+  {
+   "text": "models",
+   "start": 46.153,
+   "end": 46.513
+  },
+  {
+   "text": "learn.",
+   "start": 46.571,
+   "end": 46.966
+  },
+  {
+   "text": "They",
+   "start": 47.663,
+   "end": 47.837
+  },
+  {
+   "text": "follow",
+   "start": 47.906,
+   "end": 48.173
+  },
+  {
+   "text": "the",
+   "start": 48.22,
+   "end": 48.29
+  },
+  {
+   "text": "slope",
+   "start": 48.324,
+   "end": 48.603
+  },
+  {
+   "text": "downhill,",
+   "start": 48.638,
+   "end": 49.265
+  },
+  {
+   "text": "to",
+   "start": 49.509,
+   "end": 49.613
+  },
+  {
+   "text": "make",
+   "start": 49.671,
+   "end": 49.822
+  },
+  {
+   "text": "their",
+   "start": 49.857,
+   "end": 49.996
+  },
+  {
+   "text": "mistakes",
+   "start": 50.031,
+   "end": 50.426
+  },
+  {
+   "text": "smaller.",
+   "start": 50.461,
+   "end": 51.169
+  }
+ ]
+}
