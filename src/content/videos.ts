@@ -45,4 +45,6 @@ export const videoSeconds: Record<string, number> = {
 };
 
 export const hasVideo = (id: string) => id in videoSeconds;
-export const videoUrl = (id: string) => `${VIDEO_BASE}/videos/${id}.mp4`;
+/** Bump when videos are re-rendered under the same names, so phones fetch the new copies instead of a cached old one. */
+export const VIDEO_VERSION = 2;
+export const videoUrl = (id: string) => `${VIDEO_BASE}/videos/${id}.mp4?v=${VIDEO_VERSION}`;

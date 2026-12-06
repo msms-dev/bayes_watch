@@ -256,9 +256,14 @@
     const k = pop(t, t0, 0.7);
     if (k <= 0.01 || alpha <= 0) return;
     const hop = hops.reduce((m, h) => Math.max(m, Math.sin(Math.PI * clamp((t - h) / 0.45))), 0);
-    const spin = 1.4 + 5 * hops.reduce((m, h) => Math.max(m, window_(t, h - 0.1, h + 1.2, 0.3)), 0);
+    // The satellite's angle is the running total of its speed (not time × current speed), so it speeds up
+    // and slows down smoothly when Monty gets excited instead of jumping ahead.
+    const speed = (s) => 1.4 + 5 * hops.reduce((m, h) => Math.max(m, window_(s, h - 0.1, h + 1.2, 0.3)), 0);
+    const dt = 1 / 120;
+    let angle = 0;
+    for (let s = 0; s < t; s += dt) angle += speed(s) * Math.min(dt, t - s);
     const blinkPh = (t % 3.3), blink = blinkPh < 0.12 ? 0.15 : 1;
-    monty(ctx, x, y - hop * size * 0.25, size * k, t * spin, { alpha, blink });
+    monty(ctx, x, y - hop * size * 0.25, size * k, angle, { alpha, blink });
   }
   window.E = { card, tile, W, H, C, F, Z, clamp, lerp, ease, easeOut, back, quad, prog, window: window_, at, beat, norm, background, chip, text, dot, arrow, panel, camera, equation, captions, endCard, roundRect, monty, pop, fadeOut, strokeOn, circlePts, tick, cross, bigCard, montyAt };
   window.loadTiming = (data) => { WORDS = data.words; DURATION = data.duration; BEATS = data.beats; E.duration = DURATION; E.words = WORDS; };
