@@ -66,6 +66,33 @@ links, add the ids and lengths to `src/content/videos.ts`, run tsc and the tests
 | 39 | 8 | combinatorics | a wedding planner | Seating plans: why the number of arrangements explodes | done |
 | 40 | 8 | birthday-problem | a coworking space | 23 members, a 50% chance two share a birthday | done |
 
+## Round 3: probability, Bayesian reasoning and inference
+
+20 more, in 4 batches of 5, following the order most personalised paths take through 2A, 2B and 3.
+
+| # | Batch | Concept | The business Monty helps | Story | Status |
+|---|---|---|---|---|---|
+| 41 | 9 | conditional-probability | a dog groomer | Chance a dog needs a de-matting, given it's a long-haired breed | todo |
+| 42 | 9 | independence | a car garage | Does one fault make another more likely? When you can and can't multiply | todo |
+| 43 | 9 | total-probability | an escape room | Overall escape rate from easy, medium and hard rooms, weighted by bookings | todo |
+| 44 | 9 | joint-marginal | a bookshop | A table of genre by age group: joint chances, row and column totals | todo |
+| 45 | 9 | bayes-theorem | a dental practice | A positive X-ray: flipping "chance of shadow given cavity" into "cavity given shadow" | todo |
+| 46 | 10 | prior-posterior | a sandwich shop | Belief about a new sandwich's sell-out rate, before and after a week of sales | todo |
+| 47 | 10 | inverse-conditional | a recruitment agency | "Most top hires had a degree" is not "most graduates become top hires" | todo |
+| 48 | 10 | bayes-odds | a pizza takeaway | Odds a late order means a driver problem, multiplied by each new clue | todo |
+| 49 | 10 | sequential-updating | a window cleaner | Updating the chance of rain-free days as each forecast comes in | todo |
+| 50 | 10 | beta-binomial | a brewery | A new beer's repeat-order rate: counting wins and losses into a belief | todo |
+| 51 | 11 | conjugate-pairs | a ski school | Why the update is just adding counts: lesson rebookings, step by step | todo |
+| 52 | 11 | choosing-priors | a theatre box office | How much a new show's first night should count against past shows | todo |
+| 53 | 11 | posterior-predictive | a pet food brand | Predicting next month's subscriptions, uncertainty included | todo |
+| 54 | 11 | credible-intervals | a tutoring service | "90% sure the pass rate is between 70% and 85%" | todo |
+| 55 | 11 | bayesian-ab | a pharmacy | Two reminder texts: the chance B really beats A | todo |
+| 56 | 12 | thompson-sampling | a car wash | Trying three offers while mostly using the best so far | todo |
+| 57 | 12 | bayesian-networks | a festival organiser | Rain, traffic and late arrivals: reasoning across causes | todo |
+| 58 | 12 | sampling-bias | a ski hire shop | A feedback survey that only reached the happiest customers | todo |
+| 59 | 12 | standard-error | a smoothie bar | How sure is the average order value from 25 orders, and from 400? | todo |
+| 60 | 12 | confidence-intervals | a museum | Average visit length, with a range you can put in a report | todo |
+
 ## After batch 4: bring the first three in line
 
 So all 23 match, re-record and re-render the first three with Monty as the helper. Only the wording
