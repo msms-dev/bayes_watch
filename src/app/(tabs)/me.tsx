@@ -65,7 +65,7 @@ export default function Me() {
   };
 
   return (
-    <Screen>
+    <Screen grid>
       <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingTop: 12 }}>
         <View style={{ gap: 4 }}>
           <Kicker>PROGRESS & SETTINGS</Kicker>

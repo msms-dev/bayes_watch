@@ -1,6 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react';
-import { Animated, Easing, PanResponder, View, type GestureResponderEvent, type LayoutChangeEvent } from 'react-native';
-import Slider from '@react-native-community/slider';
+import { Animated, Easing, PanResponder, Pressable, View, type GestureResponderEvent, type LayoutChangeEvent } from 'react-native';
 import Svg, { Circle, G, Path, Rect, Text as SvgText } from 'react-native-svg';
 import type { ConceptStatus } from '../engine/state.ts';
 import { atlasLayout, boxById, COL_W, hitTest, levelOf, nodeById, type MapLevel } from '../engine/atlasLayout.ts';
@@ -348,25 +347,32 @@ export function AtlasMap({
     </Svg>
   );
 
-  const sliderValue = view.w ? Math.log(zoom / minZoom) / Math.log(MAX_ZOOM / minZoom) : 0;
-  // While the slider is held, the map scales smoothly and the text is redrawn at most every 90 ms
-  // (redrawing every label on each tiny step is what made it judder). The slider isn't fed its own value back mid-drag.
-  const sliding = useRef<{ last: number; timer: ReturnType<typeof setTimeout> | null }>({ last: 0, timer: null });
-  const [slidingOn, setSlidingOn] = useState(false);
-  const onSlide = (v: number) => {
-    const sl = sliding.current;
+  // Zoom controls: tap a level (or − / +) and the map glides there. Only the picture moves during the glide;
+  // the labels are redrawn once, when it lands, which is what keeps it smooth (same as a pinch).
+  const LEVEL_ZOOM = [0, 0.6, 1.2];
+  const glide = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const goLevel = (l: number) => {
     const c = cur.current;
-    const nz = Math.min(MAX_ZOOM, Math.max(c.minZ, minZoom * (MAX_ZOOM / minZoom) ** v));
+    const target = Math.min(MAX_ZOOM, Math.max(c.minZ, l === 0 ? minZoom : LEVEL_ZOOM[l]));
     const wx = (view.w / 2 - c.tx) / c.s;
     const wy = (view.h / 2 - c.ty) / c.s;
-    apply(nz, clampT(view.w / 2 - wx * nz, nz, c.vw, WW), clampT(view.h / 2 - wy * nz, nz, c.vh, WH));
-    const now = Date.now();
-    if (sl.timer) clearTimeout(sl.timer);
-    if (now - sl.last > 90 || levelOf(nz) !== levelOf(zoom)) {
-      sl.last = now;
-      setZoom(nz);
-    } else sl.timer = setTimeout(() => setZoom(cur.current.s), 90);
+    const ms = 380;
+    apply(target, clampT(view.w / 2 - wx * target, target, c.vw, WW), clampT(view.h / 2 - wy * target, target, c.vh, WH), ms);
+    if (glide.current) clearTimeout(glide.current);
+    glide.current = setTimeout(() => setZoom(target), ms + 20);
   };
+  useEffect(() => () => { if (glide.current) clearTimeout(glide.current); }, []);
+  const zoomBtn = (label: string, to: number, a11y: string) => (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={a11y}
+      disabled={to < 0 || to > 2}
+      onPress={() => goLevel(to)}
+      style={({ pressed }) => ({ width: 40, height: 36, borderRadius: 10, alignItems: 'center', justifyContent: 'center', backgroundColor: pressed ? colors.surfaceInset : colors.surface, borderWidth: 1, borderColor: colors.border, opacity: to < 0 || to > 2 ? 0.35 : 1 })}
+    >
+      <Mono style={{ fontSize: 18, color: colors.accent }}>{label}</Mono>
+    </Pressable>
+  );
 
   return (
     <View style={{ flex: 1, gap: 8 }}>
@@ -380,30 +386,22 @@ export function AtlasMap({
           </Animated.View>
         </View>
       </View>
-      <View style={{ gap: 2 }}>
-        <Slider
-          accessibilityLabel="Zoom"
-          minimumValue={0}
-          maximumValue={1}
-          value={slidingOn ? undefined : sliderValue}
-          onSlidingStart={() => setSlidingOn(true)}
-          onValueChange={onSlide}
-          onSlidingComplete={(v) => {
-            setSlidingOn(false);
-            onSlide(v);
-            setZoom(cur.current.s);
-          }}
-          minimumTrackTintColor={colors.accent}
-          maximumTrackTintColor={colors.border}
-          thumbTintColor={colors.accent}
-        />
-        <View style={{ flexDirection: 'row', justifyContent: 'space-between', paddingHorizontal: 4 }}>
-          {(['AREAS', 'SECTIONS', 'CONCEPTS'] as const).map((t, i) => (
-            <Mono key={t} style={{ fontSize: 10, color: level === i ? colors.accent : colors.muted }}>
-              {t}
-            </Mono>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+        {zoomBtn('−', level - 1, 'Zoom out')}
+        <View style={{ flex: 1, flexDirection: 'row', backgroundColor: colors.surface, borderRadius: 10, borderWidth: 1, borderColor: colors.border, padding: 3 }}>
+          {(['Areas', 'Sections', 'Concepts'] as const).map((name, i) => (
+            <Pressable
+              key={name}
+              accessibilityRole="button"
+              accessibilityState={{ selected: level === i }}
+              onPress={() => goLevel(i)}
+              style={{ flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 7, borderRadius: 8, backgroundColor: level === i ? colors.accent : 'transparent' }}
+            >
+              <Mono style={{ fontSize: 11, letterSpacing: 0.6, color: level === i ? colors.surface : colors.muted }}>{name.toUpperCase()}</Mono>
+            </Pressable>
           ))}
         </View>
+        {zoomBtn('+', level + 1, 'Zoom in')}
       </View>
     </View>
   );

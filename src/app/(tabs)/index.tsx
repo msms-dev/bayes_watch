@@ -49,7 +49,7 @@ function DoneToday({ t, goal, onOpen, monty }: { t: TodaySummary; goal: number; 
       </View>
       {/* Monty walks along today's progress, and sits proudly at the end once the goal is met. */}
       <View onLayout={(e) => setW(e.nativeEvent.layout.width)} style={{ paddingTop: monty ? 30 : 0 }}>
-        {monty && w ? <Monty size={36} mood={f >= 1 ? 'proud' : 'happy'} style={{ position: 'absolute', top: -4, left: Math.max(0, Math.min(w - 36, f * w - 18)) }} /> : null}
+        {monty && w ? <Monty size={36} still mood={f >= 1 ? 'proud' : 'happy'} style={{ position: 'absolute', top: -4, left: Math.max(0, Math.min(w - 36, f * w - 18)) }} /> : null}
         <Bar value={t.minutes / goal} color={colors.accent} />
       </View>
       {t.concepts.map((c) => (
@@ -143,7 +143,7 @@ export default function Home() {
   const startHref = due.length ? '/gym' : cont ? `/concept/${cont.id}` : next ? `/concept/${next.id}` : '/atlas';
 
   return (
-    <Screen>
+    <Screen grid>
       <View style={{ flexDirection: 'row', justifyContent: 'flex-end', paddingTop: 8 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, height: 36, paddingHorizontal: 10, borderRadius: 18, backgroundColor: colors.surface }}>

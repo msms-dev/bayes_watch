@@ -17,7 +17,7 @@ export default function Cases() {
   const soon = comingSoon.filter((c) => c.collection === tab);
 
   return (
-    <Screen>
+    <Screen grid>
       <View style={{ gap: 4, paddingTop: 12 }}>
         <Kicker>REAL STORIES · MANY CONCEPTS</Kicker>
         <H1>Case Files</H1>

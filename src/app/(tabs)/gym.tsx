@@ -34,7 +34,7 @@ export default function Gym() {
   if (!session) {
     const next = upNext(state, now, 1)[0];
     return (
-      <Screen>
+      <Screen grid>
         <View style={{ gap: 6, paddingTop: 12 }}>
           <Kicker>DAILY RECALL</Kicker>
           <H1>Gym</H1>

@@ -145,7 +145,7 @@ export default function Atlas() {
   }
 
   return (
-    <Screen footer={panel}>
+    <Screen grid footer={panel}>
       {header}
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
         {(['mastered', 'learning', 'fading', 'new'] as ConceptStatus[]).map((st) => (

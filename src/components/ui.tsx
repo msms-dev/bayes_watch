@@ -110,16 +110,19 @@ export function Screen({
   footer,
   scroll = true,
   pad = true,
+  grid = false,
 }: {
   children: React.ReactNode;
   footer?: React.ReactNode;
   scroll?: boolean;
   pad?: boolean;
+  /** Graph-paper background. Only the main screen of each tab uses it; pages you tap into stay plain so their own charts and videos don't clash with it. */
+  grid?: boolean;
 }) {
   const keyboardOpen = useKeyboardOpen();
   return (
     <SafeAreaView style={s.screen} edges={['top', 'left', 'right']}>
-      <GridPaper />
+      {grid ? <GridPaper /> : null}
       {scroll ? (
         <ScrollView
           contentContainerStyle={[pad && s.screenPad, { gap: space.md, paddingBottom: 32 }]}
