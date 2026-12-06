@@ -8,7 +8,7 @@ import { totalConcepts } from '../content/index.ts';
 import { applyReminder, reminderTimes } from '../engine/reminders.ts';
 import { Body, Button, H1, Kicker, Label, Mono, Muted, Segmented, GridPaper } from '../components/ui.tsx';
 import { colors, fonts, roleColor } from '../theme/tokens.ts';
-import { MontySays } from '../components/monty.tsx';
+import { Monty, MontySays } from '../components/monty.tsx';
 
 const steps = [
   { name: 'Watch it', sub: 'a short video with Monty, where there is one', color: colors.gradient },
@@ -112,6 +112,37 @@ function MapAndCases() {
   );
 }
 
+/** Page 0: Monty says hello, big, before the tour starts. */
+function Hello({ active, still }: { active: boolean; still: boolean }) {
+  const { width, height } = useWindowDimensions();
+  const [pop] = useState(() => new Animated.Value(still ? 1 : 0));
+  const [words] = useState(() => new Animated.Value(still ? 1 : 0));
+  useEffect(() => {
+    if (!active || still) return;
+    pop.setValue(0);
+    words.setValue(0);
+    Animated.sequence([
+      Animated.spring(pop, { toValue: 1, friction: 5, tension: 60, useNativeDriver: true }),
+      Animated.timing(words, { toValue: 1, duration: 420, easing: Easing.out(Easing.cubic), useNativeDriver: true }),
+    ]).start();
+  }, [active, still, pop, words]);
+  const rise = (v: Animated.Value) => ({ opacity: v, transform: [{ translateY: v.interpolate({ inputRange: [0, 1], outputRange: [14, 0] }) }] });
+  return (
+    <View style={{ width, minHeight: height - 260, paddingHorizontal: 28, alignItems: 'center', justifyContent: 'center', gap: 18 }}>
+      <Animated.View style={{ opacity: pop, transform: [{ scale: pop.interpolate({ inputRange: [0, 1], outputRange: [0.4, 1] }) }] }}>
+        <Monty size={190} mood="cheer" />
+      </Animated.View>
+      <Animated.View style={[{ alignItems: 'center', gap: 12 }, rise(words)]}>
+        <H1 style={{ fontSize: 34, textAlign: 'center' }}>Hi, I’m Monty</H1>
+        <Body style={{ color: colors.inkSoft, textAlign: 'center', fontSize: 18, lineHeight: 26 }}>
+          I’ll help you learn data science and AI properly, a few minutes at a time.
+        </Body>
+        <Muted style={{ textAlign: 'center' }}>Here’s a quick tour. It takes under a minute.</Muted>
+      </Animated.View>
+    </View>
+  );
+}
+
 export default function Welcome() {
   const router = useRouter();
   const { width } = useWindowDimensions();
@@ -119,7 +150,7 @@ export default function Welcome() {
   const [page, setPage] = useState(0);
   const scroller = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const st = state.settings;
-  const pages = 4;
+  const pages = 5;
 
   const go = (p: number) => {
     scroller.current?.scrollTo({ x: p * width, animated: true });
@@ -143,7 +174,7 @@ export default function Welcome() {
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg }}>
         <GridPaper />
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingHorizontal: 20, height: 48 }}>
-        <Mono style={{ fontSize: 12, color: colors.muted }}>MONTY</Mono>
+        <Mono style={{ fontSize: 12, color: colors.muted, opacity: page === 0 ? 0 : 1 }}>MONTY</Mono>
         {page < pages - 1 ? (
           <Pressable accessibilityRole="button" onPress={finish} style={{ minHeight: 44, justifyContent: 'center', paddingLeft: 16 }}>
             <Mono style={{ fontSize: 13, color: colors.muted }}>Skip</Mono>
@@ -158,13 +189,13 @@ export default function Welcome() {
         onMomentumScrollEnd={(e) => setPage(Math.round(e.nativeEvent.contentOffset.x / width))}
         style={{ flex: 1 }}
       >
+        <Hello active={page === 0} still={st.reduceMotion} />
         <ScrollView style={{ width }} contentContainerStyle={{ paddingHorizontal: 20, gap: 16, paddingTop: 8, paddingBottom: 24 }}>
-          <MontySays mood={page === 0 ? 'cheer' : 'happy'} size={72}>Hi, I’m Monty. I’ll help you learn data science and AI properly, a few minutes at a time.</MontySays>
           {slide(
           '1 OF 4 · HOW IT WORKS',
           'Six steps to really understand',
           'Every concept, from the average to AI models, follows the same steps: a short video, the idea unpacked, then hands-on practice. Go as deep as you like.',
-          <Ladder active={page === 0} still={st.reduceMotion} />,
+          <Ladder active={page === 1} still={st.reduceMotion} />,
           true,
         )}
         </ScrollView>
@@ -228,7 +259,7 @@ export default function Welcome() {
             <View key={i} style={{ width: i === page ? 18 : 6, height: 6, borderRadius: 3, backgroundColor: i === page ? colors.accent : colors.border }} />
           ))}
         </View>
-        <Button label={page < pages - 1 ? 'Next' : 'Start learning →'} onPress={() => (page < pages - 1 ? go(page + 1) : finish())} />
+        <Button label={page === 0 ? 'Hi Monty →' : page < pages - 1 ? 'Next' : 'Start learning →'} onPress={() => (page < pages - 1 ? go(page + 1) : finish())} />
       </View>
     </SafeAreaView>
   );

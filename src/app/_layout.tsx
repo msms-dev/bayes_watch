@@ -13,6 +13,7 @@ import { JetBrainsMono_500Medium } from '@expo-google-fonts/jetbrains-mono/500Me
 import { JetBrainsMono_700Bold } from '@expo-google-fonts/jetbrains-mono/700Bold';
 import { ProgressProvider } from '../engine/progress.tsx';
 import { KeyboardDoneBar } from '../components/ui.tsx';
+import { LaunchMonty } from '../components/LaunchMonty.tsx';
 import { colors } from '../theme/tokens.ts';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
@@ -50,6 +51,7 @@ export default function RootLayout() {
           <Stack.Screen name="layer/[id]" />
         </Stack>
         <KeyboardDoneBar />
+        <LaunchMonty />
       </ProgressProvider>
     </SafeAreaProvider>
     </GestureHandlerRootView>
