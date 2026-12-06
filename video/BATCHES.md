@@ -37,6 +37,35 @@ caption band. Already used businesses: ice cream van, plant shop, coffee subscri
 | 19 | 4 | llms | a travel agency | Drafting replies by predicting the next word, again and again | done |
 | 20 | 4 | rag | a hardware store | A chatbot that looks up the store's own manuals before answering | done |
 
+## Round 2: filling layers from the foundations
+
+Batches 5–8 cover layer 0 (maths foundations), layer 1 (describing data) and the start of layer 2A.
+After each batch: upload the mp4s to R2 (`python3 scripts/upload-videos.py <ids>`), check the public
+links, add the ids and lengths to `src/content/videos.ts`, run tsc and the tests, then commit and push.
+
+| # | Batch | Concept id | Business Monty helps | Story seed | Status |
+|---|---|---|---|---|---|
+| 21 | 5 | functions | a taxi firm | Fare as a function of distance: a machine that takes miles in and gives pounds out | todo |
+| 22 | 5 | straight-lines | a plumber | A call-out fee plus an hourly rate: intercept and slope on one line | todo |
+| 23 | 5 | slope | a gym | Members gained per month: rise over run, steep vs flat months | todo |
+| 24 | 5 | area-under-curve | a solar panel installer | Power through the day; the area under the curve is the energy made | todo |
+| 25 | 5 | exponentials | a nail salon going viral | Followers doubling every week vs adding a fixed number | todo |
+| 26 | 6 | logarithms | an indie record label | Streams from 10 to 10 million: a log scale makes them fit on one chart | todo |
+| 27 | 6 | sigma | a market stall | Adding up a week of takings: what Σ actually means | todo |
+| 28 | 6 | counting-sets | a burrito bar | How many different burritos from the fillings, and overlaps between sets of customers | todo |
+| 29 | 6 | distance | a courier firm | Straight-line vs street-grid distance between drops, and why distance drives similarity | todo |
+| 30 | 6 | data-types | a vet clinic | Records with categories, counts and measurements, and what you can do with each | todo |
+| 31 | 7 | mean-median-mode | an estate agent | One mansion drags the mean up; the median tells the real story | todo |
+| 32 | 7 | spread | a bike repair shop | Two mechanics with the same average time but very different consistency | todo |
+| 33 | 7 | percentiles | a delivery firm | Promising "95% within 40 minutes": percentiles instead of averages | todo |
+| 34 | 7 | distribution-shape | a cinema | Ticket sales per film: skew, long tails and what shape tells you | todo |
+| 35 | 7 | z-scores | a running club | Comparing a 5k time with a marathon time on one fair scale | todo |
+| 36 | 8 | visualising-data | a hotel | The same numbers in a bad chart and a good one | todo |
+| 37 | 8 | sample-spaces | a board game café | Every outcome of two dice, laid out before asking any question | todo |
+| 38 | 8 | probability-rules | an insurance broker | AND, OR and NOT for claims, and the overlap you must not count twice | todo |
+| 39 | 8 | combinatorics | a wedding planner | Seating plans: why the number of arrangements explodes | todo |
+| 40 | 8 | birthday-problem | a coworking space | 23 members, a 50% chance two share a birthday | todo |
+
 ## After batch 4: bring the first three in line
 
 So all 23 match, re-record and re-render the first three with Monty as the helper. Only the wording
