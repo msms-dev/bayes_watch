@@ -6,6 +6,7 @@ import type { Formula, FormulaToken, McqCard, TryIt } from '../engine/types.ts';
 import { colors, fonts, radius, roleColor, type FormulaRole } from '../theme/tokens.ts';
 import { Body, Button, Card, Inset, KEYBOARD_DONE_ID, Label, Mono, Muted, Soft } from './ui.tsx';
 import { Achievement } from './achievement.tsx';
+import { Monty } from './monty.tsx';
 import { nextLabel, type Memory, type Rating } from '../engine/srs.ts';
 
 /** Keep each token on one line: spaces inside a token become non-breaking. */
@@ -201,6 +202,7 @@ export function TryItBlock({ tryIt, onSolved }: { tryIt: TryIt; onSolved: () => 
   const [values, setValues] = useState<string[]>(tryIt.yourTurn.fields.map(() => ''));
   const [result, setResult] = useState<{ kind: 'right' | 'hint' | 'shown'; index?: number } | null>(null);
   const [attempts, setAttempts] = useState(0);
+  const { state } = useProgress();
   const check = () => {
     if (result?.kind === 'right' || result?.kind === 'shown') return;
     Keyboard.dismiss();
@@ -272,9 +274,12 @@ export function TryItBlock({ tryIt, onSolved }: { tryIt: TryIt; onSolved: () => 
           <Achievement
             title={attempts <= 1 ? 'Solved first time' : `Solved in ${attempts} tries`}
             detail={tryIt.yourTurn.success}
+            monty={attempts <= 1 ? 'cheer' : 'proud'}
           />
         ) : result ? (
-          <Inset tone={result.kind === 'shown' ? colors.accent : colors.warn}>
+          <View style={{ flexDirection: 'row', gap: 8, alignItems: 'flex-start' }}>
+          {state.settings.monty ? <Monty size={40} mood="thinking" style={{ marginTop: 4 }} /> : null}
+          <Inset tone={result.kind === 'shown' ? colors.accent : colors.warn} style={{ flex: 1 }}>
             <Mono style={{ fontSize: 12, color: result.kind === 'shown' ? colors.accent : colors.warn }}>
               {result.kind === 'shown' ? "HERE'S THE WORKING" : `CHECK ANSWER ${(result.index ?? 0) + 1}`}
             </Mono>
@@ -282,6 +287,7 @@ export function TryItBlock({ tryIt, onSolved }: { tryIt: TryIt; onSolved: () => 
               {result.kind === 'shown' ? tryIt.yourTurn.solution : tryIt.yourTurn.hints[result.index ?? 0] ?? tryIt.yourTurn.hints[0]}
             </Body>
           </Inset>
+          </View>
         ) : null}
       </Card>
     </View>

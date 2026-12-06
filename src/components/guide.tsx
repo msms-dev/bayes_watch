@@ -5,6 +5,7 @@ import { useProgress } from '../engine/progress.tsx';
 import type { StepId } from '../engine/types.ts';
 import { colors, fonts } from '../theme/tokens.ts';
 import { Body, Mono, Muted } from './ui.tsx';
+import { MontySays } from './monty.tsx';
 
 /** One-line explanations shown the first time someone reaches each step. */
 const stepTips: Record<StepId, string> = {
@@ -18,13 +19,17 @@ const stepTips: Record<StepId, string> = {
 export function StepTip({ step }: { step: StepId }) {
   const { state, seeTip } = useProgress();
   if (state.onboarding.tips.includes(step)) return null;
+  const gotIt = (
+    <Pressable accessibilityRole="button" accessibilityLabel="Got it, hide tip" onPress={() => seeTip(step)} style={{ minHeight: 32, minWidth: 44, alignItems: 'flex-end' }}>
+      <Muted style={{ color: colors.accent, fontFamily: fonts.sansSemi }}>Got it</Muted>
+    </Pressable>
+  );
+  if (state.settings.monty) return <MontySays mood={step === 'prove' ? 'thinking' : 'curious'} action={gotIt}>{stepTips[step]}</MontySays>;
   return (
     <View style={{ flexDirection: 'row', gap: 10, alignItems: 'flex-start', padding: 12, borderRadius: 10, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.bg }}>
       <Mono style={{ fontSize: 12, color: colors.accent, fontFamily: fonts.sansSemi, letterSpacing: 0.8, marginTop: 2 }}>TIP</Mono>
       <Body style={{ flex: 1, fontSize: 14 }}>{stepTips[step]}</Body>
-      <Pressable accessibilityRole="button" accessibilityLabel="Got it, hide tip" onPress={() => seeTip(step)} style={{ minHeight: 32, minWidth: 44, alignItems: 'flex-end' }}>
-        <Muted style={{ color: colors.accent, fontFamily: fonts.sansSemi }}>Got it</Muted>
-      </Pressable>
+      {gotIt}
     </View>
   );
 }

@@ -15,6 +15,7 @@ export interface Settings {
   codeLang: 'python' | 'sql' | 'both';
   reduceMotion: boolean;
   reminder: string; // 'off' or "HH:MM"
+  monty: boolean; // show Monty, the guide
 }
 
 export interface AppState {
@@ -45,6 +46,7 @@ export const defaultSettings: Settings = {
   codeLang: 'python',
   reduceMotion: false,
   reminder: 'off',
+  monty: true,
 };
 
 export const initialState: AppState = {

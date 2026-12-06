@@ -5,6 +5,7 @@ import { useProgress } from '../../engine/progress.tsx';
 import { bandProgress, continueConcept, didSomethingToday, fadingConcepts, nextStepFor, stepMeta, todaySummary, upNext, type TodaySummary } from '../../engine/selectors.ts';
 import { dueConcepts } from '../../engine/state.ts';
 import { streak , strength } from '../../engine/srs.ts';
+import { Monty, MontySays, type MontyMood } from '../../components/monty.tsx';
 import { bands, searchConcepts } from '../../content/index.ts';
 import { cases } from '../../content/cases.ts';
 import { Bar, Body, Button, Card, H1, Kicker, Label, Mono, Muted, Screen } from '../../components/ui.tsx';
@@ -35,7 +36,9 @@ function SessionRow({ n, color, title, sub, mins, onPress }: { n: number; color:
   );
 }
 
-function DoneToday({ t, goal, onOpen }: { t: TodaySummary; goal: number; onOpen: (href: string) => void }) {
+function DoneToday({ t, goal, onOpen, monty }: { t: TodaySummary; goal: number; onOpen: (href: string) => void; monty: boolean }) {
+  const [w, setW] = useState(0);
+  const f = Math.min(1, t.minutes / goal);
   return (
     <Card tone={colors.good}>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
@@ -44,7 +47,11 @@ function DoneToday({ t, goal, onOpen }: { t: TodaySummary; goal: number; onOpen:
           {t.minutes} of {goal} min
         </Mono>
       </View>
-      <Bar value={t.minutes / goal} color={colors.good} />
+      {/* Monty walks along today's progress, and sits proudly at the end once the goal is met. */}
+      <View onLayout={(e) => setW(e.nativeEvent.layout.width)} style={{ paddingTop: monty ? 30 : 0 }}>
+        {monty && w ? <Monty size={36} mood={f >= 1 ? 'proud' : 'happy'} style={{ position: 'absolute', top: -4, left: Math.max(0, Math.min(w - 36, f * w - 18)) }} /> : null}
+        <Bar value={t.minutes / goal} color={colors.good} />
+      </View>
       {t.concepts.map((c) => (
         <Pressable key={c.id} accessibilityRole="button" onPress={() => onOpen(`/concept/${c.id}`)} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 48, borderBottomWidth: 1, borderBottomColor: colors.border, paddingVertical: 6 }}>
           <View style={{ width: 28, height: 28, borderRadius: 14, borderWidth: 1.5, borderColor: c.completed ? colors.good : colors.border, alignItems: 'center', justifyContent: 'center' }}>
@@ -122,14 +129,26 @@ export default function Home() {
   const didToday = didSomethingToday(today);
   const work = workPrompts[Math.floor(now / 86400000) % workPrompts.length];
   const mapRows = bands.map((b) => ({ b, p: bandProgress(state, b.id, now) })).filter((r) => r.p > 0);
+  // Monty's mood follows how today is going.
+  const lastActive = Math.max(0, ...Object.keys(state.activity).filter((k) => state.activity[k] > 0).map((k) => new Date(k).getTime()));
+  const away = Object.keys(state.concepts).length > 0 && !didToday && now - lastActive > 2 * 86400000;
+  const mood: MontyMood = today.minutes >= state.settings.goal ? 'proud' : didToday ? 'happy' : away ? 'sleepy' : due.length ? 'curious' : 'happy';
+  const nudge = away
+    ? 'Welcome back. A few ideas have gone quiet. Five minutes will wake them up.'
+    : due.length && !didToday
+      ? `${due.length} idea${due.length === 1 ? ' is' : 's are'} starting to fade. Let's rescue ${due.length === 1 ? 'it' : 'them'} first.`
+      : days >= 3 && !didToday
+        ? `${days} days in a row. Keep it going today?`
+        : null;
   const startHref = due.length ? '/gym' : cont ? `/concept/${cont.id}` : next ? `/concept/${next.id}` : '/atlas';
 
   return (
     <Screen>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12, paddingTop: 12 }}>
+        {state.settings.monty ? <Monty size={58} mood={mood} /> : null}
         <View style={{ gap: 6, flex: 1 }}>
           <Kicker>{greeting(now)}</Kicker>
-          <H1>{didToday ? (today.minutes >= state.settings.goal ? 'Goal met for today' : 'Good progress today') : Object.keys(state.concepts).length ? `Ready for ${state.settings.goal} minutes?` : 'Welcome to Bayes Watch'}</H1>
+          <H1>{didToday ? (today.minutes >= state.settings.goal ? 'Goal met for today' : 'Good progress today') : Object.keys(state.concepts).length ? `Ready for ${state.settings.goal} minutes?` : 'Welcome to Monty'}</H1>
         </View>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, height: 36, paddingHorizontal: 10, borderRadius: 18, backgroundColor: colors.surface }}>
@@ -191,14 +210,21 @@ export default function Home() {
         />
       ) : null}
 
-      {didToday && !q.trim() ? <DoneToday t={today} goal={state.settings.goal} onOpen={(h) => router.push(h as never)} /> : null}
+      {nudge && state.settings.monty && !q.trim() && !state.onboarding.pointer ? <MontySays mood={mood} avatar={false}>{nudge}</MontySays> : null}
+
+      {didToday && !q.trim() ? <DoneToday t={today} goal={state.settings.goal} monty={state.settings.monty} onOpen={(h) => router.push(h as never)} /> : null}
 
       <Card tone={colors.accent}>
         <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
           <Label color={colors.accent}>{didToday ? 'Next session' : "Today's session"}</Label>
           <Muted>~{state.settings.goal} min</Muted>
         </View>
-        {rows.length ? rows : <Muted>All caught up. Open the Atlas to pick something new.</Muted>}
+        {rows.length ? rows : (
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+            {state.settings.monty ? <Monty size={44} mood="sleepy" /> : null}
+            <Muted style={{ flex: 1 }}>All caught up. Open the Atlas to pick something new.</Muted>
+          </View>
+        )}
         <Button label={didToday ? 'Start next session →' : 'Start session →'} onPress={() => {
           dismissPointer();
           router.push(startHref as never);

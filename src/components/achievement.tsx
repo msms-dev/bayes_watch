@@ -5,6 +5,7 @@ import * as Haptics from 'expo-haptics';
 import { colors, fonts } from '../theme/tokens.ts';
 import { Body, Mono } from './ui.tsx';
 import { useProgress } from '../engine/progress.tsx';
+import { Monty, type MontyMood } from './monty.tsx';
 
 const AnimatedCircle = Animated.createAnimatedComponent(Circle);
 const AnimatedPath = Animated.createAnimatedComponent(Path);
@@ -17,7 +18,7 @@ const TICK = 22; // approximate length of the check-mark path
  * A quiet "well done": a ring draws itself closed, then a check mark is inked in,
  * and the text fades up. One soft haptic. No confetti.
  */
-export function Achievement({ title, detail, stats, tone = colors.good }: { title: string; detail?: string; stats?: { label: string; value: string }[]; tone?: string }) {
+export function Achievement({ title, detail, stats, tone = colors.good, monty }: { title: string; detail?: string; stats?: { label: string; value: string }[]; tone?: string; monty?: MontyMood }) {
   const { state } = useProgress();
   const still = state.settings.reduceMotion;
   const [ring] = useState(() => new Animated.Value(still ? 1 : 0));
@@ -83,6 +84,7 @@ export function Achievement({ title, detail, stats, tone = colors.good }: { titl
           </View>
         ) : null}
       </Animated.View>
+      {monty && state.settings.monty ? <Monty size={52} mood={monty} /> : null}
     </View>
   );
 }

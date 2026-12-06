@@ -8,6 +8,7 @@ import { totalConcepts } from '../content/index.ts';
 import { applyReminder, reminderTimes } from '../engine/reminders.ts';
 import { Body, Button, H1, Kicker, Label, Mono, Muted, Segmented } from '../components/ui.tsx';
 import { colors, fonts, roleColor } from '../theme/tokens.ts';
+import { MontySays } from '../components/monty.tsx';
 
 const steps = [
   { name: 'See it', sub: 'a picture, and the idea in plain words', color: colors.accent },
@@ -127,8 +128,8 @@ export default function Welcome() {
     router.replace('/');
   };
 
-  const slide = (kicker: string, title: string, body: string, visual: React.ReactNode) => (
-    <View style={{ width, paddingHorizontal: 20, gap: 16, paddingTop: 8 }}>
+  const slide = (kicker: string, title: string, body: string, visual: React.ReactNode, inner = false) => (
+    <View style={inner ? { gap: 16 } : { width, paddingHorizontal: 20, gap: 16, paddingTop: 8 }}>
       <Kicker>{kicker}</Kicker>
       <H1>{title}</H1>
       <Body style={{ color: colors.inkSoft }}>{body}</Body>
@@ -139,7 +140,7 @@ export default function Welcome() {
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg }}>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingHorizontal: 20, height: 48 }}>
-        <Mono style={{ fontSize: 12, color: colors.muted }}>BAYES WATCH</Mono>
+        <Mono style={{ fontSize: 12, color: colors.muted }}>MONTY</Mono>
         {page < pages - 1 ? (
           <Pressable accessibilityRole="button" onPress={finish} style={{ minHeight: 44, justifyContent: 'center', paddingLeft: 16 }}>
             <Mono style={{ fontSize: 13, color: colors.muted }}>Skip</Mono>
@@ -154,17 +155,24 @@ export default function Welcome() {
         onMomentumScrollEnd={(e) => setPage(Math.round(e.nativeEvent.contentOffset.x / width))}
         style={{ flex: 1 }}
       >
-        {slide(
+        <ScrollView style={{ width }} contentContainerStyle={{ paddingHorizontal: 20, gap: 16, paddingTop: 8, paddingBottom: 24 }}>
+          <MontySays mood={page === 0 ? 'cheer' : 'happy'} size={72}>Hi, I’m Monty. I’ll help you learn data science and AI properly, a few minutes at a time.</MontySays>
+          {slide(
           '1 OF 4 · HOW IT WORKS',
           'Five steps to really understand',
           'Every concept, from the average to AI models, follows the same five steps. Go as deep as you like.',
           <Ladder active={page === 0} still={st.reduceMotion} />,
+          true,
         )}
+        </ScrollView>
         {slide(
           '2 OF 4 · THE GYM',
           'Remember it, not just learn it',
           'Memory fades. The Gym brings each concept back just before you’d forget it, and every review makes it stick for longer. A few minutes a day is enough.',
-          <MemoryCurve />,
+          <View style={{ gap: 12 }}>
+            <MemoryCurve />
+            <MontySays mood="thinking" size={40}>I’ll keep an eye on what you’re forgetting, and bring it back at the right time.</MontySays>
+          </View>,
         )}
         {slide(
           '3 OF 4 · ATLAS AND CASES',
@@ -177,6 +185,9 @@ export default function Welcome() {
           <H1>A quick setup</H1>
           <Body style={{ color: colors.inkSoft }}>You can change any of this later in Me.</Body>
           <Label>daily goal</Label>
+          <MontySays mood={st.goal >= 30 ? 'cheer' : st.goal >= 20 ? 'proud' : 'happy'} size={40}>
+            {st.goal >= 30 ? 'Thirty minutes. Ambitious, I like it.' : st.goal >= 20 ? 'Twenty minutes a day adds up fast.' : st.goal >= 15 ? 'Fifteen minutes is a good, steady pace.' : 'Ten minutes is plenty to start. Little and often wins.'}
+          </MontySays>
           <Segmented
             label="Daily goal"
             value={st.goal}

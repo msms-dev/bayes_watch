@@ -26,7 +26,7 @@ export async function applyReminder(value: string): Promise<boolean> {
   if (!granted) return false;
   const [hour, minute] = value.split(':').map(Number);
   await Notifications.scheduleNotificationAsync({
-    content: { title: 'Bayes Watch', body: 'A few cards are fading. Five minutes in the Gym keeps them sharp.' },
+    content: { title: 'Monty', body: 'A few cards are fading. Five minutes in the Gym keeps them sharp.' },
     trigger: { type: Notifications.SchedulableTriggerInputTypes.DAILY, hour, minute },
   });
   return true;

@@ -83,6 +83,7 @@ export default function LockItIn() {
       {rated ? (
         <Achievement
           title="Concept complete"
+          monty="cheer"
           detail={`${c.title} is locked in. You'll see it again in ${ratedLabel}.`}
           stats={[
             { label: 'steps', value: `${availableSteps(c).filter((st) => state.concepts[c.id]?.steps[st] || st === 'lock').length}/${availableSteps(c).length}` },

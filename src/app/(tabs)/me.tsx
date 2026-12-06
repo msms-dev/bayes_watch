@@ -9,6 +9,7 @@ import { layers, totalConcepts } from '../../content/index.ts';
 import { applyReminder, reminderTimes } from '../../engine/reminders.ts';
 import { Bar, Body, Button, Card, H1, Kicker, Label, Mono, Muted, Screen, Segmented, Toggle } from '../../components/ui.tsx';
 import { colors, fonts } from '../../theme/tokens.ts';
+import { Monty } from '../../components/monty.tsx';
 
 function Stat({ value, label, color }: { value: string; label: string; color: string }) {
   return (
@@ -65,9 +66,12 @@ export default function Me() {
 
   return (
     <Screen>
-      <View style={{ gap: 4, paddingTop: 12 }}>
-        <Kicker>PROGRESS & SETTINGS</Kicker>
-        <H1>Me</H1>
+      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingTop: 12 }}>
+        <View style={{ gap: 4 }}>
+          <Kicker>PROGRESS & SETTINGS</Kicker>
+          <H1>Me</H1>
+        </View>
+        {state.settings.monty ? <Monty size={64} mood={days >= 3 ? 'proud' : 'happy'} /> : null}
       </View>
       <View style={{ flexDirection: 'row', gap: 8 }}>
         <Stat value={String(mastered)} label={`concepts mastered of ${totalConcepts}`} color={colors.good} />
@@ -187,7 +191,7 @@ export default function Me() {
               applyReminder(reminder).then((ok) => {
                 if (!ok) {
                   updateSettings({ reminder: 'off' });
-                  Alert.alert('Notifications are off', 'To get reminders, allow notifications for Expo Go (or Bayes Watch) in the iPhone Settings app.');
+                  Alert.alert('Notifications are off', 'To get reminders, allow notifications for Expo Go (or Monty) in the iPhone Settings app.');
                 }
               });
             }}
@@ -195,6 +199,9 @@ export default function Me() {
           />
           <Muted style={{ fontSize: 12 }}>A daily nudge to review what’s fading.</Muted>
         </View>
+        <SettingRow label="Show Monty" help="Your guide around the app. Turn him off for a quieter look.">
+          <Toggle label="Show Monty" value={st.monty} onChange={(monty) => updateSettings({ monty })} />
+        </SettingRow>
         <SettingRow label="Reduce motion" help="Keep animations to a minimum.">
           <Toggle label="Reduce motion" value={st.reduceMotion} onChange={(reduceMotion) => updateSettings({ reduceMotion })} />
         </SettingRow>
@@ -204,7 +211,7 @@ export default function Me() {
         router.replace('/welcome');
       }} />
       <Button kind="secondary" label="Reset all progress" onPress={confirmReset} />
-      <Muted style={{ textAlign: 'center' }}>Bayes Watch · everything is stored on this phone</Muted>
+      <Muted style={{ textAlign: 'center' }}>Monty · everything is stored on this phone</Muted>
     </Screen>
   );
 }
