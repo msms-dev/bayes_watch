@@ -1,0 +1,1098 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 78.471837,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · A first try",
+   "start": 14.989
+  },
+  {
+   "title": "3 · Squared errors",
+   "start": 27.935
+  },
+  {
+   "title": "4 · The best line",
+   "start": 41.531
+  },
+  {
+   "title": "5 · Two numbers",
+   "start": 55.359
+  },
+  {
+   "title": "6 · Quote any house",
+   "start": 67.284
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.163
+  },
+  {
+   "text": "does",
+   "start": 0.209,
+   "end": 0.337
+  },
+  {
+   "text": "a",
+   "start": 0.372,
+   "end": 0.395
+  },
+  {
+   "text": "computer",
+   "start": 0.441,
+   "end": 0.813
+  },
+  {
+   "text": "draw",
+   "start": 0.859,
+   "end": 1.057
+  },
+  {
+   "text": "the",
+   "start": 1.103,
+   "end": 1.173
+  },
+  {
+   "text": "best",
+   "start": 1.254,
+   "end": 1.486
+  },
+  {
+   "text": "straight",
+   "start": 1.521,
+   "end": 1.858
+  },
+  {
+   "text": "line",
+   "start": 1.904,
+   "end": 2.125
+  },
+  {
+   "text": "through",
+   "start": 2.148,
+   "end": 2.357
+  },
+  {
+   "text": "messy",
+   "start": 2.392,
+   "end": 2.67
+  },
+  {
+   "text": "data?",
+   "start": 2.728,
+   "end": 3.228
+  },
+  {
+   "text": "Monty's",
+   "start": 4.18,
+   "end": 4.563
+  },
+  {
+   "text": "helping",
+   "start": 4.609,
+   "end": 4.865
+  },
+  {
+   "text": "a",
+   "start": 4.911,
+   "end": 4.946
+  },
+  {
+   "text": "window",
+   "start": 5.016,
+   "end": 5.306
+  },
+  {
+   "text": "cleaning",
+   "start": 5.375,
+   "end": 5.666
+  },
+  {
+   "text": "firm.",
+   "start": 5.724,
+   "end": 6.13
+  },
+  {
+   "text": "They",
+   "start": 6.571,
+   "end": 6.722
+  },
+  {
+   "text": "want",
+   "start": 6.757,
+   "end": 6.885
+  },
+  {
+   "text": "to",
+   "start": 6.908,
+   "end": 6.954
+  },
+  {
+   "text": "quote",
+   "start": 7.001,
+   "end": 7.187
+  },
+  {
+   "text": "a",
+   "start": 7.21,
+   "end": 7.233
+  },
+  {
+   "text": "fair",
+   "start": 7.291,
+   "end": 7.442
+  },
+  {
+   "text": "price",
+   "start": 7.5,
+   "end": 7.744
+  },
+  {
+   "text": "for",
+   "start": 7.779,
+   "end": 7.883
+  },
+  {
+   "text": "any",
+   "start": 7.953,
+   "end": 8.081
+  },
+  {
+   "text": "house,",
+   "start": 8.139,
+   "end": 8.568
+  },
+  {
+   "text": "just",
+   "start": 8.812,
+   "end": 9.021
+  },
+  {
+   "text": "from",
+   "start": 9.056,
+   "end": 9.195
+  },
+  {
+   "text": "the",
+   "start": 9.23,
+   "end": 9.3
+  },
+  {
+   "text": "number",
+   "start": 9.334,
+   "end": 9.532
+  },
+  {
+   "text": "of",
+   "start": 9.578,
+   "end": 9.625
+  },
+  {
+   "text": "windows.",
+   "start": 9.683,
+   "end": 10.31
+  },
+  {
+   "text": "Here",
+   "start": 10.635,
+   "end": 10.832
+  },
+  {
+   "text": "are",
+   "start": 10.867,
+   "end": 10.971
+  },
+  {
+   "text": "40",
+   "start": 11.041,
+   "end": 11.285
+  },
+  {
+   "text": "past",
+   "start": 11.355,
+   "end": 11.622
+  },
+  {
+   "text": "jobs,",
+   "start": 11.68,
+   "end": 12.121
+  },
+  {
+   "text": "and",
+   "start": 12.144,
+   "end": 12.214
+  },
+  {
+   "text": "what",
+   "start": 12.26,
+   "end": 12.423
+  },
+  {
+   "text": "each",
+   "start": 12.492,
+   "end": 12.678
+  },
+  {
+   "text": "one",
+   "start": 12.748,
+   "end": 12.91
+  },
+  {
+   "text": "cost.",
+   "start": 12.957,
+   "end": 14.489
+  },
+  {
+   "text": "Monty's",
+   "start": 14.989,
+   "end": 15.407
+  },
+  {
+   "text": "first",
+   "start": 15.453,
+   "end": 15.709
+  },
+  {
+   "text": "try",
+   "start": 15.744,
+   "end": 15.987
+  },
+  {
+   "text": "is",
+   "start": 16.034,
+   "end": 16.104
+  },
+  {
+   "text": "a",
+   "start": 16.15,
+   "end": 16.173
+  },
+  {
+   "text": "line",
+   "start": 16.243,
+   "end": 16.463
+  },
+  {
+   "text": "that's",
+   "start": 16.487,
+   "end": 16.661
+  },
+  {
+   "text": "clearly",
+   "start": 16.707,
+   "end": 17.079
+  },
+  {
+   "text": "too",
+   "start": 17.137,
+   "end": 17.311
+  },
+  {
+   "text": "steep.",
+   "start": 17.369,
+   "end": 17.88
+  },
+  {
+   "text": "For",
+   "start": 18.576,
+   "end": 18.727
+  },
+  {
+   "text": "each",
+   "start": 18.785,
+   "end": 18.971
+  },
+  {
+   "text": "job,",
+   "start": 19.041,
+   "end": 19.343
+  },
+  {
+   "text": "measure",
+   "start": 19.378,
+   "end": 19.645
+  },
+  {
+   "text": "the",
+   "start": 19.679,
+   "end": 19.749
+  },
+  {
+   "text": "gap",
+   "start": 19.796,
+   "end": 19.981
+  },
+  {
+   "text": "between",
+   "start": 20.028,
+   "end": 20.283
+  },
+  {
+   "text": "the",
+   "start": 20.306,
+   "end": 20.376
+  },
+  {
+   "text": "real",
+   "start": 20.434,
+   "end": 20.597
+  },
+  {
+   "text": "price",
+   "start": 20.666,
+   "end": 21.015
+  },
+  {
+   "text": "and",
+   "start": 21.049,
+   "end": 21.131
+  },
+  {
+   "text": "the",
+   "start": 21.177,
+   "end": 21.247
+  },
+  {
+   "text": "line.",
+   "start": 21.293,
+   "end": 21.792
+  },
+  {
+   "text": "These",
+   "start": 22.303,
+   "end": 22.547
+  },
+  {
+   "text": "gaps",
+   "start": 22.594,
+   "end": 22.849
+  },
+  {
+   "text": "are",
+   "start": 22.884,
+   "end": 22.977
+  },
+  {
+   "text": "called",
+   "start": 23.011,
+   "end": 23.232
+  },
+  {
+   "text": "errors.",
+   "start": 23.29,
+   "end": 23.871
+  },
+  {
+   "text": "Some",
+   "start": 24.567,
+   "end": 24.788
+  },
+  {
+   "text": "are",
+   "start": 24.811,
+   "end": 24.939
+  },
+  {
+   "text": "above",
+   "start": 24.974,
+   "end": 25.264
+  },
+  {
+   "text": "the",
+   "start": 25.299,
+   "end": 25.368
+  },
+  {
+   "text": "line,",
+   "start": 25.426,
+   "end": 25.798
+  },
+  {
+   "text": "and",
+   "start": 25.833,
+   "end": 25.949
+  },
+  {
+   "text": "some",
+   "start": 26.018,
+   "end": 26.204
+  },
+  {
+   "text": "are",
+   "start": 26.227,
+   "end": 26.332
+  },
+  {
+   "text": "below.",
+   "start": 26.367,
+   "end": 27.435
+  },
+  {
+   "text": "To",
+   "start": 27.935,
+   "end": 28.098
+  },
+  {
+   "text": "score",
+   "start": 28.156,
+   "end": 28.423
+  },
+  {
+   "text": "a",
+   "start": 28.457,
+   "end": 28.481
+  },
+  {
+   "text": "line,",
+   "start": 28.539,
+   "end": 28.841
+  },
+  {
+   "text": "square",
+   "start": 28.864,
+   "end": 29.189
+  },
+  {
+   "text": "every",
+   "start": 29.247,
+   "end": 29.491
+  },
+  {
+   "text": "error,",
+   "start": 29.56,
+   "end": 29.885
+  },
+  {
+   "text": "so",
+   "start": 29.92,
+   "end": 30.048
+  },
+  {
+   "text": "big",
+   "start": 30.164,
+   "end": 30.373
+  },
+  {
+   "text": "misses",
+   "start": 30.443,
+   "end": 30.745
+  },
+  {
+   "text": "count",
+   "start": 30.814,
+   "end": 31.035
+  },
+  {
+   "text": "much",
+   "start": 31.105,
+   "end": 31.29
+  },
+  {
+   "text": "more,",
+   "start": 31.36,
+   "end": 31.72
+  },
+  {
+   "text": "and",
+   "start": 31.743,
+   "end": 31.824
+  },
+  {
+   "text": "add",
+   "start": 31.894,
+   "end": 32.08
+  },
+  {
+   "text": "them",
+   "start": 32.115,
+   "end": 32.242
+  },
+  {
+   "text": "up.",
+   "start": 32.312,
+   "end": 32.637
+  },
+  {
+   "text": "Turn",
+   "start": 33.589,
+   "end": 33.868
+  },
+  {
+   "text": "each",
+   "start": 33.914,
+   "end": 34.088
+  },
+  {
+   "text": "gap",
+   "start": 34.146,
+   "end": 34.379
+  },
+  {
+   "text": "into",
+   "start": 34.437,
+   "end": 34.576
+  },
+  {
+   "text": "a",
+   "start": 34.646,
+   "end": 34.68
+  },
+  {
+   "text": "square,",
+   "start": 34.727,
+   "end": 35.133
+  },
+  {
+   "text": "and",
+   "start": 35.342,
+   "end": 35.481
+  },
+  {
+   "text": "you",
+   "start": 35.528,
+   "end": 35.598
+  },
+  {
+   "text": "can",
+   "start": 35.632,
+   "end": 35.737
+  },
+  {
+   "text": "actually",
+   "start": 35.783,
+   "end": 36.201
+  },
+  {
+   "text": "see",
+   "start": 36.259,
+   "end": 36.41
+  },
+  {
+   "text": "the",
+   "start": 36.445,
+   "end": 36.515
+  },
+  {
+   "text": "total.",
+   "start": 36.561,
+   "end": 37.06
+  },
+  {
+   "text": "The",
+   "start": 37.757,
+   "end": 37.885
+  },
+  {
+   "text": "smaller",
+   "start": 37.943,
+   "end": 38.256
+  },
+  {
+   "text": "the",
+   "start": 38.303,
+   "end": 38.372
+  },
+  {
+   "text": "total",
+   "start": 38.419,
+   "end": 38.663
+  },
+  {
+   "text": "area,",
+   "start": 38.721,
+   "end": 39.104
+  },
+  {
+   "text": "the",
+   "start": 39.127,
+   "end": 39.197
+  },
+  {
+   "text": "better",
+   "start": 39.243,
+   "end": 39.44
+  },
+  {
+   "text": "the",
+   "start": 39.487,
+   "end": 39.557
+  },
+  {
+   "text": "line.",
+   "start": 39.603,
+   "end": 41.031
+  },
+  {
+   "text": "Now",
+   "start": 41.531,
+   "end": 41.717
+  },
+  {
+   "text": "let",
+   "start": 41.786,
+   "end": 41.926
+  },
+  {
+   "text": "the",
+   "start": 41.961,
+   "end": 42.03
+  },
+  {
+   "text": "line",
+   "start": 42.088,
+   "end": 42.32
+  },
+  {
+   "text": "tilt",
+   "start": 42.367,
+   "end": 42.669
+  },
+  {
+   "text": "and",
+   "start": 42.727,
+   "end": 42.831
+  },
+  {
+   "text": "slide.",
+   "start": 42.901,
+   "end": 43.505
+  },
+  {
+   "text": "The",
+   "start": 43.83,
+   "end": 43.957
+  },
+  {
+   "text": "squares",
+   "start": 44.004,
+   "end": 44.375
+  },
+  {
+   "text": "shrink,",
+   "start": 44.433,
+   "end": 44.968
+  },
+  {
+   "text": "then",
+   "start": 45.142,
+   "end": 45.339
+  },
+  {
+   "text": "grow,",
+   "start": 45.409,
+   "end": 46.024
+  },
+  {
+   "text": "then",
+   "start": 46.349,
+   "end": 46.547
+  },
+  {
+   "text": "shrink",
+   "start": 46.628,
+   "end": 46.883
+  },
+  {
+   "text": "again.",
+   "start": 46.941,
+   "end": 47.417
+  },
+  {
+   "text": "Somewhere",
+   "start": 48.718,
+   "end": 49.124
+  },
+  {
+   "text": "there's",
+   "start": 49.159,
+   "end": 49.368
+  },
+  {
+   "text": "one",
+   "start": 49.437,
+   "end": 49.658
+  },
+  {
+   "text": "line",
+   "start": 49.716,
+   "end": 49.948
+  },
+  {
+   "text": "where",
+   "start": 49.971,
+   "end": 50.099
+  },
+  {
+   "text": "the",
+   "start": 50.122,
+   "end": 50.192
+  },
+  {
+   "text": "total",
+   "start": 50.238,
+   "end": 50.552
+  },
+  {
+   "text": "is",
+   "start": 50.633,
+   "end": 50.726
+  },
+  {
+   "text": "as",
+   "start": 50.784,
+   "end": 50.865
+  },
+  {
+   "text": "small",
+   "start": 50.912,
+   "end": 51.214
+  },
+  {
+   "text": "as",
+   "start": 51.26,
+   "end": 51.318
+  },
+  {
+   "text": "it",
+   "start": 51.376,
+   "end": 51.434
+  },
+  {
+   "text": "can",
+   "start": 51.469,
+   "end": 51.585
+  },
+  {
+   "text": "be.",
+   "start": 51.643,
+   "end": 52.05
+  },
+  {
+   "text": "That's",
+   "start": 52.862,
+   "end": 53.129
+  },
+  {
+   "text": "the",
+   "start": 53.164,
+   "end": 53.234
+  },
+  {
+   "text": "line",
+   "start": 53.292,
+   "end": 53.501
+  },
+  {
+   "text": "of",
+   "start": 53.536,
+   "end": 53.594
+  },
+  {
+   "text": "best",
+   "start": 53.675,
+   "end": 53.907
+  },
+  {
+   "text": "fit.",
+   "start": 53.965,
+   "end": 54.859
+  },
+  {
+   "text": "That's",
+   "start": 55.359,
+   "end": 55.638
+  },
+  {
+   "text": "linear",
+   "start": 55.707,
+   "end": 56.009
+  },
+  {
+   "text": "regression.",
+   "start": 56.056,
+   "end": 56.729
+  },
+  {
+   "text": "The",
+   "start": 58.029,
+   "end": 58.145
+  },
+  {
+   "text": "line",
+   "start": 58.203,
+   "end": 58.389
+  },
+  {
+   "text": "has",
+   "start": 58.412,
+   "end": 58.529
+  },
+  {
+   "text": "two",
+   "start": 58.587,
+   "end": 58.726
+  },
+  {
+   "text": "numbers.",
+   "start": 58.784,
+   "end": 59.306
+  },
+  {
+   "text": "A",
+   "start": 59.748,
+   "end": 59.817
+  },
+  {
+   "text": "starting",
+   "start": 59.91,
+   "end": 60.235
+  },
+  {
+   "text": "price,",
+   "start": 60.282,
+   "end": 60.711
+  },
+  {
+   "text": "about",
+   "start": 60.734,
+   "end": 60.943
+  },
+  {
+   "text": "20",
+   "start": 60.99,
+   "end": 61.257
+  },
+  {
+   "text": "pounds",
+   "start": 61.315,
+   "end": 61.64
+  },
+  {
+   "text": "just",
+   "start": 61.919,
+   "end": 62.104
+  },
+  {
+   "text": "for",
+   "start": 62.139,
+   "end": 62.244
+  },
+  {
+   "text": "turning",
+   "start": 62.279,
+   "end": 62.522
+  },
+  {
+   "text": "up.",
+   "start": 62.58,
+   "end": 62.859
+  },
+  {
+   "text": "And",
+   "start": 63.242,
+   "end": 63.405
+  },
+  {
+   "text": "a",
+   "start": 63.463,
+   "end": 63.486
+  },
+  {
+   "text": "slope,",
+   "start": 63.532,
+   "end": 63.997
+  },
+  {
+   "text": "about",
+   "start": 64.241,
+   "end": 64.508
+  },
+  {
+   "text": "3",
+   "start": 64.577,
+   "end": 64.751
+  },
+  {
+   "text": "pounds",
+   "start": 64.821,
+   "end": 65.088
+  },
+  {
+   "text": "for",
+   "start": 65.123,
+   "end": 65.227
+  },
+  {
+   "text": "every",
+   "start": 65.309,
+   "end": 65.564
+  },
+  {
+   "text": "extra",
+   "start": 65.634,
+   "end": 65.912
+  },
+  {
+   "text": "window.",
+   "start": 65.959,
+   "end": 66.783
+  },
+  {
+   "text": "So",
+   "start": 67.284,
+   "end": 67.481
+  },
+  {
+   "text": "a",
+   "start": 67.563,
+   "end": 67.621
+  },
+  {
+   "text": "house",
+   "start": 67.69,
+   "end": 67.899
+  },
+  {
+   "text": "with",
+   "start": 67.923,
+   "end": 68.05
+  },
+  {
+   "text": "30",
+   "start": 68.108,
+   "end": 68.352
+  },
+  {
+   "text": "windows?",
+   "start": 68.41,
+   "end": 68.991
+  },
+  {
+   "text": "20,",
+   "start": 69.374,
+   "end": 69.838
+  },
+  {
+   "text": "plus",
+   "start": 69.885,
+   "end": 70.128
+  },
+  {
+   "text": "30",
+   "start": 70.198,
+   "end": 70.43
+  },
+  {
+   "text": "times",
+   "start": 70.488,
+   "end": 70.732
+  },
+  {
+   "text": "3.",
+   "start": 70.79,
+   "end": 71.173
+  },
+  {
+   "text": "About",
+   "start": 71.684,
+   "end": 71.94
+  },
+  {
+   "text": "110",
+   "start": 71.986,
+   "end": 72.555
+  },
+  {
+   "text": "pounds.",
+   "start": 72.613,
+   "end": 73.124
+  },
+  {
+   "text": "Monty",
+   "start": 73.937,
+   "end": 74.238
+  },
+  {
+   "text": "can",
+   "start": 74.285,
+   "end": 74.401
+  },
+  {
+   "text": "quote",
+   "start": 74.459,
+   "end": 74.691
+  },
+  {
+   "text": "any",
+   "start": 74.749,
+   "end": 74.958
+  },
+  {
+   "text": "house",
+   "start": 75.016,
+   "end": 75.237
+  },
+  {
+   "text": "in",
+   "start": 75.272,
+   "end": 75.33
+  },
+  {
+   "text": "a",
+   "start": 75.376,
+   "end": 75.411
+  },
+  {
+   "text": "second,",
+   "start": 75.469,
+   "end": 75.957
+  },
+  {
+   "text": "and",
+   "start": 76.108,
+   "end": 76.247
+  },
+  {
+   "text": "explain",
+   "start": 76.293,
+   "end": 76.642
+  },
+  {
+   "text": "exactly",
+   "start": 76.7,
+   "end": 77.187
+  },
+  {
+   "text": "where",
+   "start": 77.222,
+   "end": 77.35
+  },
+  {
+   "text": "the",
+   "start": 77.373,
+   "end": 77.443
+  },
+  {
+   "text": "price",
+   "start": 77.478,
+   "end": 77.721
+  },
+  {
+   "text": "comes",
+   "start": 77.756,
+   "end": 77.942
+  },
+  {
+   "text": "from.",
+   "start": 77.988,
+   "end": 78.43
+  }
+ ]
+}

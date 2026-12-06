@@ -1,0 +1,943 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 69.642449,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · A first guess",
+   "start": 11.274
+  },
+  {
+   "title": "3 · Tree one",
+   "start": 19.483
+  },
+  {
+   "title": "4 · Tree two",
+   "start": 35.726
+  },
+  {
+   "title": "5 · Hundreds of trees",
+   "start": 48.161
+  },
+  {
+   "title": "6 · Name it",
+   "start": 56.417
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.186
+  },
+  {
+   "text": "do",
+   "start": 0.232,
+   "end": 0.302
+  },
+  {
+   "text": "some",
+   "start": 0.36,
+   "end": 0.488
+  },
+  {
+   "text": "of",
+   "start": 0.511,
+   "end": 0.557
+  },
+  {
+   "text": "the",
+   "start": 0.592,
+   "end": 0.662
+  },
+  {
+   "text": "best",
+   "start": 0.731,
+   "end": 0.952
+  },
+  {
+   "text": "models",
+   "start": 1.022,
+   "end": 1.312
+  },
+  {
+   "text": "on",
+   "start": 1.358,
+   "end": 1.428
+  },
+  {
+   "text": "spreadsheet",
+   "start": 1.486,
+   "end": 1.939
+  },
+  {
+   "text": "data",
+   "start": 1.985,
+   "end": 2.218
+  },
+  {
+   "text": "actually",
+   "start": 2.276,
+   "end": 2.728
+  },
+  {
+   "text": "work?",
+   "start": 2.786,
+   "end": 3.251
+  },
+  {
+   "text": "They",
+   "start": 3.692,
+   "end": 3.855
+  },
+  {
+   "text": "learn",
+   "start": 3.913,
+   "end": 4.11
+  },
+  {
+   "text": "from",
+   "start": 4.156,
+   "end": 4.272
+  },
+  {
+   "text": "their",
+   "start": 4.307,
+   "end": 4.447
+  },
+  {
+   "text": "own",
+   "start": 4.493,
+   "end": 4.644
+  },
+  {
+   "text": "mistakes.",
+   "start": 4.69,
+   "end": 5.375
+  },
+  {
+   "text": "Monty's",
+   "start": 6.072,
+   "end": 6.455
+  },
+  {
+   "text": "helping",
+   "start": 6.49,
+   "end": 6.734
+  },
+  {
+   "text": "a",
+   "start": 6.78,
+   "end": 6.803
+  },
+  {
+   "text": "house",
+   "start": 6.873,
+   "end": 7.094
+  },
+  {
+   "text": "cleaning",
+   "start": 7.129,
+   "end": 7.407
+  },
+  {
+   "text": "service",
+   "start": 7.465,
+   "end": 7.779
+  },
+  {
+   "text": "predict",
+   "start": 7.814,
+   "end": 8.115
+  },
+  {
+   "text": "how",
+   "start": 8.162,
+   "end": 8.278
+  },
+  {
+   "text": "long",
+   "start": 8.348,
+   "end": 8.58
+  },
+  {
+   "text": "each",
+   "start": 8.661,
+   "end": 8.87
+  },
+  {
+   "text": "job",
+   "start": 8.951,
+   "end": 9.16
+  },
+  {
+   "text": "will",
+   "start": 9.195,
+   "end": 9.346
+  },
+  {
+   "text": "take.",
+   "start": 9.381,
+   "end": 10.774
+  },
+  {
+   "text": "Start",
+   "start": 11.274,
+   "end": 11.576
+  },
+  {
+   "text": "simple.",
+   "start": 11.646,
+   "end": 12.133
+  },
+  {
+   "text": "Guess",
+   "start": 12.307,
+   "end": 12.551
+  },
+  {
+   "text": "the",
+   "start": 12.586,
+   "end": 12.667
+  },
+  {
+   "text": "average",
+   "start": 12.737,
+   "end": 13.074
+  },
+  {
+   "text": "for",
+   "start": 13.108,
+   "end": 13.213
+  },
+  {
+   "text": "every",
+   "start": 13.283,
+   "end": 13.492
+  },
+  {
+   "text": "house.",
+   "start": 13.55,
+   "end": 14.014
+  },
+  {
+   "text": "About",
+   "start": 14.618,
+   "end": 14.896
+  },
+  {
+   "text": "3",
+   "start": 14.954,
+   "end": 15.105
+  },
+  {
+   "text": "hours.",
+   "start": 15.163,
+   "end": 15.535
+  },
+  {
+   "text": "That's",
+   "start": 15.57,
+   "end": 15.767
+  },
+  {
+   "text": "way",
+   "start": 15.883,
+   "end": 16.046
+  },
+  {
+   "text": "off",
+   "start": 16.104,
+   "end": 16.231
+  },
+  {
+   "text": "for",
+   "start": 16.278,
+   "end": 16.371
+  },
+  {
+   "text": "big",
+   "start": 16.429,
+   "end": 16.58
+  },
+  {
+   "text": "houses,",
+   "start": 16.626,
+   "end": 17.102
+  },
+  {
+   "text": "and",
+   "start": 17.125,
+   "end": 17.218
+  },
+  {
+   "text": "for",
+   "start": 17.276,
+   "end": 17.381
+  },
+  {
+   "text": "small",
+   "start": 17.427,
+   "end": 17.683
+  },
+  {
+   "text": "flats.",
+   "start": 17.729,
+   "end": 18.983
+  },
+  {
+   "text": "So",
+   "start": 19.483,
+   "end": 19.785
+  },
+  {
+   "text": "look",
+   "start": 19.913,
+   "end": 20.098
+  },
+  {
+   "text": "at",
+   "start": 20.133,
+   "end": 20.18
+  },
+  {
+   "text": "the",
+   "start": 20.214,
+   "end": 20.284
+  },
+  {
+   "text": "mistakes.",
+   "start": 20.319,
+   "end": 21.027
+  },
+  {
+   "text": "Big",
+   "start": 21.41,
+   "end": 21.619
+  },
+  {
+   "text": "houses",
+   "start": 21.666,
+   "end": 22.026
+  },
+  {
+   "text": "took",
+   "start": 22.084,
+   "end": 22.269
+  },
+  {
+   "text": "longer",
+   "start": 22.362,
+   "end": 22.641
+  },
+  {
+   "text": "than",
+   "start": 22.687,
+   "end": 22.803
+  },
+  {
+   "text": "guessed.",
+   "start": 22.862,
+   "end": 23.372
+  },
+  {
+   "text": "Small",
+   "start": 23.697,
+   "end": 24.023
+  },
+  {
+   "text": "flats",
+   "start": 24.081,
+   "end": 24.406
+  },
+  {
+   "text": "took",
+   "start": 24.452,
+   "end": 24.638
+  },
+  {
+   "text": "less.",
+   "start": 24.707,
+   "end": 25.183
+  },
+  {
+   "text": "Monty",
+   "start": 25.996,
+   "end": 26.298
+  },
+  {
+   "text": "grows",
+   "start": 26.344,
+   "end": 26.588
+  },
+  {
+   "text": "a",
+   "start": 26.635,
+   "end": 26.67
+  },
+  {
+   "text": "tiny",
+   "start": 26.751,
+   "end": 27.099
+  },
+  {
+   "text": "tree,",
+   "start": 27.157,
+   "end": 27.575
+  },
+  {
+   "text": "just",
+   "start": 27.622,
+   "end": 27.807
+  },
+  {
+   "text": "one",
+   "start": 27.923,
+   "end": 28.202
+  },
+  {
+   "text": "question,",
+   "start": 28.249,
+   "end": 28.806
+  },
+  {
+   "text": "number",
+   "start": 29.084,
+   "end": 29.328
+  },
+  {
+   "text": "of",
+   "start": 29.375,
+   "end": 29.421
+  },
+  {
+   "text": "bedrooms,",
+   "start": 29.479,
+   "end": 30.083
+  },
+  {
+   "text": "to",
+   "start": 30.257,
+   "end": 30.362
+  },
+  {
+   "text": "predict",
+   "start": 30.431,
+   "end": 30.756
+  },
+  {
+   "text": "those",
+   "start": 30.814,
+   "end": 31.035
+  },
+  {
+   "text": "mistakes.",
+   "start": 31.07,
+   "end": 31.708
+  },
+  {
+   "text": "Then",
+   "start": 32.405,
+   "end": 32.591
+  },
+  {
+   "text": "he",
+   "start": 32.649,
+   "end": 32.718
+  },
+  {
+   "text": "adds",
+   "start": 32.788,
+   "end": 33.02
+  },
+  {
+   "text": "a",
+   "start": 33.055,
+   "end": 33.078
+  },
+  {
+   "text": "little",
+   "start": 33.136,
+   "end": 33.368
+  },
+  {
+   "text": "of",
+   "start": 33.403,
+   "end": 33.449
+  },
+  {
+   "text": "it",
+   "start": 33.496,
+   "end": 33.566
+  },
+  {
+   "text": "to",
+   "start": 33.6,
+   "end": 33.647
+  },
+  {
+   "text": "the",
+   "start": 33.705,
+   "end": 33.775
+  },
+  {
+   "text": "guess.",
+   "start": 33.821,
+   "end": 35.226
+  },
+  {
+   "text": "Now",
+   "start": 35.726,
+   "end": 36.005
+  },
+  {
+   "text": "look",
+   "start": 36.121,
+   "end": 36.306
+  },
+  {
+   "text": "at",
+   "start": 36.353,
+   "end": 36.399
+  },
+  {
+   "text": "the",
+   "start": 36.434,
+   "end": 36.504
+  },
+  {
+   "text": "mistakes",
+   "start": 36.539,
+   "end": 36.933
+  },
+  {
+   "text": "that",
+   "start": 36.957,
+   "end": 37.05
+  },
+  {
+   "text": "are",
+   "start": 37.073,
+   "end": 37.177
+  },
+  {
+   "text": "left.",
+   "start": 37.212,
+   "end": 37.665
+  },
+  {
+   "text": "Homes",
+   "start": 38.269,
+   "end": 38.582
+  },
+  {
+   "text": "with",
+   "start": 38.617,
+   "end": 38.745
+  },
+  {
+   "text": "pets",
+   "start": 38.803,
+   "end": 39.07
+  },
+  {
+   "text": "still",
+   "start": 39.105,
+   "end": 39.313
+  },
+  {
+   "text": "take",
+   "start": 39.372,
+   "end": 39.569
+  },
+  {
+   "text": "longer.",
+   "start": 39.615,
+   "end": 40.149
+  },
+  {
+   "text": "So",
+   "start": 40.846,
+   "end": 40.985
+  },
+  {
+   "text": "the",
+   "start": 41.043,
+   "end": 41.113
+  },
+  {
+   "text": "next",
+   "start": 41.148,
+   "end": 41.322
+  },
+  {
+   "text": "tiny",
+   "start": 41.357,
+   "end": 41.624
+  },
+  {
+   "text": "tree",
+   "start": 41.682,
+   "end": 41.891
+  },
+  {
+   "text": "learns",
+   "start": 41.937,
+   "end": 42.193
+  },
+  {
+   "text": "that.",
+   "start": 42.228,
+   "end": 42.587
+  },
+  {
+   "text": "Add",
+   "start": 42.971,
+   "end": 43.18
+  },
+  {
+   "text": "a",
+   "start": 43.214,
+   "end": 43.238
+  },
+  {
+   "text": "little",
+   "start": 43.272,
+   "end": 43.47
+  },
+  {
+   "text": "more.",
+   "start": 43.505,
+   "end": 43.899
+  },
+  {
+   "text": "Each",
+   "start": 44.503,
+   "end": 44.724
+  },
+  {
+   "text": "tree",
+   "start": 44.77,
+   "end": 44.991
+  },
+  {
+   "text": "fixes",
+   "start": 45.049,
+   "end": 45.42
+  },
+  {
+   "text": "what",
+   "start": 45.455,
+   "end": 45.594
+  },
+  {
+   "text": "the",
+   "start": 45.629,
+   "end": 45.699
+  },
+  {
+   "text": "ones",
+   "start": 45.769,
+   "end": 45.966
+  },
+  {
+   "text": "before",
+   "start": 46.024,
+   "end": 46.314
+  },
+  {
+   "text": "it",
+   "start": 46.349,
+   "end": 46.407
+  },
+  {
+   "text": "got",
+   "start": 46.454,
+   "end": 46.605
+  },
+  {
+   "text": "wrong.",
+   "start": 46.651,
+   "end": 47.661
+  },
+  {
+   "text": "Repeat",
+   "start": 48.161,
+   "end": 48.509
+  },
+  {
+   "text": "a",
+   "start": 48.544,
+   "end": 48.567
+  },
+  {
+   "text": "few",
+   "start": 48.625,
+   "end": 48.753
+  },
+  {
+   "text": "hundred",
+   "start": 48.8,
+   "end": 49.032
+  },
+  {
+   "text": "times.",
+   "start": 49.067,
+   "end": 49.612
+  },
+  {
+   "text": "The",
+   "start": 49.891,
+   "end": 50.03
+  },
+  {
+   "text": "errors",
+   "start": 50.1,
+   "end": 50.437
+  },
+  {
+   "text": "shrink,",
+   "start": 50.518,
+   "end": 51.04
+  },
+  {
+   "text": "step",
+   "start": 51.11,
+   "end": 51.365
+  },
+  {
+   "text": "by",
+   "start": 51.423,
+   "end": 51.54
+  },
+  {
+   "text": "step,",
+   "start": 51.609,
+   "end": 52.074
+  },
+  {
+   "text": "and",
+   "start": 52.283,
+   "end": 52.422
+  },
+  {
+   "text": "the",
+   "start": 52.468,
+   "end": 52.538
+  },
+  {
+   "text": "predictions",
+   "start": 52.573,
+   "end": 53.06
+  },
+  {
+   "text": "creep",
+   "start": 53.13,
+   "end": 53.351
+  },
+  {
+   "text": "closer",
+   "start": 53.409,
+   "end": 53.78
+  },
+  {
+   "text": "to",
+   "start": 53.838,
+   "end": 53.896
+  },
+  {
+   "text": "the",
+   "start": 53.954,
+   "end": 54.024
+  },
+  {
+   "text": "truth.",
+   "start": 54.059,
+   "end": 55.916
+  },
+  {
+   "text": "That's",
+   "start": 56.417,
+   "end": 56.707
+  },
+  {
+   "text": "gradient",
+   "start": 56.765,
+   "end": 57.137
+  },
+  {
+   "text": "boosting.",
+   "start": 57.172,
+   "end": 57.729
+  },
+  {
+   "text": "Lots",
+   "start": 58.426,
+   "end": 58.681
+  },
+  {
+   "text": "of",
+   "start": 58.716,
+   "end": 58.785
+  },
+  {
+   "text": "small,",
+   "start": 58.843,
+   "end": 59.25
+  },
+  {
+   "text": "weak",
+   "start": 59.273,
+   "end": 59.47
+  },
+  {
+   "text": "trees,",
+   "start": 59.528,
+   "end": 60.121
+  },
+  {
+   "text": "each",
+   "start": 60.33,
+   "end": 60.527
+  },
+  {
+   "text": "one",
+   "start": 60.597,
+   "end": 60.759
+  },
+  {
+   "text": "correcting",
+   "start": 60.806,
+   "end": 61.189
+  },
+  {
+   "text": "the",
+   "start": 61.235,
+   "end": 61.305
+  },
+  {
+   "text": "last.",
+   "start": 61.351,
+   "end": 61.839
+  },
+  {
+   "text": "Add",
+   "start": 62.535,
+   "end": 62.756
+  },
+  {
+   "text": "them",
+   "start": 62.791,
+   "end": 62.907
+  },
+  {
+   "text": "together,",
+   "start": 62.953,
+   "end": 63.406
+  },
+  {
+   "text": "and",
+   "start": 63.429,
+   "end": 63.569
+  },
+  {
+   "text": "you",
+   "start": 63.615,
+   "end": 63.685
+  },
+  {
+   "text": "get",
+   "start": 63.755,
+   "end": 63.882
+  },
+  {
+   "text": "one",
+   "start": 63.929,
+   "end": 64.022
+  },
+  {
+   "text": "of",
+   "start": 64.045,
+   "end": 64.091
+  },
+  {
+   "text": "the",
+   "start": 64.126,
+   "end": 64.196
+  },
+  {
+   "text": "strongest",
+   "start": 64.242,
+   "end": 64.718
+  },
+  {
+   "text": "models",
+   "start": 64.776,
+   "end": 65.078
+  },
+  {
+   "text": "there",
+   "start": 65.113,
+   "end": 65.275
+  },
+  {
+   "text": "is.",
+   "start": 65.333,
+   "end": 65.693
+  },
+  {
+   "text": "It's",
+   "start": 66.135,
+   "end": 66.332
+  },
+  {
+   "text": "behind",
+   "start": 66.378,
+   "end": 66.645
+  },
+  {
+   "text": "a",
+   "start": 66.692,
+   "end": 66.715
+  },
+  {
+   "text": "lot",
+   "start": 66.773,
+   "end": 66.889
+  },
+  {
+   "text": "of",
+   "start": 66.924,
+   "end": 66.97
+  },
+  {
+   "text": "pricing,",
+   "start": 67.04,
+   "end": 67.597
+  },
+  {
+   "text": "fraud",
+   "start": 67.655,
+   "end": 68.039
+  },
+  {
+   "text": "and",
+   "start": 68.085,
+   "end": 68.155
+  },
+  {
+   "text": "forecasting",
+   "start": 68.224,
+   "end": 68.816
+  },
+  {
+   "text": "systems.",
+   "start": 68.874,
+   "end": 69.606
+  }
+ ]
+}

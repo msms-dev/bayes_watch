@@ -1,0 +1,923 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 68.075102,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · A taste map",
+   "start": 12.342
+  },
+  {
+   "title": "3 · The neighbours",
+   "start": 27.657
+  },
+  {
+   "title": "4 · The vote",
+   "start": 36.562
+  },
+  {
+   "title": "5 · Choosing k",
+   "start": 47
+  },
+  {
+   "title": "6 · No training",
+   "start": 57.949
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.174
+  },
+  {
+   "text": "can",
+   "start": 0.221,
+   "end": 0.337
+  },
+  {
+   "text": "a",
+   "start": 0.372,
+   "end": 0.395
+  },
+  {
+   "text": "computer",
+   "start": 0.441,
+   "end": 0.824
+  },
+  {
+   "text": "recommend",
+   "start": 0.882,
+   "end": 1.277
+  },
+  {
+   "text": "something,",
+   "start": 1.335,
+   "end": 1.776
+  },
+  {
+   "text": "with",
+   "start": 1.858,
+   "end": 2.043
+  },
+  {
+   "text": "no",
+   "start": 2.125,
+   "end": 2.287
+  },
+  {
+   "text": "rules",
+   "start": 2.368,
+   "end": 2.624
+  },
+  {
+   "text": "at",
+   "start": 2.659,
+   "end": 2.717
+  },
+  {
+   "text": "all?",
+   "start": 2.763,
+   "end": 3.146
+  },
+  {
+   "text": "Monty's",
+   "start": 4.447,
+   "end": 4.841
+  },
+  {
+   "text": "helping",
+   "start": 4.888,
+   "end": 5.143
+  },
+  {
+   "text": "a",
+   "start": 5.19,
+   "end": 5.224
+  },
+  {
+   "text": "wine",
+   "start": 5.306,
+   "end": 5.573
+  },
+  {
+   "text": "subscription.",
+   "start": 5.608,
+   "end": 6.385
+  },
+  {
+   "text": "A",
+   "start": 6.711,
+   "end": 6.78
+  },
+  {
+   "text": "new",
+   "start": 6.85,
+   "end": 6.966
+  },
+  {
+   "text": "customer",
+   "start": 7.024,
+   "end": 7.407
+  },
+  {
+   "text": "has",
+   "start": 7.454,
+   "end": 7.546
+  },
+  {
+   "text": "just",
+   "start": 7.593,
+   "end": 7.767
+  },
+  {
+   "text": "rated",
+   "start": 7.837,
+   "end": 8.115
+  },
+  {
+   "text": "a",
+   "start": 8.15,
+   "end": 8.173
+  },
+  {
+   "text": "few",
+   "start": 8.231,
+   "end": 8.382
+  },
+  {
+   "text": "wines.",
+   "start": 8.429,
+   "end": 9.033
+  },
+  {
+   "text": "What",
+   "start": 9.636,
+   "end": 9.799
+  },
+  {
+   "text": "should",
+   "start": 9.822,
+   "end": 9.985
+  },
+  {
+   "text": "they",
+   "start": 10.008,
+   "end": 10.112
+  },
+  {
+   "text": "get",
+   "start": 10.159,
+   "end": 10.275
+  },
+  {
+   "text": "next?",
+   "start": 10.333,
+   "end": 11.842
+  },
+  {
+   "text": "Monty",
+   "start": 12.342,
+   "end": 12.644
+  },
+  {
+   "text": "places",
+   "start": 12.702,
+   "end": 13.027
+  },
+  {
+   "text": "every",
+   "start": 13.12,
+   "end": 13.41
+  },
+  {
+   "text": "customer",
+   "start": 13.468,
+   "end": 13.875
+  },
+  {
+   "text": "on",
+   "start": 13.921,
+   "end": 13.979
+  },
+  {
+   "text": "a",
+   "start": 14.025,
+   "end": 14.049
+  },
+  {
+   "text": "taste",
+   "start": 14.095,
+   "end": 14.351
+  },
+  {
+   "text": "map.",
+   "start": 14.385,
+   "end": 14.803
+  },
+  {
+   "text": "Left",
+   "start": 15.244,
+   "end": 15.465
+  },
+  {
+   "text": "to",
+   "start": 15.488,
+   "end": 15.546
+  },
+  {
+   "text": "right,",
+   "start": 15.616,
+   "end": 15.883
+  },
+  {
+   "text": "how",
+   "start": 15.906,
+   "end": 16.011
+  },
+  {
+   "text": "much",
+   "start": 16.046,
+   "end": 16.208
+  },
+  {
+   "text": "they",
+   "start": 16.243,
+   "end": 16.347
+  },
+  {
+   "text": "like",
+   "start": 16.394,
+   "end": 16.545
+  },
+  {
+   "text": "dry",
+   "start": 16.58,
+   "end": 16.789
+  },
+  {
+   "text": "wines.",
+   "start": 16.858,
+   "end": 17.416
+  },
+  {
+   "text": "Bottom",
+   "start": 17.926,
+   "end": 18.228
+  },
+  {
+   "text": "to",
+   "start": 18.286,
+   "end": 18.333
+  },
+  {
+   "text": "top,",
+   "start": 18.391,
+   "end": 18.855
+  },
+  {
+   "text": "how",
+   "start": 19.029,
+   "end": 19.157
+  },
+  {
+   "text": "much",
+   "start": 19.203,
+   "end": 19.366
+  },
+  {
+   "text": "they",
+   "start": 19.401,
+   "end": 19.505
+  },
+  {
+   "text": "like",
+   "start": 19.552,
+   "end": 19.714
+  },
+  {
+   "text": "bold",
+   "start": 19.761,
+   "end": 19.993
+  },
+  {
+   "text": "ones.",
+   "start": 20.063,
+   "end": 20.527
+  },
+  {
+   "text": "Each",
+   "start": 21.479,
+   "end": 21.7
+  },
+  {
+   "text": "dot",
+   "start": 21.758,
+   "end": 21.943
+  },
+  {
+   "text": "is",
+   "start": 21.99,
+   "end": 22.06
+  },
+  {
+   "text": "a",
+   "start": 22.106,
+   "end": 22.129
+  },
+  {
+   "text": "customer,",
+   "start": 22.187,
+   "end": 22.698
+  },
+  {
+   "text": "coloured",
+   "start": 22.745,
+   "end": 23.046
+  },
+  {
+   "text": "by",
+   "start": 23.081,
+   "end": 23.162
+  },
+  {
+   "text": "the",
+   "start": 23.209,
+   "end": 23.279
+  },
+  {
+   "text": "wine",
+   "start": 23.337,
+   "end": 23.615
+  },
+  {
+   "text": "they",
+   "start": 23.65,
+   "end": 23.778
+  },
+  {
+   "text": "loved",
+   "start": 23.847,
+   "end": 24.091
+  },
+  {
+   "text": "most.",
+   "start": 24.161,
+   "end": 24.637
+  },
+  {
+   "text": "Red,",
+   "start": 25.02,
+   "end": 25.368
+  },
+  {
+   "text": "white,",
+   "start": 25.484,
+   "end": 25.844
+  },
+  {
+   "text": "or",
+   "start": 25.879,
+   "end": 26.03
+  },
+  {
+   "text": "rosé.",
+   "start": 26.088,
+   "end": 27.156
+  },
+  {
+   "text": "Now",
+   "start": 27.657,
+   "end": 27.912
+  },
+  {
+   "text": "the",
+   "start": 27.982,
+   "end": 28.052
+  },
+  {
+   "text": "new",
+   "start": 28.121,
+   "end": 28.261
+  },
+  {
+   "text": "customer",
+   "start": 28.33,
+   "end": 28.737
+  },
+  {
+   "text": "lands",
+   "start": 28.795,
+   "end": 29.039
+  },
+  {
+   "text": "here.",
+   "start": 29.085,
+   "end": 29.457
+  },
+  {
+   "text": "Monty",
+   "start": 30.269,
+   "end": 30.571
+  },
+  {
+   "text": "draws",
+   "start": 30.618,
+   "end": 30.838
+  },
+  {
+   "text": "a",
+   "start": 30.885,
+   "end": 30.908
+  },
+  {
+   "text": "circle,",
+   "start": 30.966,
+   "end": 31.326
+  },
+  {
+   "text": "and",
+   "start": 31.349,
+   "end": 31.442
+  },
+  {
+   "text": "finds",
+   "start": 31.512,
+   "end": 31.802
+  },
+  {
+   "text": "the",
+   "start": 31.837,
+   "end": 31.906
+  },
+  {
+   "text": "5",
+   "start": 31.999,
+   "end": 32.208
+  },
+  {
+   "text": "closest",
+   "start": 32.289,
+   "end": 32.661
+  },
+  {
+   "text": "customers.",
+   "start": 32.707,
+   "end": 33.404
+  },
+  {
+   "text": "Their",
+   "start": 33.845,
+   "end": 34.054
+  },
+  {
+   "text": "nearest",
+   "start": 34.112,
+   "end": 34.414
+  },
+  {
+   "text": "neighbours.",
+   "start": 34.472,
+   "end": 36.063
+  },
+  {
+   "text": "Then",
+   "start": 36.562,
+   "end": 36.794
+  },
+  {
+   "text": "they",
+   "start": 36.829,
+   "end": 36.934
+  },
+  {
+   "text": "vote.",
+   "start": 36.992,
+   "end": 37.433
+  },
+  {
+   "text": "Three",
+   "start": 37.816,
+   "end": 38.095
+  },
+  {
+   "text": "loved",
+   "start": 38.153,
+   "end": 38.338
+  },
+  {
+   "text": "a",
+   "start": 38.373,
+   "end": 38.396
+  },
+  {
+   "text": "red.",
+   "start": 38.466,
+   "end": 38.838
+  },
+  {
+   "text": "One",
+   "start": 39.441,
+   "end": 39.662
+  },
+  {
+   "text": "a",
+   "start": 39.685,
+   "end": 39.708
+  },
+  {
+   "text": "white.",
+   "start": 39.766,
+   "end": 40.196
+  },
+  {
+   "text": "One",
+   "start": 40.637,
+   "end": 40.858
+  },
+  {
+   "text": "a",
+   "start": 40.893,
+   "end": 40.916
+  },
+  {
+   "text": "rosé.",
+   "start": 40.985,
+   "end": 41.531
+  },
+  {
+   "text": "Red",
+   "start": 42.483,
+   "end": 42.704
+  },
+  {
+   "text": "wins.",
+   "start": 42.773,
+   "end": 43.331
+  },
+  {
+   "text": "So",
+   "start": 44.027,
+   "end": 44.167
+  },
+  {
+   "text": "the",
+   "start": 44.225,
+   "end": 44.294
+  },
+  {
+   "text": "new",
+   "start": 44.341,
+   "end": 44.445
+  },
+  {
+   "text": "customer",
+   "start": 44.503,
+   "end": 44.863
+  },
+  {
+   "text": "gets",
+   "start": 44.91,
+   "end": 45.072
+  },
+  {
+   "text": "a",
+   "start": 45.107,
+   "end": 45.13
+  },
+  {
+   "text": "bold",
+   "start": 45.2,
+   "end": 45.467
+  },
+  {
+   "text": "red.",
+   "start": 45.537,
+   "end": 46.5
+  },
+  {
+   "text": "That's",
+   "start": 47,
+   "end": 47.255
+  },
+  {
+   "text": "k",
+   "start": 47.325,
+   "end": 47.476
+  },
+  {
+   "text": "nearest",
+   "start": 47.546,
+   "end": 47.824
+  },
+  {
+   "text": "neighbours,",
+   "start": 47.871,
+   "end": 48.312
+  },
+  {
+   "text": "and",
+   "start": 48.335,
+   "end": 48.428
+  },
+  {
+   "text": "k",
+   "start": 48.498,
+   "end": 48.649
+  },
+  {
+   "text": "is",
+   "start": 48.776,
+   "end": 48.858
+  },
+  {
+   "text": "how",
+   "start": 48.916,
+   "end": 48.985
+  },
+  {
+   "text": "many",
+   "start": 49.032,
+   "end": 49.171
+  },
+  {
+   "text": "neighbours",
+   "start": 49.218,
+   "end": 49.496
+  },
+  {
+   "text": "get",
+   "start": 49.531,
+   "end": 49.635
+  },
+  {
+   "text": "a",
+   "start": 49.67,
+   "end": 49.694
+  },
+  {
+   "text": "vote.",
+   "start": 49.74,
+   "end": 50.123
+  },
+  {
+   "text": "Too",
+   "start": 50.82,
+   "end": 51.052
+  },
+  {
+   "text": "few,",
+   "start": 51.168,
+   "end": 51.505
+  },
+  {
+   "text": "and",
+   "start": 51.528,
+   "end": 51.656
+  },
+  {
+   "text": "one",
+   "start": 51.737,
+   "end": 51.981
+  },
+  {
+   "text": "odd",
+   "start": 52.027,
+   "end": 52.236
+  },
+  {
+   "text": "customer",
+   "start": 52.294,
+   "end": 52.689
+  },
+  {
+   "text": "can",
+   "start": 52.735,
+   "end": 52.851
+  },
+  {
+   "text": "swing",
+   "start": 52.898,
+   "end": 53.118
+  },
+  {
+   "text": "it.",
+   "start": 53.177,
+   "end": 53.42
+  },
+  {
+   "text": "Too",
+   "start": 53.745,
+   "end": 53.978
+  },
+  {
+   "text": "many,",
+   "start": 54.07,
+   "end": 54.488
+  },
+  {
+   "text": "and",
+   "start": 54.512,
+   "end": 54.639
+  },
+  {
+   "text": "you're",
+   "start": 54.674,
+   "end": 54.848
+  },
+  {
+   "text": "just",
+   "start": 54.883,
+   "end": 55.022
+  },
+  {
+   "text": "picking",
+   "start": 55.069,
+   "end": 55.336
+  },
+  {
+   "text": "the",
+   "start": 55.371,
+   "end": 55.44
+  },
+  {
+   "text": "most",
+   "start": 55.475,
+   "end": 55.638
+  },
+  {
+   "text": "popular",
+   "start": 55.696,
+   "end": 56.137
+  },
+  {
+   "text": "wine",
+   "start": 56.183,
+   "end": 56.416
+  },
+  {
+   "text": "for",
+   "start": 56.451,
+   "end": 56.555
+  },
+  {
+   "text": "everyone.",
+   "start": 56.613,
+   "end": 57.449
+  },
+  {
+   "text": "There's",
+   "start": 57.949,
+   "end": 58.193
+  },
+  {
+   "text": "no",
+   "start": 58.228,
+   "end": 58.332
+  },
+  {
+   "text": "training",
+   "start": 58.402,
+   "end": 58.692
+  },
+  {
+   "text": "step",
+   "start": 58.738,
+   "end": 58.947
+  },
+  {
+   "text": "at",
+   "start": 58.994,
+   "end": 59.052
+  },
+  {
+   "text": "all.",
+   "start": 59.098,
+   "end": 59.47
+  },
+  {
+   "text": "It",
+   "start": 59.911,
+   "end": 60.05
+  },
+  {
+   "text": "just",
+   "start": 60.097,
+   "end": 60.248
+  },
+  {
+   "text": "remembers",
+   "start": 60.294,
+   "end": 60.712
+  },
+  {
+   "text": "every",
+   "start": 60.805,
+   "end": 61.107
+  },
+  {
+   "text": "customer,",
+   "start": 61.165,
+   "end": 61.676
+  },
+  {
+   "text": "and",
+   "start": 61.699,
+   "end": 61.792
+  },
+  {
+   "text": "asks",
+   "start": 61.873,
+   "end": 62.198
+  },
+  {
+   "text": "the",
+   "start": 62.233,
+   "end": 62.303
+  },
+  {
+   "text": "neighbours.",
+   "start": 62.349,
+   "end": 62.895
+  },
+  {
+   "text": "That's",
+   "start": 63.708,
+   "end": 63.975
+  },
+  {
+   "text": "why",
+   "start": 64.009,
+   "end": 64.137
+  },
+  {
+   "text": "it's",
+   "start": 64.195,
+   "end": 64.334
+  },
+  {
+   "text": "simple,",
+   "start": 64.369,
+   "end": 64.903
+  },
+  {
+   "text": "and",
+   "start": 64.927,
+   "end": 65.019
+  },
+  {
+   "text": "why",
+   "start": 65.066,
+   "end": 65.228
+  },
+  {
+   "text": "it",
+   "start": 65.287,
+   "end": 65.356
+  },
+  {
+   "text": "slows",
+   "start": 65.414,
+   "end": 65.704
+  },
+  {
+   "text": "down",
+   "start": 65.763,
+   "end": 65.96
+  },
+  {
+   "text": "when",
+   "start": 65.995,
+   "end": 66.099
+  },
+  {
+   "text": "you",
+   "start": 66.122,
+   "end": 66.192
+  },
+  {
+   "text": "have",
+   "start": 66.25,
+   "end": 66.413
+  },
+  {
+   "text": "millions",
+   "start": 66.587,
+   "end": 67.086
+  },
+  {
+   "text": "of",
+   "start": 67.132,
+   "end": 67.191
+  },
+  {
+   "text": "customers.",
+   "start": 67.249,
+   "end": 68.026
+  }
+ ]
+}

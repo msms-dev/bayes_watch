@@ -21,11 +21,11 @@ caption band. Already used businesses: ice cream van, plant shop, coffee subscri
 | 3 | 1 | simpsons-paradox | a dog-grooming salon | One groomer wins on small dogs and on big dogs, yet loses overall | done |
 | 4 | 1 | regression-to-mean | a pizza delivery shop | The worst-rated drivers "improve" after a pep talk, but they would have anyway | done |
 | 5 | 1 | clt | a doughnut shop | Single orders are lopsided; averages of 30 orders form a bell | done |
-| 6 | 2 | linear-regression | a window-cleaning firm | Price a job from the number of windows: the best straight line | todo |
-| 7 | 2 | logistic-regression | a yoga studio | Will a trial member sign up? An S-curve of chance by classes attended | todo |
-| 8 | 2 | knn | a wine subscription | Recommend a wine from the 5 most similar customers | todo |
-| 9 | 2 | k-means | a florist | Group customers into 3 types by spend and visits | todo |
-| 10 | 2 | gradient-boosting | a house-cleaning service | Predict job length; each small tree fixes the last one's mistakes | todo |
+| 6 | 2 | linear-regression | a window-cleaning firm | Price a job from the number of windows: the best straight line | done |
+| 7 | 2 | logistic-regression | a yoga studio | Will a trial member sign up? An S-curve of chance by classes attended | done |
+| 8 | 2 | knn | a wine subscription | Recommend a wine from the 5 most similar customers | done |
+| 9 | 2 | k-means | a florist | Group customers into 3 types by spend and visits | done |
+| 10 | 2 | gradient-boosting | a house-cleaning service | Predict job length; each small tree fixes the last one's mistakes | done |
 | 11 | 3 | precision-recall | a farm shop | A camera flags bruised apples on the conveyor: how many flags are right, how many bruises caught | todo |
 | 12 | 3 | roc-auc | a gym | Predicting cancellations; sliding the threshold traces a curve | todo |
 | 13 | 3 | hypothesis-tests | a candle shop | Does the new scent really sell more, or was it luck? Shuffle the labels | todo |
