@@ -1,0 +1,668 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 52.088163,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The menu",
+   "start": 6.584
+  },
+  {
+   "title": "3 · Multiply",
+   "start": 11.774
+  },
+  {
+   "title": "4 · On or off",
+   "start": 21.283
+  },
+  {
+   "title": "5 · Overlaps",
+   "start": 32.929
+  },
+  {
+   "title": "6 · Why it matters",
+   "start": 46.154
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.186
+  },
+  {
+   "text": "many",
+   "start": 0.232,
+   "end": 0.395
+  },
+  {
+   "text": "different",
+   "start": 0.43,
+   "end": 0.673
+  },
+  {
+   "text": "burritos",
+   "start": 0.708,
+   "end": 1.103
+  },
+  {
+   "text": "can",
+   "start": 1.149,
+   "end": 1.277
+  },
+  {
+   "text": "one",
+   "start": 1.347,
+   "end": 1.579
+  },
+  {
+   "text": "small",
+   "start": 1.614,
+   "end": 1.846
+  },
+  {
+   "text": "menu",
+   "start": 1.904,
+   "end": 2.148
+  },
+  {
+   "text": "make?",
+   "start": 2.194,
+   "end": 2.566
+  },
+  {
+   "text": "Monty's",
+   "start": 3.518,
+   "end": 3.878
+  },
+  {
+   "text": "helping",
+   "start": 3.924,
+   "end": 4.18
+  },
+  {
+   "text": "a",
+   "start": 4.226,
+   "end": 4.249
+  },
+  {
+   "text": "burrito",
+   "start": 4.296,
+   "end": 4.609
+  },
+  {
+   "text": "bar",
+   "start": 4.667,
+   "end": 4.818
+  },
+  {
+   "text": "find",
+   "start": 4.888,
+   "end": 5.085
+  },
+  {
+   "text": "out.",
+   "start": 5.143,
+   "end": 6.084
+  },
+  {
+   "text": "Each",
+   "start": 6.584,
+   "end": 6.828
+  },
+  {
+   "text": "burrito",
+   "start": 6.874,
+   "end": 7.164
+  },
+  {
+   "text": "gets",
+   "start": 7.234,
+   "end": 7.408
+  },
+  {
+   "text": "one",
+   "start": 7.443,
+   "end": 7.559
+  },
+  {
+   "text": "of",
+   "start": 7.582,
+   "end": 7.629
+  },
+  {
+   "text": "3",
+   "start": 7.722,
+   "end": 7.896
+  },
+  {
+   "text": "fillings,",
+   "start": 7.977,
+   "end": 8.442
+  },
+  {
+   "text": "one",
+   "start": 8.476,
+   "end": 8.616
+  },
+  {
+   "text": "of",
+   "start": 8.639,
+   "end": 8.685
+  },
+  {
+   "text": "2",
+   "start": 8.767,
+   "end": 8.918
+  },
+  {
+   "text": "rices",
+   "start": 8.987,
+   "end": 9.394
+  },
+  {
+   "text": "and",
+   "start": 9.463,
+   "end": 9.568
+  },
+  {
+   "text": "one",
+   "start": 9.649,
+   "end": 9.765
+  },
+  {
+   "text": "of",
+   "start": 9.788,
+   "end": 9.835
+  },
+  {
+   "text": "4",
+   "start": 9.928,
+   "end": 10.102
+  },
+  {
+   "text": "salsas.",
+   "start": 10.171,
+   "end": 11.274
+  },
+  {
+   "text": "For",
+   "start": 11.774,
+   "end": 11.948
+  },
+  {
+   "text": "each",
+   "start": 12.006,
+   "end": 12.192
+  },
+  {
+   "text": "filling,",
+   "start": 12.238,
+   "end": 12.552
+  },
+  {
+   "text": "there",
+   "start": 12.575,
+   "end": 12.703
+  },
+  {
+   "text": "are",
+   "start": 12.726,
+   "end": 12.842
+  },
+  {
+   "text": "2",
+   "start": 12.9,
+   "end": 13.074
+  },
+  {
+   "text": "rices.",
+   "start": 13.144,
+   "end": 13.701
+  },
+  {
+   "text": "For",
+   "start": 13.945,
+   "end": 14.073
+  },
+  {
+   "text": "each",
+   "start": 14.119,
+   "end": 14.282
+  },
+  {
+   "text": "of",
+   "start": 14.317,
+   "end": 14.363
+  },
+  {
+   "text": "those,",
+   "start": 14.409,
+   "end": 14.688
+  },
+  {
+   "text": "4",
+   "start": 14.781,
+   "end": 14.955
+  },
+  {
+   "text": "salsas.",
+   "start": 15.025,
+   "end": 15.629
+  },
+  {
+   "text": "So",
+   "start": 15.954,
+   "end": 16.093
+  },
+  {
+   "text": "3",
+   "start": 16.209,
+   "end": 16.383
+  },
+  {
+   "text": "times",
+   "start": 16.453,
+   "end": 16.697
+  },
+  {
+   "text": "2",
+   "start": 16.766,
+   "end": 16.882
+  },
+  {
+   "text": "times",
+   "start": 16.94,
+   "end": 17.161
+  },
+  {
+   "text": "4",
+   "start": 17.242,
+   "end": 17.451
+  },
+  {
+   "text": "makes",
+   "start": 17.533,
+   "end": 17.707
+  },
+  {
+   "text": "24",
+   "start": 17.776,
+   "end": 18.229
+  },
+  {
+   "text": "burritos,",
+   "start": 18.287,
+   "end": 18.856
+  },
+  {
+   "text": "with",
+   "start": 19.065,
+   "end": 19.251
+  },
+  {
+   "text": "no",
+   "start": 19.367,
+   "end": 19.529
+  },
+  {
+   "text": "list",
+   "start": 19.611,
+   "end": 19.808
+  },
+  {
+   "text": "needed.",
+   "start": 19.855,
+   "end": 20.783
+  },
+  {
+   "text": "Now",
+   "start": 21.283,
+   "end": 21.469
+  },
+  {
+   "text": "add",
+   "start": 21.538,
+   "end": 21.724
+  },
+  {
+   "text": "5",
+   "start": 21.794,
+   "end": 22.003
+  },
+  {
+   "text": "extra",
+   "start": 22.084,
+   "end": 22.374
+  },
+  {
+   "text": "toppings,",
+   "start": 22.421,
+   "end": 23.083
+  },
+  {
+   "text": "each",
+   "start": 23.257,
+   "end": 23.466
+  },
+  {
+   "text": "on",
+   "start": 23.535,
+   "end": 23.721
+  },
+  {
+   "text": "or",
+   "start": 23.768,
+   "end": 23.826
+  },
+  {
+   "text": "off.",
+   "start": 23.884,
+   "end": 24.29
+  },
+  {
+   "text": "That's",
+   "start": 24.894,
+   "end": 25.196
+  },
+  {
+   "text": "2",
+   "start": 25.405,
+   "end": 25.614
+  },
+  {
+   "text": "to",
+   "start": 25.66,
+   "end": 25.706
+  },
+  {
+   "text": "the",
+   "start": 25.753,
+   "end": 25.823
+  },
+  {
+   "text": "power",
+   "start": 25.857,
+   "end": 26.124
+  },
+  {
+   "text": "5,",
+   "start": 26.217,
+   "end": 26.705
+  },
+  {
+   "text": "or",
+   "start": 26.763,
+   "end": 26.867
+  },
+  {
+   "text": "32",
+   "start": 26.949,
+   "end": 27.332
+  },
+  {
+   "text": "ways.",
+   "start": 27.39,
+   "end": 27.912
+  },
+  {
+   "text": "24",
+   "start": 28.609,
+   "end": 29.062
+  },
+  {
+   "text": "times",
+   "start": 29.12,
+   "end": 29.387
+  },
+  {
+   "text": "32",
+   "start": 29.445,
+   "end": 29.921
+  },
+  {
+   "text": "gives",
+   "start": 30.037,
+   "end": 30.246
+  },
+  {
+   "text": "768",
+   "start": 30.316,
+   "end": 31.082
+  },
+  {
+   "text": "burritos.",
+   "start": 31.14,
+   "end": 32.429
+  },
+  {
+   "text": "Counting",
+   "start": 32.929,
+   "end": 33.277
+  },
+  {
+   "text": "people",
+   "start": 33.312,
+   "end": 33.556
+  },
+  {
+   "text": "needs",
+   "start": 33.591,
+   "end": 33.777
+  },
+  {
+   "text": "care",
+   "start": 33.823,
+   "end": 34.032
+  },
+  {
+   "text": "too.",
+   "start": 34.067,
+   "end": 34.485
+  },
+  {
+   "text": "60",
+   "start": 35.297,
+   "end": 35.588
+  },
+  {
+   "text": "customers",
+   "start": 35.657,
+   "end": 36.11
+  },
+  {
+   "text": "ordered",
+   "start": 36.157,
+   "end": 36.389
+  },
+  {
+   "text": "guac,",
+   "start": 36.424,
+   "end": 36.992
+  },
+  {
+   "text": "50",
+   "start": 37.201,
+   "end": 37.48
+  },
+  {
+   "text": "ordered",
+   "start": 37.55,
+   "end": 37.805
+  },
+  {
+   "text": "cheese,",
+   "start": 37.84,
+   "end": 38.235
+  },
+  {
+   "text": "and",
+   "start": 38.258,
+   "end": 38.362
+  },
+  {
+   "text": "20",
+   "start": 38.455,
+   "end": 38.78
+  },
+  {
+   "text": "ordered",
+   "start": 38.838,
+   "end": 39.082
+  },
+  {
+   "text": "both.",
+   "start": 39.129,
+   "end": 39.582
+  },
+  {
+   "text": "That's",
+   "start": 40.092,
+   "end": 40.336
+  },
+  {
+   "text": "not",
+   "start": 40.371,
+   "end": 40.499
+  },
+  {
+   "text": "110",
+   "start": 40.545,
+   "end": 41.195
+  },
+  {
+   "text": "people.",
+   "start": 41.253,
+   "end": 41.729
+  },
+  {
+   "text": "It's",
+   "start": 42.171,
+   "end": 42.368
+  },
+  {
+   "text": "90,",
+   "start": 42.484,
+   "end": 42.856
+  },
+  {
+   "text": "because",
+   "start": 42.89,
+   "end": 43.157
+  },
+  {
+   "text": "the",
+   "start": 43.181,
+   "end": 43.25
+  },
+  {
+   "text": "20",
+   "start": 43.332,
+   "end": 43.599
+  },
+  {
+   "text": "were",
+   "start": 43.657,
+   "end": 43.773
+  },
+  {
+   "text": "counted",
+   "start": 43.808,
+   "end": 44.098
+  },
+  {
+   "text": "twice.",
+   "start": 44.133,
+   "end": 45.654
+  },
+  {
+   "text": "Lots",
+   "start": 46.154,
+   "end": 46.433
+  },
+  {
+   "text": "of",
+   "start": 46.467,
+   "end": 46.526
+  },
+  {
+   "text": "probability",
+   "start": 46.572,
+   "end": 47.106
+  },
+  {
+   "text": "is",
+   "start": 47.152,
+   "end": 47.222
+  },
+  {
+   "text": "just",
+   "start": 47.269,
+   "end": 47.431
+  },
+  {
+   "text": "counting.",
+   "start": 47.478,
+   "end": 48
+  },
+  {
+   "text": "The",
+   "start": 48.244,
+   "end": 48.372
+  },
+  {
+   "text": "ways",
+   "start": 48.43,
+   "end": 48.615
+  },
+  {
+   "text": "something",
+   "start": 48.662,
+   "end": 48.964
+  },
+  {
+   "text": "can",
+   "start": 49.01,
+   "end": 49.126
+  },
+  {
+   "text": "happen,",
+   "start": 49.184,
+   "end": 49.66
+  },
+  {
+   "text": "divided",
+   "start": 49.904,
+   "end": 50.322
+  },
+  {
+   "text": "by",
+   "start": 50.368,
+   "end": 50.485
+  },
+  {
+   "text": "everything",
+   "start": 50.601,
+   "end": 51.065
+  },
+  {
+   "text": "that",
+   "start": 51.1,
+   "end": 51.204
+  },
+  {
+   "text": "could",
+   "start": 51.239,
+   "end": 51.367
+  },
+  {
+   "text": "happen.",
+   "start": 51.413,
+   "end": 52.052
+  }
+ ]
+}

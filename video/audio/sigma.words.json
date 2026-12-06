@@ -1,0 +1,643 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 52.558367,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The week",
+   "start": 6.398
+  },
+  {
+   "title": "3 · Add them up",
+   "start": 15.907
+  },
+  {
+   "title": "4 · The symbol",
+   "start": 22.352
+  },
+  {
+   "title": "5 · The average",
+   "start": 37.016
+  },
+  {
+   "title": "6 · Everywhere",
+   "start": 44.993
+  }
+ ],
+ "words": [
+  {
+   "text": "What",
+   "start": 0,
+   "end": 0.197
+  },
+  {
+   "text": "does",
+   "start": 0.232,
+   "end": 0.36
+  },
+  {
+   "text": "this",
+   "start": 0.383,
+   "end": 0.488
+  },
+  {
+   "text": "scary",
+   "start": 0.522,
+   "end": 0.94
+  },
+  {
+   "text": "symbol",
+   "start": 1.022,
+   "end": 1.335
+  },
+  {
+   "text": "actually",
+   "start": 1.405,
+   "end": 1.834
+  },
+  {
+   "text": "mean?",
+   "start": 1.892,
+   "end": 2.368
+  },
+  {
+   "text": "Monty's",
+   "start": 3.32,
+   "end": 3.669
+  },
+  {
+   "text": "helping",
+   "start": 3.704,
+   "end": 3.936
+  },
+  {
+   "text": "a",
+   "start": 3.971,
+   "end": 3.994
+  },
+  {
+   "text": "market",
+   "start": 4.052,
+   "end": 4.331
+  },
+  {
+   "text": "stall",
+   "start": 4.377,
+   "end": 4.621
+  },
+  {
+   "text": "add",
+   "start": 4.702,
+   "end": 4.83
+  },
+  {
+   "text": "up",
+   "start": 4.876,
+   "end": 4.957
+  },
+  {
+   "text": "its",
+   "start": 5.004,
+   "end": 5.12
+  },
+  {
+   "text": "week.",
+   "start": 5.178,
+   "end": 5.898
+  },
+  {
+   "text": "The",
+   "start": 6.398,
+   "end": 6.537
+  },
+  {
+   "text": "stall",
+   "start": 6.584,
+   "end": 6.816
+  },
+  {
+   "text": "takes",
+   "start": 6.862,
+   "end": 7.071
+  },
+  {
+   "text": "40",
+   "start": 7.129,
+   "end": 7.396
+  },
+  {
+   "text": "pounds",
+   "start": 7.455,
+   "end": 7.71
+  },
+  {
+   "text": "on",
+   "start": 7.756,
+   "end": 7.826
+  },
+  {
+   "text": "Monday,",
+   "start": 7.884,
+   "end": 8.407
+  },
+  {
+   "text": "55",
+   "start": 8.616,
+   "end": 9.208
+  },
+  {
+   "text": "on",
+   "start": 9.277,
+   "end": 9.347
+  },
+  {
+   "text": "Tuesday,",
+   "start": 9.393,
+   "end": 10.055
+  },
+  {
+   "text": "30",
+   "start": 10.334,
+   "end": 10.601
+  },
+  {
+   "text": "on",
+   "start": 10.67,
+   "end": 10.752
+  },
+  {
+   "text": "Wednesday,",
+   "start": 10.81,
+   "end": 11.46
+  },
+  {
+   "text": "70",
+   "start": 11.785,
+   "end": 12.11
+  },
+  {
+   "text": "on",
+   "start": 12.18,
+   "end": 12.249
+  },
+  {
+   "text": "Thursday",
+   "start": 12.307,
+   "end": 12.818
+  },
+  {
+   "text": "and",
+   "start": 13.143,
+   "end": 13.306
+  },
+  {
+   "text": "85",
+   "start": 13.422,
+   "end": 13.956
+  },
+  {
+   "text": "on",
+   "start": 14.026,
+   "end": 14.107
+  },
+  {
+   "text": "Friday.",
+   "start": 14.177,
+   "end": 15.407
+  },
+  {
+   "text": "Add",
+   "start": 15.907,
+   "end": 16.22
+  },
+  {
+   "text": "them,",
+   "start": 16.255,
+   "end": 16.557
+  },
+  {
+   "text": "and",
+   "start": 16.882,
+   "end": 17.022
+  },
+  {
+   "text": "the",
+   "start": 17.068,
+   "end": 17.138
+  },
+  {
+   "text": "week",
+   "start": 17.172,
+   "end": 17.335
+  },
+  {
+   "text": "comes",
+   "start": 17.381,
+   "end": 17.602
+  },
+  {
+   "text": "to",
+   "start": 17.648,
+   "end": 17.718
+  },
+  {
+   "text": "280",
+   "start": 17.799,
+   "end": 18.542
+  },
+  {
+   "text": "pounds.",
+   "start": 18.612,
+   "end": 19.193
+  },
+  {
+   "text": "Writing",
+   "start": 19.796,
+   "end": 20.133
+  },
+  {
+   "text": "that",
+   "start": 20.179,
+   "end": 20.307
+  },
+  {
+   "text": "out",
+   "start": 20.354,
+   "end": 20.493
+  },
+  {
+   "text": "every",
+   "start": 20.551,
+   "end": 20.783
+  },
+  {
+   "text": "time",
+   "start": 20.841,
+   "end": 21.062
+  },
+  {
+   "text": "gets",
+   "start": 21.097,
+   "end": 21.282
+  },
+  {
+   "text": "long.",
+   "start": 21.34,
+   "end": 21.851
+  },
+  {
+   "text": "So",
+   "start": 22.352,
+   "end": 22.538
+  },
+  {
+   "text": "we",
+   "start": 22.584,
+   "end": 22.665
+  },
+  {
+   "text": "write",
+   "start": 22.712,
+   "end": 22.909
+  },
+  {
+   "text": "it",
+   "start": 22.932,
+   "end": 22.991
+  },
+  {
+   "text": "with",
+   "start": 23.014,
+   "end": 23.118
+  },
+  {
+   "text": "sigma.",
+   "start": 23.176,
+   "end": 23.768
+  },
+  {
+   "text": "The",
+   "start": 24.72,
+   "end": 24.86
+  },
+  {
+   "text": "big",
+   "start": 24.929,
+   "end": 25.115
+  },
+  {
+   "text": "Greek",
+   "start": 25.173,
+   "end": 25.429
+  },
+  {
+   "text": "letter",
+   "start": 25.498,
+   "end": 25.742
+  },
+  {
+   "text": "means",
+   "start": 25.8,
+   "end": 26.056
+  },
+  {
+   "text": "add",
+   "start": 26.183,
+   "end": 26.462
+  },
+  {
+   "text": "up.",
+   "start": 26.52,
+   "end": 26.892
+  },
+  {
+   "text": "Below",
+   "start": 27.333,
+   "end": 27.646
+  },
+  {
+   "text": "it,",
+   "start": 27.716,
+   "end": 27.96
+  },
+  {
+   "text": "i",
+   "start": 28.076,
+   "end": 28.192
+  },
+  {
+   "text": "equals",
+   "start": 28.308,
+   "end": 28.656
+  },
+  {
+   "text": "1.",
+   "start": 28.726,
+   "end": 29.179
+  },
+  {
+   "text": "On",
+   "start": 29.991,
+   "end": 30.177
+  },
+  {
+   "text": "top,",
+   "start": 30.235,
+   "end": 30.734
+  },
+  {
+   "text": "5.",
+   "start": 30.943,
+   "end": 31.547
+  },
+  {
+   "text": "Then",
+   "start": 32.36,
+   "end": 32.604
+  },
+  {
+   "text": "x",
+   "start": 32.813,
+   "end": 32.987
+  },
+  {
+   "text": "i,",
+   "start": 33.068,
+   "end": 33.521
+  },
+  {
+   "text": "the",
+   "start": 33.765,
+   "end": 33.881
+  },
+  {
+   "text": "takings",
+   "start": 33.939,
+   "end": 34.322
+  },
+  {
+   "text": "on",
+   "start": 34.368,
+   "end": 34.461
+  },
+  {
+   "text": "day",
+   "start": 34.531,
+   "end": 34.728
+  },
+  {
+   "text": "i.",
+   "start": 34.786,
+   "end": 36.516
+  },
+  {
+   "text": "Divide",
+   "start": 37.016,
+   "end": 37.399
+  },
+  {
+   "text": "that",
+   "start": 37.422,
+   "end": 37.55
+  },
+  {
+   "text": "sum",
+   "start": 37.596,
+   "end": 37.759
+  },
+  {
+   "text": "by",
+   "start": 37.817,
+   "end": 37.922
+  },
+  {
+   "text": "5",
+   "start": 38.038,
+   "end": 38.281
+  },
+  {
+   "text": "days,",
+   "start": 38.351,
+   "end": 38.711
+  },
+  {
+   "text": "and",
+   "start": 38.734,
+   "end": 38.816
+  },
+  {
+   "text": "you",
+   "start": 38.862,
+   "end": 38.932
+  },
+  {
+   "text": "get",
+   "start": 38.99,
+   "end": 39.094
+  },
+  {
+   "text": "the",
+   "start": 39.129,
+   "end": 39.199
+  },
+  {
+   "text": "average,",
+   "start": 39.268,
+   "end": 39.698
+  },
+  {
+   "text": "56",
+   "start": 39.768,
+   "end": 40.302
+  },
+  {
+   "text": "pounds",
+   "start": 40.418,
+   "end": 40.72
+  },
+  {
+   "text": "a",
+   "start": 40.754,
+   "end": 40.778
+  },
+  {
+   "text": "day.",
+   "start": 40.836,
+   "end": 41.23
+  },
+  {
+   "text": "That's",
+   "start": 41.927,
+   "end": 42.182
+  },
+  {
+   "text": "the",
+   "start": 42.217,
+   "end": 42.287
+  },
+  {
+   "text": "formula",
+   "start": 42.333,
+   "end": 42.67
+  },
+  {
+   "text": "for",
+   "start": 42.716,
+   "end": 42.821
+  },
+  {
+   "text": "the",
+   "start": 42.856,
+   "end": 42.925
+  },
+  {
+   "text": "mean.",
+   "start": 42.972,
+   "end": 44.493
+  },
+  {
+   "text": "Averages,",
+   "start": 44.993,
+   "end": 45.597
+  },
+  {
+   "text": "spreads",
+   "start": 45.62,
+   "end": 46.015
+  },
+  {
+   "text": "and",
+   "start": 46.05,
+   "end": 46.119
+  },
+  {
+   "text": "error",
+   "start": 46.189,
+   "end": 46.433
+  },
+  {
+   "text": "scores",
+   "start": 46.479,
+   "end": 46.816
+  },
+  {
+   "text": "all",
+   "start": 46.885,
+   "end": 47.141
+  },
+  {
+   "text": "start",
+   "start": 47.211,
+   "end": 47.454
+  },
+  {
+   "text": "with",
+   "start": 47.489,
+   "end": 47.617
+  },
+  {
+   "text": "sigma.",
+   "start": 47.663,
+   "end": 48.255
+  },
+  {
+   "text": "Read",
+   "start": 49.068,
+   "end": 49.265
+  },
+  {
+   "text": "it",
+   "start": 49.3,
+   "end": 49.358
+  },
+  {
+   "text": "as",
+   "start": 49.393,
+   "end": 49.486
+  },
+  {
+   "text": "add",
+   "start": 49.556,
+   "end": 49.8
+  },
+  {
+   "text": "these",
+   "start": 49.846,
+   "end": 50.067
+  },
+  {
+   "text": "up,",
+   "start": 50.113,
+   "end": 50.438
+  },
+  {
+   "text": "and",
+   "start": 50.461,
+   "end": 50.577
+  },
+  {
+   "text": "formulas",
+   "start": 50.693,
+   "end": 51.204
+  },
+  {
+   "text": "turn",
+   "start": 51.251,
+   "end": 51.425
+  },
+  {
+   "text": "into",
+   "start": 51.46,
+   "end": 51.599
+  },
+  {
+   "text": "sentences.",
+   "start": 51.669,
+   "end": 52.516
+  }
+ ]
+}

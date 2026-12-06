@@ -50,11 +50,11 @@ links, add the ids and lengths to `src/content/videos.ts`, run tsc and the tests
 | 23 | 5 | slope | a gym | Members gained per month: rise over run, steep vs flat months | done |
 | 24 | 5 | area-under-curve | a solar panel installer | Power through the day; the area under the curve is the energy made | done |
 | 25 | 5 | exponentials | a nail salon going viral | Followers doubling every week vs adding a fixed number | done |
-| 26 | 6 | logarithms | an indie record label | Streams from 10 to 10 million: a log scale makes them fit on one chart | todo |
-| 27 | 6 | sigma | a market stall | Adding up a week of takings: what Σ actually means | todo |
-| 28 | 6 | counting-sets | a burrito bar | How many different burritos from the fillings, and overlaps between sets of customers | todo |
-| 29 | 6 | distance | a courier firm | Straight-line vs street-grid distance between drops, and why distance drives similarity | todo |
-| 30 | 6 | data-types | a vet clinic | Records with categories, counts and measurements, and what you can do with each | todo |
+| 26 | 6 | logarithms | an indie record label | Streams from 10 to 10 million: a log scale makes them fit on one chart | done |
+| 27 | 6 | sigma | a market stall | Adding up a week of takings: what Σ actually means | done |
+| 28 | 6 | counting-sets | a burrito bar | How many different burritos from the fillings, and overlaps between sets of customers | done |
+| 29 | 6 | distance | a courier firm | Straight-line vs street-grid distance between drops, and why distance drives similarity | done |
+| 30 | 6 | data-types | a vet clinic | Records with categories, counts and measurements, and what you can do with each | done |
 | 31 | 7 | mean-median-mode | an estate agent | One mansion drags the mean up; the median tells the real story | todo |
 | 32 | 7 | spread | a bike repair shop | Two mechanics with the same average time but very different consistency | todo |
 | 33 | 7 | percentiles | a delivery firm | Promising "95% within 40 minutes": percentiles instead of averages | todo |

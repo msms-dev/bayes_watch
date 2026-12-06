@@ -1,0 +1,573 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 43.833469,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The record",
+   "start": 5.051
+  },
+  {
+   "title": "3 · Numeric",
+   "start": 10.985
+  },
+  {
+   "title": "4 · Categorical",
+   "start": 16.964
+  },
+  {
+   "title": "5 · Ordinal",
+   "start": 26.845
+  },
+  {
+   "title": "6 · Why it matters",
+   "start": 37.794
+  }
+ ],
+ "words": [
+  {
+   "text": "Can",
+   "start": 0,
+   "end": 0.174
+  },
+  {
+   "text": "you",
+   "start": 0.221,
+   "end": 0.29
+  },
+  {
+   "text": "average",
+   "start": 0.36,
+   "end": 0.604
+  },
+  {
+   "text": "a",
+   "start": 0.627,
+   "end": 0.65
+  },
+  {
+   "text": "cat?",
+   "start": 0.697,
+   "end": 1.126
+  },
+  {
+   "text": "Monty's",
+   "start": 1.73,
+   "end": 2.101
+  },
+  {
+   "text": "helping",
+   "start": 2.148,
+   "end": 2.403
+  },
+  {
+   "text": "a",
+   "start": 2.45,
+   "end": 2.473
+  },
+  {
+   "text": "vet",
+   "start": 2.543,
+   "end": 2.705
+  },
+  {
+   "text": "clinic",
+   "start": 2.752,
+   "end": 3.019
+  },
+  {
+   "text": "tidy",
+   "start": 3.077,
+   "end": 3.355
+  },
+  {
+   "text": "its",
+   "start": 3.39,
+   "end": 3.483
+  },
+  {
+   "text": "records.",
+   "start": 3.529,
+   "end": 4.551
+  },
+  {
+   "text": "Each",
+   "start": 5.051,
+   "end": 5.306
+  },
+  {
+   "text": "pet's",
+   "start": 5.376,
+   "end": 5.608
+  },
+  {
+   "text": "record",
+   "start": 5.666,
+   "end": 5.933
+  },
+  {
+   "text": "has",
+   "start": 5.968,
+   "end": 6.061
+  },
+  {
+   "text": "a",
+   "start": 6.108,
+   "end": 6.142
+  },
+  {
+   "text": "weight,",
+   "start": 6.2,
+   "end": 6.56
+  },
+  {
+   "text": "a",
+   "start": 6.618,
+   "end": 6.688
+  },
+  {
+   "text": "species",
+   "start": 6.769,
+   "end": 7.257
+  },
+  {
+   "text": "and",
+   "start": 7.303,
+   "end": 7.385
+  },
+  {
+   "text": "a",
+   "start": 7.419,
+   "end": 7.443
+  },
+  {
+   "text": "size:",
+   "start": 7.501,
+   "end": 8.058
+  },
+  {
+   "text": "small,",
+   "start": 8.499,
+   "end": 8.952
+  },
+  {
+   "text": "medium",
+   "start": 8.987,
+   "end": 9.323
+  },
+  {
+   "text": "or",
+   "start": 9.382,
+   "end": 9.451
+  },
+  {
+   "text": "large.",
+   "start": 9.509,
+   "end": 10.484
+  },
+  {
+   "text": "Weight",
+   "start": 10.985,
+   "end": 11.31
+  },
+  {
+   "text": "is",
+   "start": 11.368,
+   "end": 11.461
+  },
+  {
+   "text": "numeric.",
+   "start": 11.519,
+   "end": 12.1
+  },
+  {
+   "text": "You",
+   "start": 12.61,
+   "end": 12.726
+  },
+  {
+   "text": "can",
+   "start": 12.773,
+   "end": 12.877
+  },
+  {
+   "text": "average",
+   "start": 12.935,
+   "end": 13.237
+  },
+  {
+   "text": "it,",
+   "start": 13.272,
+   "end": 13.365
+  },
+  {
+   "text": "and",
+   "start": 13.388,
+   "end": 13.504
+  },
+  {
+   "text": "6",
+   "start": 13.62,
+   "end": 13.829
+  },
+  {
+   "text": "kilos",
+   "start": 13.899,
+   "end": 14.271
+  },
+  {
+   "text": "is",
+   "start": 14.317,
+   "end": 14.398
+  },
+  {
+   "text": "2",
+   "start": 14.491,
+   "end": 14.665
+  },
+  {
+   "text": "more",
+   "start": 14.735,
+   "end": 14.874
+  },
+  {
+   "text": "than",
+   "start": 14.909,
+   "end": 15.025
+  },
+  {
+   "text": "4.",
+   "start": 15.095,
+   "end": 16.465
+  },
+  {
+   "text": "Species",
+   "start": 16.964,
+   "end": 17.544
+  },
+  {
+   "text": "is",
+   "start": 17.603,
+   "end": 17.684
+  },
+  {
+   "text": "categorical.",
+   "start": 17.742,
+   "end": 18.624
+  },
+  {
+   "text": "Cat,",
+   "start": 19.007,
+   "end": 19.472
+  },
+  {
+   "text": "dog",
+   "start": 19.588,
+   "end": 19.901
+  },
+  {
+   "text": "and",
+   "start": 19.948,
+   "end": 20.017
+  },
+  {
+   "text": "rabbit",
+   "start": 20.099,
+   "end": 20.412
+  },
+  {
+   "text": "are",
+   "start": 20.459,
+   "end": 20.586
+  },
+  {
+   "text": "just",
+   "start": 20.633,
+   "end": 20.795
+  },
+  {
+   "text": "labels,",
+   "start": 20.911,
+   "end": 21.434
+  },
+  {
+   "text": "with",
+   "start": 21.457,
+   "end": 21.596
+  },
+  {
+   "text": "no",
+   "start": 21.678,
+   "end": 21.829
+  },
+  {
+   "text": "order.",
+   "start": 21.91,
+   "end": 22.339
+  },
+  {
+   "text": "There's",
+   "start": 22.781,
+   "end": 23.036
+  },
+  {
+   "text": "no",
+   "start": 23.082,
+   "end": 23.187
+  },
+  {
+   "text": "average",
+   "start": 23.268,
+   "end": 23.593
+  },
+  {
+   "text": "species,",
+   "start": 23.617,
+   "end": 24.104
+  },
+  {
+   "text": "so",
+   "start": 24.127,
+   "end": 24.22
+  },
+  {
+   "text": "you",
+   "start": 24.29,
+   "end": 24.36
+  },
+  {
+   "text": "count",
+   "start": 24.429,
+   "end": 24.627
+  },
+  {
+   "text": "them",
+   "start": 24.661,
+   "end": 24.778
+  },
+  {
+   "text": "instead.",
+   "start": 24.824,
+   "end": 26.345
+  },
+  {
+   "text": "Size",
+   "start": 26.845,
+   "end": 27.309
+  },
+  {
+   "text": "is",
+   "start": 27.344,
+   "end": 27.437
+  },
+  {
+   "text": "ordinal.",
+   "start": 27.518,
+   "end": 28.157
+  },
+  {
+   "text": "Small",
+   "start": 28.761,
+   "end": 29.097
+  },
+  {
+   "text": "comes",
+   "start": 29.167,
+   "end": 29.388
+  },
+  {
+   "text": "before",
+   "start": 29.446,
+   "end": 29.736
+  },
+  {
+   "text": "medium,",
+   "start": 29.794,
+   "end": 30.258
+  },
+  {
+   "text": "and",
+   "start": 30.305,
+   "end": 30.467
+  },
+  {
+   "text": "medium",
+   "start": 30.549,
+   "end": 30.862
+  },
+  {
+   "text": "before",
+   "start": 30.908,
+   "end": 31.199
+  },
+  {
+   "text": "large.",
+   "start": 31.245,
+   "end": 31.837
+  },
+  {
+   "text": "But",
+   "start": 32.278,
+   "end": 32.464
+  },
+  {
+   "text": "large",
+   "start": 32.534,
+   "end": 32.894
+  },
+  {
+   "text": "isn't",
+   "start": 32.94,
+   "end": 33.172
+  },
+  {
+   "text": "exactly",
+   "start": 33.219,
+   "end": 33.695
+  },
+  {
+   "text": "twice",
+   "start": 33.753,
+   "end": 34.09
+  },
+  {
+   "text": "small,",
+   "start": 34.113,
+   "end": 34.519
+  },
+  {
+   "text": "so",
+   "start": 34.554,
+   "end": 34.693
+  },
+  {
+   "text": "use",
+   "start": 34.809,
+   "end": 34.995
+  },
+  {
+   "text": "the",
+   "start": 35.03,
+   "end": 35.1
+  },
+  {
+   "text": "middle",
+   "start": 35.158,
+   "end": 35.402
+  },
+  {
+   "text": "value,",
+   "start": 35.436,
+   "end": 35.901
+  },
+  {
+   "text": "not",
+   "start": 35.936,
+   "end": 36.087
+  },
+  {
+   "text": "the",
+   "start": 36.121,
+   "end": 36.191
+  },
+  {
+   "text": "mean.",
+   "start": 36.237,
+   "end": 37.294
+  },
+  {
+   "text": "The",
+   "start": 37.794,
+   "end": 37.945
+  },
+  {
+   "text": "type",
+   "start": 38.003,
+   "end": 38.224
+  },
+  {
+   "text": "decides",
+   "start": 38.258,
+   "end": 38.63
+  },
+  {
+   "text": "what",
+   "start": 38.653,
+   "end": 38.816
+  },
+  {
+   "text": "maths",
+   "start": 38.885,
+   "end": 39.176
+  },
+  {
+   "text": "makes",
+   "start": 39.234,
+   "end": 39.454
+  },
+  {
+   "text": "sense.",
+   "start": 39.501,
+   "end": 40.023
+  },
+  {
+   "text": "Get",
+   "start": 40.534,
+   "end": 40.708
+  },
+  {
+   "text": "it",
+   "start": 40.755,
+   "end": 40.824
+  },
+  {
+   "text": "wrong,",
+   "start": 40.859,
+   "end": 41.277
+  },
+  {
+   "text": "and",
+   "start": 41.3,
+   "end": 41.451
+  },
+  {
+   "text": "a",
+   "start": 41.498,
+   "end": 41.521
+  },
+  {
+   "text": "model",
+   "start": 41.579,
+   "end": 41.823
+  },
+  {
+   "text": "breaks",
+   "start": 41.881,
+   "end": 42.183
+  },
+  {
+   "text": "without",
+   "start": 42.217,
+   "end": 42.484
+  },
+  {
+   "text": "any",
+   "start": 42.542,
+   "end": 42.751
+  },
+  {
+   "text": "error",
+   "start": 42.833,
+   "end": 43.077
+  },
+  {
+   "text": "message.",
+   "start": 43.135,
+   "end": 43.785
+  }
+ ]
+}

@@ -1,0 +1,638 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 46.654694,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Two drops",
+   "start": 5.841
+  },
+  {
+   "title": "3 · As the crow flies",
+   "start": 11.542
+  },
+  {
+   "title": "4 · Along the streets",
+   "start": 19.704
+  },
+  {
+   "title": "5 · The names",
+   "start": 28.424
+  },
+  {
+   "title": "6 · Similarity",
+   "start": 36.401
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.197
+  },
+  {
+   "text": "far",
+   "start": 0.255,
+   "end": 0.406
+  },
+  {
+   "text": "apart",
+   "start": 0.453,
+   "end": 0.662
+  },
+  {
+   "text": "are",
+   "start": 0.685,
+   "end": 0.766
+  },
+  {
+   "text": "two",
+   "start": 0.789,
+   "end": 0.906
+  },
+  {
+   "text": "places,",
+   "start": 0.964,
+   "end": 1.335
+  },
+  {
+   "text": "really?",
+   "start": 1.37,
+   "end": 1.811
+  },
+  {
+   "text": "Monty's",
+   "start": 2.624,
+   "end": 2.984
+  },
+  {
+   "text": "helping",
+   "start": 3.019,
+   "end": 3.251
+  },
+  {
+   "text": "a",
+   "start": 3.297,
+   "end": 3.32
+  },
+  {
+   "text": "courier",
+   "start": 3.379,
+   "end": 3.68
+  },
+  {
+   "text": "firm",
+   "start": 3.75,
+   "end": 3.959
+  },
+  {
+   "text": "plan",
+   "start": 4.017,
+   "end": 4.203
+  },
+  {
+   "text": "its",
+   "start": 4.249,
+   "end": 4.354
+  },
+  {
+   "text": "drops.",
+   "start": 4.389,
+   "end": 5.341
+  },
+  {
+   "text": "The",
+   "start": 5.841,
+   "end": 5.98
+  },
+  {
+   "text": "van",
+   "start": 6.038,
+   "end": 6.213
+  },
+  {
+   "text": "is",
+   "start": 6.259,
+   "end": 6.329
+  },
+  {
+   "text": "at",
+   "start": 6.375,
+   "end": 6.445
+  },
+  {
+   "text": "one",
+   "start": 6.514,
+   "end": 6.7
+  },
+  {
+   "text": "drop.",
+   "start": 6.735,
+   "end": 7.176
+  },
+  {
+   "text": "The",
+   "start": 7.559,
+   "end": 7.687
+  },
+  {
+   "text": "next",
+   "start": 7.757,
+   "end": 7.989
+  },
+  {
+   "text": "is",
+   "start": 8.035,
+   "end": 8.117
+  },
+  {
+   "text": "3",
+   "start": 8.198,
+   "end": 8.349
+  },
+  {
+   "text": "blocks",
+   "start": 8.407,
+   "end": 8.685
+  },
+  {
+   "text": "east",
+   "start": 8.755,
+   "end": 8.964
+  },
+  {
+   "text": "and",
+   "start": 8.999,
+   "end": 9.08
+  },
+  {
+   "text": "4",
+   "start": 9.161,
+   "end": 9.336
+  },
+  {
+   "text": "blocks",
+   "start": 9.394,
+   "end": 9.672
+  },
+  {
+   "text": "north.",
+   "start": 9.742,
+   "end": 11.042
+  },
+  {
+   "text": "As",
+   "start": 11.542,
+   "end": 11.739
+  },
+  {
+   "text": "the",
+   "start": 11.797,
+   "end": 11.867
+  },
+  {
+   "text": "crow",
+   "start": 11.914,
+   "end": 12.088
+  },
+  {
+   "text": "flies,",
+   "start": 12.157,
+   "end": 12.529
+  },
+  {
+   "text": "square",
+   "start": 12.552,
+   "end": 12.831
+  },
+  {
+   "text": "the",
+   "start": 12.866,
+   "end": 12.935
+  },
+  {
+   "text": "gaps,",
+   "start": 12.982,
+   "end": 13.481
+  },
+  {
+   "text": "add",
+   "start": 13.69,
+   "end": 13.934
+  },
+  {
+   "text": "them",
+   "start": 13.968,
+   "end": 14.096
+  },
+  {
+   "text": "and",
+   "start": 14.131,
+   "end": 14.201
+  },
+  {
+   "text": "take",
+   "start": 14.247,
+   "end": 14.433
+  },
+  {
+   "text": "the",
+   "start": 14.468,
+   "end": 14.537
+  },
+  {
+   "text": "square",
+   "start": 14.572,
+   "end": 14.839
+  },
+  {
+   "text": "root.",
+   "start": 14.874,
+   "end": 15.257
+  },
+  {
+   "text": "9",
+   "start": 15.954,
+   "end": 16.128
+  },
+  {
+   "text": "plus",
+   "start": 16.198,
+   "end": 16.418
+  },
+  {
+   "text": "16",
+   "start": 16.465,
+   "end": 16.906
+  },
+  {
+   "text": "is",
+   "start": 16.964,
+   "end": 17.045
+  },
+  {
+   "text": "25,",
+   "start": 17.115,
+   "end": 17.719
+  },
+  {
+   "text": "so",
+   "start": 17.753,
+   "end": 17.893
+  },
+  {
+   "text": "5",
+   "start": 18.009,
+   "end": 18.218
+  },
+  {
+   "text": "blocks.",
+   "start": 18.287,
+   "end": 19.205
+  },
+  {
+   "text": "But",
+   "start": 19.704,
+   "end": 19.89
+  },
+  {
+   "text": "a",
+   "start": 19.925,
+   "end": 19.948
+  },
+  {
+   "text": "van",
+   "start": 19.994,
+   "end": 20.203
+  },
+  {
+   "text": "can't",
+   "start": 20.273,
+   "end": 20.505
+  },
+  {
+   "text": "fly.",
+   "start": 20.552,
+   "end": 21.039
+  },
+  {
+   "text": "Along",
+   "start": 21.852,
+   "end": 22.177
+  },
+  {
+   "text": "the",
+   "start": 22.223,
+   "end": 22.293
+  },
+  {
+   "text": "streets,",
+   "start": 22.328,
+   "end": 22.665
+  },
+  {
+   "text": "it's",
+   "start": 22.688,
+   "end": 22.827
+  },
+  {
+   "text": "3",
+   "start": 22.897,
+   "end": 23.071
+  },
+  {
+   "text": "plus",
+   "start": 23.141,
+   "end": 23.373
+  },
+  {
+   "text": "4,",
+   "start": 23.454,
+   "end": 23.791
+  },
+  {
+   "text": "so",
+   "start": 23.826,
+   "end": 23.988
+  },
+  {
+   "text": "7",
+   "start": 24.104,
+   "end": 24.313
+  },
+  {
+   "text": "blocks.",
+   "start": 24.383,
+   "end": 24.963
+  },
+  {
+   "text": "Same",
+   "start": 25.66,
+   "end": 25.962
+  },
+  {
+   "text": "two",
+   "start": 25.997,
+   "end": 26.159
+  },
+  {
+   "text": "points,",
+   "start": 26.24,
+   "end": 26.577
+  },
+  {
+   "text": "two",
+   "start": 26.6,
+   "end": 26.786
+  },
+  {
+   "text": "fair",
+   "start": 26.856,
+   "end": 27.042
+  },
+  {
+   "text": "answers.",
+   "start": 27.1,
+   "end": 27.924
+  },
+  {
+   "text": "The",
+   "start": 28.424,
+   "end": 28.563
+  },
+  {
+   "text": "straight",
+   "start": 28.61,
+   "end": 28.877
+  },
+  {
+   "text": "line",
+   "start": 28.912,
+   "end": 29.109
+  },
+  {
+   "text": "is",
+   "start": 29.132,
+   "end": 29.202
+  },
+  {
+   "text": "Euclidean",
+   "start": 29.26,
+   "end": 29.736
+  },
+  {
+   "text": "distance.",
+   "start": 29.794,
+   "end": 30.34
+  },
+  {
+   "text": "The",
+   "start": 30.723,
+   "end": 30.827
+  },
+  {
+   "text": "street",
+   "start": 30.874,
+   "end": 31.129
+  },
+  {
+   "text": "version",
+   "start": 31.176,
+   "end": 31.489
+  },
+  {
+   "text": "is",
+   "start": 31.547,
+   "end": 31.628
+  },
+  {
+   "text": "Manhattan",
+   "start": 31.698,
+   "end": 32.151
+  },
+  {
+   "text": "distance.",
+   "start": 32.209,
+   "end": 32.743
+  },
+  {
+   "text": "Squaring",
+   "start": 33.184,
+   "end": 33.625
+  },
+  {
+   "text": "makes",
+   "start": 33.683,
+   "end": 33.904
+  },
+  {
+   "text": "big",
+   "start": 33.997,
+   "end": 34.206
+  },
+  {
+   "text": "gaps",
+   "start": 34.275,
+   "end": 34.601
+  },
+  {
+   "text": "count",
+   "start": 34.659,
+   "end": 34.891
+  },
+  {
+   "text": "much",
+   "start": 34.949,
+   "end": 35.123
+  },
+  {
+   "text": "more.",
+   "start": 35.181,
+   "end": 35.901
+  },
+  {
+   "text": "Swap",
+   "start": 36.401,
+   "end": 36.726
+  },
+  {
+   "text": "blocks",
+   "start": 36.773,
+   "end": 37.028
+  },
+  {
+   "text": "for",
+   "start": 37.063,
+   "end": 37.167
+  },
+  {
+   "text": "features,",
+   "start": 37.225,
+   "end": 37.666
+  },
+  {
+   "text": "like",
+   "start": 37.701,
+   "end": 37.899
+  },
+  {
+   "text": "age",
+   "start": 37.957,
+   "end": 38.34
+  },
+  {
+   "text": "and",
+   "start": 38.375,
+   "end": 38.468
+  },
+  {
+   "text": "spend,",
+   "start": 38.526,
+   "end": 39.06
+  },
+  {
+   "text": "and",
+   "start": 39.303,
+   "end": 39.454
+  },
+  {
+   "text": "distance",
+   "start": 39.536,
+   "end": 39.965
+  },
+  {
+   "text": "tells",
+   "start": 40,
+   "end": 40.209
+  },
+  {
+   "text": "you",
+   "start": 40.244,
+   "end": 40.325
+  },
+  {
+   "text": "how",
+   "start": 40.383,
+   "end": 40.488
+  },
+  {
+   "text": "similar",
+   "start": 40.569,
+   "end": 40.917
+  },
+  {
+   "text": "two",
+   "start": 40.975,
+   "end": 41.103
+  },
+  {
+   "text": "customers",
+   "start": 41.161,
+   "end": 41.614
+  },
+  {
+   "text": "are.",
+   "start": 41.66,
+   "end": 42.055
+  },
+  {
+   "text": "It's",
+   "start": 42.752,
+   "end": 42.949
+  },
+  {
+   "text": "also",
+   "start": 42.984,
+   "end": 43.193
+  },
+  {
+   "text": "the",
+   "start": 43.251,
+   "end": 43.321
+  },
+  {
+   "text": "difference",
+   "start": 43.355,
+   "end": 43.692
+  },
+  {
+   "text": "between",
+   "start": 43.727,
+   "end": 44.017
+  },
+  {
+   "text": "the",
+   "start": 44.04,
+   "end": 44.11
+  },
+  {
+   "text": "error",
+   "start": 44.18,
+   "end": 44.4
+  },
+  {
+   "text": "scores",
+   "start": 44.447,
+   "end": 44.783
+  },
+  {
+   "text": "MSE",
+   "start": 44.9,
+   "end": 45.457
+  },
+  {
+   "text": "and",
+   "start": 45.538,
+   "end": 45.654
+  },
+  {
+   "text": "MAE.",
+   "start": 45.77,
+   "end": 46.618
+  }
+ ]
+}

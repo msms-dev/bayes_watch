@@ -32,6 +32,11 @@ export const videoSeconds: Record<string, number> = {
   'slope': 55,
   'area-under-curve': 66,
   'exponentials': 59,
+  'logarithms': 57,
+  'sigma': 56,
+  'counting-sets': 56,
+  'distance': 50,
+  'data-types': 47,
 };
 
 export const hasVideo = (id: string) => id in videoSeconds;
