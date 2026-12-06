@@ -1,0 +1,194 @@
+// Bayes Watch video engine: shared drawing parts for every concept video (see docs/video-style.md).
+// A scene file defines window.SCENE = { title, takeaway, keywords, draw(ctx, t, E) }.
+// The renderer calls window.renderFrame(t) for each frame.
+(() => {
+  const W = 1080, H = 1920;
+  const C = {
+    bg: '#0E1116', surface: '#161A21', border: '#262C36', grid: '#1E232C',
+    ink: '#E8EAEE', soft: '#C3C8D1', muted: '#9AA3B2',
+    lav: '#A5B4FC', amber: '#FBBF24', teal: '#2DD4BF', coral: '#FB7185', green: '#4ADE80',
+  };
+  const F = {
+    sans: (px, w = 400) => `${w} ${px}px "Plex"`,
+    semi: (px) => `600 ${px}px "PlexSemi"`,
+    mono: (px) => `500 ${px}px "Mono"`,
+    monoBold: (px) => `700 ${px}px "MonoBold"`,
+  };
+  // Layout zones (social safe areas: top 220, bottom 420, right 140).
+  const Z = { chipY: 270, stageTop: 340, stageBottom: 1160, capY: 1290, cx: 500 };
+
+  const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const ease = (k) => { k = clamp(k); return k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; };
+  const easeOut = (k) => 1 - Math.pow(1 - clamp(k), 3);
+  /** 0→1 over [start, start+dur], eased. */
+  const prog = (t, start, dur = 0.6, fn = ease) => fn((t - start) / dur);
+  /** Rises at `a`, falls at `b`. */
+  const window_ = (t, a, b, fade = 0.5) => Math.min(prog(t, a, fade), 1 - prog(t, b - fade, fade));
+
+  let WORDS = [], DURATION = 0, BEATS = [];
+  const norm = (s) => s.toLowerCase().replace(/[^a-z0-9']/g, '');
+  /** Start time of the first spoken `word` at or after `after` seconds. */
+  const at = (word, after = 0, which = 'start') => {
+    const w = WORDS.find((x) => x.start >= after - 0.01 && norm(x.text) === norm(word));
+    if (!w) throw new Error(`word "${word}" not found after ${after}`);
+    return w[which];
+  };
+  const beat = (n) => BEATS[n - 1].start;
+
+  function background(ctx, t) {
+    ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, H);
+    const s = 60, off = (t * 4) % s;
+    ctx.strokeStyle = C.grid; ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    for (let x = -s + off; x < W + s; x += s) { ctx.moveTo(x, 0); ctx.lineTo(x, H); }
+    for (let y = -s + off * 0.6; y < H + s; y += s) { ctx.moveTo(0, y); ctx.lineTo(W, y); }
+    ctx.stroke();
+    // Soft vignette.
+    const g = ctx.createRadialGradient(W / 2, H * 0.42, 200, W / 2, H * 0.45, 1200);
+    g.addColorStop(0, 'rgba(14,17,22,0)'); g.addColorStop(1, 'rgba(14,17,22,0.85)');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  }
+
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath(); ctx.roundRect(x, y, w, h, r);
+  }
+
+  function chip(ctx, text, alpha = 1) {
+    ctx.save(); ctx.globalAlpha = alpha;
+    ctx.font = F.mono(30); ctx.letterSpacing = '4px';
+    const label = text.toUpperCase(), w = ctx.measureText(label).width + 56;
+    roundRect(ctx, Z.cx - w / 2, Z.chipY - 30, w, 60, 30);
+    ctx.fillStyle = 'rgba(45,212,191,0.10)'; ctx.fill();
+    ctx.strokeStyle = 'rgba(45,212,191,0.55)'; ctx.lineWidth = 2; ctx.stroke();
+    ctx.fillStyle = C.teal; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText(label, Z.cx, Z.chipY + 1);
+    ctx.restore();
+  }
+
+  /** Text with optional glow. */
+  function text(ctx, s, x, y, { font = F.sans(40), color = C.ink, align = 'center', alpha = 1, glow = 0, base = 'middle', spacing = '0px' } = {}) {
+    ctx.save(); ctx.globalAlpha *= alpha; ctx.font = font; ctx.fillStyle = color; ctx.textAlign = align; ctx.textBaseline = base; ctx.letterSpacing = spacing;
+    if (glow) { ctx.shadowColor = color; ctx.shadowBlur = glow; }
+    ctx.fillText(s, x, y); ctx.restore();
+  }
+
+  function dot(ctx, x, y, r, color, alpha = 1) {
+    ctx.save(); ctx.globalAlpha *= alpha;
+    const g = ctx.createRadialGradient(x, y, 0, x, y, r * 3.2);
+    g.addColorStop(0, color + '55'); g.addColorStop(1, color + '00');
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r * 3.2, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+  }
+
+  /** Arrow from (x1,y1) to (x2,y2), drawn on by `k` (0→1). */
+  function arrow(ctx, x1, y1, x2, y2, color, { k = 1, width = 6, head = 22, alpha = 1 } = {}) {
+    if (k <= 0) return;
+    const x = lerp(x1, x2, k), y = lerp(y1, y2, k), a = Math.atan2(y - y1, x - x1);
+    ctx.save(); ctx.globalAlpha *= alpha; ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = width; ctx.lineCap = 'round';
+    ctx.shadowColor = color; ctx.shadowBlur = 12;
+    const len = Math.hypot(x - x1, y - y1), h = Math.min(head, len * 0.6);
+    ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x - Math.cos(a) * h * 0.6, y - Math.sin(a) * h * 0.6); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(x, y);
+    ctx.lineTo(x - Math.cos(a - 0.45) * h, y - Math.sin(a - 0.45) * h);
+    ctx.lineTo(x - Math.cos(a + 0.45) * h, y - Math.sin(a + 0.45) * h);
+    ctx.closePath(); ctx.fill(); ctx.restore();
+  }
+
+  /** A rounded panel. */
+  function panel(ctx, x, y, w, h, { alpha = 1, stroke = C.border, fill = C.surface } = {}) {
+    ctx.save(); ctx.globalAlpha *= alpha; roundRect(ctx, x, y, w, h, 24);
+    ctx.fillStyle = fill; ctx.fill(); ctx.strokeStyle = stroke; ctx.lineWidth = 2; ctx.stroke(); ctx.restore();
+  }
+
+  /** 3D camera: yaw (around the vertical), elevation, perspective. Returns [sx, sy, depth]. */
+  function camera({ cx, cy, scale, yaw = 0, elev = 0.5, persp = 9 }) {
+    const cyw = Math.cos(yaw), syw = Math.sin(yaw), ce = Math.cos(elev), se = Math.sin(elev);
+    return (x, y, z) => {
+      const xr = x * cyw - y * syw, yr = x * syw + y * cyw;
+      const sy = -yr * se - z * ce, d = yr * ce - z * se;
+      const p = persp / (persp + d);
+      return [cx + xr * scale * p, cy + sy * scale * p, d];
+    };
+  }
+
+  /**
+   * An equation that builds term by term.
+   * terms: [{ s, color, t }] where t is when the term appears. pulse: [{ i, t }] makes term i glow.
+   */
+  function equation(ctx, terms, now, y, { size = 50, gap = 18, maxW = 960, pulse = [] } = {}) {
+    let fs = size;
+    const widthAt = (f) => { ctx.font = F.monoBold(f); return terms.reduce((s, x) => s + ctx.measureText(x.s).width, 0) + gap * (terms.length - 1); };
+    while (widthAt(fs) > maxW && fs > 24) fs -= 2;
+    ctx.font = F.monoBold(fs);
+    let x = Z.cx - widthAt(fs) / 2;
+    terms.forEach((term, i) => {
+      const w = ctx.measureText(term.s).width, k = prog(now, term.t, 0.45, easeOut);
+      const p = pulse.filter((q) => q.i === i).reduce((m, q) => Math.max(m, window_(now, q.t, q.t + 1.6, 0.35)), 0);
+      if (k > 0) text(ctx, term.s, x + w / 2, y + (1 - k) * 24, { font: F.monoBold(fs * (1 + 0.12 * p)), color: term.color ?? C.ink, alpha: k, glow: 10 + 30 * p });
+      x += w + gap;
+    });
+  }
+
+  /** Word-by-word captions in the caption band. */
+  function captions(ctx, t, keywords = {}, digits = {}) {
+    // Group words into short phrases.
+    if (!captions.phrases) {
+      const ph = []; let cur = [];
+      WORDS.forEach((w, i) => {
+        cur.push(w);
+        const next = WORDS[i + 1];
+        if (/[.,?!;:]$/.test(w.text) || cur.length >= 4 || !next || next.start - w.end > 0.3) { ph.push(cur); cur = []; }
+      });
+      captions.phrases = ph.map((p, i) => ({ words: p, start: p[0].start - 0.05, end: ph[i + 1] ? ph[i + 1][0].start - 0.05 : p.at(-1).end + 0.6 }));
+    }
+    const ph = captions.phrases.find((p) => t >= p.start && t < p.end);
+    if (!ph) return;
+    const k = prog(t, ph.start, 0.18, easeOut);
+    const shown = ph.words.map((w) => ({ w, s: w.text.replace(/[.,;:]$/, '') }));
+    let fs = 56; ctx.font = F.semi(fs);
+    const total = () => shown.reduce((s, x) => s + ctx.measureText(x.s).width, 0) + 16 * (shown.length - 1);
+    while (total() > 880 && fs > 36) { fs -= 2; ctx.font = F.semi(fs); }
+    let x = Z.cx - total() / 2;
+    for (const { w, s } of shown) {
+      const wd = ctx.measureText(s).width, active = t >= w.start - 0.03;
+      const key = keywords[norm(w.text)];
+      const color = key ?? (active ? C.ink : C.muted);
+      text(ctx, s, x + wd / 2, Z.capY + (1 - k) * 14, { font: F.semi(fs), color, alpha: (active ? 1 : 0.55) * k, glow: active && key ? 14 : 0 });
+      x += wd + 16;
+    }
+  }
+
+  /** End card: takeaway, then the wordmark. */
+  function endCard(ctx, t, start, takeaway) {
+    const k1 = prog(t, start, 0.7), k2 = prog(t, start + 0.6, 0.7);
+    if (k1 <= 0) return;
+    ctx.save(); ctx.globalAlpha = k1 * 0.94; ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, H); ctx.restore();
+    // Wrap the takeaway.
+    ctx.font = F.semi(56); const words = takeaway.split(' '), lines = []; let line = '';
+    for (const w of words) { const tryL = line ? line + ' ' + w : w; if (ctx.measureText(tryL).width > 900) { lines.push(line); line = w; } else line = tryL; }
+    lines.push(line);
+    lines.forEach((l, i) => text(ctx, l, Z.cx, 720 + i * 76 + (1 - k1) * 20, { font: F.semi(56), color: C.ink, alpha: k1 }));
+    const y = 720 + lines.length * 78 + 140;
+    text(ctx, 'BAYES WATCH', Z.cx, y, { font: F.monoBold(64), color: C.teal, alpha: k2, glow: 22, spacing: '8px' });
+    text(ctx, 'Learn it properly. 5 minutes a concept.', Z.cx, y + 74, { font: F.sans(38), color: C.muted, alpha: k2 });
+  }
+
+  window.E = { W, H, C, F, Z, clamp, lerp, ease, easeOut, prog, window: window_, at, beat, norm, background, chip, text, dot, arrow, panel, camera, equation, captions, endCard, roundRect };
+  window.loadTiming = (data) => { WORDS = data.words; DURATION = data.duration; BEATS = data.beats; E.duration = DURATION; E.words = WORDS; };
+
+  window.renderFrame = (t) => {
+    const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
+    background(ctx, t);
+    const S = window.SCENE, end = DURATION + 0.5;
+    if (t < end + 0.7) {
+      ctx.save(); S.draw(ctx, t, E); ctx.restore();
+      chip(ctx, S.title);
+      captions(ctx, t, S.keywords ?? {}, S.digits ?? {});
+    }
+    endCard(ctx, t, end, S.takeaway);
+  };
+  window.totalDuration = () => DURATION + 0.5 + 3.0;
+})();

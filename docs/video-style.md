@@ -104,5 +104,7 @@ SAY: the narration for this beat
 
 1. Write the script in the format above, following this guide.
 2. Generate the narration and word timings: `node scripts/make-voice.mjs <concept-id>`. This needs `ELEVENLABS_API_KEY` set. It writes `video/audio/<id>.mp3` and `video/audio/<id>.words.json`.
-3. Build the animation in Remotion, from the shared components (grid, title chip, captions, dots, plane, equation, end card), timed to the word timings.
-4. Render it, watch it on a phone, then fix and re-render.
+3. Write the animation in `video/scenes/<id>.js`, using the shared engine in `video/engine/engine.js`. The engine provides the grid, title chip, captions, glowing dots, arrows, panels, 3D camera, the equation builder and the end card. Time every move to words, using `at('word', afterSeconds)` and `beat(n)`, never with hard-coded seconds.
+4. Check a few frames first: `python3 video/engine/render.py <id> stills 2 14 34`. They are saved to `/tmp/stills`.
+5. Render the video: `python3 video/engine/render.py <id> video`. It writes `video/out/<id>.mp4`. That folder isn't stored in git, because the videos are hosted separately.
+6. Watch it on a phone, then fix and re-render.
