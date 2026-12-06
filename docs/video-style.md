@@ -7,7 +7,7 @@ The look blends three things:
 - **Short-form explainer reels.** Vertical, fast to start, captions that follow the voice word by word, tilted 3D-style planes and glowing points.
 - **The app's Night Lab look.** Same background, colours, fonts and formula colour code as the app, so a video feels like part of it.
 
-Our videos must look like our own work. Never copy another creator's scenes, characters, layouts or wording.
+Story structure follows short explainer reels: a bold hook question, why it matters, straight into the example data, the worked example with real numbers, then the scale-up. Our videos must look like our own work. Never copy another creator's scenes, characters, layouts or wording.
 
 ## Format
 
@@ -19,35 +19,33 @@ Our videos must look like our own work. Never copy another creator's scenes, cha
 
 ## Look
 
+The videos and the app share the **Pastel Lab** theme: a warm paper background, white cards with soft shadows, and pastel fills.
+
 | Element | Value |
 |---|---|
-| Background | `#0E1116`, with a faint grid (`#1E232C`, 60 px squares) that drifts very slowly |
-| Panels | `#161A21`, border `#262C36`, corner radius 24 px |
-| Main text | `#E8EAEE` |
-| Secondary text | `#9AA3B2` |
-| Accent | teal `#2DD4BF` |
-| Fonts | IBM Plex Sans (words), JetBrains Mono (numbers, formulas and labels) |
+| Background | `#F4F2EC`, with faint grid-paper squares (`#E7E3D9`, 54 px) |
+| Cards | `#FFFFFF`, border `#E4DFD4`, radius 24, soft shadow |
+| Text | `#1F2427`, secondary `#7A776F` |
+| Fonts | IBM Plex Sans (words), JetBrains Mono (numbers and labels) |
 
-**Colour means something, and it means the same thing in every video and in the app:**
+| Colour | Fill | Deep (text and strokes) | Used for |
+|---|---|---|---|
+| Teal | `#8AC6C0` | `#3F9C94` | section pills, tree branches, the winning answer, slopes |
+| Blue | `#AECCE4` | `#4F7FA3` | neutral word tiles and labels |
+| Salmon | `#EAA296` | `#C9695B` | the "bad" class (left, cancel), operations |
+| Peach | `#F0BA90` | `#C97A3C` | settings you choose, score bars |
+| Lavender | `#C0B4DE` | `#7466B8` | what's learned or estimated, named ideas (such as "Gini impurity") |
+| Green | `#C4E4CD` | `#4E9A68` | the "good" class (stayed), correct answers |
 
-| Colour | Hex | Used for |
-|---|---|---|
-| Lavender | `#A5B4FC` | the thing being learned or estimated: a weight, a probability, a current value |
-| Amber | `#FBBF24` | a setting you choose: learning rate, threshold, k |
-| Teal | `#2DD4BF` | slopes, rates and changes |
-| Coral | `#FB7185` | operations that give direction (minus, divide), and the "bad" class |
-| Green | `#4ADE80` | the "good" class, correct answers |
-| White | `#E8EAEE` | everything else |
-
-Data points are small glowing dots (soft outer glow, 25% opacity). Two-class data is always green for good or stayed, and coral for bad or left.
+The building blocks are word tiles (pastel fill with a darker bottom edge), white question cards with a thick teal outline, thick teal branches, bar columns with numbers, dials, meters and stacked cards.
 
 ## Layout
 
-- **Title chip** at the top, below the safe zone: concept name in JetBrains Mono, teal, small caps, inside a pill. It stays all the way through.
+- **Section pill** at the top, below the safe zone: a teal-tinted pill that names the current part ("THE FIRST QUESTION", "GINI IMPURITY"), and changes at each beat.
 - **Stage** in the middle 60% of the screen. One main visual at a time.
 - **Captions** in the band from 62% to 72% of the height, centred.
   - Show 2 to 5 words at a time, in IBM Plex Sans SemiBold, 54 px.
-  - The word being spoken is white, and the rest of the phrase is `#9AA3B2`.
+  - The word being spoken is dark ink, and the rest of the phrase is faded.
   - Key terms take their colour role. For example, "learning rate" appears in amber.
 - **End card**, 2.5 s: the takeaway in one line, then the "Bayes Watch" wordmark. No tagline.
 

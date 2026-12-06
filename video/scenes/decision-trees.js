@@ -1,330 +1,317 @@
-// Decision trees: Monty's coffee subscription. Script: video/scripts/decision-trees.md
-// Customers sit on a tilted 3D sheet (months subscribed across, deliveries skipped in depth).
-// Each question is a glowing wall that slices the sheet into regions.
+// Decision trees: Monty's coffee subscription, in the Pastel Lab infographic style.
+// Script: video/scripts/decision-trees.md
 (() => {
-  const { C, F, Z, lerp, ease, back, quad, prog, at, beat, text, dot, roundRect, camera, clamp } = E;
+  const { C, F, Z, lerp, ease, easeOut, back, quad, prog, at, beat, text, card, tile, roundRect, clamp } = E;
   const CX = Z.cx, win = E.window;
-  const BAG = '#3A2A1F', BAG_EDGE = '#8A6446';
 
   const T = {
-    how: 0, meet: at('meet'), here: at('here'), green: at('green'), red: at('red'), mess: at('mess'),
-    b2: beat(2), question: at('question', 17), have: at('have'), months: at('months'), yes: at('yeses'), no: at('nos'), most: at('most'), stayed: at('stayed', 27), tidier: at('tidier'),
-    b3: beat(3), best: at('best', 33), measure: at('measure', 36), bag: at('bag', 39), grab: at('grab'), same: at('same', 43), coin: at('coin'), mess2: at('mess', 47),
-    b4: beat(4), gini: at('gini'), zero: at('zero'), half: at('half'), tries: at('tries'), keeps: at('keeps'),
-    b5: beat(5), did: at('did', 65), skip: at('skip', 66), when: at('when', 68), follows: at('follows'), branches: at('branches'),
-    b6: beat(6), catch_: at('catch'), quirks: at('quirks'), grows: at('grows'), vote: at('vote', 82), random: at('random', 84), reliable: at('reliable'),
+    idea: at('idea'), loans: at('loans'), fraud: at('fraud'), cancel: at('cancel'), build: at('build'), monty: at('monty'), here: at('here'), green: at('green'), red: at('red'),
+    b2: beat(2), question: at('question', 19.5), have: at('have'), months: at('months'), yes: at('yeses'), no: at('nos'), n30: at('30'), only: at('only'), tidier: at('tidier'),
+    b3: beat(3), measure: at('measure', 38.5), pick: at('pick'), match: at('match'), coin: at('coin'),
+    b4: beat(4), gini: at('gini'), zero: at('zero'), half: at('half'), scores: at('scores'), lowest: at('lowest'),
+    b5: beat(5), did: at('did', 68), when: at('when', 70), follows: at('follows'), treeEnd: at('tree', 74.5),
+    b6: beat(6), memorise: at('memorise'), grow: at('grow', 80), vote: at('vote', 82), random: at('random', 84), reliable: at('reliable'),
   };
-
-  // ---------- data ----------
-  let seed = 5;
-  const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
-  const X = (months) => -3 + months / 2; // 0–12 months across
-  const CUT1 = X(3), CUT2 = -0.85;
-  const people = [];
-  const add = (n, newbie, skipped, leftCount) => {
-    for (let i = 0; i < n; i++) {
-      const m = newbie ? 0.2 + rnd() * 2.6 : 3.4 + rnd() * 8.4;
-      const y = skipped ? -0.6 + rnd() * 2.4 : -1.85 + rnd() * 0.85;
-      people.push({ x: X(m), y, left: i < leftCount, newbie, skipped, phase: rnd() * 6.28, d: rnd() });
-    }
-  };
-  add(28, true, true, 26); add(12, true, false, 4);
-  add(30, false, true, 3); add(30, false, false, 2);
-  people.forEach((p) => { if (!p.newbie) p.y = -1.85 + rnd() * 3.7; });
-
-  const gini = (pts) => { if (!pts.length) return 0; const q = pts.filter((p) => p.left).length / pts.length; return 1 - q * q - (1 - q) * (1 - q); };
-  const splitScore = (c) => { const L = people.filter((p) => p.x < c), R = people.filter((p) => p.x >= c); return (L.length * gini(L) + R.length * gini(R)) / people.length; };
+  const fadeOut = (t, t0, d = 0.5) => 1 - prog(t, t0, d);
+  const pop = (t, t0, d = 0.6) => back(prog(t, t0, d, clamp));
 
   // ---------- helpers ----------
-  const strokeOn = (ctx, pts, k, color, width = 4, glow = 12, alpha = 1) => {
+  const strokeOn = (ctx, pts, k, color, width = 4, alpha = 1, dash = null) => {
     if (k <= 0 || alpha <= 0) return;
     const segs = pts.slice(1).map((p, i) => Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1]));
     let left = segs.reduce((a, b) => a + b, 0) * Math.min(k, 1);
     ctx.save(); ctx.globalAlpha *= alpha; ctx.strokeStyle = color; ctx.lineWidth = width; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-    if (glow) { ctx.shadowColor = color; ctx.shadowBlur = glow; }
+    if (dash) ctx.setLineDash(dash);
     ctx.beginPath(); ctx.moveTo(...pts[0]);
     for (let i = 0; i < segs.length && left > 0; i++) { const f = Math.min(1, left / segs[i]); ctx.lineTo(lerp(pts[i][0], pts[i + 1][0], f), lerp(pts[i][1], pts[i + 1][1], f)); left -= segs[i]; }
     ctx.stroke(); ctx.restore();
   };
-  const poly = (ctx, pts, fill, alpha, stroke, glow = 0) => {
-    if (alpha <= 0) return;
-    ctx.save(); ctx.globalAlpha *= alpha; ctx.beginPath(); pts.forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); ctx.closePath();
-    if (fill) { ctx.fillStyle = fill; ctx.fill(); }
-    if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = 3; if (glow) { ctx.shadowColor = stroke; ctx.shadowBlur = glow; } ctx.stroke(); }
-    ctx.restore();
-  };
-  const pill = (ctx, s, x, y, color, alpha, size = 34) => {
-    if (alpha <= 0) return;
-    ctx.font = F.mono(size); const w = ctx.measureText(s).width + 36;
-    ctx.save(); ctx.globalAlpha *= alpha; roundRect(ctx, x - w / 2, y - size * 0.8, w, size * 1.6, size * 0.8); ctx.fillStyle = 'rgba(12,16,24,0.85)'; ctx.fill(); ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.stroke(); ctx.restore();
-    text(ctx, s, x, y + 1, { font: F.mono(size), color, alpha });
-  };
-  const rectPts = (x, y, w, h) => [[x + w / 2, y], [x + w, y], [x + w, y + h], [x, y + h], [x, y], [x + w / 2, y]];
-  function card(ctx, s, x, y, { k = 1, typed = 1, size = 36, color = C.ink, border = '#4A5263', glow = 0, alpha = 1, scale = 1 } = {}) {
-    if (k <= 0 || alpha <= 0 || scale <= 0.01) return;
+  /** A smooth branch from a to b, dropping down then across. */
+  const branch = (a, b, n = 30) => Array.from({ length: n + 1 }, (_, i) => { const k = i / n, e = k * k * (3 - 2 * k); return [lerp(a[0], b[0], e), lerp(a[1], b[1], k)]; });
+  const tick = (ctx, x, y, k, s = 1) => strokeOn(ctx, [[x - 24 * s, y], [x - 6 * s, y + 20 * s], [x + 28 * s, y - 22 * s]], k, C.greenDeep, 9 * s);
+  const cross = (ctx, x, y, k) => { strokeOn(ctx, [[x - 20, y - 20], [x + 20, y + 20]], Math.min(1, k * 2), C.salmonDeep, 9); strokeOn(ctx, [[x + 20, y - 20], [x - 20, y + 20]], Math.max(0, k * 2 - 1), C.salmonDeep, 9); };
+  /** A white question card with a thick teal outline, like the reference's formula card. */
+  function bigCard(ctx, label, x, y, { alpha = 1, scale = 1, size = 40, typed = 1, sub = '', outline = C.teal, glow = 0 } = {}) {
+    if (alpha <= 0 || scale <= 0.01) return;
     ctx.save(); ctx.globalAlpha *= alpha; ctx.translate(x, y); ctx.scale(scale, scale);
-    ctx.font = F.mono(size); const tw = ctx.measureText(s).width, w = tw + 50, h = size + 38;
-    ctx.save(); ctx.globalAlpha *= Math.min(1, k * 2); roundRect(ctx, -w / 2, -h / 2, w, h, 18); ctx.fillStyle = 'rgba(22,26,33,0.92)'; ctx.fill(); ctx.restore();
-    strokeOn(ctx, rectPts(-w / 2, -h / 2, w, h), k, border, 3, glow);
-    ctx.font = F.mono(size); ctx.fillStyle = color; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
-    ctx.fillText(s.slice(0, Math.round(s.length * clamp(typed))), -tw / 2, 2);
+    ctx.font = F.semi(size); const tw = ctx.measureText(label).width, w = tw + 80, h = sub ? size + 92 : size + 56;
+    ctx.shadowColor = glow ? outline : 'rgba(60,50,30,0.12)'; ctx.shadowBlur = glow ? glow : 24; ctx.shadowOffsetY = glow ? 0 : 6;
+    roundRect(ctx, -w / 2, -h / 2, w, h, 26); ctx.fillStyle = C.surface; ctx.fill();
+    ctx.shadowColor = 'transparent'; ctx.lineWidth = 7; ctx.strokeStyle = outline; ctx.stroke();
+    ctx.fillStyle = C.ink; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+    ctx.fillText(label.slice(0, Math.round(label.length * clamp(typed))), -tw / 2, sub ? -16 : 2);
+    if (sub) { ctx.font = F.mono(24); ctx.fillStyle = C.tealDeep; ctx.textAlign = 'center'; ctx.letterSpacing = '2px'; ctx.fillText(sub, 0, h / 2 - 32); }
     ctx.restore();
   }
-  const bean = (ctx, x, y, r, color, alpha = 1, spin = 0) => {
-    if (alpha <= 0 || r <= 0) return;
-    ctx.save(); ctx.globalAlpha *= alpha; ctx.translate(x, y); ctx.rotate(0.5 + spin);
-    ctx.shadowColor = color; ctx.shadowBlur = 16; ctx.fillStyle = color; ctx.beginPath(); ctx.ellipse(0, 0, r * 1.25, r * 0.9, 0, 0, 6.28); ctx.fill();
-    ctx.shadowBlur = 0; ctx.strokeStyle = 'rgba(14,17,22,0.75)'; ctx.lineWidth = r * 0.22; ctx.beginPath(); ctx.moveTo(-r * 0.95, 0); ctx.quadraticCurveTo(0, r * 0.35, r * 0.95, 0); ctx.stroke();
-    ctx.restore();
-  };
-  const tick = (ctx, x, y, k) => strokeOn(ctx, [[x - 26, y], [x - 6, y + 22], [x + 30, y - 24]], k, C.green, 9, 18);
-  const cross = (ctx, x, y, k) => { strokeOn(ctx, [[x - 22, y - 22], [x + 22, y + 22]], Math.min(1, k * 2), C.coral, 9, 18); strokeOn(ctx, [[x + 22, y - 22], [x - 22, y + 22]], Math.max(0, k * 2 - 1), C.coral, 9, 18); };
+  const qBubble = (ctx, x, y, a) => { if (a <= 0) return; ctx.save(); ctx.globalAlpha *= a; ctx.fillStyle = C.salmonTint; ctx.strokeStyle = C.salmonDeep; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(x, y, 20, 0, 6.28); ctx.fill(); ctx.stroke(); ctx.restore(); text(ctx, '?', x, y + 1, { font: F.semi(26), color: C.salmonDeep, alpha: a }); };
 
-  // ---------- the sheet ----------
-  const sheetCam = (t, extra = {}) => camera({ cx: CX, cy: 790, scale: 155, yaw: -0.18 + 0.04 * Math.sin(t * 0.22), elev: 1.0, persp: 8.5, ...extra });
-  /** Sheet visibility: present, away during the coffee bags, back for the search, gone for the forest. */
-  const sheetAlpha = (t) => Math.min(1 - win(t, T.bag - 0.5, T.tries - 0.1, 0.6), 1 - prog(t, T.grows - 0.3, 0.6));
-  const sepAmount = (t) => ease(prog(t, T.yes - 0.2, 1.0)) * (1 - prog(t, T.b3 + 2, 1.0)) * 0.32;
+  // ---------- customers ----------
+  let seed = 3;
+  const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+  const people = Array.from({ length: 100 }, (_, i) => ({ newbie: i < 40, left: i < 30 || (i >= 40 && i < 45) }));
+  const order = people.map((_, i) => i).sort(() => rnd() - 0.5);
+  // Grid in Monty's card: 10 × 10.
+  people.forEach((p, i) => { const k = order.indexOf(i); p.grid = [135 + (k % 10) * 90, 560 + Math.floor(k / 10) * 56]; p.d = rnd(); });
+  // Sorted into the two group cards (red first, so each card reads as tidy blocks).
+  const place = (members, x0, cols) => [...members].sort((a, b) => b.left - a.left).forEach((p, j) => (p.group = [x0 + (j % cols) * 54, 640 + Math.floor(j / cols) * 50]));
+  place(people.filter((p) => p.newbie), 112, 8);
+  place(people.filter((p) => !p.newbie), 592, 8);
 
-  function sheet(ctx, t, cam, a, opts = {}) {
-    const { sep = 0, tint = {}, walls = [], dots = true, quirk = 0, newDot = null } = opts;
-    const P = (x, y, z = 0) => { const s = x < CUT1 ? -sep : sep; return cam(x + s, y, z); };
-    const corners = (x0, x1, y0, y1) => [P(x0, y0), P(x1, y0), P(x1, y1), P(x0, y1)];
-    // Base sheet.
-    const sides = sep > 0.01 ? [[-3, CUT1 - 0.0001], [CUT1, 3]] : [[-3, 3]];
-    sides.forEach(([x0, x1]) => poly(ctx, corners(x0, x1, -2, 2), 'rgba(28,78,110,0.55)', a, 'rgba(70,160,200,0.7)', 14));
-    // Sparse grid on the sheet.
-    ctx.save(); ctx.globalAlpha = a * 0.25; ctx.strokeStyle = '#9FD6F0'; ctx.lineWidth = 1.2; ctx.beginPath();
-    for (let gx = -3; gx <= 3; gx += 1) { const p1 = P(gx, -2), p2 = P(gx, 2); ctx.moveTo(...p1); ctx.lineTo(...p2); }
-    for (let gy = -2; gy <= 2; gy += 1) { const p1 = P(-3, gy), p2 = P(3, gy); ctx.moveTo(...p1); ctx.lineTo(...p2); }
-    ctx.stroke(); ctx.restore();
-    // Region tints.
-    const R = { newAll: [-3, CUT1, -2, 2], newSkip: [-3, CUT1, CUT2, 2], newNo: [-3, CUT1, -2, CUT2], old: [CUT1, 3, -2, 2] };
-    Object.entries(tint).forEach(([k, [col, alpha, glow = 0]]) => { if (alpha > 0) poly(ctx, corners(...R[k]), col + '55', a * alpha, col, glow); });
-    // Overfitting: tiny jagged regions.
-    if (quirk > 0) {
-      let s2 = 99; const r2 = () => ((s2 = (s2 * 16807) % 2147483647) - 1) / 2147483646;
-      for (let i = 0; i < 70; i++) {
-        const x0 = -3 + r2() * 5.6, y0 = -2 + r2() * 3.6, w = 0.15 + r2() * 0.4, h = 0.15 + r2() * 0.4;
-        if (r2() > quirk) continue;
-        poly(ctx, corners(x0, Math.min(3, x0 + w), y0, Math.min(2, y0 + h)), (r2() > 0.5 ? C.coral : C.green) + '66', a * 0.9, null);
-      }
-    }
-    // Dots.
-    if (dots) people.forEach((p) => {
-      const [sx, sy, d] = P(p.x + Math.sin(t * 40 + p.phase) * p.jit, p.y + Math.cos(t * 37 + p.phase) * p.jit);
-      const r = 11 * (8.5 / (8.5 + d));
-      dot(ctx, sx, sy, r, p.col, a * p.alpha);
-    });
-    // Walls.
-    walls.forEach(({ x0, x1, y0, y1, h, color = C.teal }) => {
-      if (h <= 0) return;
-      const base = [P(x0, y0), P(x1, y1)], top = [P(x0, y0, h), P(x1, y1, h)];
-      poly(ctx, [base[0], base[1], top[1], top[0]], color + '30', a, color, 22);
-    });
-    if (newDot) { const [sx, sy] = P(newDot.x, newDot.y, newDot.z); dot(ctx, sx, sy, 15, C.ink, a); }
-    return P;
-  }
-
-  function sheetScene(ctx, t) {
-    const a = sheetAlpha(t);
+  // ---------- beat 1 ----------
+  function intro(ctx, t) {
+    const a = fadeOut(t, T.build - 0.2, 0.6);
     if (a <= 0) return;
-    // Colour reveal as a sweeping wave, then jitter on "mess".
-    const waveG = prog(t, T.green - 0.2, 1.1, clamp) * 8 - 3.5, waveR = prog(t, T.red - 0.2, 1.1, clamp) * 8 - 3.5;
-    const jit = win(t, T.mess - 0.1, T.mess + 0.9, 0.2) * 0.05;
-    people.forEach((p) => { const shown = p.left ? p.x < waveR : p.x < waveG; p.col = shown ? (p.left ? C.coral : C.green) : '#9AA3B2'; p.alpha = 1; p.jit = jit; });
-
-    const cam = sheetCam(t);
-    const searching = t > T.tries - 0.3 && t < T.b5;
-    // Wall 1: rises on "months"; during the search it sweeps and then locks.
-    let w1x = CUT1, w1h = 0.95 * back(prog(t, T.months - 0.2, 0.8, clamp)) * (1 - win(t, T.b3 + 2, T.tries, 0.5));
-    if (searching) {
-      const sweep = prog(t, T.tries, T.keeps - T.tries + 0.2, clamp);
-      w1x = sweep < 0.5 ? lerp(-2.8, 2.8, ease(sweep * 2)) : lerp(2.8, CUT1, ease((sweep - 0.5) * 2));
-      w1h = 0.95;
-    }
-    if (t >= T.b5) w1h = 0.95;
-    const sep = sepAmount(t);
-    const tint = {};
-    if (t < T.b3 + 2.5) {
-      tint.newAll = [C.coral, prog(t, T.most - 0.2, 0.5) * (1 - prog(t, T.b3 + 2, 0.6)), 16];
-      tint.old = [C.green, prog(t, T.stayed - 0.4, 0.5) * (1 - prog(t, T.b3 + 2, 0.6)), 16];
-    }
-    if (t > T.b5) {
-      const k2 = prog(t, T.skip, 0.6);
-      tint.old = [C.green, prog(t, T.b5, 0.6) * (1 - prog(t, T.grows - 0.6, 0.4))];
-      tint.newSkip = [C.coral, k2 * (1 - prog(t, T.grows - 0.6, 0.4)), 20 + 30 * win(t, T.branches - 0.2, T.branches + 1.2, 0.3)];
-      tint.newNo = [C.green, k2 * (1 - prog(t, T.grows - 0.6, 0.4))];
-    }
-    const walls = [{ x0: w1x, x1: w1x, y0: -2, y1: 2, h: w1h }];
-    if (t > T.did - 0.5) walls.push({ x0: -3, x1: CUT1, y0: CUT2, y1: CUT2, h: 0.8 * back(prog(t, T.skip - 0.3, 0.8, clamp)), color: C.amber });
-    // The new customer drops in.
-    let newDot = null;
-    if (t > T.when - 0.1 && t < T.grows) { const k = prog(t, T.when, 0.9, clamp); newDot = { x: -2.25, y: 0.9, z: 3.2 * (1 - k) * (1 - k) + Math.abs(Math.sin(k * 6)) * 0.25 * (1 - k) }; }
-    const quirk = prog(t, T.quirks - 0.4, 1.4, clamp) * (1 - prog(t, T.grows - 0.3, 0.4));
-    const P = sheet(ctx, t, cam, a, { sep, tint, walls, newDot, quirk });
-
-    // Axis labels.
-    const ka = prog(t, T.here, 0.6) * a * (1 - prog(t, T.b2, 0.6));
-    if (ka > 0) { const [lx, ly] = P(0, -2.35); text(ctx, 'months subscribed →', lx, ly + 30, { font: F.mono(32), color: C.muted, alpha: ka }); const [rx, ry] = P(-2.2, 2.35); text(ctx, '↑ deliveries skipped', rx, ry - 26, { font: F.mono(30), color: C.muted, alpha: ka }); }
-    // Counters on each side.
-    const kc1 = prog(t, T.most - 0.2, 0.5) * (1 - prog(t, T.b3 + 2, 0.6)), kc2 = prog(t, T.stayed - 0.3, 0.5) * (1 - prog(t, T.b3 + 2, 0.6));
-    if (kc1 > 0) { const [x, y] = P(-2.4, 2.45); pill(ctx, `${Math.round(30 * prog(t, T.most, 1.1, clamp))} of 40 left`, x + 30, y - 30, C.coral, kc1 * a); }
-    if (kc2 > 0) { const [x, y] = P(1.2, 2.45); pill(ctx, `${Math.round(55 * prog(t, T.stayed, 1.1, clamp))} of 60 stayed`, x, y - 30, C.green, kc2 * a); }
-    // Live score during the search.
-    if (searching) {
-      const ks = prog(t, T.tries - 0.2, 0.4);
-      const sc = splitScore(w1x), locked = prog(t, T.keeps + 0.1, 0.4);
-      text(ctx, `mix after split  ${sc.toFixed(2)}`, CX, 470, { font: F.monoBold(46), color: locked > 0.5 ? C.teal : C.lav, alpha: ks, glow: 14 });
-      text(ctx, 'best split ✓', CX, 540, { font: F.semi(42), color: C.teal, alpha: locked, glow: 14 });
-    }
-    // The landing label.
-    const kl = back(prog(t, T.branches - 0.2, 0.6, clamp)) * (1 - prog(t, T.grows - 0.6, 0.4));
-    if (kl > 0.01) { const [x, y] = P(-2.0, 0.1); pill(ctx, 'likely to cancel', x + 40, y, C.coral, Math.min(1, kl), 34); }
-  }
-
-  // ---------- question card and tree diagram at the top ----------
-  function topCards(ctx, t) {
-    // Beat 2: the question card.
-    const a2 = (1 - win(t, T.bag - 0.5, T.b5 + 0.2, 0.5)) * (1 - prog(t, T.grows - 0.5, 0.4));
-    if (t > T.question - 0.5 && a2 > 0) {
-      const wob = win(t, T.best - 0.3, T.measure, 0.3) * Math.sin(t * 7) * 0.04;
-      ctx.save(); ctx.translate(CX, 380); ctx.rotate(wob); ctx.translate(-CX, -380);
-      const lit = 30 * win(t, T.follows - 0.1, T.branches + 0.8, 0.3);
-      card(ctx, 'subscribed < 3 months?', CX, 380, { k: prog(t, T.question - 0.5, 0.8), typed: prog(t, T.have, T.months - T.have + 0.3, clamp), size: 40, alpha: a2, glow: lit, border: lit ? C.teal : '#4A5263' });
+    text(ctx, 'HOW IT ACTUALLY WORKS', CX, 400, { font: F.mono(28), color: C.muted, alpha: a * prog(t, 0, 0.5), spacing: '3px' });
+    text(ctx, 'Decision trees', CX, 480, { font: F.semi(108), color: C.ink, alpha: a * prog(t, 0.1, 0.6) });
+    bigCard(ctx, 'one question at a time', CX, 670, { alpha: a, scale: pop(t, 0.6, 0.7), size: 48, sub: 'DECISION TREE' });
+    const uses = [['Loans', '£', C.peach, C.peachDeep, 230, T.loans], ['Fraud', '!', C.salmon, C.salmonDeep, 540, T.fraud], ['Churn', '↘', C.lavender, C.lavDeep, 850, T.cancel]];
+    uses.forEach(([label, icon, fill, deep, x, t0]) => {
+      strokeOn(ctx, branch([CX, 750], [x, 880]), prog(t, t0 - 0.6, 0.6), C.teal, 12, a);
+      const s = pop(t, t0 - 0.1, 0.6);
+      if (s <= 0.01) return;
+      ctx.save(); ctx.translate(x, 980); ctx.scale(s, s); ctx.translate(-x, -980);
+      card(ctx, x - 140, 880, 280, 220, { alpha: a });
+      ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = fill; ctx.beginPath(); ctx.arc(x, 955, 42, 0, 6.28); ctx.fill(); ctx.restore();
+      text(ctx, icon, x, 957, { font: F.semi(48), color: deep, alpha: a });
+      text(ctx, label, x, 1050, { font: F.semi(44), color: C.ink, alpha: a });
       ctx.restore();
-      const kq = back(prog(t, T.best - 0.3, 0.5, clamp)) * (1 - prog(t, T.measure, 0.4));
-      if (kq > 0.02) text(ctx, '?', CX + 340, 330, { font: F.monoBold(70 * kq), color: C.amber, alpha: Math.min(1, kq), glow: 16 });
-    }
-    // Beat 5: the second level of the tree.
-    const k2 = prog(t, T.did - 0.4, 0.6), a5 = 1 - prog(t, T.grows - 0.5, 0.4);
-    if (k2 > 0 && a5 > 0) {
-      strokeOn(ctx, [[CX - 120, 425], [300, 480]], k2, '#4A5263', 4, 0, a5);
-      strokeOn(ctx, [[CX + 120, 425], [800, 480]], k2, '#4A5263', 4, 0, a5);
-      const lit = 30 * win(t, T.follows + 0.3, T.branches + 0.8, 0.3);
-      card(ctx, 'skipped a delivery?', 290, 510, { size: 32, typed: prog(t, T.skip - 0.2, 0.9, clamp), alpha: a5, scale: back(prog(t, T.did - 0.4, 0.6, clamp)), glow: lit, border: lit ? C.amber : '#4A5263', color: C.amber });
-      card(ctx, 'stay', 800, 510, { size: 32, color: C.green, border: C.green, alpha: a5, scale: back(prog(t, T.did - 0.2, 0.6, clamp)) });
-      text(ctx, 'yes', 400, 438, { font: F.mono(28), color: C.muted, alpha: a5 * k2 });
-      text(ctx, 'no', 690, 438, { font: F.mono(28), color: C.muted, alpha: a5 * k2 });
-    }
-    // Hook label.
-    const km = back(prog(t, T.meet - 0.2, 0.6, clamp)) * (1 - prog(t, T.here - 0.3, 0.5));
-    if (km > 0.01) pill(ctx, "Monty's coffee club", CX, 400, C.amber, Math.min(1, km), 40);
-  }
-
-  // ---------- coffee bags ----------
-  const tidyBag = Array(12).fill(false), mixedBag = [0, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1, 0].map(Boolean);
-  function gauge(ctx, x, y, R, value, show, alpha) {
-    if (R <= 1) return;
-    ctx.save(); ctx.globalAlpha *= alpha; ctx.lineCap = 'round';
-    ctx.strokeStyle = '#262C36'; ctx.lineWidth = 18; ctx.beginPath(); ctx.arc(x, y, R, Math.PI, 2 * Math.PI); ctx.stroke();
-    const end = Math.PI + Math.PI * Math.max(0, value / 0.5);
-    ctx.strokeStyle = C.lav; ctx.shadowColor = C.lav; ctx.shadowBlur = 14; ctx.beginPath(); ctx.arc(x, y, R, Math.PI, Math.max(Math.PI + 0.001, end)); ctx.stroke();
-    ctx.shadowBlur = 0; ctx.strokeStyle = C.ink; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + Math.cos(end) * R * 0.8, y + Math.sin(end) * R * 0.8); ctx.stroke();
-    ctx.fillStyle = C.ink; ctx.beginPath(); ctx.arc(x, y, 10, 0, Math.PI * 2); ctx.fill(); ctx.restore();
-    text(ctx, value < 0.01 ? '0' : Math.min(value, 0.5).toFixed(1), x, y + 46, { font: F.monoBold(46), color: C.lav, alpha: alpha * show, glow: 12 });
-  }
-  function bags(ctx, t) {
-    const a = Math.min(prog(t, T.bag - 0.5, 0.5), 1 - prog(t, T.tries - 0.3, 0.5));
-    if (a <= 0) return;
-    const slide = ease(prog(t, T.tries - 0.3, 0.8)) * -800;
-    [[tidyBag, 280, 'tidy', C.green], [mixedBag, 800, 'mixed', C.coral]].forEach(([g, cx0, label, col], gi) => {
-      const cx = cx0 + slide, pop = back(prog(t, T.bag - 0.5 + gi * 0.2, 0.8, clamp));
-      if (pop <= 0.01) return;
-      ctx.save(); ctx.globalAlpha = a; ctx.translate(cx, 820); ctx.scale(pop, pop); ctx.translate(-cx, -820);
-      // A coffee bag: folded top, label band.
-      ctx.beginPath(); ctx.moveTo(cx - 230, 650); ctx.lineTo(cx + 230, 650); ctx.lineTo(cx + 245, 1010); ctx.quadraticCurveTo(cx, 1035, cx - 245, 1010); ctx.closePath();
-      ctx.fillStyle = BAG; ctx.fill(); ctx.strokeStyle = BAG_EDGE; ctx.lineWidth = 5; ctx.stroke();
-      ctx.fillStyle = BAG_EDGE; ctx.fillRect(cx - 230, 650, 460, 26);
-      text(ctx, label, cx, 600, { font: F.semi(54), color: col });
-      const grabbed = ease(prog(t, T.grab + gi * 0.3, 0.9)) * (1 - prog(t, T.b4, 0.7));
-      g.forEach((left, i) => {
-        const r = Math.floor(i / 4), c = i % 4, home = [cx - 150 + c * 100, 740 + r * 95];
-        let [x, y] = home, spin = 0;
-        if (i < 2) { [x, y] = quad(home, [home[0], 380], [cx - 60 + i * 120, 470], grabbed); spin = grabbed * 6.28; }
-        let fill = left ? C.coral : C.green;
-        if (gi === 1 && i === 1 && t > T.coin - 0.1 && t < T.coin + 1.0) fill = Math.floor((t - T.coin) * 7) % 2 ? C.green : C.coral;
-        bean(ctx, x, y, 26, fill, 1, spin);
-      });
-      if (gi === 0) tick(ctx, cx + 165, 472, prog(t, T.same, 0.5) * (1 - prog(t, T.b4, 0.5)));
-      else cross(ctx, cx + 165, 472, prog(t, T.mess2 - 0.2, 0.6) * (1 - prog(t, T.b4, 0.5)));
-      ctx.restore();
-      if (gi === 1) {
-        const kc = win(t, T.coin - 0.2, T.mess2, 0.2);
-        if (kc > 0) {
-          const flip = Math.cos((t - T.coin) * 16), up = Math.sin(clamp((t - T.coin + 0.2) / 1.1) * Math.PI) * 90;
-          ctx.save(); ctx.globalAlpha = kc * a; ctx.translate(cx, 470 - up); ctx.scale(Math.max(0.08, Math.abs(flip)), 1);
-          ctx.fillStyle = flip > 0 ? C.amber : '#B7791F'; ctx.shadowColor = C.amber; ctx.shadowBlur = 16; ctx.beginPath(); ctx.arc(0, 0, 38, 0, Math.PI * 2); ctx.fill(); ctx.restore();
-        }
-      }
-      const kg = back(prog(t, T.gini + 0.6 + gi * 0.2, 0.7, clamp));
-      gauge(ctx, cx, 1150, 95 * kg, gi === 0 ? 0 : back(prog(t, T.half - 0.1, 1.0, clamp)) * 0.5, prog(t, gi === 0 ? T.zero - 0.1 : T.half - 0.1, 0.5), a);
     });
-    const kgini = prog(t, T.gini - 0.1, 0.9);
-    if (kgini > 0) { const s = 'Gini impurity'; text(ctx, s.slice(0, Math.round(s.length * kgini)), CX + slide, 400, { font: F.semi(80), color: C.lav, alpha: a, glow: 24 }); }
-  }
-  /** "Measure how tidy": an amber tape sweeping along the front of the sheet. */
-  function measuring(ctx, t) {
-    const k = win(t, T.measure - 0.1, T.bag - 0.4, 0.4);
-    if (k <= 0) return;
-    const sweep = prog(t, T.measure, 1.3), y = 1140;
-    strokeOn(ctx, [[60, y], [1020, y]], sweep, C.amber, 6, 14, k);
-    for (let i = 0; i <= 24; i++) if (i / 24 <= sweep) strokeOn(ctx, [[60 + i * 40, y], [60 + i * 40, y - (i % 4 ? 14 : 28)]], 1, C.amber, 3, 0, k);
-    text(ctx, 'how tidy is each group?', CX, y - 60, { font: F.mono(38), color: C.amber, alpha: k });
   }
 
-  // ---------- forest ----------
-  const spots = [[220, 520], [540, 520], [860, 520], [220, 790], [540, 790], [860, 790]];
-  const cuts = [[-1.5, -0.85], [-1.2, -0.4], [-1.8, -1.1], [-1.4, 0.1], [-1.6, -0.6], [-1.1, -1.0]];
-  const votes = [C.coral, C.coral, C.green, C.coral, C.coral, C.coral];
-  function forest(ctx, t) {
-    const a = 1 - prog(t, E.duration + 0.3, 0.5);
-    if (t < T.grows - 0.4 || a <= 0) return;
-    spots.forEach(([x, y], i) => {
-      const k = back(prog(t, T.grows - 0.3 + i * 0.12, 0.8, clamp));
+  // ---------- the customers (beats 1–2) ----------
+  function customers(ctx, t) {
+    const a = fadeOut(t, T.b3 - 0.3, 0.5);
+    if (t < T.monty - 0.4 || a <= 0) return;
+    // Monty's card.
+    const kc = pop(t, T.monty - 0.3, 0.7), cardA = fadeOut(t, T.yes - 0.6, 0.5) * a;
+    if (kc > 0.01 && cardA > 0) {
+      ctx.save(); ctx.translate(CX, 800); ctx.scale(kc, kc); ctx.translate(-CX, -800);
+      card(ctx, 70, 420, 940, 760, { alpha: cardA });
+      const head = cardA * fadeOut(t, T.question - 0.5, 0.4);
+      text(ctx, "Monty's coffee club", 110, 475, { font: F.semi(40), color: C.ink, align: 'left', alpha: head });
+      text(ctx, '100 customers', 970, 477, { font: F.mono(28), color: C.muted, align: 'right', alpha: head });
+      ctx.restore();
+    }
+    // Group cards.
+    const ky = pop(t, T.yes - 0.4, 0.6), kn = pop(t, T.no - 0.4, 0.6);
+    [[50, 'yes · new', ky, C.salmonDeep], [550, 'no · long-standing', kn, C.greenDeep]].forEach(([x, label, k, col]) => {
       if (k <= 0.01) return;
-      const cam = camera({ cx: lerp(CX, x, Math.min(k, 1)), cy: lerp(790, y, Math.min(k, 1)), scale: 44 * k, yaw: -0.18 + Math.sin(t * 1.2 + i) * 0.06, elev: 0.98, persp: 8.5 });
-      const [c1, c2] = cuts[i];
-      const corners = (x0, x1, y0, y1) => [cam(x0, y0, 0), cam(x1, y0, 0), cam(x1, y1, 0), cam(x0, y1, 0)];
-      poly(ctx, corners(-3, 3, -2, 2), 'rgba(28,78,110,0.55)', a, 'rgba(70,160,200,0.7)', 10);
-      poly(ctx, corners(-3, c1, c2, 2), C.coral + '66', a, C.coral);
-      poly(ctx, corners(-3, c1, -2, c2), C.green + '44', a, null);
-      poly(ctx, corners(c1, 3, -2, 2), C.green + '44', a, null);
-    });
-    const ballot = [CX, 1070];
-    let landed = 0;
-    spots.forEach(([x, y], i) => {
-      const k = ease(prog(t, T.vote - 0.3 + i * 0.16, 0.9));
-      if (k >= 1) landed++;
-      if (k > 0 && k < 1) dot(ctx, ...quad([x, y + 60], [x, 1000], ballot, k), 14, votes[i], a);
-    });
-    const kb = back(prog(t, T.vote - 0.5, 0.6, clamp));
-    if (kb > 0.01) {
-      ctx.save(); ctx.globalAlpha = a; ctx.translate(...ballot); ctx.scale(kb, kb);
-      ctx.fillStyle = '#161A21'; ctx.beginPath(); ctx.arc(0, 0, 80, 0, 6.28); ctx.fill();
-      for (let j = 0; j < landed; j++) { ctx.fillStyle = votes[j]; ctx.globalAlpha = 0.85 * a; ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, 80, -Math.PI / 2 + (j / 6) * 6.28, -Math.PI / 2 + ((j + 1) / 6) * 6.28); ctx.fill(); }
-      ctx.globalAlpha = a; ctx.strokeStyle = C.teal; ctx.lineWidth = 4; ctx.shadowColor = C.teal; ctx.shadowBlur = 20; ctx.beginPath(); ctx.arc(0, 0, 80, 0, 6.28); ctx.stroke();
+      ctx.save(); ctx.translate(x + 240, 800); ctx.scale(k, k); ctx.translate(-x - 240, -800);
+      card(ctx, x, 560, 480, 460, { alpha: a });
+      text(ctx, label, x + 30, 600, { font: F.semi(34), color: col, align: 'left', alpha: a });
       ctx.restore();
-      pill(ctx, '5 of 6 say: cancel', CX, 945, C.coral, prog(t, T.vote + 1.1, 0.5) * a, 36);
+    });
+    // Tiles.
+    const waveG = prog(t, T.green - 0.2, 1.0, clamp) * 1300 - 100, waveR = prog(t, T.red - 0.2, 1.0, clamp) * 1300 - 100;
+    people.forEach((p) => {
+      const appear = pop(t, T.here - 0.3 + p.d * 0.9, 0.5);
+      if (appear <= 0.01) return;
+      const go = p.newbie ? T.yes : T.no, k = ease(prog(t, go - 0.1 + p.d * 0.7, 0.9));
+      const [x, y] = k > 0 ? quad(p.grid, [lerp(p.grid[0], p.group[0], 0.5), 420], p.group, k) : p.grid;
+      const shown = p.left ? p.grid[0] < waveR : p.grid[0] < waveG;
+      const fill = shown ? (p.left ? C.salmon : C.greenFill) : C.tile;
+      const w = lerp(74, 44, k), h = lerp(42, 36, k);
+      tile(ctx, '', x, y, { fill, alpha: a, scale: Math.min(appear, 1.15), w, h });
+    });
+    // Counters and meters.
+    [[60, 30, 40, T.n30, 'of 40 left'], [540, 5, 60, T.only, 'of 60 left']].forEach(([x, n, of, t0, label]) => {
+      const k = prog(t, t0 - 0.2, 0.5) * a;
+      if (k <= 0) return;
+      card(ctx, x, 1040, 480, 120, { alpha: k });
+      const f = prog(t, t0, 1.0, clamp);
+      text(ctx, `${Math.round(n * f)} ${label}`, x + 30, 1078, { font: F.mono(32), color: C.salmonDeep, align: 'left', alpha: k });
+      ctx.save(); ctx.globalAlpha = k; ctx.fillStyle = C.tile; roundRect(ctx, x + 30, 1112, 420, 18, 9); ctx.fill();
+      ctx.fillStyle = C.salmon; roundRect(ctx, x + 30, 1112, Math.max(18, 420 * (n / of) * easeOut(f)), 18, 9); ctx.fill(); ctx.restore();
+    });
+    const kt = pop(t, T.tidier - 0.2, 0.6) * a;
+    if (kt > 0.01) tile(ctx, 'much tidier ✓', CX, 470, { fill: C.greenFill, color: C.greenDeep, size: 36, scale: kt, alpha: Math.min(1, kt) });
+    // The question.
+    const kq = Math.min(prog(t, T.question - 0.3, 0.4), fadeOut(t, T.tidier - 0.4, 0.4)) * a;
+    if (kq > 0) bigCard(ctx, 'subscribed < 3 months?', CX, 440, { alpha: kq, size: 42, typed: prog(t, T.have, T.months - T.have + 0.3, clamp) });
+  }
+
+  // ---------- beat 3–4: tidy versus mixed ----------
+  const tidyG = Array(12).fill(false), mixedG = [1, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 1].map(Boolean);
+  function groups(ctx, t) {
+    const a = Math.min(prog(t, T.b3 - 0.2, 0.5), fadeOut(t, T.scores - 0.3, 0.5));
+    if (a <= 0) return;
+    const shrink = ease(prog(t, T.b4 + 0.1, 0.8));
+    [[tidyG, 60, 'tidy group', C.greenDeep], [mixedG, 540, 'mixed group', C.salmonDeep]].forEach(([g, x, label, col], gi) => {
+      const k = pop(t, T.b3 - 0.1 + gi * 0.15, 0.6);
+      if (k <= 0.01) return;
+      const top = lerp(600, 560, shrink), hgt = lerp(400, 330, shrink);
+      ctx.save(); ctx.translate(x + 240, top + 200); ctx.scale(k, k); ctx.translate(-x - 240, -top - 200);
+      card(ctx, x, top, 480, hgt, { alpha: a });
+      text(ctx, label, x + 30, top + 42, { font: F.semi(34), color: col, align: 'left', alpha: a });
+      const pick = ease(prog(t, T.pick + gi * 0.25, 0.8)) * (1 - prog(t, T.b4, 0.6));
+      g.forEach((left, i) => {
+        const home = [x + 90 + (i % 4) * 100, top + 120 + Math.floor(i / 4) * 64];
+        let pos = home;
+        if (i < 2) pos = quad(home, [home[0], top - 80], [x + 170 + i * 140, top - 70], pick);
+        let fill = left ? C.salmon : C.greenFill;
+        let sx = 1;
+        if (gi === 1 && i === 1 && t > T.coin - 0.1 && t < T.coin + 1.0) { const f = Math.cos((t - T.coin) * 14); sx = Math.max(0.1, Math.abs(f)); fill = f > 0 ? C.greenFill : C.salmon; }
+        ctx.save(); ctx.translate(...pos); ctx.scale(sx, 1); ctx.translate(-pos[0], -pos[1]);
+        tile(ctx, '', ...pos, { fill, w: 76, h: 46, alpha: a });
+        ctx.restore();
+      });
+      if (pick > 0.05) {
+        const y = top - 70, x1 = x + 170, x2 = x + 310;
+        strokeOn(ctx, [[x1 + 40, y], [x2 - 40, y]], pick, C.muted, 3, a, [8, 8]);
+        const resolved = gi === 0 ? prog(t, T.match - 0.2, 0.4) : prog(t, T.coin + 1.0, 0.4);
+        qBubble(ctx, (x1 + x2) / 2, y - 48, pick * (1 - resolved) * a);
+        if (gi === 0) tick(ctx, (x1 + x2) / 2, y - 48, prog(t, T.match - 0.2, 0.5) * (1 - prog(t, T.b4, 0.5)));
+        else cross(ctx, (x1 + x2) / 2, y - 48, prog(t, T.coin + 1.0, 0.5) * (1 - prog(t, T.b4, 0.5)));
+      }
+      // Dial.
+      const kd = pop(t, T.gini + 0.4 + gi * 0.2, 0.7);
+      if (kd > 0.01) {
+        const cx = x + 240, cy = 1060, R = 92;
+        ctx.save(); ctx.translate(cx, cy); ctx.scale(kd, kd); ctx.translate(-cx, -cy);
+        card(ctx, x, 920, 480, 240, { alpha: a });
+        ctx.globalAlpha = a; ctx.lineCap = 'round'; ctx.lineWidth = 16; ctx.strokeStyle = C.tile;
+        ctx.beginPath(); ctx.arc(cx - 70, cy + 40, R, Math.PI, 2 * Math.PI); ctx.stroke();
+        const v = gi === 0 ? 0 : 0.5 * back(prog(t, T.half - 0.2, 1.0, clamp)), ang = Math.PI + Math.PI * Math.max(0, v / 0.5);
+        ctx.strokeStyle = C.lavender; ctx.beginPath(); ctx.arc(cx - 70, cy + 40, R, Math.PI, Math.max(Math.PI + 0.001, ang)); ctx.stroke();
+        ctx.strokeStyle = C.lavDeep; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(cx - 70, cy + 40); ctx.lineTo(cx - 70 + Math.cos(ang) * R * 0.78, cy + 40 + Math.sin(ang) * R * 0.78); ctx.stroke();
+        ctx.fillStyle = C.lavDeep; ctx.beginPath(); ctx.arc(cx - 70, cy + 40, 9, 0, 6.28); ctx.fill();
+        ctx.restore();
+        const shown = prog(t, gi === 0 ? T.zero - 0.2 : T.half - 0.2, 0.4) * a;
+        text(ctx, gi === 0 ? '0' : Math.min(v, 0.5).toFixed(1), x + 380, 1050, { font: F.monoBold(64), color: C.lavDeep, alpha: shown });
+        text(ctx, gi === 0 ? 'perfectly tidy' : 'fifty-fifty', x + 380, 1110, { font: F.sans(28), color: C.muted, alpha: shown });
+      }
+    });
+    // Title.
+    const kg = prog(t, T.gini - 0.1, 0.6) * a;
+    if (kg > 0) {
+      text(ctx, 'Gini impurity', CX, 410, { font: F.semi(72), color: C.lavDeep, alpha: kg });
+      text(ctx, "the chance two random picks don't match", CX, 470, { font: F.sans(32), color: C.muted, alpha: kg * prog(t, T.gini + 0.6, 0.5) });
     }
-    const kr = back(prog(t, T.random - 0.1, 0.6, clamp));
-    if (kr > 0.01) text(ctx, 'random forest', CX, 380, { font: F.semi(76 * Math.min(kr, 1.1)), color: C.lav, alpha: Math.min(1, kr) * a, glow: 24 });
+  }
+
+  // ---------- beat 4: the search ----------
+  const candidates = [['dark roast?', 0.46], ['in a city?', 0.43], ['gift box?', 0.47], ['< 3 months?', 0.24]];
+  function search(ctx, t) {
+    const a = Math.min(prog(t, T.scores - 0.1, 0.5), fadeOut(t, T.b5 - 0.2, 0.5));
+    if (a <= 0) return;
+    text(ctx, 'score for every question', CX, 420, { font: F.semi(46), color: C.ink, alpha: a });
+    card(ctx, 60, 480, 960, 690, { alpha: a });
+    const win_ = prog(t, T.lowest - 0.1, 0.5);
+    candidates.forEach(([label, s], i) => {
+      const x = 180 + i * 240, k = back(prog(t, T.scores + 0.2 + i * 0.25, 1.0, clamp)), hgt = 430 * (s / 0.5) * Math.max(0, k);
+      const isWin = i === 3, fill = isWin ? lerp(0, 1, win_) > 0.5 ? C.teal : C.peach : C.peach;
+      ctx.save(); ctx.globalAlpha = a * (isWin ? 1 : 1 - 0.5 * win_);
+      ctx.fillStyle = C.tile; roundRect(ctx, x - 50, 560, 100, 440, 16); ctx.fill();
+      ctx.fillStyle = fill; roundRect(ctx, x - 50, 1000 - hgt, 100, hgt, 16); ctx.fill(); ctx.restore();
+      text(ctx, (s * clamp(k)).toFixed(2), x, 1000 - hgt - 30, { font: F.monoBold(34), color: isWin && win_ > 0.5 ? C.tealDeep : C.peachDeep, alpha: a * clamp(k * 2) * (isWin ? 1 : 1 - 0.5 * win_) });
+      tile(ctx, label, x, 1080, { fill: isWin && win_ > 0.5 ? C.teal : C.blue, size: 28, alpha: a * (isWin ? 1 : 1 - 0.5 * win_) });
+    });
+    const kw = pop(t, T.lowest + 0.2, 0.6);
+    if (kw > 0.01) tile(ctx, 'lowest score ✓', 900, 520, { fill: C.tealTint, color: C.tealDeep, size: 30, scale: kw, alpha: a });
+  }
+
+  // ---------- beat 5: the tree ----------
+  const N = { root: [CX, 470], q2: [300, 720], stay1: [810, 720], stay2: [160, 970], cancel: [450, 970] };
+  function tree(ctx, t, alpha = 1, s = 1) {
+    const a = Math.min(prog(t, T.b5 - 0.1, 0.5), 1) * alpha;
+    if (a <= 0) return;
+    ctx.save(); ctx.translate(CX, 720); ctx.scale(s, s); ctx.translate(-CX, -720);
+    const k1 = prog(t, T.b5 + 0.3, 0.8), k2 = prog(t, T.did - 0.2, 0.8);
+    strokeOn(ctx, branch([CX - 60, 520], [N.q2[0], N.q2[1] - 50]), k1, C.teal, 10, a);
+    strokeOn(ctx, branch([CX + 60, 520], [N.stay1[0], N.stay1[1] - 40]), k1, C.teal, 10, a);
+    strokeOn(ctx, branch([N.q2[0] - 40, 770], [N.stay2[0], N.stay2[1] - 36]), k2, C.teal, 10, a);
+    strokeOn(ctx, branch([N.q2[0] + 40, 770], [N.cancel[0], N.cancel[1] - 36]), k2, C.teal, 10, a);
+    const trail = prog(t, T.when + 0.4, T.treeEnd - T.when - 0.2, clamp);
+    if (trail > 0) strokeOn(ctx, [[CX, 360], ...branch([CX, 470], [N.q2[0], N.q2[1]]).slice(1), ...branch(N.q2, N.cancel).slice(1)], trail, C.lavDeep, 4, a, [10, 10]);
+    bigCard(ctx, 'subscribed < 3 months?', ...N.root, { alpha: a, size: 38 });
+    text(ctx, 'yes', 360, 585, { font: F.mono(28), color: C.muted, alpha: a * k1 }); text(ctx, 'no', 725, 585, { font: F.mono(28), color: C.muted, alpha: a * k1 });
+    tile(ctx, 'stay', ...N.stay1, { fill: C.greenFill, color: C.greenDeep, size: 36, alpha: a, scale: pop(t, T.b5 + 0.9) });
+    bigCard(ctx, 'skipped a delivery?', ...N.q2, { alpha: a, size: 32, outline: C.peach, scale: pop(t, T.did - 0.3), typed: prog(t, T.did - 0.1, 1.0, clamp) });
+    text(ctx, 'no', 185, 850, { font: F.mono(26), color: C.muted, alpha: a * k2 }); text(ctx, 'yes', 420, 850, { font: F.mono(26), color: C.muted, alpha: a * k2 });
+    tile(ctx, 'stay', ...N.stay2, { fill: C.greenFill, color: C.greenDeep, size: 36, alpha: a, scale: pop(t, T.did + 0.6) });
+    const lit = win(t, T.treeEnd - 0.2, T.treeEnd + 1.4, 0.2);
+    tile(ctx, 'cancel', ...N.cancel, { fill: C.salmon, color: C.ink, size: 36, alpha: a, scale: pop(t, T.did + 0.8) * (1 + 0.12 * lit), ring: lit > 0.2 ? C.salmonDeep : null });
+    // The new customer travelling down.
+    if (t > T.when - 0.2 && t < T.b6 + 0.3) {
+      const k = prog(t, T.when + 0.4, T.treeEnd - T.when - 0.2, clamp);
+      const path = [[CX, 360], ...branch([CX, 470], N.q2).slice(1), ...branch(N.q2, N.cancel).slice(1)];
+      const idx = Math.min(path.length - 1, Math.floor(k * (path.length - 1)));
+      tile(ctx, 'new', ...path[idx], { fill: C.lavender, color: C.ink, size: 30, alpha: a * fadeOut(t, T.b6, 0.3), scale: pop(t, T.when - 0.2, 0.5) });
+    }
+    ctx.restore();
+  }
+
+  // ---------- beat 6: random forest ----------
+  function forest(ctx, t) {
+    const a = fadeOut(t, E.duration + 0.3, 0.5);
+    if (t < T.b6 - 0.1 || a <= 0) return;
+    // The tree shrinks into a card, then stacks.
+    const n = Math.round(lerp(1, 14, ease(prog(t, T.grow - 0.2, 1.6))));
+    const shrink = ease(prog(t, T.b6, 0.9));
+    if (t < T.grow) { tree(ctx, t, 1 - prog(t, T.grow - 0.4, 0.4), lerp(1, 0.55, shrink)); const kq = win(t, T.memorise - 0.2, T.grow - 0.3, 0.3);
+      if (kq > 0) {
+        // Little scribbles sprouting from the leaves: the tree memorising noise.
+        [[331, 878], [490, 878], [688, 742]].forEach(([lx, ly], li) => {
+          for (let j = 0; j < 5; j++) {
+            const pts = [[lx, ly]]; for (let q = 1; q <= 6; q++) pts.push([lx + (j - 2) * q * 7 + Math.sin(q * 2.3 + j + li) * 9, ly + q * 14]);
+            strokeOn(ctx, pts, prog(t, T.memorise - 0.2 + j * 0.08, 0.6), C.salmonDeep, 3, kq);
+          }
+        });
+        tile(ctx, 'quirks', 840, 980, { fill: C.salmonTint, color: C.salmonDeep, size: 34, alpha: kq, scale: pop(t, T.memorise, 0.5) });
+      } }
+    if (t > T.grow - 0.4) {
+      const cx = CX, base = 860;
+      for (let i = 0; i < n; i++) {
+        const y = base - i * 22, k = pop(t, T.grow - 0.2 + i * 0.11, 0.5);
+        if (k <= 0.01) continue;
+        ctx.save(); ctx.globalAlpha = a; ctx.translate(cx, y); ctx.scale(k, k);
+        ctx.beginPath(); ctx.moveTo(0, -70); ctx.lineTo(230, 0); ctx.lineTo(0, 70); ctx.lineTo(-230, 0); ctx.closePath();
+        ctx.fillStyle = i % 2 ? '#9ACEC8' : C.teal; ctx.fill(); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 3; ctx.stroke();
+        ctx.strokeStyle = 'rgba(255,255,255,0.8)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(0, -30); ctx.lineTo(-50 + (i % 3) * 8, 10); ctx.moveTo(0, -30); ctx.lineTo(55 - (i % 4) * 6, 12); ctx.stroke();
+        ctx.restore();
+      }
+      const kc = prog(t, T.grow, 1.6, clamp);
+      tile(ctx, `× ${Math.round(100 * kc)} trees`, 840, 600, { fill: C.peach, color: C.ink, size: 32, alpha: a * prog(t, T.grow, 0.4), scale: pop(t, T.grow, 0.5) });
+      // Votes into the tally.
+      const kv = prog(t, T.vote - 0.3, 0.5) * a;
+      if (kv > 0) {
+        card(ctx, 90, 1000, 900, 170, { alpha: kv });
+        const f = prog(t, T.vote, 1.6, clamp);
+        [['cancel', 83, C.salmon, C.salmonDeep, 1050], ['stay', 17, C.greenFill, C.greenDeep, 1115]].forEach(([label, v, fill, deep, y]) => {
+          text(ctx, label, 130, y, { font: F.semi(32), color: deep, align: 'left', alpha: kv });
+          ctx.save(); ctx.globalAlpha = kv; ctx.fillStyle = C.tile; roundRect(ctx, 260, y - 13, 600, 26, 13); ctx.fill();
+          ctx.fillStyle = fill; roundRect(ctx, 260, y - 13, Math.max(26, 600 * (v / 100) * easeOut(f)), 26, 13); ctx.fill(); ctx.restore();
+          text(ctx, String(Math.round(v * f)), 950, y, { font: F.monoBold(34), color: deep, align: 'right', alpha: kv });
+        });
+        for (let i = 0; i < 10; i++) { const k = ease(prog(t, T.vote - 0.2 + i * 0.12, 0.7)); if (k > 0 && k < 1) tile(ctx, '', ...quad([cx + (i - 5) * 30, 820], [cx, 900], [400 + (i % 5) * 80, i < 8 ? 1050 : 1115], k), { fill: i < 8 ? C.salmon : C.greenFill, w: 30, h: 22, alpha: a }); }
+      }
+      const kr = pop(t, T.random - 0.1, 0.6);
+      if (kr > 0.01) { ctx.save(); ctx.translate(CX, 420); ctx.scale(kr, kr); text(ctx, 'Random forest', 0, 0, { font: F.semi(80), color: C.lavDeep, alpha: a }); ctx.restore(); }
+    }
   }
 
   window.SCENE = {
     title: 'Decision trees',
     takeaway: 'Ask the question that tidies things up most. Then ask again.',
-    keywords: { green: C.green, red: C.coral, stayed: C.green, cancel: C.coral, mess: C.coral, tidy: C.green, tidier: C.green, gini: C.lav, impurity: C.lav, zero: C.lav, half: C.lav, vote: C.teal, coffee: C.amber, random: C.lav, forest: C.lav, skip: C.amber },
-    camera(t) {
-      // Open close on the sheet and settle; nudge in when the new customer lands.
-      const intro = 1 - ease(prog(t, 0.2, 3.0));
-      return { x: CX, y: 760, z: 1 + 0.28 * intro };
+    section(t) {
+      if (t < T.b2) return 'Decision trees';
+      if (t < T.b3) return 'The first question';
+      if (t < T.gini - 0.3) return 'How tidy?';
+      if (t < T.b5) return 'Gini impurity';
+      if (t < T.b6) return 'The tree';
+      return 'Random forest';
     },
+    sectionAlpha(t) {
+      const cuts = [T.b2, T.b3, T.gini - 0.3, T.b5, T.b6];
+      return cuts.reduce((m, c) => Math.min(m, 1 - win(t, c - 0.25, c + 0.25, 0.25)), 1);
+    },
+    keywords: { green: C.greenDeep, red: C.salmonDeep, stayed: C.greenDeep, cancel: C.salmonDeep, mess: C.salmonDeep, tidy: C.greenDeep, tidier: C.greenDeep, gini: C.lavDeep, impurity: C.lavDeep, zero: C.lavDeep, half: C.lavDeep, lowest: C.tealDeep, vote: C.tealDeep, forest: C.lavDeep, coffee: C.peachDeep, match: C.greenDeep },
     draw(ctx, t) {
-      sheetScene(ctx, t);
-      measuring(ctx, t);
-      bags(ctx, t);
-      topCards(ctx, t);
+      intro(ctx, t);
+      customers(ctx, t);
+      groups(ctx, t);
+      search(ctx, t);
+      if (t < T.b6) tree(ctx, t);
       forest(ctx, t);
     },
   };

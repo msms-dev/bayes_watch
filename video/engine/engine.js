@@ -3,10 +3,19 @@
 // The renderer calls window.renderFrame(t) for each frame.
 (() => {
   const W = 1080, H = 1920;
+  // Pastel Lab palette (matches the app). Fills are pastel; *Deep shades are for text and strokes.
   const C = {
-    bg: '#0E1116', surface: '#161A21', border: '#262C36', grid: '#1E232C',
-    ink: '#E8EAEE', soft: '#C3C8D1', muted: '#9AA3B2',
-    lav: '#A5B4FC', amber: '#FBBF24', teal: '#2DD4BF', coral: '#FB7185', green: '#4ADE80',
+    bg: '#F4F2EC', surface: '#FFFFFF', border: '#E4DFD4', grid: '#E7E3D9',
+    ink: '#1F2427', soft: '#3F4649', muted: '#7A776F',
+    teal: '#8AC6C0', tealDeep: '#3F9C94', tealTint: '#D6EBE8',
+    blue: '#AECCE4', blueDeep: '#4F7FA3',
+    salmon: '#EAA296', salmonDeep: '#C9695B', salmonTint: '#F8DCD3',
+    peach: '#F0BA90', peachDeep: '#C97A3C',
+    lavender: '#C0B4DE', lavDeep: '#7466B8',
+    greenFill: '#C4E4CD', greenDeep: '#4E9A68',
+    tile: '#E6E2D9',
+    // Older names, kept so earlier scenes still run.
+    lav: '#7466B8', amber: '#C97A3C', coral: '#C9695B', green: '#4E9A68',
   };
   const F = {
     sans: (px, w = 400) => `${w} ${px}px "Plex"`,
@@ -40,39 +49,28 @@
   };
   const beat = (n) => BEATS[n - 1].start;
 
-  function background(ctx, t) {
-    const g0 = ctx.createLinearGradient(0, 0, 0, H);
-    g0.addColorStop(0, '#0C1018'); g0.addColorStop(0.55, '#0E131C'); g0.addColorStop(1, '#0A0D13');
-    ctx.fillStyle = g0; ctx.fillRect(0, 0, W, H);
-    // A sparse floor grid in perspective, drifting slowly (few lines, like a distant floor).
-    const cam = camera({ cx: W / 2, cy: H * 0.5, scale: 260, yaw: 0.62 + t * 0.006, elev: 0.95, persp: 7 });
-    ctx.save(); ctx.strokeStyle = '#1B2230'; ctx.lineWidth = 2; ctx.beginPath();
-    for (let i = -8; i <= 8; i++) {
-      for (const [a, b] of [[[i, -8], [i, 8]], [[-8, i], [8, i]]]) {
-        const p1 = cam(a[0], a[1], 0), p2 = cam(b[0], b[1], 0);
-        if (p1[2] < -6 || p2[2] < -6) continue;
-        ctx.moveTo(p1[0], p1[1]); ctx.lineTo(p2[0], p2[1]);
-      }
-    }
-    ctx.stroke(); ctx.restore();
-    const g = ctx.createRadialGradient(W / 2, H * 0.4, 150, W / 2, H * 0.45, 1250);
-    g.addColorStop(0, 'rgba(12,16,24,0)'); g.addColorStop(1, 'rgba(10,13,19,0.9)');
-    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  function background(ctx) {
+    ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, H);
+    // Grid paper: faint, even squares.
+    ctx.strokeStyle = C.grid; ctx.lineWidth = 1.5; ctx.beginPath();
+    for (let x = 0; x <= W; x += 54) { ctx.moveTo(x + 0.5, 0); ctx.lineTo(x + 0.5, H); }
+    for (let y = 0; y <= H; y += 54) { ctx.moveTo(0, y + 0.5); ctx.lineTo(W, y + 0.5); }
+    ctx.stroke();
   }
 
   function roundRect(ctx, x, y, w, h, r) {
     ctx.beginPath(); ctx.roundRect(x, y, w, h, r);
   }
 
-  function chip(ctx, text, alpha = 1) {
+  function chip(ctx, label, alpha = 1) {
+    if (!label || alpha <= 0) return;
     ctx.save(); ctx.globalAlpha = alpha;
-    ctx.font = F.mono(34); ctx.letterSpacing = '4px';
-    const label = text.toUpperCase(), w = ctx.measureText(label).width + 56;
+    ctx.font = F.semi(34); ctx.letterSpacing = '2px';
+    const s = label.toUpperCase(), w = ctx.measureText(s).width + 64;
     roundRect(ctx, Z.cx - w / 2, Z.chipY - 34, w, 68, 34);
-    ctx.fillStyle = 'rgba(45,212,191,0.10)'; ctx.fill();
-    ctx.strokeStyle = 'rgba(45,212,191,0.55)'; ctx.lineWidth = 2; ctx.stroke();
-    ctx.fillStyle = C.teal; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    ctx.fillText(label, Z.cx, Z.chipY + 1);
+    ctx.fillStyle = C.tealTint; ctx.fill();
+    ctx.fillStyle = C.tealDeep; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText(s, Z.cx, Z.chipY + 2);
     ctx.restore();
   }
 
@@ -86,7 +84,7 @@
   function dot(ctx, x, y, r, color, alpha = 1) {
     ctx.save(); ctx.globalAlpha *= alpha;
     const g = ctx.createRadialGradient(x, y, 0, x, y, r * 3.2);
-    g.addColorStop(0, color + '55'); g.addColorStop(1, color + '00');
+    g.addColorStop(0, color + '33'); g.addColorStop(1, color + '00');
     ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r * 3.2, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
     ctx.restore();
@@ -165,7 +163,7 @@
       const wd = ctx.measureText(s).width, active = t >= w.start - 0.03;
       const key = keywords[norm(w.text)];
       const color = key ?? (active ? C.ink : C.muted);
-      text(ctx, s, x + wd / 2, Z.capY + (1 - k) * 14, { font: F.semi(fs), color, alpha: (active ? 1 : 0.55) * k, glow: active && key ? 14 : 0 });
+      text(ctx, s, x + wd / 2, Z.capY + (1 - k) * 14, { font: F.semi(fs), color, alpha: (active ? 1 : 0.45) * k });
       x += wd + 16;
     }
   }
@@ -174,23 +172,42 @@
   function endCard(ctx, t, start, takeaway) {
     const k1 = prog(t, start, 0.7), k2 = prog(t, start + 0.6, 0.7);
     if (k1 <= 0) return;
-    ctx.save(); ctx.globalAlpha = k1 * 0.94; ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, H); ctx.restore();
+    ctx.save(); ctx.globalAlpha = k1; background(ctx); ctx.restore();
     // Wrap the takeaway.
     ctx.font = F.semi(56); const words = takeaway.split(' '), lines = []; let line = '';
     for (const w of words) { const tryL = line ? line + ' ' + w : w; if (ctx.measureText(tryL).width > 900) { lines.push(line); line = w; } else line = tryL; }
     lines.push(line);
     lines.forEach((l, i) => text(ctx, l, Z.cx, 720 + i * 76 + (1 - k1) * 20, { font: F.semi(56), color: C.ink, alpha: k1 }));
     const y = 720 + lines.length * 78 + 140;
-    text(ctx, 'BAYES WATCH', Z.cx, y, { font: F.monoBold(64), color: C.teal, alpha: k2, glow: 22, spacing: '8px' });
+    text(ctx, 'BAYES WATCH', Z.cx, y, { font: F.monoBold(64), color: C.tealDeep, alpha: k2, spacing: '8px' });
   }
 
-  window.E = { W, H, C, F, Z, clamp, lerp, ease, easeOut, back, quad, prog, window: window_, at, beat, norm, background, chip, text, dot, arrow, panel, camera, equation, captions, endCard, roundRect };
+  /** A white card with a soft shadow. */
+  function card(ctx, x, y, w, h, { alpha = 1, r = 24, fill = C.surface, stroke = C.border, shadow = true } = {}) {
+    if (alpha <= 0) return;
+    ctx.save(); ctx.globalAlpha *= alpha;
+    if (shadow) { ctx.shadowColor = 'rgba(60,50,30,0.10)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 6; }
+    roundRect(ctx, x, y, w, h, r); ctx.fillStyle = fill; ctx.fill();
+    ctx.shadowColor = 'transparent'; ctx.strokeStyle = stroke; ctx.lineWidth = 2; ctx.stroke(); ctx.restore();
+  }
+  /** A word tile: pastel fill, darker text, a slightly deeper bottom edge. */
+  function tile(ctx, label, x, y, { fill = C.blue, color = C.ink, size = 34, alpha = 1, scale = 1, edge = null, ring = null, w: fixedW = 0, h: fixedH = 0 } = {}) {
+    if (alpha <= 0 || scale <= 0.01) return;
+    ctx.save(); ctx.globalAlpha *= alpha; ctx.translate(x, y); ctx.scale(scale, scale);
+    ctx.font = F.semi(size); const w = fixedW || ctx.measureText(label).width + size * 1.1, h = fixedH || size * 1.75;
+    roundRect(ctx, -w / 2, -h / 2 + 4, w, h, h * 0.28); ctx.fillStyle = edge ?? 'rgba(0,0,0,0.10)'; ctx.fill();
+    roundRect(ctx, -w / 2, -h / 2, w, h, h * 0.28); ctx.fillStyle = fill; ctx.fill();
+    if (ring) { ctx.strokeStyle = ring; ctx.lineWidth = 4; ctx.stroke(); }
+    if (label) { ctx.fillStyle = color; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(label, 0, 2); }
+    ctx.restore();
+  }
+  window.E = { card, tile, W, H, C, F, Z, clamp, lerp, ease, easeOut, back, quad, prog, window: window_, at, beat, norm, background, chip, text, dot, arrow, panel, camera, equation, captions, endCard, roundRect };
   window.loadTiming = (data) => { WORDS = data.words; DURATION = data.duration; BEATS = data.beats; E.duration = DURATION; E.words = WORDS; };
 
   window.renderFrame = (t) => {
     const cv = document.getElementById('c'); let ctx = cv.getContext('2d');
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
-    background(ctx, t);
+    background(ctx);
     const S = window.SCENE, end = DURATION + 0.5;
     if (t < end + 0.7) {
       // Draw the scene on its own layer, fading it out above the caption band so it never collides with captions.
@@ -207,7 +224,7 @@
       m.addColorStop(0, 'rgba(0,0,0,1)'); m.addColorStop(Z.fadeTop / H, 'rgba(0,0,0,1)'); m.addColorStop(Z.fadeBottom / H, 'rgba(0,0,0,0)'); m.addColorStop(1, 'rgba(0,0,0,0)');
       ctx.fillStyle = m; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'source-over';
       ctx = outer; ctx.drawImage(layer, 0, 0);
-      chip(ctx, S.title);
+      chip(ctx, S.section ? S.section(t) : S.title, S.sectionAlpha ? S.sectionAlpha(t) : 1);
       captions(ctx, t, S.keywords ?? {}, S.digits ?? {});
     }
     endCard(ctx, t, end, S.takeaway);
