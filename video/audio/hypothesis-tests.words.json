@@ -1,0 +1,1023 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 71.235918,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The numbers",
+   "start": 11.367
+  },
+  {
+   "title": "3 · Shuffle",
+   "start": 23.802
+  },
+  {
+   "title": "4 · A thousand times",
+   "start": 37.212
+  },
+  {
+   "title": "5 · The p-value",
+   "start": 47.558
+  },
+  {
+   "title": "6 · The decision",
+   "start": 61.479
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.163
+  },
+  {
+   "text": "do",
+   "start": 0.197,
+   "end": 0.255
+  },
+  {
+   "text": "you",
+   "start": 0.29,
+   "end": 0.36
+  },
+  {
+   "text": "know",
+   "start": 0.395,
+   "end": 0.499
+  },
+  {
+   "text": "if",
+   "start": 0.546,
+   "end": 0.615
+  },
+  {
+   "text": "a",
+   "start": 0.662,
+   "end": 0.685
+  },
+  {
+   "text": "result",
+   "start": 0.731,
+   "end": 1.068
+  },
+  {
+   "text": "is",
+   "start": 1.115,
+   "end": 1.207
+  },
+  {
+   "text": "real,",
+   "start": 1.3,
+   "end": 1.741
+  },
+  {
+   "text": "or",
+   "start": 1.916,
+   "end": 2.078
+  },
+  {
+   "text": "just",
+   "start": 2.194,
+   "end": 2.403
+  },
+  {
+   "text": "luck?",
+   "start": 2.461,
+   "end": 2.879
+  },
+  {
+   "text": "Monty's",
+   "start": 3.831,
+   "end": 4.214
+  },
+  {
+   "text": "helping",
+   "start": 4.261,
+   "end": 4.505
+  },
+  {
+   "text": "a",
+   "start": 4.551,
+   "end": 4.574
+  },
+  {
+   "text": "candle",
+   "start": 4.632,
+   "end": 4.957
+  },
+  {
+   "text": "shop.",
+   "start": 4.981,
+   "end": 5.399
+  },
+  {
+   "text": "They've",
+   "start": 5.782,
+   "end": 6.026
+  },
+  {
+   "text": "launched",
+   "start": 6.06,
+   "end": 6.339
+  },
+  {
+   "text": "a",
+   "start": 6.374,
+   "end": 6.397
+  },
+  {
+   "text": "new",
+   "start": 6.455,
+   "end": 6.571
+  },
+  {
+   "text": "scent,",
+   "start": 6.629,
+   "end": 7.117
+  },
+  {
+   "text": "fig",
+   "start": 7.233,
+   "end": 7.488
+  },
+  {
+   "text": "and",
+   "start": 7.546,
+   "end": 7.628
+  },
+  {
+   "text": "cedar,",
+   "start": 7.697,
+   "end": 8.22
+  },
+  {
+   "text": "and",
+   "start": 8.545,
+   "end": 8.684
+  },
+  {
+   "text": "it",
+   "start": 8.742,
+   "end": 8.8
+  },
+  {
+   "text": "seems",
+   "start": 8.835,
+   "end": 9.044
+  },
+  {
+   "text": "to",
+   "start": 9.079,
+   "end": 9.125
+  },
+  {
+   "text": "be",
+   "start": 9.172,
+   "end": 9.253
+  },
+  {
+   "text": "selling",
+   "start": 9.288,
+   "end": 9.567
+  },
+  {
+   "text": "better.",
+   "start": 9.613,
+   "end": 10.867
+  },
+  {
+   "text": "Over",
+   "start": 11.367,
+   "end": 11.611
+  },
+  {
+   "text": "two",
+   "start": 11.669,
+   "end": 11.808
+  },
+  {
+   "text": "weeks,",
+   "start": 11.855,
+   "end": 12.122
+  },
+  {
+   "text": "the",
+   "start": 12.145,
+   "end": 12.215
+  },
+  {
+   "text": "new",
+   "start": 12.261,
+   "end": 12.377
+  },
+  {
+   "text": "scent",
+   "start": 12.435,
+   "end": 12.667
+  },
+  {
+   "text": "sold",
+   "start": 12.725,
+   "end": 12.923
+  },
+  {
+   "text": "an",
+   "start": 12.958,
+   "end": 13.016
+  },
+  {
+   "text": "average",
+   "start": 13.085,
+   "end": 13.376
+  },
+  {
+   "text": "of",
+   "start": 13.399,
+   "end": 13.457
+  },
+  {
+   "text": "23",
+   "start": 13.526,
+   "end": 13.979
+  },
+  {
+   "text": "candles",
+   "start": 14.061,
+   "end": 14.432
+  },
+  {
+   "text": "a",
+   "start": 14.467,
+   "end": 14.502
+  },
+  {
+   "text": "day.",
+   "start": 14.56,
+   "end": 14.989
+  },
+  {
+   "text": "The",
+   "start": 15.233,
+   "end": 15.361
+  },
+  {
+   "text": "old",
+   "start": 15.43,
+   "end": 15.593
+  },
+  {
+   "text": "one",
+   "start": 15.663,
+   "end": 15.814
+  },
+  {
+   "text": "sold",
+   "start": 15.86,
+   "end": 16.092
+  },
+  {
+   "text": "19.",
+   "start": 16.15,
+   "end": 16.847
+  },
+  {
+   "text": "A",
+   "start": 17.23,
+   "end": 17.311
+  },
+  {
+   "text": "difference",
+   "start": 17.393,
+   "end": 17.729
+  },
+  {
+   "text": "of",
+   "start": 17.764,
+   "end": 17.811
+  },
+  {
+   "text": "4.",
+   "start": 17.869,
+   "end": 18.321
+  },
+  {
+   "text": "But",
+   "start": 18.925,
+   "end": 19.088
+  },
+  {
+   "text": "daily",
+   "start": 19.146,
+   "end": 19.436
+  },
+  {
+   "text": "sales",
+   "start": 19.494,
+   "end": 19.796
+  },
+  {
+   "text": "jump",
+   "start": 19.854,
+   "end": 20.051
+  },
+  {
+   "text": "around",
+   "start": 20.098,
+   "end": 20.33
+  },
+  {
+   "text": "a",
+   "start": 20.376,
+   "end": 20.4
+  },
+  {
+   "text": "lot.",
+   "start": 20.446,
+   "end": 20.876
+  },
+  {
+   "text": "Could",
+   "start": 21.259,
+   "end": 21.468
+  },
+  {
+   "text": "4",
+   "start": 21.526,
+   "end": 21.7
+  },
+  {
+   "text": "just",
+   "start": 21.77,
+   "end": 21.944
+  },
+  {
+   "text": "be",
+   "start": 21.979,
+   "end": 22.071
+  },
+  {
+   "text": "luck?",
+   "start": 22.153,
+   "end": 23.302
+  },
+  {
+   "text": "Here's",
+   "start": 23.802,
+   "end": 24.069
+  },
+  {
+   "text": "the",
+   "start": 24.104,
+   "end": 24.174
+  },
+  {
+   "text": "trick.",
+   "start": 24.208,
+   "end": 24.65
+  },
+  {
+   "text": "Imagine",
+   "start": 25.091,
+   "end": 25.52
+  },
+  {
+   "text": "the",
+   "start": 25.543,
+   "end": 25.613
+  },
+  {
+   "text": "scent",
+   "start": 25.648,
+   "end": 25.88
+  },
+  {
+   "text": "makes",
+   "start": 25.938,
+   "end": 26.136
+  },
+  {
+   "text": "no",
+   "start": 26.217,
+   "end": 26.391
+  },
+  {
+   "text": "difference",
+   "start": 26.461,
+   "end": 26.797
+  },
+  {
+   "text": "at",
+   "start": 26.821,
+   "end": 26.879
+  },
+  {
+   "text": "all.",
+   "start": 26.913,
+   "end": 27.25
+  },
+  {
+   "text": "Then",
+   "start": 27.947,
+   "end": 28.121
+  },
+  {
+   "text": "the",
+   "start": 28.167,
+   "end": 28.237
+  },
+  {
+   "text": "labels",
+   "start": 28.283,
+   "end": 28.609
+  },
+  {
+   "text": "new",
+   "start": 28.69,
+   "end": 28.829
+  },
+  {
+   "text": "and",
+   "start": 28.876,
+   "end": 28.945
+  },
+  {
+   "text": "old",
+   "start": 29.015,
+   "end": 29.224
+  },
+  {
+   "text": "don't",
+   "start": 29.282,
+   "end": 29.479
+  },
+  {
+   "text": "matter.",
+   "start": 29.526,
+   "end": 29.967
+  },
+  {
+   "text": "So",
+   "start": 30.408,
+   "end": 30.64
+  },
+  {
+   "text": "shuffle",
+   "start": 30.756,
+   "end": 31.14
+  },
+  {
+   "text": "them.",
+   "start": 31.174,
+   "end": 31.465
+  },
+  {
+   "text": "Mix",
+   "start": 31.848,
+   "end": 32.057
+  },
+  {
+   "text": "up",
+   "start": 32.126,
+   "end": 32.219
+  },
+  {
+   "text": "all",
+   "start": 32.289,
+   "end": 32.417
+  },
+  {
+   "text": "28",
+   "start": 32.486,
+   "end": 32.869
+  },
+  {
+   "text": "days,",
+   "start": 32.916,
+   "end": 33.299
+  },
+  {
+   "text": "deal",
+   "start": 33.345,
+   "end": 33.543
+  },
+  {
+   "text": "them",
+   "start": 33.589,
+   "end": 33.705
+  },
+  {
+   "text": "into",
+   "start": 33.752,
+   "end": 33.914
+  },
+  {
+   "text": "two",
+   "start": 33.984,
+   "end": 34.181
+  },
+  {
+   "text": "random",
+   "start": 34.274,
+   "end": 34.611
+  },
+  {
+   "text": "piles,",
+   "start": 34.669,
+   "end": 35.133
+  },
+  {
+   "text": "and",
+   "start": 35.157,
+   "end": 35.261
+  },
+  {
+   "text": "measure",
+   "start": 35.342,
+   "end": 35.621
+  },
+  {
+   "text": "the",
+   "start": 35.644,
+   "end": 35.714
+  },
+  {
+   "text": "gap.",
+   "start": 35.76,
+   "end": 36.712
+  },
+  {
+   "text": "Do",
+   "start": 37.212,
+   "end": 37.363
+  },
+  {
+   "text": "it",
+   "start": 37.433,
+   "end": 37.502
+  },
+  {
+   "text": "a",
+   "start": 37.537,
+   "end": 37.56
+  },
+  {
+   "text": "thousand",
+   "start": 37.642,
+   "end": 38.083
+  },
+  {
+   "text": "times.",
+   "start": 38.141,
+   "end": 38.698
+  },
+  {
+   "text": "Most",
+   "start": 39.139,
+   "end": 39.36
+  },
+  {
+   "text": "shuffles",
+   "start": 39.395,
+   "end": 39.743
+  },
+  {
+   "text": "give",
+   "start": 39.778,
+   "end": 39.917
+  },
+  {
+   "text": "a",
+   "start": 39.94,
+   "end": 39.964
+  },
+  {
+   "text": "gap",
+   "start": 40.01,
+   "end": 40.219
+  },
+  {
+   "text": "near",
+   "start": 40.277,
+   "end": 40.416
+  },
+  {
+   "text": "zero.",
+   "start": 40.474,
+   "end": 40.974
+  },
+  {
+   "text": "A",
+   "start": 41.415,
+   "end": 41.496
+  },
+  {
+   "text": "few,",
+   "start": 41.566,
+   "end": 41.752
+  },
+  {
+   "text": "by",
+   "start": 41.775,
+   "end": 41.879
+  },
+  {
+   "text": "luck,",
+   "start": 41.937,
+   "end": 42.158
+  },
+  {
+   "text": "reach",
+   "start": 42.193,
+   "end": 42.402
+  },
+  {
+   "text": "2",
+   "start": 42.471,
+   "end": 42.645
+  },
+  {
+   "text": "or",
+   "start": 42.704,
+   "end": 42.773
+  },
+  {
+   "text": "3.",
+   "start": 42.843,
+   "end": 43.261
+  },
+  {
+   "text": "Only",
+   "start": 44.073,
+   "end": 44.294
+  },
+  {
+   "text": "very",
+   "start": 44.375,
+   "end": 44.631
+  },
+  {
+   "text": "rarely",
+   "start": 44.712,
+   "end": 44.991
+  },
+  {
+   "text": "do",
+   "start": 45.026,
+   "end": 45.084
+  },
+  {
+   "text": "they",
+   "start": 45.13,
+   "end": 45.223
+  },
+  {
+   "text": "reach",
+   "start": 45.269,
+   "end": 45.443
+  },
+  {
+   "text": "4.",
+   "start": 45.502,
+   "end": 47.057
+  },
+  {
+   "text": "Of",
+   "start": 47.558,
+   "end": 47.732
+  },
+  {
+   "text": "the",
+   "start": 47.779,
+   "end": 47.848
+  },
+  {
+   "text": "thousand",
+   "start": 47.918,
+   "end": 48.301
+  },
+  {
+   "text": "shuffles,",
+   "start": 48.347,
+   "end": 48.777
+  },
+  {
+   "text": "just",
+   "start": 48.812,
+   "end": 49.009
+  },
+  {
+   "text": "30",
+   "start": 49.091,
+   "end": 49.45
+  },
+  {
+   "text": "gave",
+   "start": 49.532,
+   "end": 49.694
+  },
+  {
+   "text": "a",
+   "start": 49.729,
+   "end": 49.752
+  },
+  {
+   "text": "gap",
+   "start": 49.81,
+   "end": 50.043
+  },
+  {
+   "text": "of",
+   "start": 50.101,
+   "end": 50.147
+  },
+  {
+   "text": "4",
+   "start": 50.263,
+   "end": 50.472
+  },
+  {
+   "text": "or",
+   "start": 50.553,
+   "end": 50.635
+  },
+  {
+   "text": "more.",
+   "start": 50.693,
+   "end": 51.169
+  },
+  {
+   "text": "That's",
+   "start": 51.494,
+   "end": 51.761
+  },
+  {
+   "text": "3%.",
+   "start": 51.83,
+   "end": 52.597
+  },
+  {
+   "text": "This",
+   "start": 53.038,
+   "end": 53.235
+  },
+  {
+   "text": "is",
+   "start": 53.293,
+   "end": 53.363
+  },
+  {
+   "text": "the",
+   "start": 53.421,
+   "end": 53.491
+  },
+  {
+   "text": "p-value.",
+   "start": 53.537,
+   "end": 54.35
+  },
+  {
+   "text": "If",
+   "start": 54.675,
+   "end": 54.814
+  },
+  {
+   "text": "the",
+   "start": 54.861,
+   "end": 54.93
+  },
+  {
+   "text": "scent",
+   "start": 54.977,
+   "end": 55.197
+  },
+  {
+   "text": "did",
+   "start": 55.244,
+   "end": 55.372
+  },
+  {
+   "text": "nothing,",
+   "start": 55.441,
+   "end": 55.871
+  },
+  {
+   "text": "a",
+   "start": 55.906,
+   "end": 55.975
+  },
+  {
+   "text": "gap",
+   "start": 56.068,
+   "end": 56.312
+  },
+  {
+   "text": "this",
+   "start": 56.37,
+   "end": 56.509
+  },
+  {
+   "text": "big",
+   "start": 56.591,
+   "end": 56.776
+  },
+  {
+   "text": "would",
+   "start": 56.811,
+   "end": 56.939
+  },
+  {
+   "text": "only",
+   "start": 56.997,
+   "end": 57.31
+  },
+  {
+   "text": "show",
+   "start": 57.368,
+   "end": 57.577
+  },
+  {
+   "text": "up",
+   "start": 57.647,
+   "end": 57.763
+  },
+  {
+   "text": "3%",
+   "start": 58.146,
+   "end": 58.68
+  },
+  {
+   "text": "of",
+   "start": 58.796,
+   "end": 58.843
+  },
+  {
+   "text": "the",
+   "start": 58.866,
+   "end": 58.936
+  },
+  {
+   "text": "time",
+   "start": 58.982,
+   "end": 59.214
+  },
+  {
+   "text": "by",
+   "start": 59.249,
+   "end": 59.354
+  },
+  {
+   "text": "chance.",
+   "start": 59.423,
+   "end": 60.979
+  },
+  {
+   "text": "That's",
+   "start": 61.479,
+   "end": 61.781
+  },
+  {
+   "text": "rare",
+   "start": 61.839,
+   "end": 61.99
+  },
+  {
+   "text": "enough",
+   "start": 62.025,
+   "end": 62.245
+  },
+  {
+   "text": "that",
+   "start": 62.28,
+   "end": 62.396
+  },
+  {
+   "text": "Monty",
+   "start": 62.466,
+   "end": 62.791
+  },
+  {
+   "text": "believes",
+   "start": 62.849,
+   "end": 63.174
+  },
+  {
+   "text": "the",
+   "start": 63.209,
+   "end": 63.279
+  },
+  {
+   "text": "new",
+   "start": 63.337,
+   "end": 63.464
+  },
+  {
+   "text": "scent",
+   "start": 63.534,
+   "end": 63.778
+  },
+  {
+   "text": "really",
+   "start": 63.859,
+   "end": 64.126
+  },
+  {
+   "text": "does",
+   "start": 64.196,
+   "end": 64.358
+  },
+  {
+   "text": "sell",
+   "start": 64.405,
+   "end": 64.59
+  },
+  {
+   "text": "better.",
+   "start": 64.649,
+   "end": 65.032
+  },
+  {
+   "text": "That's",
+   "start": 65.844,
+   "end": 66.1
+  },
+  {
+   "text": "a",
+   "start": 66.135,
+   "end": 66.158
+  },
+  {
+   "text": "hypothesis",
+   "start": 66.216,
+   "end": 66.831
+  },
+  {
+   "text": "test.",
+   "start": 66.889,
+   "end": 67.388
+  },
+  {
+   "text": "Assume",
+   "start": 67.83,
+   "end": 68.213
+  },
+  {
+   "text": "nothing's",
+   "start": 68.248,
+   "end": 68.596
+  },
+  {
+   "text": "going",
+   "start": 68.642,
+   "end": 68.84
+  },
+  {
+   "text": "on,",
+   "start": 68.909,
+   "end": 69.084
+  },
+  {
+   "text": "and",
+   "start": 69.107,
+   "end": 69.188
+  },
+  {
+   "text": "see",
+   "start": 69.258,
+   "end": 69.385
+  },
+  {
+   "text": "how",
+   "start": 69.42,
+   "end": 69.513
+  },
+  {
+   "text": "surprising",
+   "start": 69.571,
+   "end": 70.094
+  },
+  {
+   "text": "your",
+   "start": 70.14,
+   "end": 70.245
+  },
+  {
+   "text": "result",
+   "start": 70.279,
+   "end": 70.57
+  },
+  {
+   "text": "would",
+   "start": 70.593,
+   "end": 70.744
+  },
+  {
+   "text": "be.",
+   "start": 70.779,
+   "end": 71.185
+  }
+ ]
+}

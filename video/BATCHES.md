@@ -26,11 +26,11 @@ caption band. Already used businesses: ice cream van, plant shop, coffee subscri
 | 8 | 2 | knn | a wine subscription | Recommend a wine from the 5 most similar customers | done |
 | 9 | 2 | k-means | a florist | Group customers into 3 types by spend and visits | done |
 | 10 | 2 | gradient-boosting | a house-cleaning service | Predict job length; each small tree fixes the last one's mistakes | done |
-| 11 | 3 | precision-recall | a farm shop | A camera flags bruised apples on the conveyor: how many flags are right, how many bruises caught | todo |
-| 12 | 3 | roc-auc | a gym | Predicting cancellations; sliding the threshold traces a curve | todo |
-| 13 | 3 | hypothesis-tests | a candle shop | Does the new scent really sell more, or was it luck? Shuffle the labels | todo |
-| 14 | 3 | ab-testing | a sock subscription site | Two checkout buttons, a fair split, and when to stop | todo |
-| 15 | 3 | data-leakage | a car-repair garage | A no-show model that secretly used "cancellation fee charged" | todo |
+| 11 | 3 | precision-recall | a farm shop | A camera flags bruised apples on the conveyor: how many flags are right, how many bruises caught | done |
+| 12 | 3 | roc-auc | a gym | Predicting cancellations; sliding the threshold traces a curve | done |
+| 13 | 3 | hypothesis-tests | a candle shop | Does the new scent really sell more, or was it luck? Shuffle the labels | done |
+| 14 | 3 | ab-testing | a sock subscription site | Two checkout buttons, a fair split, and when to stop | done |
+| 15 | 3 | data-leakage | a car-repair garage | A no-show model that secretly used "cancellation fee charged" | done |
 | 16 | 4 | mlp | a craft brewery | Layers of simple neurons judge a batch from sensor readings | todo |
 | 17 | 4 | embeddings | a meal-kit company | Dishes placed on a flavour map; nearby means similar | todo |
 | 18 | 4 | transformers | a furniture shop's support desk | Attention works out that "it" means the sofa | todo |

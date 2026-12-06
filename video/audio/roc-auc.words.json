@@ -1,0 +1,983 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 68.858776,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The scores",
+   "start": 12.853
+  },
+  {
+   "title": "3 · A threshold",
+   "start": 24.081
+  },
+  {
+   "title": "4 · The curve",
+   "start": 36.98
+  },
+  {
+   "title": "5 · The area",
+   "start": 48.44
+  },
+  {
+   "title": "6 · What it means",
+   "start": 60.921
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.186
+  },
+  {
+   "text": "do",
+   "start": 0.221,
+   "end": 0.279
+  },
+  {
+   "text": "you",
+   "start": 0.325,
+   "end": 0.395
+  },
+  {
+   "text": "judge",
+   "start": 0.464,
+   "end": 0.673
+  },
+  {
+   "text": "a",
+   "start": 0.697,
+   "end": 0.72
+  },
+  {
+   "text": "model",
+   "start": 0.778,
+   "end": 1.033
+  },
+  {
+   "text": "that",
+   "start": 1.08,
+   "end": 1.207
+  },
+  {
+   "text": "gives",
+   "start": 1.254,
+   "end": 1.474
+  },
+  {
+   "text": "scores,",
+   "start": 1.509,
+   "end": 2.043
+  },
+  {
+   "text": "not",
+   "start": 2.09,
+   "end": 2.264
+  },
+  {
+   "text": "answers?",
+   "start": 2.322,
+   "end": 2.961
+  },
+  {
+   "text": "Monty's",
+   "start": 3.913,
+   "end": 4.307
+  },
+  {
+   "text": "helping",
+   "start": 4.354,
+   "end": 4.621
+  },
+  {
+   "text": "a",
+   "start": 4.667,
+   "end": 4.69
+  },
+  {
+   "text": "gym",
+   "start": 4.748,
+   "end": 4.911
+  },
+  {
+   "text": "predict",
+   "start": 4.969,
+   "end": 5.294
+  },
+  {
+   "text": "which",
+   "start": 5.352,
+   "end": 5.561
+  },
+  {
+   "text": "members",
+   "start": 5.619,
+   "end": 5.921
+  },
+  {
+   "text": "will",
+   "start": 5.956,
+   "end": 6.095
+  },
+  {
+   "text": "cancel.",
+   "start": 6.142,
+   "end": 6.78
+  },
+  {
+   "text": "The",
+   "start": 7.593,
+   "end": 7.709
+  },
+  {
+   "text": "model",
+   "start": 7.767,
+   "end": 7.999
+  },
+  {
+   "text": "gives",
+   "start": 8.057,
+   "end": 8.243
+  },
+  {
+   "text": "every",
+   "start": 8.324,
+   "end": 8.615
+  },
+  {
+   "text": "member",
+   "start": 8.673,
+   "end": 8.951
+  },
+  {
+   "text": "a",
+   "start": 9.021,
+   "end": 9.056
+  },
+  {
+   "text": "risk",
+   "start": 9.125,
+   "end": 9.358
+  },
+  {
+   "text": "score,",
+   "start": 9.416,
+   "end": 9.834
+  },
+  {
+   "text": "from",
+   "start": 9.868,
+   "end": 10.031
+  },
+  {
+   "text": "zero",
+   "start": 10.124,
+   "end": 10.484
+  },
+  {
+   "text": "to",
+   "start": 10.565,
+   "end": 10.658
+  },
+  {
+   "text": "one.",
+   "start": 10.774,
+   "end": 12.353
+  },
+  {
+   "text": "Line",
+   "start": 12.853,
+   "end": 13.132
+  },
+  {
+   "text": "up",
+   "start": 13.155,
+   "end": 13.259
+  },
+  {
+   "text": "20",
+   "start": 13.329,
+   "end": 13.573
+  },
+  {
+   "text": "members",
+   "start": 13.631,
+   "end": 13.898
+  },
+  {
+   "text": "by",
+   "start": 13.944,
+   "end": 14.037
+  },
+  {
+   "text": "their",
+   "start": 14.084,
+   "end": 14.223
+  },
+  {
+   "text": "score.",
+   "start": 14.258,
+   "end": 14.757
+  },
+  {
+   "text": "The",
+   "start": 15.57,
+   "end": 15.686
+  },
+  {
+   "text": "ones",
+   "start": 15.755,
+   "end": 15.906
+  },
+  {
+   "text": "who",
+   "start": 15.93,
+   "end": 16.023
+  },
+  {
+   "text": "really",
+   "start": 16.092,
+   "end": 16.301
+  },
+  {
+   "text": "cancelled",
+   "start": 16.359,
+   "end": 16.812
+  },
+  {
+   "text": "are",
+   "start": 16.87,
+   "end": 16.975
+  },
+  {
+   "text": "mostly",
+   "start": 17.009,
+   "end": 17.311
+  },
+  {
+   "text": "near",
+   "start": 17.358,
+   "end": 17.497
+  },
+  {
+   "text": "the",
+   "start": 17.532,
+   "end": 17.601
+  },
+  {
+   "text": "top.",
+   "start": 17.648,
+   "end": 18.112
+  },
+  {
+   "text": "The",
+   "start": 18.716,
+   "end": 18.832
+  },
+  {
+   "text": "ones",
+   "start": 18.902,
+   "end": 19.041
+  },
+  {
+   "text": "who",
+   "start": 19.064,
+   "end": 19.169
+  },
+  {
+   "text": "stayed",
+   "start": 19.227,
+   "end": 19.506
+  },
+  {
+   "text": "are",
+   "start": 19.529,
+   "end": 19.622
+  },
+  {
+   "text": "mostly",
+   "start": 19.656,
+   "end": 19.958
+  },
+  {
+   "text": "near",
+   "start": 20.005,
+   "end": 20.121
+  },
+  {
+   "text": "the",
+   "start": 20.167,
+   "end": 20.237
+  },
+  {
+   "text": "bottom.",
+   "start": 20.272,
+   "end": 20.759
+  },
+  {
+   "text": "But",
+   "start": 21.572,
+   "end": 21.723
+  },
+  {
+   "text": "they",
+   "start": 21.758,
+   "end": 21.886
+  },
+  {
+   "text": "overlap.",
+   "start": 21.944,
+   "end": 23.581
+  },
+  {
+   "text": "To",
+   "start": 24.081,
+   "end": 24.255
+  },
+  {
+   "text": "act,",
+   "start": 24.348,
+   "end": 24.673
+  },
+  {
+   "text": "you",
+   "start": 24.708,
+   "end": 24.789
+  },
+  {
+   "text": "pick",
+   "start": 24.859,
+   "end": 25.01
+  },
+  {
+   "text": "a",
+   "start": 25.056,
+   "end": 25.079
+  },
+  {
+   "text": "threshold.",
+   "start": 25.138,
+   "end": 25.788
+  },
+  {
+   "text": "Everyone",
+   "start": 26.229,
+   "end": 26.624
+  },
+  {
+   "text": "above",
+   "start": 26.647,
+   "end": 26.914
+  },
+  {
+   "text": "it",
+   "start": 26.949,
+   "end": 27.007
+  },
+  {
+   "text": "gets",
+   "start": 27.053,
+   "end": 27.216
+  },
+  {
+   "text": "a",
+   "start": 27.251,
+   "end": 27.274
+  },
+  {
+   "text": "call.",
+   "start": 27.32,
+   "end": 27.796
+  },
+  {
+   "text": "Set",
+   "start": 28.237,
+   "end": 28.435
+  },
+  {
+   "text": "it",
+   "start": 28.481,
+   "end": 28.551
+  },
+  {
+   "text": "high,",
+   "start": 28.597,
+   "end": 28.934
+  },
+  {
+   "text": "and",
+   "start": 28.969,
+   "end": 29.108
+  },
+  {
+   "text": "you",
+   "start": 29.155,
+   "end": 29.236
+  },
+  {
+   "text": "call",
+   "start": 29.305,
+   "end": 29.514
+  },
+  {
+   "text": "only",
+   "start": 29.584,
+   "end": 29.781
+  },
+  {
+   "text": "a",
+   "start": 29.84,
+   "end": 29.863
+  },
+  {
+   "text": "few,",
+   "start": 29.932,
+   "end": 30.223
+  },
+  {
+   "text": "but",
+   "start": 30.258,
+   "end": 30.362
+  },
+  {
+   "text": "you",
+   "start": 30.397,
+   "end": 30.478
+  },
+  {
+   "text": "miss",
+   "start": 30.536,
+   "end": 30.71
+  },
+  {
+   "text": "lots",
+   "start": 30.826,
+   "end": 31.117
+  },
+  {
+   "text": "of",
+   "start": 31.151,
+   "end": 31.198
+  },
+  {
+   "text": "leavers.",
+   "start": 31.256,
+   "end": 31.813
+  },
+  {
+   "text": "Set",
+   "start": 32.254,
+   "end": 32.452
+  },
+  {
+   "text": "it",
+   "start": 32.498,
+   "end": 32.568
+  },
+  {
+   "text": "low,",
+   "start": 32.626,
+   "end": 32.905
+  },
+  {
+   "text": "and",
+   "start": 32.928,
+   "end": 32.997
+  },
+  {
+   "text": "you",
+   "start": 33.044,
+   "end": 33.114
+  },
+  {
+   "text": "catch",
+   "start": 33.172,
+   "end": 33.404
+  },
+  {
+   "text": "them",
+   "start": 33.45,
+   "end": 33.566
+  },
+  {
+   "text": "all,",
+   "start": 33.624,
+   "end": 33.891
+  },
+  {
+   "text": "but",
+   "start": 33.915,
+   "end": 34.042
+  },
+  {
+   "text": "you",
+   "start": 34.077,
+   "end": 34.147
+  },
+  {
+   "text": "call",
+   "start": 34.217,
+   "end": 34.402
+  },
+  {
+   "text": "loads",
+   "start": 34.518,
+   "end": 34.809
+  },
+  {
+   "text": "of",
+   "start": 34.843,
+   "end": 34.89
+  },
+  {
+   "text": "happy",
+   "start": 34.948,
+   "end": 35.18
+  },
+  {
+   "text": "members",
+   "start": 35.238,
+   "end": 35.528
+  },
+  {
+   "text": "too.",
+   "start": 35.575,
+   "end": 36.48
+  },
+  {
+   "text": "Now",
+   "start": 36.98,
+   "end": 37.166
+  },
+  {
+   "text": "try",
+   "start": 37.224,
+   "end": 37.41
+  },
+  {
+   "text": "every",
+   "start": 37.468,
+   "end": 37.63
+  },
+  {
+   "text": "threshold.",
+   "start": 37.665,
+   "end": 38.35
+  },
+  {
+   "text": "For",
+   "start": 38.733,
+   "end": 38.872
+  },
+  {
+   "text": "each",
+   "start": 38.942,
+   "end": 39.128
+  },
+  {
+   "text": "one,",
+   "start": 39.198,
+   "end": 39.581
+  },
+  {
+   "text": "plot",
+   "start": 39.755,
+   "end": 40.033
+  },
+  {
+   "text": "the",
+   "start": 40.08,
+   "end": 40.15
+  },
+  {
+   "text": "share",
+   "start": 40.196,
+   "end": 40.428
+  },
+  {
+   "text": "of",
+   "start": 40.463,
+   "end": 40.521
+  },
+  {
+   "text": "leavers",
+   "start": 40.614,
+   "end": 40.939
+  },
+  {
+   "text": "you",
+   "start": 40.985,
+   "end": 41.067
+  },
+  {
+   "text": "caught,",
+   "start": 41.125,
+   "end": 41.554
+  },
+  {
+   "text": "against",
+   "start": 41.798,
+   "end": 42.158
+  },
+  {
+   "text": "the",
+   "start": 42.193,
+   "end": 42.263
+  },
+  {
+   "text": "share",
+   "start": 42.309,
+   "end": 42.541
+  },
+  {
+   "text": "of",
+   "start": 42.576,
+   "end": 42.634
+  },
+  {
+   "text": "stayers",
+   "start": 42.692,
+   "end": 43.052
+  },
+  {
+   "text": "you",
+   "start": 43.087,
+   "end": 43.168
+  },
+  {
+   "text": "bothered.",
+   "start": 43.226,
+   "end": 43.725
+  },
+  {
+   "text": "Join",
+   "start": 44.538,
+   "end": 44.794
+  },
+  {
+   "text": "the",
+   "start": 44.852,
+   "end": 44.921
+  },
+  {
+   "text": "dots,",
+   "start": 44.968,
+   "end": 45.374
+  },
+  {
+   "text": "and",
+   "start": 45.397,
+   "end": 45.502
+  },
+  {
+   "text": "you",
+   "start": 45.56,
+   "end": 45.629
+  },
+  {
+   "text": "get",
+   "start": 45.699,
+   "end": 45.815
+  },
+  {
+   "text": "the",
+   "start": 45.85,
+   "end": 45.931
+  },
+  {
+   "text": "ROC",
+   "start": 46.001,
+   "end": 46.465
+  },
+  {
+   "text": "curve.",
+   "start": 46.639,
+   "end": 47.94
+  },
+  {
+   "text": "A",
+   "start": 48.44,
+   "end": 48.556
+  },
+  {
+   "text": "perfect",
+   "start": 48.672,
+   "end": 49.079
+  },
+  {
+   "text": "model",
+   "start": 49.137,
+   "end": 49.427
+  },
+  {
+   "text": "hugs",
+   "start": 49.497,
+   "end": 49.74
+  },
+  {
+   "text": "the",
+   "start": 49.787,
+   "end": 49.856
+  },
+  {
+   "text": "top",
+   "start": 49.903,
+   "end": 50.123
+  },
+  {
+   "text": "left",
+   "start": 50.193,
+   "end": 50.367
+  },
+  {
+   "text": "corner.",
+   "start": 50.425,
+   "end": 50.89
+  },
+  {
+   "text": "A",
+   "start": 51.168,
+   "end": 51.25
+  },
+  {
+   "text": "coin",
+   "start": 51.366,
+   "end": 51.621
+  },
+  {
+   "text": "flip",
+   "start": 51.679,
+   "end": 51.911
+  },
+  {
+   "text": "follows",
+   "start": 51.981,
+   "end": 52.295
+  },
+  {
+   "text": "the",
+   "start": 52.341,
+   "end": 52.411
+  },
+  {
+   "text": "diagonal.",
+   "start": 52.445,
+   "end": 53.119
+  },
+  {
+   "text": "The",
+   "start": 53.502,
+   "end": 53.618
+  },
+  {
+   "text": "area",
+   "start": 53.688,
+   "end": 54.001
+  },
+  {
+   "text": "under",
+   "start": 54.082,
+   "end": 54.268
+  },
+  {
+   "text": "the",
+   "start": 54.315,
+   "end": 54.384
+  },
+  {
+   "text": "curve,",
+   "start": 54.431,
+   "end": 54.825
+  },
+  {
+   "text": "called",
+   "start": 54.86,
+   "end": 55.116
+  },
+  {
+   "text": "AUC,",
+   "start": 55.209,
+   "end": 56.184
+  },
+  {
+   "text": "sums",
+   "start": 56.509,
+   "end": 56.788
+  },
+  {
+   "text": "it",
+   "start": 56.822,
+   "end": 56.88
+  },
+  {
+   "text": "up",
+   "start": 56.927,
+   "end": 57.008
+  },
+  {
+   "text": "in",
+   "start": 57.055,
+   "end": 57.124
+  },
+  {
+   "text": "one",
+   "start": 57.206,
+   "end": 57.391
+  },
+  {
+   "text": "number.",
+   "start": 57.426,
+   "end": 57.891
+  },
+  {
+   "text": "Here",
+   "start": 58.332,
+   "end": 58.564
+  },
+  {
+   "text": "it's",
+   "start": 58.61,
+   "end": 58.738
+  },
+  {
+   "text": "0.85.",
+   "start": 58.831,
+   "end": 60.421
+  },
+  {
+   "text": "And",
+   "start": 60.921,
+   "end": 61.107
+  },
+  {
+   "text": "it",
+   "start": 61.165,
+   "end": 61.223
+  },
+  {
+   "text": "has",
+   "start": 61.269,
+   "end": 61.397
+  },
+  {
+   "text": "a",
+   "start": 61.443,
+   "end": 61.467
+  },
+  {
+   "text": "neat",
+   "start": 61.536,
+   "end": 61.699
+  },
+  {
+   "text": "meaning.",
+   "start": 61.769,
+   "end": 62.186
+  },
+  {
+   "text": "Pick",
+   "start": 62.512,
+   "end": 62.755
+  },
+  {
+   "text": "one",
+   "start": 62.837,
+   "end": 63.022
+  },
+  {
+   "text": "leaver",
+   "start": 63.057,
+   "end": 63.336
+  },
+  {
+   "text": "and",
+   "start": 63.417,
+   "end": 63.51
+  },
+  {
+   "text": "one",
+   "start": 63.591,
+   "end": 63.765
+  },
+  {
+   "text": "stayer",
+   "start": 63.8,
+   "end": 64.079
+  },
+  {
+   "text": "at",
+   "start": 64.125,
+   "end": 64.183
+  },
+  {
+   "text": "random.",
+   "start": 64.23,
+   "end": 64.717
+  },
+  {
+   "text": "85%",
+   "start": 65.53,
+   "end": 66.238
+  },
+  {
+   "text": "of",
+   "start": 66.308,
+   "end": 66.354
+  },
+  {
+   "text": "the",
+   "start": 66.389,
+   "end": 66.459
+  },
+  {
+   "text": "time,",
+   "start": 66.494,
+   "end": 66.784
+  },
+  {
+   "text": "the",
+   "start": 66.807,
+   "end": 66.877
+  },
+  {
+   "text": "model",
+   "start": 66.923,
+   "end": 67.167
+  },
+  {
+   "text": "gives",
+   "start": 67.225,
+   "end": 67.399
+  },
+  {
+   "text": "the",
+   "start": 67.434,
+   "end": 67.504
+  },
+  {
+   "text": "leaver",
+   "start": 67.55,
+   "end": 67.782
+  },
+  {
+   "text": "the",
+   "start": 67.829,
+   "end": 67.899
+  },
+  {
+   "text": "higher",
+   "start": 67.945,
+   "end": 68.189
+  },
+  {
+   "text": "score.",
+   "start": 68.235,
+   "end": 68.816
+  }
+ ]
+}

@@ -1,0 +1,783 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 62.458776,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Too good",
+   "start": 10.299
+  },
+  {
+   "title": "3 · The clue",
+   "start": 18.508
+  },
+  {
+   "title": "4 · The leak",
+   "start": 29.085
+  },
+  {
+   "title": "5 · Real life",
+   "start": 39.895
+  },
+  {
+   "title": "6 · The fix",
+   "start": 48.801
+  }
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "start": 0,
+   "end": 0.209
+  },
+  {
+   "text": "do",
+   "start": 0.255,
+   "end": 0.337
+  },
+  {
+   "text": "some",
+   "start": 0.43,
+   "end": 0.639
+  },
+  {
+   "text": "models",
+   "start": 0.673,
+   "end": 0.975
+  },
+  {
+   "text": "look",
+   "start": 1.01,
+   "end": 1.161
+  },
+  {
+   "text": "brilliant,",
+   "start": 1.207,
+   "end": 1.695
+  },
+  {
+   "text": "then",
+   "start": 1.718,
+   "end": 1.869
+  },
+  {
+   "text": "fail",
+   "start": 1.985,
+   "end": 2.264
+  },
+  {
+   "text": "completely",
+   "start": 2.334,
+   "end": 2.833
+  },
+  {
+   "text": "in",
+   "start": 2.879,
+   "end": 2.937
+  },
+  {
+   "text": "real",
+   "start": 2.995,
+   "end": 3.17
+  },
+  {
+   "text": "life?",
+   "start": 3.228,
+   "end": 3.692
+  },
+  {
+   "text": "Monty's",
+   "start": 4.644,
+   "end": 5.039
+  },
+  {
+   "text": "helping",
+   "start": 5.074,
+   "end": 5.317
+  },
+  {
+   "text": "a",
+   "start": 5.364,
+   "end": 5.387
+  },
+  {
+   "text": "car",
+   "start": 5.445,
+   "end": 5.631
+  },
+  {
+   "text": "repair",
+   "start": 5.7,
+   "end": 5.968
+  },
+  {
+   "text": "garage",
+   "start": 6.037,
+   "end": 6.397
+  },
+  {
+   "text": "predict",
+   "start": 6.444,
+   "end": 6.734
+  },
+  {
+   "text": "which",
+   "start": 6.78,
+   "end": 6.954
+  },
+  {
+   "text": "customers",
+   "start": 7.012,
+   "end": 7.477
+  },
+  {
+   "text": "won't",
+   "start": 7.535,
+   "end": 7.744
+  },
+  {
+   "text": "turn",
+   "start": 7.779,
+   "end": 7.953
+  },
+  {
+   "text": "up",
+   "start": 7.999,
+   "end": 8.069
+  },
+  {
+   "text": "for",
+   "start": 8.115,
+   "end": 8.208
+  },
+  {
+   "text": "their",
+   "start": 8.243,
+   "end": 8.382
+  },
+  {
+   "text": "booking.",
+   "start": 8.417,
+   "end": 9.799
+  },
+  {
+   "text": "He",
+   "start": 10.299,
+   "end": 10.462
+  },
+  {
+   "text": "trains",
+   "start": 10.508,
+   "end": 10.752
+  },
+  {
+   "text": "a",
+   "start": 10.787,
+   "end": 10.81
+  },
+  {
+   "text": "model",
+   "start": 10.868,
+   "end": 11.135
+  },
+  {
+   "text": "on",
+   "start": 11.205,
+   "end": 11.274
+  },
+  {
+   "text": "last",
+   "start": 11.344,
+   "end": 11.576
+  },
+  {
+   "text": "year's",
+   "start": 11.611,
+   "end": 11.808
+  },
+  {
+   "text": "bookings.",
+   "start": 11.855,
+   "end": 12.319
+  },
+  {
+   "text": "It's",
+   "start": 12.342,
+   "end": 12.493
+  },
+  {
+   "text": "99%",
+   "start": 12.586,
+   "end": 13.457
+  },
+  {
+   "text": "accurate.",
+   "start": 13.573,
+   "end": 14.107
+  },
+  {
+   "text": "Almost",
+   "start": 14.804,
+   "end": 15.21
+  },
+  {
+   "text": "perfect.",
+   "start": 15.28,
+   "end": 15.872
+  },
+  {
+   "text": "Suspiciously",
+   "start": 16.255,
+   "end": 17.044
+  },
+  {
+   "text": "perfect.",
+   "start": 17.114,
+   "end": 18.008
+  },
+  {
+   "text": "So",
+   "start": 18.508,
+   "end": 18.671
+  },
+  {
+   "text": "Monty",
+   "start": 18.74,
+   "end": 19.007
+  },
+  {
+   "text": "checks",
+   "start": 19.054,
+   "end": 19.297
+  },
+  {
+   "text": "which",
+   "start": 19.344,
+   "end": 19.518
+  },
+  {
+   "text": "column",
+   "start": 19.576,
+   "end": 19.866
+  },
+  {
+   "text": "the",
+   "start": 19.89,
+   "end": 19.959
+  },
+  {
+   "text": "model",
+   "start": 20.006,
+   "end": 20.249
+  },
+  {
+   "text": "relies",
+   "start": 20.308,
+   "end": 20.633
+  },
+  {
+   "text": "on",
+   "start": 20.691,
+   "end": 20.784
+  },
+  {
+   "text": "most.",
+   "start": 20.842,
+   "end": 21.364
+  },
+  {
+   "text": "It's",
+   "start": 21.805,
+   "end": 22.003
+  },
+  {
+   "text": "cancellation",
+   "start": 22.049,
+   "end": 22.676
+  },
+  {
+   "text": "fee",
+   "start": 22.746,
+   "end": 22.92
+  },
+  {
+   "text": "charged.",
+   "start": 22.955,
+   "end": 23.512
+  },
+  {
+   "text": "And",
+   "start": 23.837,
+   "end": 23.976
+  },
+  {
+   "text": "that's",
+   "start": 24.023,
+   "end": 24.22
+  },
+  {
+   "text": "the",
+   "start": 24.255,
+   "end": 24.325
+  },
+  {
+   "text": "problem.",
+   "start": 24.359,
+   "end": 24.917
+  },
+  {
+   "text": "The",
+   "start": 25.3,
+   "end": 25.416
+  },
+  {
+   "text": "fee",
+   "start": 25.474,
+   "end": 25.613
+  },
+  {
+   "text": "is",
+   "start": 25.648,
+   "end": 25.729
+  },
+  {
+   "text": "only",
+   "start": 25.776,
+   "end": 25.938
+  },
+  {
+   "text": "charged",
+   "start": 25.996,
+   "end": 26.356
+  },
+  {
+   "text": "after",
+   "start": 26.391,
+   "end": 26.589
+  },
+  {
+   "text": "someone",
+   "start": 26.635,
+   "end": 26.925
+  },
+  {
+   "text": "doesn't",
+   "start": 26.96,
+   "end": 27.239
+  },
+  {
+   "text": "turn",
+   "start": 27.262,
+   "end": 27.471
+  },
+  {
+   "text": "up.",
+   "start": 27.541,
+   "end": 28.585
+  },
+  {
+   "text": "The",
+   "start": 29.085,
+   "end": 29.224
+  },
+  {
+   "text": "model",
+   "start": 29.271,
+   "end": 29.503
+  },
+  {
+   "text": "was",
+   "start": 29.549,
+   "end": 29.654
+  },
+  {
+   "text": "peeking",
+   "start": 29.735,
+   "end": 30.049
+  },
+  {
+   "text": "at",
+   "start": 30.083,
+   "end": 30.142
+  },
+  {
+   "text": "the",
+   "start": 30.188,
+   "end": 30.258
+  },
+  {
+   "text": "answer.",
+   "start": 30.327,
+   "end": 30.873
+  },
+  {
+   "text": "That",
+   "start": 31.686,
+   "end": 31.895
+  },
+  {
+   "text": "column",
+   "start": 31.964,
+   "end": 32.278
+  },
+  {
+   "text": "leaks",
+   "start": 32.313,
+   "end": 32.533
+  },
+  {
+   "text": "information",
+   "start": 32.568,
+   "end": 33.09
+  },
+  {
+   "text": "from",
+   "start": 33.137,
+   "end": 33.265
+  },
+  {
+   "text": "the",
+   "start": 33.299,
+   "end": 33.369
+  },
+  {
+   "text": "future,",
+   "start": 33.416,
+   "end": 34.042
+  },
+  {
+   "text": "something",
+   "start": 34.368,
+   "end": 34.681
+  },
+  {
+   "text": "you'd",
+   "start": 34.716,
+   "end": 34.867
+  },
+  {
+   "text": "never",
+   "start": 34.936,
+   "end": 35.157
+  },
+  {
+   "text": "know",
+   "start": 35.203,
+   "end": 35.343
+  },
+  {
+   "text": "at",
+   "start": 35.389,
+   "end": 35.447
+  },
+  {
+   "text": "the",
+   "start": 35.482,
+   "end": 35.552
+  },
+  {
+   "text": "time",
+   "start": 35.587,
+   "end": 35.749
+  },
+  {
+   "text": "of",
+   "start": 35.784,
+   "end": 35.83
+  },
+  {
+   "text": "the",
+   "start": 35.854,
+   "end": 35.923
+  },
+  {
+   "text": "booking.",
+   "start": 35.958,
+   "end": 36.492
+  },
+  {
+   "text": "That's",
+   "start": 36.933,
+   "end": 37.258
+  },
+  {
+   "text": "data",
+   "start": 37.583,
+   "end": 37.874
+  },
+  {
+   "text": "leakage.",
+   "start": 37.932,
+   "end": 39.395
+  },
+  {
+   "text": "On",
+   "start": 39.895,
+   "end": 40.116
+  },
+  {
+   "text": "new",
+   "start": 40.174,
+   "end": 40.301
+  },
+  {
+   "text": "bookings,",
+   "start": 40.359,
+   "end": 40.801
+  },
+  {
+   "text": "the",
+   "start": 40.824,
+   "end": 40.905
+  },
+  {
+   "text": "fee",
+   "start": 40.975,
+   "end": 41.219
+  },
+  {
+   "text": "hasn't",
+   "start": 41.277,
+   "end": 41.532
+  },
+  {
+   "text": "been",
+   "start": 41.567,
+   "end": 41.706
+  },
+  {
+   "text": "charged",
+   "start": 41.753,
+   "end": 42.113
+  },
+  {
+   "text": "yet.",
+   "start": 42.159,
+   "end": 42.542
+  },
+  {
+   "text": "So",
+   "start": 42.867,
+   "end": 42.995
+  },
+  {
+   "text": "the",
+   "start": 43.041,
+   "end": 43.111
+  },
+  {
+   "text": "model",
+   "start": 43.169,
+   "end": 43.39
+  },
+  {
+   "text": "has",
+   "start": 43.436,
+   "end": 43.541
+  },
+  {
+   "text": "nothing",
+   "start": 43.622,
+   "end": 43.924
+  },
+  {
+   "text": "to",
+   "start": 43.97,
+   "end": 44.017
+  },
+  {
+   "text": "go",
+   "start": 44.075,
+   "end": 44.191
+  },
+  {
+   "text": "on,",
+   "start": 44.284,
+   "end": 44.597
+  },
+  {
+   "text": "and",
+   "start": 44.806,
+   "end": 44.945
+  },
+  {
+   "text": "its",
+   "start": 45.003,
+   "end": 45.119
+  },
+  {
+   "text": "accuracy",
+   "start": 45.178,
+   "end": 45.723
+  },
+  {
+   "text": "collapses",
+   "start": 45.781,
+   "end": 46.315
+  },
+  {
+   "text": "to",
+   "start": 46.362,
+   "end": 46.431
+  },
+  {
+   "text": "60%.",
+   "start": 46.513,
+   "end": 48.301
+  },
+  {
+   "text": "The",
+   "start": 48.801,
+   "end": 48.964
+  },
+  {
+   "text": "fix",
+   "start": 49.022,
+   "end": 49.207
+  },
+  {
+   "text": "is",
+   "start": 49.265,
+   "end": 49.335
+  },
+  {
+   "text": "simple.",
+   "start": 49.37,
+   "end": 49.858
+  },
+  {
+   "text": "Only",
+   "start": 50.241,
+   "end": 50.566
+  },
+  {
+   "text": "use",
+   "start": 50.647,
+   "end": 50.833
+  },
+  {
+   "text": "what",
+   "start": 50.856,
+   "end": 50.96
+  },
+  {
+   "text": "you'd",
+   "start": 50.995,
+   "end": 51.135
+  },
+  {
+   "text": "know",
+   "start": 51.169,
+   "end": 51.309
+  },
+  {
+   "text": "at",
+   "start": 51.355,
+   "end": 51.413
+  },
+  {
+   "text": "the",
+   "start": 51.448,
+   "end": 51.518
+  },
+  {
+   "text": "moment",
+   "start": 51.587,
+   "end": 51.843
+  },
+  {
+   "text": "you",
+   "start": 51.878,
+   "end": 51.959
+  },
+  {
+   "text": "make",
+   "start": 52.017,
+   "end": 52.156
+  },
+  {
+   "text": "the",
+   "start": 52.18,
+   "end": 52.249
+  },
+  {
+   "text": "prediction.",
+   "start": 52.284,
+   "end": 52.946
+  },
+  {
+   "text": "Booking",
+   "start": 53.758,
+   "end": 54.095
+  },
+  {
+   "text": "time,",
+   "start": 54.153,
+   "end": 54.618
+  },
+  {
+   "text": "past",
+   "start": 54.734,
+   "end": 55.047
+  },
+  {
+   "text": "no-shows,",
+   "start": 55.117,
+   "end": 55.825
+  },
+  {
+   "text": "reminder",
+   "start": 55.941,
+   "end": 56.371
+  },
+  {
+   "text": "sent.",
+   "start": 56.429,
+   "end": 56.916
+  },
+  {
+   "text": "Monty",
+   "start": 57.729,
+   "end": 58.054
+  },
+  {
+   "text": "retrains,",
+   "start": 58.135,
+   "end": 58.739
+  },
+  {
+   "text": "and",
+   "start": 58.762,
+   "end": 58.832
+  },
+  {
+   "text": "gets",
+   "start": 58.878,
+   "end": 59.064
+  },
+  {
+   "text": "78%.",
+   "start": 59.145,
+   "end": 60.237
+  },
+  {
+   "text": "Lower,",
+   "start": 60.933,
+   "end": 61.398
+  },
+  {
+   "text": "but",
+   "start": 61.479,
+   "end": 61.665
+  },
+  {
+   "text": "real.",
+   "start": 61.735,
+   "end": 62.408
+  }
+ ]
+}
