@@ -163,7 +163,7 @@ export default function Welcome() {
           {slide(
           '1 OF 4 · HOW IT WORKS',
           'Six steps to really understand',
-          'Every concept, from the average to AI models, follows the same steps. Go as deep as you like.',
+          'Every concept, from the average to AI models, follows the same steps: a short video, the idea unpacked, then hands-on practice. Go as deep as you like.',
           <Ladder active={page === 0} still={st.reduceMotion} />,
           true,
         )}
@@ -203,11 +203,11 @@ export default function Welcome() {
             value={st.startAt}
             onChange={(startAt) => updateSettings({ startAt })}
             options={[
-              { value: 'see', label: 'Unpack it' },
+              { value: 'see', label: 'The beginning' },
               { value: 'try', label: 'Try it' },
             ]}
           />
-          <Muted>"Try it" skips straight to the worked example, if you prefer learning by doing.</Muted>
+          <Muted>The beginning means Watch it (where there's a video), then Unpack it. "Try it" skips straight to the worked example, if you prefer learning by doing.</Muted>
           <Label>daily reminder</Label>
           <Segmented
             label="Daily reminder"

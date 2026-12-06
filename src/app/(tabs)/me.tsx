@@ -154,11 +154,11 @@ export default function Me() {
             value={st.startAt}
             onChange={(startAt) => updateSettings({ startAt })}
             options={[
-              { value: 'see', label: 'Unpack it' },
+              { value: 'see', label: 'The beginning' },
               { value: 'try', label: 'Try it' },
             ]}
           />
-          <Muted style={{ fontSize: 12 }}>Try it skips straight to the worked example, for topics you half-know from work.</Muted>
+          <Muted style={{ fontSize: 12 }}>The beginning is Watch it (where there's a video), then Unpack it. Try it skips straight to the worked example, for topics you half-know from work.</Muted>
         </View>
         <SettingRow label="Show Prove it by default" help="Include the step that shows why each idea works.">
           <Toggle label="Show Prove it by default" value={st.proveDefault} onChange={(proveDefault) => updateSettings({ proveDefault })} />
