@@ -2,7 +2,7 @@ import React from 'react';
 import { Pressable, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useProgress } from '../../../engine/progress.tsx';
-import { availableSteps, conceptStatus, conceptStrength, crumbFor, nextStepFor, stepMeta, stepOrder } from '../../../engine/selectors.ts';
+import { availableSteps, conceptStatus, conceptStrength, crumbFor, nextStepFor, stepMeta, stepNumber, stepOrder } from '../../../engine/selectors.ts';
 import { conceptById, isFull, layerById, prereqsOf, unlocksOf } from '../../../content/index.ts';
 import { BackHeader, Bar, Body, Button, Card, Chip, H1, Kicker, Label, Mono, Muted, Screen, Soft } from '../../../components/ui.tsx';
 import { ConceptVisual } from '../../../components/visuals.tsx';
@@ -38,7 +38,7 @@ export default function ConceptOverview() {
       <ConceptVisual id={c.visual} conceptId={c.id} playground={c.playground} hook={c.hook} />
 
       <Card style={{ paddingVertical: 4, gap: 0 }}>
-        {stepOrder.map((s, i) => {
+        {stepOrder.filter((s) => s !== 'watch' || steps.includes('watch')).map((s, i, list) => {
           const has = steps.includes(s);
           const isDone = !!done[s];
           const isNext = s === next && !isDone;
@@ -49,7 +49,7 @@ export default function ConceptOverview() {
               accessibilityRole="button"
               disabled={!has}
               onPress={() => router.push(stepHref(c, s))}
-              style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 48, borderBottomWidth: i < stepOrder.length - 1 ? 1 : 0, borderBottomColor: colors.border, opacity: has ? 1 : 0.45 }}
+              style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 48, borderBottomWidth: i < list.length - 1 ? 1 : 0, borderBottomColor: colors.border, opacity: has ? 1 : 0.45 }}
             >
               <View
                 style={{
@@ -64,7 +64,7 @@ export default function ConceptOverview() {
                   borderColor: isNext ? colors.accent : colors.border,
                 }}
               >
-                {isDone ? <CheckIcon color={colors.onAccent} /> : <Mono style={{ fontSize: 12, color: isNext ? colors.accent : colors.muted }}>{stepMeta[s].n}</Mono>}
+                {isDone ? <CheckIcon color={colors.onAccent} /> : <Mono style={{ fontSize: 12, color: isNext ? colors.accent : colors.muted }}>{stepNumber(c, s)}</Mono>}
               </View>
               <Body style={{ flex: 1, fontFamily: fonts.sansSemi }}>
                 {stepMeta[s].name} <Muted>· {stepMeta[s].sub}</Muted>

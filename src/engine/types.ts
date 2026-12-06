@@ -1,6 +1,6 @@
 import type { FormulaRole } from '../theme/tokens.ts';
 
-export type StepId = 'see' | 'try' | 'play' | 'prove' | 'lock';
+export type StepId = 'watch' | 'see' | 'try' | 'play' | 'prove' | 'lock';
 
 export interface Layer {
   id: string; // '0', '1', '2A', '10B' …

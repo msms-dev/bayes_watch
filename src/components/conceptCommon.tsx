@@ -3,7 +3,7 @@ import { View } from 'react-native';
 import { useLocalSearchParams, type Href } from 'expo-router';
 import type { Concept, StepId } from '../engine/types.ts';
 import { conceptById } from '../content/index.ts';
-import { availableSteps, crumbFor, stepMeta } from '../engine/selectors.ts';
+import { availableSteps, crumbFor, stepMeta, stepNumber } from '../engine/selectors.ts';
 import { StepTip } from './guide.tsx';
 import { useProgress } from '../engine/progress.tsx';
 import { BackHeader, Body, Button, H1, Kicker, Screen, Soft } from './ui.tsx';
@@ -57,7 +57,7 @@ export function StepScreen({
       <BackHeader crumb={crumbFor(concept)} />
       <View style={{ gap: 6 }}>
         <Kicker>
-          STEP {meta.n} · {meta.name.toUpperCase()}
+          STEP {stepNumber(concept, step)} · {meta.name.toUpperCase()}
         </Kicker>
         <H1>{title}</H1>
         {intro ? <Soft>{intro}</Soft> : null}

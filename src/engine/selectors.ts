@@ -3,27 +3,36 @@ import { statusOf, type AppState, type ConceptStatus } from './state.ts';
 import { dayKey, strength } from './srs.ts';
 import { caseById } from '../content/cases.ts';
 import { bands, concepts, conceptById, layerById, layers, prereqsOf } from '../content/index.ts';
+import { hasVideo } from '../content/videos.ts';
 
-export const stepOrder: StepId[] = ['see', 'try', 'play', 'prove', 'lock'];
+export const stepOrder: StepId[] = ['watch', 'see', 'try', 'play', 'prove', 'lock'];
 
 export const stepMeta: Record<StepId, { name: string; sub: string; n: number }> = {
-  see: { name: 'See it', sub: 'picture and explanation', n: 1 },
-  try: { name: 'Try it', sub: 'by hand', n: 2 },
-  play: { name: 'Play with it', sub: 'interactive formula', n: 3 },
-  prove: { name: 'Prove it', sub: 'full maths', n: 4 },
-  lock: { name: 'Lock it in', sub: 'recall check', n: 5 },
+  watch: { name: 'Watch it', sub: 'a short video', n: 1 },
+  see: { name: 'See it', sub: 'picture and explanation', n: 2 },
+  try: { name: 'Try it', sub: 'by hand', n: 3 },
+  play: { name: 'Play with it', sub: 'interactive formula', n: 4 },
+  prove: { name: 'Prove it', sub: 'full maths', n: 5 },
+  lock: { name: 'Lock it in', sub: 'recall check', n: 6 },
 };
+
+/** A step's number for this concept (Watch it is step 1 only when there's a video). */
+export function stepNumber(c: Concept, s: StepId): number {
+  return s === 'watch' || hasVideo(c.id) ? stepMeta[s].n : stepMeta[s].n - 1;
+}
 
 export function availableSteps(c: Concept): StepId[] {
   return stepOrder.filter((s) =>
-    s === 'see' || s === 'lock' ? true : s === 'try' ? !!c.tryIt : s === 'play' ? !!c.playground : !!c.prove,
+    s === 'see' || s === 'lock' ? true : s === 'watch' ? hasVideo(c.id) : s === 'try' ? !!c.tryIt : s === 'play' ? !!c.playground : !!c.prove,
   );
 }
 
 export function nextStepFor(c: Concept, state: AppState, startAt: 'see' | 'try' = 'see'): StepId {
   const done = state.concepts[c.id]?.steps ?? {};
-  const steps = availableSteps(c).filter((s) => state.settings.proveDefault || s !== 'prove');
-  const ordered = startAt === 'try' && steps.includes('try') && !done.see ? ['try' as StepId, ...steps.filter((s) => s !== 'try')] : steps;
+  // Watch it comes first, but isn't pushed on concepts already under way.
+  const started = Object.keys(done).some((s) => s !== 'watch');
+  const steps = availableSteps(c).filter((s) => (state.settings.proveDefault || s !== 'prove') && !(s === 'watch' && started));
+  const ordered = startAt === 'try' && steps.includes('try') && !done.see ? ['try' as StepId, ...steps.filter((s) => s !== 'try' && s !== 'watch')] : steps;
   return ordered.find((s) => !done[s]) ?? 'lock';
 }
 
