@@ -1,0 +1,673 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 52.976327,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Three rooms",
+   "start": 4.912
+  },
+  {
+   "title": "3 · Bookings",
+   "start": 14.468
+  },
+  {
+   "title": "4 · Weight each room",
+   "start": 20.865
+  },
+  {
+   "title": "5 · Add them up",
+   "start": 37.016
+  },
+  {
+   "title": "6 · Use it",
+   "start": 47.965
+  }
+ ],
+ "words": [
+  {
+   "text": "What's",
+   "start": 0,
+   "end": 0.267
+  },
+  {
+   "text": "the",
+   "start": 0.29,
+   "end": 0.36
+  },
+  {
+   "text": "chance",
+   "start": 0.395,
+   "end": 0.639
+  },
+  {
+   "text": "a",
+   "start": 0.673,
+   "end": 0.697
+  },
+  {
+   "text": "team",
+   "start": 0.755,
+   "end": 0.917
+  },
+  {
+   "text": "escapes?",
+   "start": 0.975,
+   "end": 1.579
+  },
+  {
+   "text": "Monty's",
+   "start": 2.09,
+   "end": 2.473
+  },
+  {
+   "text": "helping",
+   "start": 2.508,
+   "end": 2.763
+  },
+  {
+   "text": "an",
+   "start": 2.798,
+   "end": 2.844
+  },
+  {
+   "text": "escape",
+   "start": 2.902,
+   "end": 3.228
+  },
+  {
+   "text": "room",
+   "start": 3.251,
+   "end": 3.39
+  },
+  {
+   "text": "work",
+   "start": 3.437,
+   "end": 3.587
+  },
+  {
+   "text": "it",
+   "start": 3.634,
+   "end": 3.704
+  },
+  {
+   "text": "out.",
+   "start": 3.75,
+   "end": 4.412
+  },
+  {
+   "text": "There",
+   "start": 4.912,
+   "end": 5.144
+  },
+  {
+   "text": "are",
+   "start": 5.179,
+   "end": 5.284
+  },
+  {
+   "text": "three",
+   "start": 5.318,
+   "end": 5.562
+  },
+  {
+   "text": "rooms.",
+   "start": 5.62,
+   "end": 6.154
+  },
+  {
+   "text": "Teams",
+   "start": 6.433,
+   "end": 6.77
+  },
+  {
+   "text": "escape",
+   "start": 6.816,
+   "end": 7.141
+  },
+  {
+   "text": "the",
+   "start": 7.164,
+   "end": 7.234
+  },
+  {
+   "text": "easy",
+   "start": 7.304,
+   "end": 7.524
+  },
+  {
+   "text": "room",
+   "start": 7.582,
+   "end": 7.768
+  },
+  {
+   "text": "90",
+   "start": 7.884,
+   "end": 8.116
+  },
+  {
+   "text": "percent",
+   "start": 8.186,
+   "end": 8.441
+  },
+  {
+   "text": "of",
+   "start": 8.465,
+   "end": 8.511
+  },
+  {
+   "text": "the",
+   "start": 8.534,
+   "end": 8.604
+  },
+  {
+   "text": "time,",
+   "start": 8.639,
+   "end": 9.045
+  },
+  {
+   "text": "the",
+   "start": 9.324,
+   "end": 9.44
+  },
+  {
+   "text": "medium",
+   "start": 9.51,
+   "end": 9.823
+  },
+  {
+   "text": "room",
+   "start": 9.869,
+   "end": 10.032
+  },
+  {
+   "text": "60",
+   "start": 10.148,
+   "end": 10.392
+  },
+  {
+   "text": "percent,",
+   "start": 10.462,
+   "end": 10.949
+  },
+  {
+   "text": "and",
+   "start": 11.193,
+   "end": 11.344
+  },
+  {
+   "text": "the",
+   "start": 11.39,
+   "end": 11.46
+  },
+  {
+   "text": "hard",
+   "start": 11.518,
+   "end": 11.692
+  },
+  {
+   "text": "room",
+   "start": 11.739,
+   "end": 11.913
+  },
+  {
+   "text": "just",
+   "start": 11.971,
+   "end": 12.145
+  },
+  {
+   "text": "20",
+   "start": 12.319,
+   "end": 12.586
+  },
+  {
+   "text": "percent.",
+   "start": 12.644,
+   "end": 13.968
+  },
+  {
+   "text": "But",
+   "start": 14.468,
+   "end": 14.642
+  },
+  {
+   "text": "the",
+   "start": 14.677,
+   "end": 14.747
+  },
+  {
+   "text": "rooms",
+   "start": 14.793,
+   "end": 15.025
+  },
+  {
+   "text": "aren't",
+   "start": 15.048,
+   "end": 15.223
+  },
+  {
+   "text": "booked",
+   "start": 15.257,
+   "end": 15.478
+  },
+  {
+   "text": "equally.",
+   "start": 15.525,
+   "end": 15.989
+  },
+  {
+   "text": "Half",
+   "start": 16.024,
+   "end": 16.209
+  },
+  {
+   "text": "of",
+   "start": 16.268,
+   "end": 16.314
+  },
+  {
+   "text": "bookings",
+   "start": 16.372,
+   "end": 16.697
+  },
+  {
+   "text": "are",
+   "start": 16.732,
+   "end": 16.825
+  },
+  {
+   "text": "easy,",
+   "start": 16.871,
+   "end": 17.301
+  },
+  {
+   "text": "30",
+   "start": 17.579,
+   "end": 17.812
+  },
+  {
+   "text": "percent",
+   "start": 17.87,
+   "end": 18.137
+  },
+  {
+   "text": "medium",
+   "start": 18.195,
+   "end": 18.52
+  },
+  {
+   "text": "and",
+   "start": 18.59,
+   "end": 18.682
+  },
+  {
+   "text": "20",
+   "start": 18.764,
+   "end": 18.996
+  },
+  {
+   "text": "percent",
+   "start": 19.054,
+   "end": 19.333
+  },
+  {
+   "text": "hard.",
+   "start": 19.379,
+   "end": 20.366
+  },
+  {
+   "text": "So",
+   "start": 20.865,
+   "end": 21.086
+  },
+  {
+   "text": "weight",
+   "start": 21.155,
+   "end": 21.422
+  },
+  {
+   "text": "each",
+   "start": 21.492,
+   "end": 21.689
+  },
+  {
+   "text": "room's",
+   "start": 21.736,
+   "end": 21.968
+  },
+  {
+   "text": "escape",
+   "start": 22.014,
+   "end": 22.351
+  },
+  {
+   "text": "rate",
+   "start": 22.386,
+   "end": 22.572
+  },
+  {
+   "text": "by",
+   "start": 22.606,
+   "end": 22.711
+  },
+  {
+   "text": "how",
+   "start": 22.769,
+   "end": 22.885
+  },
+  {
+   "text": "often",
+   "start": 22.966,
+   "end": 23.222
+  },
+  {
+   "text": "it's",
+   "start": 23.257,
+   "end": 23.373
+  },
+  {
+   "text": "booked.",
+   "start": 23.419,
+   "end": 23.849
+  },
+  {
+   "text": "0.5",
+   "start": 24.545,
+   "end": 25.312
+  },
+  {
+   "text": "times",
+   "start": 25.381,
+   "end": 25.672
+  },
+  {
+   "text": "0.9",
+   "start": 25.753,
+   "end": 26.531
+  },
+  {
+   "text": "is",
+   "start": 26.6,
+   "end": 26.682
+  },
+  {
+   "text": "0.45.",
+   "start": 26.751,
+   "end": 28.052
+  },
+  {
+   "text": "0.3",
+   "start": 28.377,
+   "end": 29.201
+  },
+  {
+   "text": "times",
+   "start": 29.271,
+   "end": 29.538
+  },
+  {
+   "text": "0.6",
+   "start": 29.572,
+   "end": 30.35
+  },
+  {
+   "text": "is",
+   "start": 30.42,
+   "end": 30.478
+  },
+  {
+   "text": "0.18.",
+   "start": 30.513,
+   "end": 31.674
+  },
+  {
+   "text": "And",
+   "start": 32.115,
+   "end": 32.312
+  },
+  {
+   "text": "0.2",
+   "start": 32.429,
+   "end": 33.137
+  },
+  {
+   "text": "times",
+   "start": 33.218,
+   "end": 33.473
+  },
+  {
+   "text": "0.2",
+   "start": 33.508,
+   "end": 34.286
+  },
+  {
+   "text": "is",
+   "start": 34.367,
+   "end": 34.449
+  },
+  {
+   "text": "0.04.",
+   "start": 34.507,
+   "end": 36.515
+  },
+  {
+   "text": "Add",
+   "start": 37.016,
+   "end": 37.341
+  },
+  {
+   "text": "them,",
+   "start": 37.376,
+   "end": 37.724
+  },
+  {
+   "text": "and",
+   "start": 37.898,
+   "end": 38.038
+  },
+  {
+   "text": "the",
+   "start": 38.084,
+   "end": 38.154
+  },
+  {
+   "text": "overall",
+   "start": 38.223,
+   "end": 38.618
+  },
+  {
+   "text": "escape",
+   "start": 38.676,
+   "end": 38.99
+  },
+  {
+   "text": "rate",
+   "start": 39.025,
+   "end": 39.21
+  },
+  {
+   "text": "is",
+   "start": 39.245,
+   "end": 39.315
+  },
+  {
+   "text": "67",
+   "start": 39.373,
+   "end": 39.93
+  },
+  {
+   "text": "percent.",
+   "start": 40,
+   "end": 40.569
+  },
+  {
+   "text": "That's",
+   "start": 41.265,
+   "end": 41.532
+  },
+  {
+   "text": "the",
+   "start": 41.579,
+   "end": 41.648
+  },
+  {
+   "text": "law",
+   "start": 41.695,
+   "end": 41.823
+  },
+  {
+   "text": "of",
+   "start": 41.857,
+   "end": 41.904
+  },
+  {
+   "text": "total",
+   "start": 41.95,
+   "end": 42.159
+  },
+  {
+   "text": "probability:",
+   "start": 42.206,
+   "end": 42.949
+  },
+  {
+   "text": "split",
+   "start": 43.39,
+   "end": 43.68
+  },
+  {
+   "text": "into",
+   "start": 43.715,
+   "end": 43.843
+  },
+  {
+   "text": "cases,",
+   "start": 43.901,
+   "end": 44.528
+  },
+  {
+   "text": "weight",
+   "start": 44.644,
+   "end": 44.911
+  },
+  {
+   "text": "each",
+   "start": 44.98,
+   "end": 45.166
+  },
+  {
+   "text": "one,",
+   "start": 45.236,
+   "end": 45.584
+  },
+  {
+   "text": "then",
+   "start": 45.793,
+   "end": 45.979
+  },
+  {
+   "text": "add.",
+   "start": 46.06,
+   "end": 47.465
+  },
+  {
+   "text": "Now",
+   "start": 47.965,
+   "end": 48.197
+  },
+  {
+   "text": "the",
+   "start": 48.255,
+   "end": 48.337
+  },
+  {
+   "text": "owner",
+   "start": 48.406,
+   "end": 48.604
+  },
+  {
+   "text": "can",
+   "start": 48.662,
+   "end": 48.766
+  },
+  {
+   "text": "predict",
+   "start": 48.813,
+   "end": 49.091
+  },
+  {
+   "text": "a",
+   "start": 49.138,
+   "end": 49.161
+  },
+  {
+   "text": "busy",
+   "start": 49.219,
+   "end": 49.451
+  },
+  {
+   "text": "weekend,",
+   "start": 49.509,
+   "end": 50.09
+  },
+  {
+   "text": "or",
+   "start": 50.415,
+   "end": 50.554
+  },
+  {
+   "text": "see",
+   "start": 50.612,
+   "end": 50.728
+  },
+  {
+   "text": "what",
+   "start": 50.751,
+   "end": 50.867
+  },
+  {
+   "text": "happens",
+   "start": 50.914,
+   "end": 51.227
+  },
+  {
+   "text": "if",
+   "start": 51.274,
+   "end": 51.344
+  },
+  {
+   "text": "more",
+   "start": 51.425,
+   "end": 51.599
+  },
+  {
+   "text": "teams",
+   "start": 51.634,
+   "end": 51.901
+  },
+  {
+   "text": "book",
+   "start": 51.936,
+   "end": 52.087
+  },
+  {
+   "text": "the",
+   "start": 52.133,
+   "end": 52.203
+  },
+  {
+   "text": "hard",
+   "start": 52.237,
+   "end": 52.412
+  },
+  {
+   "text": "room.",
+   "start": 52.458,
+   "end": 52.934
+  }
+ ]
+}

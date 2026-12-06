@@ -1,0 +1,763 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 56.21551,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The test",
+   "start": 7.234
+  },
+  {
+   "title": "3 · How common",
+   "start": 15.814
+  },
+  {
+   "title": "4 · 1,000 teeth",
+   "start": 20.68
+  },
+  {
+   "title": "5 · Flip it",
+   "start": 31.861
+  },
+  {
+   "title": "6 · Why it matters",
+   "start": 44.9
+  }
+ ],
+ "words": [
+  {
+   "text": "There's",
+   "start": 0,
+   "end": 0.255
+  },
+  {
+   "text": "a",
+   "start": 0.29,
+   "end": 0.325
+  },
+  {
+   "text": "shadow",
+   "start": 0.372,
+   "end": 0.673
+  },
+  {
+   "text": "on",
+   "start": 0.72,
+   "end": 0.778
+  },
+  {
+   "text": "an",
+   "start": 0.813,
+   "end": 0.871
+  },
+  {
+   "text": "X-ray.",
+   "start": 0.929,
+   "end": 1.556
+  },
+  {
+   "text": "How",
+   "start": 2.159,
+   "end": 2.334
+  },
+  {
+   "text": "likely",
+   "start": 2.403,
+   "end": 2.682
+  },
+  {
+   "text": "is",
+   "start": 2.717,
+   "end": 2.786
+  },
+  {
+   "text": "a",
+   "start": 2.821,
+   "end": 2.844
+  },
+  {
+   "text": "cavity?",
+   "start": 2.891,
+   "end": 3.471
+  },
+  {
+   "text": "Monty's",
+   "start": 4.284,
+   "end": 4.644
+  },
+  {
+   "text": "helping",
+   "start": 4.679,
+   "end": 4.923
+  },
+  {
+   "text": "a",
+   "start": 4.969,
+   "end": 4.992
+  },
+  {
+   "text": "dental",
+   "start": 5.062,
+   "end": 5.352
+  },
+  {
+   "text": "practice",
+   "start": 5.41,
+   "end": 5.793
+  },
+  {
+   "text": "find",
+   "start": 5.828,
+   "end": 6.049
+  },
+  {
+   "text": "out.",
+   "start": 6.107,
+   "end": 6.734
+  },
+  {
+   "text": "If",
+   "start": 7.234,
+   "end": 7.385
+  },
+  {
+   "text": "a",
+   "start": 7.431,
+   "end": 7.455
+  },
+  {
+   "text": "tooth",
+   "start": 7.501,
+   "end": 7.722
+  },
+  {
+   "text": "has",
+   "start": 7.756,
+   "end": 7.873
+  },
+  {
+   "text": "a",
+   "start": 7.919,
+   "end": 7.942
+  },
+  {
+   "text": "cavity,",
+   "start": 7.989,
+   "end": 8.499
+  },
+  {
+   "text": "the",
+   "start": 8.523,
+   "end": 8.604
+  },
+  {
+   "text": "X-ray",
+   "start": 8.685,
+   "end": 9.08
+  },
+  {
+   "text": "shows",
+   "start": 9.138,
+   "end": 9.382
+  },
+  {
+   "text": "a",
+   "start": 9.428,
+   "end": 9.463
+  },
+  {
+   "text": "shadow",
+   "start": 9.533,
+   "end": 9.869
+  },
+  {
+   "text": "90",
+   "start": 10.02,
+   "end": 10.345
+  },
+  {
+   "text": "percent",
+   "start": 10.415,
+   "end": 10.694
+  },
+  {
+   "text": "of",
+   "start": 10.717,
+   "end": 10.763
+  },
+  {
+   "text": "the",
+   "start": 10.798,
+   "end": 10.868
+  },
+  {
+   "text": "time.",
+   "start": 10.903,
+   "end": 11.344
+  },
+  {
+   "text": "But",
+   "start": 11.948,
+   "end": 12.11
+  },
+  {
+   "text": "healthy",
+   "start": 12.157,
+   "end": 12.435
+  },
+  {
+   "text": "teeth",
+   "start": 12.493,
+   "end": 12.714
+  },
+  {
+   "text": "show",
+   "start": 12.76,
+   "end": 12.923
+  },
+  {
+   "text": "a",
+   "start": 12.981,
+   "end": 13.004
+  },
+  {
+   "text": "shadow",
+   "start": 13.062,
+   "end": 13.341
+  },
+  {
+   "text": "10",
+   "start": 13.422,
+   "end": 13.631
+  },
+  {
+   "text": "percent",
+   "start": 13.689,
+   "end": 13.956
+  },
+  {
+   "text": "of",
+   "start": 13.979,
+   "end": 14.026
+  },
+  {
+   "text": "the",
+   "start": 14.061,
+   "end": 14.13
+  },
+  {
+   "text": "time",
+   "start": 14.165,
+   "end": 14.397
+  },
+  {
+   "text": "too.",
+   "start": 14.432,
+   "end": 15.315
+  },
+  {
+   "text": "And",
+   "start": 15.814,
+   "end": 16.046
+  },
+  {
+   "text": "only",
+   "start": 16.127,
+   "end": 16.325
+  },
+  {
+   "text": "5",
+   "start": 16.406,
+   "end": 16.58
+  },
+  {
+   "text": "percent",
+   "start": 16.65,
+   "end": 16.905
+  },
+  {
+   "text": "of",
+   "start": 16.94,
+   "end": 16.987
+  },
+  {
+   "text": "the",
+   "start": 17.01,
+   "end": 17.079
+  },
+  {
+   "text": "teeth",
+   "start": 17.114,
+   "end": 17.335
+  },
+  {
+   "text": "they",
+   "start": 17.37,
+   "end": 17.486
+  },
+  {
+   "text": "check",
+   "start": 17.544,
+   "end": 17.811
+  },
+  {
+   "text": "actually",
+   "start": 18.055,
+   "end": 18.519
+  },
+  {
+   "text": "have",
+   "start": 18.577,
+   "end": 18.728
+  },
+  {
+   "text": "a",
+   "start": 18.751,
+   "end": 18.775
+  },
+  {
+   "text": "cavity.",
+   "start": 18.821,
+   "end": 20.179
+  },
+  {
+   "text": "Picture",
+   "start": 20.68,
+   "end": 21.098
+  },
+  {
+   "text": "1,000",
+   "start": 21.156,
+   "end": 21.887
+  },
+  {
+   "text": "teeth.",
+   "start": 21.934,
+   "end": 22.421
+  },
+  {
+   "text": "50",
+   "start": 22.932,
+   "end": 23.234
+  },
+  {
+   "text": "have",
+   "start": 23.292,
+   "end": 23.432
+  },
+  {
+   "text": "cavities,",
+   "start": 23.466,
+   "end": 24.012
+  },
+  {
+   "text": "and",
+   "start": 24.035,
+   "end": 24.14
+  },
+  {
+   "text": "45",
+   "start": 24.221,
+   "end": 24.72
+  },
+  {
+   "text": "of",
+   "start": 24.79,
+   "end": 24.836
+  },
+  {
+   "text": "those",
+   "start": 24.871,
+   "end": 25.045
+  },
+  {
+   "text": "show",
+   "start": 25.069,
+   "end": 25.231
+  },
+  {
+   "text": "a",
+   "start": 25.278,
+   "end": 25.312
+  },
+  {
+   "text": "shadow.",
+   "start": 25.37,
+   "end": 25.928
+  },
+  {
+   "text": "950",
+   "start": 26.88,
+   "end": 27.53
+  },
+  {
+   "text": "are",
+   "start": 27.576,
+   "end": 27.681
+  },
+  {
+   "text": "healthy,",
+   "start": 27.716,
+   "end": 28.215
+  },
+  {
+   "text": "and",
+   "start": 28.424,
+   "end": 28.598
+  },
+  {
+   "text": "95",
+   "start": 28.691,
+   "end": 29.26
+  },
+  {
+   "text": "of",
+   "start": 29.318,
+   "end": 29.364
+  },
+  {
+   "text": "those",
+   "start": 29.411,
+   "end": 29.585
+  },
+  {
+   "text": "show",
+   "start": 29.608,
+   "end": 29.759
+  },
+  {
+   "text": "a",
+   "start": 29.805,
+   "end": 29.829
+  },
+  {
+   "text": "shadow",
+   "start": 29.875,
+   "end": 30.154
+  },
+  {
+   "text": "too.",
+   "start": 30.223,
+   "end": 31.361
+  },
+  {
+   "text": "So",
+   "start": 31.861,
+   "end": 32.058
+  },
+  {
+   "text": "of",
+   "start": 32.128,
+   "end": 32.174
+  },
+  {
+   "text": "the",
+   "start": 32.209,
+   "end": 32.279
+  },
+  {
+   "text": "140",
+   "start": 32.349,
+   "end": 32.999
+  },
+  {
+   "text": "shadows,",
+   "start": 33.045,
+   "end": 33.568
+  },
+  {
+   "text": "only",
+   "start": 33.626,
+   "end": 33.87
+  },
+  {
+   "text": "45",
+   "start": 33.951,
+   "end": 34.508
+  },
+  {
+   "text": "are",
+   "start": 34.578,
+   "end": 34.682
+  },
+  {
+   "text": "cavities,",
+   "start": 34.717,
+   "end": 35.437
+  },
+  {
+   "text": "about",
+   "start": 35.762,
+   "end": 36.075
+  },
+  {
+   "text": "32",
+   "start": 36.122,
+   "end": 36.551
+  },
+  {
+   "text": "percent.",
+   "start": 36.621,
+   "end": 37.26
+  },
+  {
+   "text": "That's",
+   "start": 37.701,
+   "end": 37.956
+  },
+  {
+   "text": "Bayes'",
+   "start": 38.014,
+   "end": 38.397
+  },
+  {
+   "text": "theorem.",
+   "start": 38.421,
+   "end": 38.931
+  },
+  {
+   "text": "It",
+   "start": 39.257,
+   "end": 39.396
+  },
+  {
+   "text": "flips",
+   "start": 39.442,
+   "end": 39.686
+  },
+  {
+   "text": "the",
+   "start": 39.721,
+   "end": 39.791
+  },
+  {
+   "text": "chance",
+   "start": 39.825,
+   "end": 40.104
+  },
+  {
+   "text": "of",
+   "start": 40.127,
+   "end": 40.185
+  },
+  {
+   "text": "a",
+   "start": 40.22,
+   "end": 40.243
+  },
+  {
+   "text": "shadow",
+   "start": 40.301,
+   "end": 40.603
+  },
+  {
+   "text": "given",
+   "start": 40.673,
+   "end": 40.882
+  },
+  {
+   "text": "a",
+   "start": 40.917,
+   "end": 40.94
+  },
+  {
+   "text": "cavity",
+   "start": 40.998,
+   "end": 41.451
+  },
+  {
+   "text": "into",
+   "start": 41.532,
+   "end": 41.718
+  },
+  {
+   "text": "the",
+   "start": 41.776,
+   "end": 41.846
+  },
+  {
+   "text": "chance",
+   "start": 41.892,
+   "end": 42.171
+  },
+  {
+   "text": "of",
+   "start": 42.205,
+   "end": 42.264
+  },
+  {
+   "text": "a",
+   "start": 42.31,
+   "end": 42.333
+  },
+  {
+   "text": "cavity",
+   "start": 42.391,
+   "end": 42.798
+  },
+  {
+   "text": "given",
+   "start": 42.856,
+   "end": 43.088
+  },
+  {
+   "text": "a",
+   "start": 43.123,
+   "end": 43.146
+  },
+  {
+   "text": "shadow.",
+   "start": 43.204,
+   "end": 44.4
+  },
+  {
+   "text": "So",
+   "start": 44.9,
+   "end": 45.237
+  },
+  {
+   "text": "a",
+   "start": 45.33,
+   "end": 45.364
+  },
+  {
+   "text": "shadow",
+   "start": 45.434,
+   "end": 45.713
+  },
+  {
+   "text": "means",
+   "start": 45.771,
+   "end": 45.957
+  },
+  {
+   "text": "a",
+   "start": 45.991,
+   "end": 46.015
+  },
+  {
+   "text": "second",
+   "start": 46.096,
+   "end": 46.398
+  },
+  {
+   "text": "look,",
+   "start": 46.456,
+   "end": 46.816
+  },
+  {
+   "text": "not",
+   "start": 46.99,
+   "end": 47.199
+  },
+  {
+   "text": "the",
+   "start": 47.245,
+   "end": 47.315
+  },
+  {
+   "text": "drill.",
+   "start": 47.35,
+   "end": 47.837
+  },
+  {
+   "text": "Bayes'",
+   "start": 48.952,
+   "end": 49.405
+  },
+  {
+   "text": "theorem",
+   "start": 49.44,
+   "end": 49.765
+  },
+  {
+   "text": "turns",
+   "start": 49.823,
+   "end": 50.101
+  },
+  {
+   "text": "evidence",
+   "start": 50.171,
+   "end": 50.566
+  },
+  {
+   "text": "into",
+   "start": 50.612,
+   "end": 50.786
+  },
+  {
+   "text": "updated",
+   "start": 50.879,
+   "end": 51.332
+  },
+  {
+   "text": "beliefs,",
+   "start": 51.378,
+   "end": 51.994
+  },
+  {
+   "text": "and",
+   "start": 52.168,
+   "end": 52.33
+  },
+  {
+   "text": "it's",
+   "start": 52.388,
+   "end": 52.516
+  },
+  {
+   "text": "behind",
+   "start": 52.563,
+   "end": 52.876
+  },
+  {
+   "text": "spam",
+   "start": 52.934,
+   "end": 53.224
+  },
+  {
+   "text": "filters,",
+   "start": 53.294,
+   "end": 53.828
+  },
+  {
+   "text": "medical",
+   "start": 53.909,
+   "end": 54.246
+  },
+  {
+   "text": "tests",
+   "start": 54.304,
+   "end": 54.687
+  },
+  {
+   "text": "and",
+   "start": 54.734,
+   "end": 54.815
+  },
+  {
+   "text": "much",
+   "start": 54.885,
+   "end": 55.094
+  },
+  {
+   "text": "of",
+   "start": 55.128,
+   "end": 55.175
+  },
+  {
+   "text": "machine",
+   "start": 55.233,
+   "end": 55.546
+  },
+  {
+   "text": "learning.",
+   "start": 55.581,
+   "end": 56.185
+  }
+ ]
+}

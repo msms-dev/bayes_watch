@@ -1,0 +1,628 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 44.068571,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Multiply?",
+   "start": 5.516
+  },
+  {
+   "title": "3 · Independent",
+   "start": 16.929
+  },
+  {
+   "title": "4 · Check the records",
+   "start": 22.305
+  },
+  {
+   "title": "5 · The hidden link",
+   "start": 30.235
+  },
+  {
+   "title": "6 · Check first",
+   "start": 37.701
+  }
+ ],
+ "words": [
+  {
+   "text": "Does",
+   "start": 0,
+   "end": 0.209
+  },
+  {
+   "text": "one",
+   "start": 0.267,
+   "end": 0.418
+  },
+  {
+   "text": "fault",
+   "start": 0.453,
+   "end": 0.662
+  },
+  {
+   "text": "make",
+   "start": 0.697,
+   "end": 0.848
+  },
+  {
+   "text": "another",
+   "start": 0.882,
+   "end": 1.126
+  },
+  {
+   "text": "more",
+   "start": 1.173,
+   "end": 1.312
+  },
+  {
+   "text": "likely?",
+   "start": 1.347,
+   "end": 1.823
+  },
+  {
+   "text": "Monty's",
+   "start": 2.519,
+   "end": 2.902
+  },
+  {
+   "text": "helping",
+   "start": 2.937,
+   "end": 3.17
+  },
+  {
+   "text": "a",
+   "start": 3.216,
+   "end": 3.239
+  },
+  {
+   "text": "car",
+   "start": 3.297,
+   "end": 3.448
+  },
+  {
+   "text": "garage",
+   "start": 3.506,
+   "end": 3.831
+  },
+  {
+   "text": "check.",
+   "start": 3.866,
+   "end": 5.016
+  },
+  {
+   "text": "Ten",
+   "start": 5.516,
+   "end": 5.771
+  },
+  {
+   "text": "percent",
+   "start": 5.841,
+   "end": 6.12
+  },
+  {
+   "text": "of",
+   "start": 6.143,
+   "end": 6.189
+  },
+  {
+   "text": "cars",
+   "start": 6.259,
+   "end": 6.526
+  },
+  {
+   "text": "come",
+   "start": 6.584,
+   "end": 6.747
+  },
+  {
+   "text": "in",
+   "start": 6.781,
+   "end": 6.851
+  },
+  {
+   "text": "with",
+   "start": 6.909,
+   "end": 7.037
+  },
+  {
+   "text": "worn",
+   "start": 7.095,
+   "end": 7.339
+  },
+  {
+   "text": "brakes.",
+   "start": 7.385,
+   "end": 7.919
+  },
+  {
+   "text": "Twenty",
+   "start": 8.244,
+   "end": 8.558
+  },
+  {
+   "text": "percent",
+   "start": 8.604,
+   "end": 8.906
+  },
+  {
+   "text": "have",
+   "start": 8.953,
+   "end": 9.08
+  },
+  {
+   "text": "a",
+   "start": 9.103,
+   "end": 9.127
+  },
+  {
+   "text": "flat",
+   "start": 9.196,
+   "end": 9.417
+  },
+  {
+   "text": "battery.",
+   "start": 9.475,
+   "end": 10.067
+  },
+  {
+   "text": "If",
+   "start": 10.88,
+   "end": 11.019
+  },
+  {
+   "text": "the",
+   "start": 11.066,
+   "end": 11.135
+  },
+  {
+   "text": "two",
+   "start": 11.182,
+   "end": 11.309
+  },
+  {
+   "text": "are",
+   "start": 11.367,
+   "end": 11.472
+  },
+  {
+   "text": "unrelated,",
+   "start": 11.53,
+   "end": 12.064
+  },
+  {
+   "text": "the",
+   "start": 12.087,
+   "end": 12.157
+  },
+  {
+   "text": "chance",
+   "start": 12.203,
+   "end": 12.47
+  },
+  {
+   "text": "of",
+   "start": 12.505,
+   "end": 12.563
+  },
+  {
+   "text": "both",
+   "start": 12.633,
+   "end": 12.842
+  },
+  {
+   "text": "is",
+   "start": 12.9,
+   "end": 12.981
+  },
+  {
+   "text": "10",
+   "start": 13.051,
+   "end": 13.237
+  },
+  {
+   "text": "percent",
+   "start": 13.306,
+   "end": 13.631
+  },
+  {
+   "text": "times",
+   "start": 13.678,
+   "end": 13.922
+  },
+  {
+   "text": "20",
+   "start": 13.991,
+   "end": 14.235
+  },
+  {
+   "text": "percent,",
+   "start": 14.293,
+   "end": 14.746
+  },
+  {
+   "text": "which",
+   "start": 14.955,
+   "end": 15.152
+  },
+  {
+   "text": "is",
+   "start": 15.199,
+   "end": 15.268
+  },
+  {
+   "text": "2",
+   "start": 15.338,
+   "end": 15.466
+  },
+  {
+   "text": "percent.",
+   "start": 15.535,
+   "end": 16.429
+  },
+  {
+   "text": "That's",
+   "start": 16.929,
+   "end": 17.196
+  },
+  {
+   "text": "independence.",
+   "start": 17.231,
+   "end": 17.962
+  },
+  {
+   "text": "Knowing",
+   "start": 18.659,
+   "end": 18.961
+  },
+  {
+   "text": "the",
+   "start": 18.996,
+   "end": 19.065
+  },
+  {
+   "text": "battery",
+   "start": 19.1,
+   "end": 19.39
+  },
+  {
+   "text": "is",
+   "start": 19.425,
+   "end": 19.495
+  },
+  {
+   "text": "flat",
+   "start": 19.553,
+   "end": 19.808
+  },
+  {
+   "text": "tells",
+   "start": 19.855,
+   "end": 20.04
+  },
+  {
+   "text": "you",
+   "start": 20.075,
+   "end": 20.145
+  },
+  {
+   "text": "nothing",
+   "start": 20.203,
+   "end": 20.493
+  },
+  {
+   "text": "about",
+   "start": 20.528,
+   "end": 20.714
+  },
+  {
+   "text": "the",
+   "start": 20.737,
+   "end": 20.807
+  },
+  {
+   "text": "brakes.",
+   "start": 20.83,
+   "end": 21.805
+  },
+  {
+   "text": "But",
+   "start": 22.305,
+   "end": 22.502
+  },
+  {
+   "text": "the",
+   "start": 22.526,
+   "end": 22.595
+  },
+  {
+   "text": "garage",
+   "start": 22.63,
+   "end": 22.978
+  },
+  {
+   "text": "checks",
+   "start": 23.013,
+   "end": 23.269
+  },
+  {
+   "text": "its",
+   "start": 23.303,
+   "end": 23.408
+  },
+  {
+   "text": "records.",
+   "start": 23.466,
+   "end": 23.988
+  },
+  {
+   "text": "Among",
+   "start": 24.801,
+   "end": 25.103
+  },
+  {
+   "text": "cars",
+   "start": 25.173,
+   "end": 25.451
+  },
+  {
+   "text": "with",
+   "start": 25.486,
+   "end": 25.591
+  },
+  {
+   "text": "a",
+   "start": 25.625,
+   "end": 25.649
+  },
+  {
+   "text": "flat",
+   "start": 25.695,
+   "end": 25.916
+  },
+  {
+   "text": "battery,",
+   "start": 25.974,
+   "end": 26.392
+  },
+  {
+   "text": "40",
+   "start": 26.438,
+   "end": 26.705
+  },
+  {
+   "text": "percent",
+   "start": 26.775,
+   "end": 27.123
+  },
+  {
+   "text": "also",
+   "start": 27.193,
+   "end": 27.506
+  },
+  {
+   "text": "have",
+   "start": 27.588,
+   "end": 27.727
+  },
+  {
+   "text": "worn",
+   "start": 27.762,
+   "end": 27.959
+  },
+  {
+   "text": "brakes,",
+   "start": 28.017,
+   "end": 28.377
+  },
+  {
+   "text": "not",
+   "start": 28.412,
+   "end": 28.586
+  },
+  {
+   "text": "10.",
+   "start": 28.644,
+   "end": 29.735
+  },
+  {
+   "text": "Both",
+   "start": 30.235,
+   "end": 30.502
+  },
+  {
+   "text": "faults",
+   "start": 30.548,
+   "end": 30.792
+  },
+  {
+   "text": "point",
+   "start": 30.85,
+   "end": 31.048
+  },
+  {
+   "text": "to",
+   "start": 31.083,
+   "end": 31.141
+  },
+  {
+   "text": "old",
+   "start": 31.21,
+   "end": 31.361
+  },
+  {
+   "text": "cars",
+   "start": 31.419,
+   "end": 31.663
+  },
+  {
+   "text": "that",
+   "start": 31.686,
+   "end": 31.791
+  },
+  {
+   "text": "haven't",
+   "start": 31.849,
+   "end": 32.093
+  },
+  {
+   "text": "been",
+   "start": 32.127,
+   "end": 32.267
+  },
+  {
+   "text": "serviced.",
+   "start": 32.313,
+   "end": 32.859
+  },
+  {
+   "text": "Age",
+   "start": 33.463,
+   "end": 33.741
+  },
+  {
+   "text": "links",
+   "start": 33.799,
+   "end": 34.02
+  },
+  {
+   "text": "them,",
+   "start": 34.055,
+   "end": 34.229
+  },
+  {
+   "text": "so",
+   "start": 34.264,
+   "end": 34.391
+  },
+  {
+   "text": "multiplying",
+   "start": 34.507,
+   "end": 35.111
+  },
+  {
+   "text": "gave",
+   "start": 35.158,
+   "end": 35.32
+  },
+  {
+   "text": "the",
+   "start": 35.355,
+   "end": 35.425
+  },
+  {
+   "text": "wrong",
+   "start": 35.459,
+   "end": 35.692
+  },
+  {
+   "text": "answer.",
+   "start": 35.75,
+   "end": 37.201
+  },
+  {
+   "text": "So",
+   "start": 37.701,
+   "end": 37.991
+  },
+  {
+   "text": "check",
+   "start": 38.107,
+   "end": 38.34
+  },
+  {
+   "text": "before",
+   "start": 38.409,
+   "end": 38.653
+  },
+  {
+   "text": "you",
+   "start": 38.688,
+   "end": 38.758
+  },
+  {
+   "text": "multiply.",
+   "start": 38.804,
+   "end": 39.501
+  },
+  {
+   "text": "Plenty",
+   "start": 39.826,
+   "end": 40.104
+  },
+  {
+   "text": "of",
+   "start": 40.151,
+   "end": 40.197
+  },
+  {
+   "text": "models",
+   "start": 40.244,
+   "end": 40.511
+  },
+  {
+   "text": "assume",
+   "start": 40.557,
+   "end": 40.824
+  },
+  {
+   "text": "features",
+   "start": 40.859,
+   "end": 41.196
+  },
+  {
+   "text": "are",
+   "start": 41.23,
+   "end": 41.323
+  },
+  {
+   "text": "independent,",
+   "start": 41.358,
+   "end": 42.032
+  },
+  {
+   "text": "and",
+   "start": 42.066,
+   "end": 42.206
+  },
+  {
+   "text": "they're",
+   "start": 42.241,
+   "end": 42.426
+  },
+  {
+   "text": "only",
+   "start": 42.473,
+   "end": 42.682
+  },
+  {
+   "text": "as",
+   "start": 42.728,
+   "end": 42.798
+  },
+  {
+   "text": "good",
+   "start": 42.856,
+   "end": 43.007
+  },
+  {
+   "text": "as",
+   "start": 43.042,
+   "end": 43.1
+  },
+  {
+   "text": "that",
+   "start": 43.134,
+   "end": 43.239
+  },
+  {
+   "text": "assumption.",
+   "start": 43.274,
+   "end": 44.017
+  }
+ ]
+}

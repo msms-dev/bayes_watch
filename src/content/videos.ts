@@ -47,6 +47,11 @@ export const videoSeconds: Record<string, number> = {
   'probability-rules': 59,
   'combinatorics': 49,
   'birthday-problem': 62,
+  'conditional-probability': 54,
+  'independence': 48,
+  'total-probability': 56,
+  'joint-marginal': 55,
+  'bayes-theorem': 60,
 };
 
 export const hasVideo = (id: string) => id in videoSeconds;

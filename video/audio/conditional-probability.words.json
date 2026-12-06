@@ -1,0 +1,703 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 50.782041,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Every dog",
+   "start": 7.652
+  },
+  {
+   "title": "3 · Given long hair",
+   "start": 15.025
+  },
+  {
+   "title": "4 · The formula",
+   "start": 25.37
+  },
+  {
+   "title": "5 · The others",
+   "start": 36.04
+  },
+  {
+   "title": "6 · Why it matters",
+   "start": 41.788
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.186
+  },
+  {
+   "text": "likely",
+   "start": 0.255,
+   "end": 0.546
+  },
+  {
+   "text": "is",
+   "start": 0.58,
+   "end": 0.65
+  },
+  {
+   "text": "a",
+   "start": 0.697,
+   "end": 0.72
+  },
+  {
+   "text": "dog",
+   "start": 0.766,
+   "end": 0.987
+  },
+  {
+   "text": "to",
+   "start": 1.033,
+   "end": 1.08
+  },
+  {
+   "text": "need",
+   "start": 1.126,
+   "end": 1.265
+  },
+  {
+   "text": "de-matting?",
+   "start": 1.324,
+   "end": 1.997
+  },
+  {
+   "text": "It",
+   "start": 2.601,
+   "end": 2.717
+  },
+  {
+   "text": "depends",
+   "start": 2.763,
+   "end": 3.088
+  },
+  {
+   "text": "which",
+   "start": 3.135,
+   "end": 3.309
+  },
+  {
+   "text": "dog.",
+   "start": 3.367,
+   "end": 3.773
+  },
+  {
+   "text": "Monty's",
+   "start": 4.586,
+   "end": 4.946
+  },
+  {
+   "text": "helping",
+   "start": 4.981,
+   "end": 5.213
+  },
+  {
+   "text": "a",
+   "start": 5.259,
+   "end": 5.283
+  },
+  {
+   "text": "dog",
+   "start": 5.341,
+   "end": 5.561
+  },
+  {
+   "text": "groomer",
+   "start": 5.608,
+   "end": 5.875
+  },
+  {
+   "text": "find",
+   "start": 5.933,
+   "end": 6.13
+  },
+  {
+   "text": "out.",
+   "start": 6.2,
+   "end": 7.152
+  },
+  {
+   "text": "Last",
+   "start": 7.652,
+   "end": 7.942
+  },
+  {
+   "text": "month",
+   "start": 8,
+   "end": 8.186
+  },
+  {
+   "text": "the",
+   "start": 8.221,
+   "end": 8.291
+  },
+  {
+   "text": "groomer",
+   "start": 8.325,
+   "end": 8.592
+  },
+  {
+   "text": "saw",
+   "start": 8.639,
+   "end": 8.801
+  },
+  {
+   "text": "100",
+   "start": 8.883,
+   "end": 9.208
+  },
+  {
+   "text": "dogs,",
+   "start": 9.254,
+   "end": 9.649
+  },
+  {
+   "text": "and",
+   "start": 9.672,
+   "end": 9.765
+  },
+  {
+   "text": "30",
+   "start": 9.881,
+   "end": 10.148
+  },
+  {
+   "text": "needed",
+   "start": 10.218,
+   "end": 10.45
+  },
+  {
+   "text": "de-matting.",
+   "start": 10.496,
+   "end": 11.158
+  },
+  {
+   "text": "So",
+   "start": 11.541,
+   "end": 11.692
+  },
+  {
+   "text": "for",
+   "start": 11.75,
+   "end": 11.855
+  },
+  {
+   "text": "any",
+   "start": 11.913,
+   "end": 12.075
+  },
+  {
+   "text": "dog,",
+   "start": 12.133,
+   "end": 12.447
+  },
+  {
+   "text": "the",
+   "start": 12.47,
+   "end": 12.54
+  },
+  {
+   "text": "chance",
+   "start": 12.586,
+   "end": 12.853
+  },
+  {
+   "text": "is",
+   "start": 12.876,
+   "end": 12.958
+  },
+  {
+   "text": "30",
+   "start": 13.027,
+   "end": 13.283
+  },
+  {
+   "text": "in",
+   "start": 13.318,
+   "end": 13.376
+  },
+  {
+   "text": "100.",
+   "start": 13.457,
+   "end": 14.525
+  },
+  {
+   "text": "But",
+   "start": 15.025,
+   "end": 15.211
+  },
+  {
+   "text": "40",
+   "start": 15.28,
+   "end": 15.513
+  },
+  {
+   "text": "of",
+   "start": 15.559,
+   "end": 15.605
+  },
+  {
+   "text": "the",
+   "start": 15.652,
+   "end": 15.722
+  },
+  {
+   "text": "dogs",
+   "start": 15.756,
+   "end": 16.023
+  },
+  {
+   "text": "were",
+   "start": 16.058,
+   "end": 16.174
+  },
+  {
+   "text": "long-haired,",
+   "start": 16.209,
+   "end": 16.825
+  },
+  {
+   "text": "and",
+   "start": 17.103,
+   "end": 17.266
+  },
+  {
+   "text": "24",
+   "start": 17.347,
+   "end": 17.835
+  },
+  {
+   "text": "of",
+   "start": 17.893,
+   "end": 17.939
+  },
+  {
+   "text": "those",
+   "start": 17.986,
+   "end": 18.183
+  },
+  {
+   "text": "needed",
+   "start": 18.229,
+   "end": 18.496
+  },
+  {
+   "text": "it.",
+   "start": 18.543,
+   "end": 18.787
+  },
+  {
+   "text": "Given",
+   "start": 20.087,
+   "end": 20.354
+  },
+  {
+   "text": "a",
+   "start": 20.4,
+   "end": 20.424
+  },
+  {
+   "text": "long-haired",
+   "start": 20.482,
+   "end": 20.911
+  },
+  {
+   "text": "dog,",
+   "start": 20.946,
+   "end": 21.294
+  },
+  {
+   "text": "the",
+   "start": 21.318,
+   "end": 21.387
+  },
+  {
+   "text": "chance",
+   "start": 21.434,
+   "end": 21.701
+  },
+  {
+   "text": "is",
+   "start": 21.724,
+   "end": 21.794
+  },
+  {
+   "text": "24",
+   "start": 21.863,
+   "end": 22.316
+  },
+  {
+   "text": "out",
+   "start": 22.386,
+   "end": 22.467
+  },
+  {
+   "text": "of",
+   "start": 22.502,
+   "end": 22.548
+  },
+  {
+   "text": "40,",
+   "start": 22.606,
+   "end": 23.082
+  },
+  {
+   "text": "which",
+   "start": 23.106,
+   "end": 23.268
+  },
+  {
+   "text": "is",
+   "start": 23.315,
+   "end": 23.384
+  },
+  {
+   "text": "60",
+   "start": 23.442,
+   "end": 23.732
+  },
+  {
+   "text": "percent.",
+   "start": 23.802,
+   "end": 24.87
+  },
+  {
+   "text": "That's",
+   "start": 25.37,
+   "end": 25.625
+  },
+  {
+   "text": "conditional",
+   "start": 25.672,
+   "end": 26.148
+  },
+  {
+   "text": "probability.",
+   "start": 26.206,
+   "end": 26.995
+  },
+  {
+   "text": "Shrink",
+   "start": 27.32,
+   "end": 27.646
+  },
+  {
+   "text": "your",
+   "start": 27.692,
+   "end": 27.82
+  },
+  {
+   "text": "world",
+   "start": 27.866,
+   "end": 28.087
+  },
+  {
+   "text": "to",
+   "start": 28.122,
+   "end": 28.168
+  },
+  {
+   "text": "the",
+   "start": 28.214,
+   "end": 28.284
+  },
+  {
+   "text": "long-haired",
+   "start": 28.342,
+   "end": 28.83
+  },
+  {
+   "text": "dogs,",
+   "start": 28.876,
+   "end": 29.329
+  },
+  {
+   "text": "then",
+   "start": 29.352,
+   "end": 29.492
+  },
+  {
+   "text": "count.",
+   "start": 29.584,
+   "end": 30.095
+  },
+  {
+   "text": "The",
+   "start": 30.699,
+   "end": 30.815
+  },
+  {
+   "text": "chance",
+   "start": 30.862,
+   "end": 31.105
+  },
+  {
+   "text": "of",
+   "start": 31.14,
+   "end": 31.198
+  },
+  {
+   "text": "A",
+   "start": 31.279,
+   "end": 31.396
+  },
+  {
+   "text": "given",
+   "start": 31.512,
+   "end": 31.755
+  },
+  {
+   "text": "B",
+   "start": 31.814,
+   "end": 31.895
+  },
+  {
+   "text": "is",
+   "start": 32.104,
+   "end": 32.173
+  },
+  {
+   "text": "the",
+   "start": 32.22,
+   "end": 32.29
+  },
+  {
+   "text": "chance",
+   "start": 32.324,
+   "end": 32.568
+  },
+  {
+   "text": "of",
+   "start": 32.603,
+   "end": 32.661
+  },
+  {
+   "text": "both,",
+   "start": 32.731,
+   "end": 33.207
+  },
+  {
+   "text": "divided",
+   "start": 33.532,
+   "end": 33.915
+  },
+  {
+   "text": "by",
+   "start": 33.95,
+   "end": 34.031
+  },
+  {
+   "text": "the",
+   "start": 34.077,
+   "end": 34.147
+  },
+  {
+   "text": "chance",
+   "start": 34.182,
+   "end": 34.437
+  },
+  {
+   "text": "of",
+   "start": 34.472,
+   "end": 34.542
+  },
+  {
+   "text": "B.",
+   "start": 34.623,
+   "end": 35.54
+  },
+  {
+   "text": "Short-haired",
+   "start": 36.04,
+   "end": 36.539
+  },
+  {
+   "text": "dogs?",
+   "start": 36.574,
+   "end": 37.155
+  },
+  {
+   "text": "Only",
+   "start": 37.967,
+   "end": 38.234
+  },
+  {
+   "text": "6",
+   "start": 38.35,
+   "end": 38.525
+  },
+  {
+   "text": "of",
+   "start": 38.594,
+   "end": 38.641
+  },
+  {
+   "text": "60",
+   "start": 38.699,
+   "end": 38.989
+  },
+  {
+   "text": "needed",
+   "start": 39.059,
+   "end": 39.302
+  },
+  {
+   "text": "it.",
+   "start": 39.349,
+   "end": 39.546
+  },
+  {
+   "text": "Just",
+   "start": 39.871,
+   "end": 40.069
+  },
+  {
+   "text": "10",
+   "start": 40.115,
+   "end": 40.359
+  },
+  {
+   "text": "percent.",
+   "start": 40.417,
+   "end": 41.288
+  },
+  {
+   "text": "So",
+   "start": 41.788,
+   "end": 41.951
+  },
+  {
+   "text": "the",
+   "start": 41.997,
+   "end": 42.067
+  },
+  {
+   "text": "groomer",
+   "start": 42.101,
+   "end": 42.368
+  },
+  {
+   "text": "books",
+   "start": 42.415,
+   "end": 42.624
+  },
+  {
+   "text": "longer",
+   "start": 42.682,
+   "end": 42.961
+  },
+  {
+   "text": "slots",
+   "start": 43.019,
+   "end": 43.344
+  },
+  {
+   "text": "for",
+   "start": 43.379,
+   "end": 43.483
+  },
+  {
+   "text": "long-haired",
+   "start": 43.553,
+   "end": 44.075
+  },
+  {
+   "text": "breeds.",
+   "start": 44.11,
+   "end": 44.679
+  },
+  {
+   "text": "Every",
+   "start": 45.19,
+   "end": 45.457
+  },
+  {
+   "text": "prediction",
+   "start": 45.515,
+   "end": 45.921
+  },
+  {
+   "text": "a",
+   "start": 45.968,
+   "end": 45.991
+  },
+  {
+   "text": "model",
+   "start": 46.049,
+   "end": 46.293
+  },
+  {
+   "text": "makes",
+   "start": 46.351,
+   "end": 46.571
+  },
+  {
+   "text": "is",
+   "start": 46.629,
+   "end": 46.711
+  },
+  {
+   "text": "a",
+   "start": 46.757,
+   "end": 46.78
+  },
+  {
+   "text": "conditional",
+   "start": 46.827,
+   "end": 47.326
+  },
+  {
+   "text": "probability,",
+   "start": 47.384,
+   "end": 48.197
+  },
+  {
+   "text": "the",
+   "start": 48.522,
+   "end": 48.638
+  },
+  {
+   "text": "chance",
+   "start": 48.696,
+   "end": 48.951
+  },
+  {
+   "text": "of",
+   "start": 48.986,
+   "end": 49.044
+  },
+  {
+   "text": "something",
+   "start": 49.102,
+   "end": 49.451
+  },
+  {
+   "text": "given",
+   "start": 49.532,
+   "end": 49.799
+  },
+  {
+   "text": "what",
+   "start": 49.834,
+   "end": 49.961
+  },
+  {
+   "text": "it",
+   "start": 49.996,
+   "end": 50.054
+  },
+  {
+   "text": "knows.",
+   "start": 50.089,
+   "end": 50.751
+  }
+ ]
+}

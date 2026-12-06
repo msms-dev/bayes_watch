@@ -72,11 +72,11 @@ links, add the ids and lengths to `src/content/videos.ts`, run tsc and the tests
 
 | # | Batch | Concept | The business Monty helps | Story | Status |
 |---|---|---|---|---|---|
-| 41 | 9 | conditional-probability | a dog groomer | Chance a dog needs a de-matting, given it's a long-haired breed | todo |
-| 42 | 9 | independence | a car garage | Does one fault make another more likely? When you can and can't multiply | todo |
-| 43 | 9 | total-probability | an escape room | Overall escape rate from easy, medium and hard rooms, weighted by bookings | todo |
-| 44 | 9 | joint-marginal | a bookshop | A table of genre by age group: joint chances, row and column totals | todo |
-| 45 | 9 | bayes-theorem | a dental practice | A positive X-ray: flipping "chance of shadow given cavity" into "cavity given shadow" | todo |
+| 41 | 9 | conditional-probability | a dog groomer | Chance a dog needs a de-matting, given it's a long-haired breed | done |
+| 42 | 9 | independence | a car garage | Does one fault make another more likely? When you can and can't multiply | done |
+| 43 | 9 | total-probability | an escape room | Overall escape rate from easy, medium and hard rooms, weighted by bookings | done |
+| 44 | 9 | joint-marginal | a bookshop | A table of genre by age group: joint chances, row and column totals | done |
+| 45 | 9 | bayes-theorem | a dental practice | A positive X-ray: flipping "chance of shadow given cavity" into "cavity given shadow" | done |
 | 46 | 10 | prior-posterior | a sandwich shop | Belief about a new sandwich's sell-out rate, before and after a week of sales | todo |
 | 47 | 10 | inverse-conditional | a recruitment agency | "Most top hires had a degree" is not "most graduates become top hires" | todo |
 | 48 | 10 | bayes-odds | a pizza takeaway | Odds a late order means a driver problem, multiplied by each new clue | todo |
