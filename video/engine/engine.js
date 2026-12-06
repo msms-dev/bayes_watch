@@ -1,4 +1,4 @@
-// Bayes Watch video engine: shared drawing parts for every concept video (see docs/video-style.md).
+// Monty video engine: shared drawing parts for every concept video (see docs/video-style.md).
 // A scene file defines window.SCENE = { title, takeaway, keywords, draw(ctx, t, E) }.
 // The renderer calls window.renderFrame(t) for each frame.
 (() => {
@@ -179,7 +179,26 @@
     lines.push(line);
     lines.forEach((l, i) => text(ctx, l, Z.cx, 720 + i * 76 + (1 - k1) * 20, { font: F.semi(56), color: C.ink, alpha: k1 }));
     const y = 720 + lines.length * 78 + 140;
-    text(ctx, 'BAYES WATCH', Z.cx, y, { font: F.monoBold(64), color: C.tealDeep, alpha: k2, spacing: '8px' });
+    const km = back(prog(t, start + 0.5, 0.7, clamp));
+    if (km > 0.01) monty(ctx, Z.cx, y + 10, 150 * km, (t - start) * 1.6, { alpha: k2 });
+    text(ctx, 'MONTY', Z.cx, y + 150, { font: F.monoBold(64), color: C.tealDeep, alpha: k2, spacing: '10px' });
+  }
+
+  /** Monty, the app's guide: a teal data point with a peach satellite on a tilted lavender orbit. size is his box width in px. */
+  function monty(ctx, x, y, size, angle = 0.9, { alpha = 1, blink = 1 } = {}) {
+    const k = size / 100, tilt = -18 * Math.PI / 180;
+    const sat = [42 * Math.cos(angle), 14 * Math.sin(angle)];
+    const sx = sat[0] * Math.cos(tilt) - sat[1] * Math.sin(tilt), sy = sat[0] * Math.sin(tilt) + sat[1] * Math.cos(tilt);
+    const front = Math.sin(angle) > 0;
+    ctx.save(); ctx.globalAlpha *= alpha; ctx.translate(x, y); ctx.scale(k, k);
+    ctx.save(); ctx.rotate(tilt); ctx.beginPath(); ctx.ellipse(0, 0, 42, 14, 0, 0, Math.PI * 2); ctx.strokeStyle = C.lavender; ctx.lineWidth = 2.4; ctx.stroke(); ctx.restore();
+    const satellite = () => { ctx.beginPath(); ctx.arc(sx, sy, 5.5, 0, Math.PI * 2); ctx.fillStyle = C.peach; ctx.fill(); };
+    if (!front) satellite();
+    ctx.beginPath(); ctx.arc(0, 0, 26, 0, Math.PI * 2); ctx.fillStyle = C.teal; ctx.fill();
+    ctx.fillStyle = C.ink;
+    [-6.5, 6.5].forEach((dx) => { const h = 11 * blink; roundRect(ctx, dx - 2.8, -2 - h / 2, 5.6, Math.max(1.5, h), 2.8); ctx.fill(); });
+    if (front) satellite();
+    ctx.restore();
   }
 
   /** A white card with a soft shadow. */
@@ -201,7 +220,7 @@
     if (label) { ctx.fillStyle = color; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(label, 0, 2); }
     ctx.restore();
   }
-  window.E = { card, tile, W, H, C, F, Z, clamp, lerp, ease, easeOut, back, quad, prog, window: window_, at, beat, norm, background, chip, text, dot, arrow, panel, camera, equation, captions, endCard, roundRect };
+  window.E = { card, tile, W, H, C, F, Z, clamp, lerp, ease, easeOut, back, quad, prog, window: window_, at, beat, norm, background, chip, text, dot, arrow, panel, camera, equation, captions, endCard, roundRect, monty };
   window.loadTiming = (data) => { WORDS = data.words; DURATION = data.duration; BEATS = data.beats; E.duration = DURATION; E.words = WORDS; };
 
   window.renderFrame = (t) => {

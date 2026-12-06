@@ -2,37 +2,32 @@
 concept: base-rate-fallacy
 title: The base rate
 takeaway: Before trusting an alarm, ask how rare the thing was to begin with.
-captionDigits: { "ninety-nine percent": "99%", "one in a thousand": "1 in 1,000", "a thousand": "1,000", "nine hundred and ninety-nine": "999", "one percent": "1%", "nine percent": "9%", "ten": "10", "eleven": "11", "one in eleven": "1 in 11" }
 ---
 
 ## 1 · Hook
-VISUAL: A clean medical test card slides in with a big coral "POSITIVE". Under it, "99% accurate" types on in mono. A question mark glows, then a large "9%" fades in beside a crossed-out "99%".
-SAY: A test is ninety-nine percent accurate. It says you have a rare disease. So what are the chances you actually have it? Most people say ninety-nine percent. The real answer is about nine.
+VISUAL: Pill "THE BASE RATE". A white alarm card pops in with a salmon "FLAGGED" stamp and "99% accurate" typing in. A big "99%?" appears, then gets crossed out and replaced by "9%" in teal. The card folds into a white card, "Nadia's plant shop", with a leaf icon.
+SAY: If an alarm that's 99% accurate goes off, how likely is it to be right? Most people say 99%. Often, it's closer to 9. Let's see why, with Nadia. She runs an online plant shop.
 
-## 2 · Everyday example
-VISUAL: 1,000 small grey dots fill the stage in a 25 × 40 grid, rippling in from the top. One dot turns lavender and pulses.
-SAY: Let's see why, with a thousand people. The disease is rare. Just one in a thousand people has it. So here, one person is ill.
+## 2 · 1,000 orders
+VISUAL: Pill "1,000 ORDERS". 1,000 small grey tiles fill a 25 × 40 grid in a wave. A counter ticks to 1,000. One tile turns salmon, grows and pulses: "scam". A teal ring draws around it: "caught".
+SAY: Here are 1,000 of her orders. Fraud is rare. Only 1 in 1,000 is a scam. Her fraud checker is good, so it catches this one straight away.
 
-## 3 · Build: the real case
-VISUAL: The lavender dot gets a thin teal ring that draws itself on: "caught".
-SAY: The test is good, so it catches them.
+## 3 · False alarms
+VISUAL: Pill "FALSE ALARMS". The other tiles turn pastel green as a wave: "999 honest". A scanning line sweeps down the grid, and 10 scattered tiles get a peach flag with a soft glow. A counter ticks up to "10 false alarms".
+SAY: But look at the other 999 orders. They're all honest. The checker gets 1% of them wrong. And 1% of 999 is about 10. So 10 honest customers get flagged too.
 
-## 4 · Build: the false alarms
-VISUAL: The other 999 dots dim. A scanning line sweeps down the grid, and about 10 scattered dots flip to coral with a soft glow. A counter in mono ticks up to "10 false alarms".
-SAY: Now look at the other nine hundred and ninety-nine people, who are healthy. The test gets it wrong one percent of the time. One percent of nine hundred and ninety-nine is about ten. So ten healthy people test positive too.
+## 4 · Count the flags
+VISUAL: Pill "COUNT THE FLAGS". The 11 flagged tiles lift out of the grid and fly into a row in a card, "every flagged order". The rest fade. A bracket draws under the row: "11". The scam tile gets a ring. Then a big fraction builds: "1" over "11", then "≈ 9%" pops in.
+SAY: Now gather every flagged order. That's 11. And only one of them is really fraud. 1 in 11. About 9%.
 
-## 5 · Build: count the positives
-VISUAL: The 1 lavender dot and 10 coral dots lift out of the grid and line up in a row in a panel labelled "everyone who tested positive". The rest fade away. A bracket draws under the row: "11". The lavender dot is circled.
-SAY: Gather everyone who tested positive. That's eleven people. Only one of them is actually ill. One in eleven. About nine percent.
+## 5 · Name it
+VISUAL: Pill "BASE RATE". A balance tips heavily: one salmon tile on one side, a pile of 999 green tiles on the other, labelled "base rate: 1 in 1,000". Then the rule builds term by term: "chance it's fraud" (lavender) "=" "real flags" (salmon) "÷" "all flags" (peach).
+SAY: The checker didn't fail. Honest orders just outnumber scams so heavily that even a tiny error rate makes more false alarms than real ones. How common something is to begin with is called the base rate. And it matters as much as the alarm.
 
-## 6 · Name it
-VISUAL: The row compresses into a fraction. The numerator is the lavender dot, "1 real case". The denominator is lavender + coral dots, "1 + 10 everyone flagged". Then the words turn into the formula, built term by term: P(ill | positive) = real positives ÷ all positives. "P(ill | positive)" in lavender, "÷" in coral.
-SAY: The test didn't fail. Healthy people simply outnumber ill people so heavily that even a small error rate makes more false alarms than real cases. This is Bayes' theorem in action. The chance you're ill, given a positive, is the real positives divided by all the positives. And how common something is to begin with, called the base rate, matters as much as the test.
+## 6 · Everywhere
+VISUAL: Pill "EVERYWHERE". Nadia's card shows "check first" with a tick. Then three cards pop in: "medical tests", "spam filters", "churn warnings", each a mini grid with lots of peach flags and one salmon tile.
+SAY: So Nadia doesn't cancel flagged orders. She checks them first. You'll see this everywhere, in medical tests, spam filters and churn warnings. Whenever something rare gets flagged, ask how rare it was to begin with.
 
-## 7 · Payoff
-VISUAL: The panel splits into three small cards that slide in: "fraud alert", "churn warning", "spam filter", each with a few coral dots and one lavender dot.
-SAY: You'll see this everywhere in data work. Fraud alerts, churn warnings, spam filters. Whenever something rare gets flagged, ask first: how rare was it to begin with?
-
-## 8 · End card
-VISUAL: Takeaway line, then the Bayes Watch wordmark.
+## 7 · End card
+VISUAL: The takeaway line, then the Monty wordmark.
 SAY:
