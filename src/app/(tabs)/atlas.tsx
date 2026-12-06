@@ -5,7 +5,7 @@ import { useProgress } from '../../engine/progress.tsx';
 import { conceptStatus, conceptStrength, layerProgress, upNext } from '../../engine/selectors.ts';
 import { bands, conceptById, concepts, isFull, layers, prereqsOf, totalConcepts, unlocksOf } from '../../content/index.ts';
 import type { ConceptStatus } from '../../engine/state.ts';
-import { Bar, Body, Button, Card, H1, Kicker, Label, Mono, Muted, Screen, Segmented } from '../../components/ui.tsx';
+import { Bar, Body, Button, Card, H1, Kicker, Label, Mono, Muted, Screen, Segmented, GridPaper } from '../../components/ui.tsx';
 import { colors, fonts, radius } from '../../theme/tokens.ts';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AtlasMap } from '../../components/AtlasMap.tsx';
@@ -110,6 +110,7 @@ export default function Atlas() {
   if (mode === 'map') {
     return (
       <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg }} edges={['top', 'left', 'right']}>
+        <GridPaper />
         <View style={{ flex: 1, paddingHorizontal: 16, gap: 10, paddingBottom: 8 }}>
           {header}
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>

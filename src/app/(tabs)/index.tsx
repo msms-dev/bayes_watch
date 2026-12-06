@@ -40,9 +40,9 @@ function DoneToday({ t, goal, onOpen, monty }: { t: TodaySummary; goal: number; 
   const [w, setW] = useState(0);
   const f = Math.min(1, t.minutes / goal);
   return (
-    <Card tone={colors.good}>
+    <Card tone={colors.accent}>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-        <Label color={colors.good}>done today</Label>
+        <Label color={colors.accent}>done today</Label>
         <Mono style={{ fontSize: 12, color: colors.muted }}>
           {t.minutes} of {goal} min
         </Mono>
@@ -50,12 +50,12 @@ function DoneToday({ t, goal, onOpen, monty }: { t: TodaySummary; goal: number; 
       {/* Monty walks along today's progress, and sits proudly at the end once the goal is met. */}
       <View onLayout={(e) => setW(e.nativeEvent.layout.width)} style={{ paddingTop: monty ? 30 : 0 }}>
         {monty && w ? <Monty size={36} mood={f >= 1 ? 'proud' : 'happy'} style={{ position: 'absolute', top: -4, left: Math.max(0, Math.min(w - 36, f * w - 18)) }} /> : null}
-        <Bar value={t.minutes / goal} color={colors.good} />
+        <Bar value={t.minutes / goal} color={colors.accent} />
       </View>
       {t.concepts.map((c) => (
         <Pressable key={c.id} accessibilityRole="button" onPress={() => onOpen(`/concept/${c.id}`)} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 48, borderBottomWidth: 1, borderBottomColor: colors.border, paddingVertical: 6 }}>
-          <View style={{ width: 28, height: 28, borderRadius: 14, borderWidth: 1.5, borderColor: c.completed ? colors.good : colors.border, alignItems: 'center', justifyContent: 'center' }}>
-            {c.completed ? <CheckIcon color={colors.good} size={14} /> : <Mono style={{ fontSize: 11, color: colors.muted }}>{c.steps.length}</Mono>}
+          <View style={{ width: 28, height: 28, borderRadius: 14, borderWidth: 1.5, borderColor: c.completed ? colors.accent : colors.border, alignItems: 'center', justifyContent: 'center' }}>
+            {c.completed ? <CheckIcon color={colors.accent} size={14} /> : <Mono style={{ fontSize: 11, color: colors.muted }}>{c.steps.length}</Mono>}
           </View>
           <View style={{ flex: 1, gap: 2 }}>
             <Body style={{ fontFamily: fonts.sansSemi }}>{c.title}</Body>
@@ -144,12 +144,7 @@ export default function Home() {
 
   return (
     <Screen>
-      <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12, paddingTop: 12 }}>
-        {state.settings.monty ? <Monty size={58} mood={mood} /> : null}
-        <View style={{ gap: 6, flex: 1 }}>
-          <Kicker>{greeting(now)}</Kicker>
-          <H1>{didToday ? (today.minutes >= state.settings.goal ? 'Goal met for today' : 'Good progress today') : Object.keys(state.concepts).length ? `Ready for ${state.settings.goal} minutes?` : 'Welcome to Monty'}</H1>
-        </View>
+      <View style={{ flexDirection: 'row', justifyContent: 'flex-end', paddingTop: 8 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, height: 36, paddingHorizontal: 10, borderRadius: 18, backgroundColor: colors.surface }}>
             <FlameIcon color={colors.warn} />
@@ -166,6 +161,13 @@ export default function Home() {
           >
             <SearchIcon color={searchOpen ? colors.ink : colors.muted} />
           </Pressable>
+        </View>
+      </View>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: -6 }}>
+        {state.settings.monty ? <Monty size={104} mood={mood} /> : null}
+        <View style={{ gap: 6, flex: 1 }}>
+          <Kicker>{greeting(now)}</Kicker>
+          <H1>{didToday ? (today.minutes >= state.settings.goal ? 'Goal met for today' : 'Good progress today') : Object.keys(state.concepts).length ? `Ready for ${state.settings.goal} minutes?` : 'Welcome to Monty'}</H1>
         </View>
       </View>
 
@@ -262,7 +264,7 @@ export default function Home() {
             {mapRows.map(({ b, p }) => (
               <View key={b.id} style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
                 <Body style={{ width: 96, fontSize: 13 }}>{b.title}</Body>
-                <Bar value={p} color={colors.good} height={6} />
+                <Bar value={p} color={colors.accent} height={6} />
                 <Mono style={{ width: 40, textAlign: 'right', fontSize: 12, color: colors.muted }}>{Math.round(p * 100)}%</Mono>
               </View>
             ))}

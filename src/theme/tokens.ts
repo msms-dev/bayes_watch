@@ -1,7 +1,7 @@
 // Pastel Lab design tokens: a light theme matched to the video style.
 export const colors = {
   // Pastel Lab: a warm paper background, white cards and soft pastel colours.
-  bg: '#F4F2EC',
+  bg: '#FBFAF7',
   surface: '#FFFFFF',
   surfaceInset: '#EFECE4',
   border: '#E4DFD4',
@@ -10,7 +10,10 @@ export const colors = {
   ink: '#1F2427',
   inkSoft: '#3F4649',
   muted: '#7A776F',
-  accent: '#3F9C94',
+  accent: '#1F6F68',
+  // Wide graph-paper lines and the faint curve drawn behind every screen.
+  paperLine: 'rgba(31,111,104,0.15)',
+  paperCurve: 'rgba(31,111,104,0.16)',
   onAccent: '#FFFFFF',
   // Formula colour code: every part of a formula keeps one colour everywhere.
   // These are the deeper shades of the pastels, so they stay readable as text on the light background.

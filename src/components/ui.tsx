@@ -11,10 +11,11 @@ import {
   Keyboard,
   Platform,
   InputAccessoryView,
+  useWindowDimensions,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, type Href } from 'expo-router';
-import Svg, { Path } from 'react-native-svg';
+import Svg, { Line, Path } from 'react-native-svg';
 import { colors, fonts, radius, space } from '../theme/tokens.ts';
 
 type TxtProps = { children?: React.ReactNode; style?: StyleProp<TextStyle>; numberOfLines?: number; selectable?: boolean };
@@ -87,6 +88,23 @@ function useKeyboardOpen(): boolean {
   return open;
 }
 
+/** Wide graph-paper squares and one faint rising curve, drawn behind a screen. It stays still while content scrolls. */
+export function GridPaper() {
+  const { width: w, height: h } = useWindowDimensions();
+  const step = 56;
+  const lines: React.ReactNode[] = [];
+  for (let x = step; x < w; x += step) lines.push(<Line key={'x' + x} x1={x} x2={x} y1={0} y2={h} stroke={colors.paperLine} strokeWidth={1} />);
+  for (let y = step; y < h; y += step) lines.push(<Line key={'y' + y} x1={0} x2={w} y1={y} y2={y} stroke={colors.paperLine} strokeWidth={1} />);
+  return (
+    <View pointerEvents="none" style={StyleSheet.absoluteFill}>
+      <Svg width={w} height={h}>
+        {lines}
+        <Path d={`M ${-10} ${h * 0.86} C ${w * 0.3} ${h * 0.83}, ${w * 0.55} ${h * 0.7}, ${w + 10} ${h * 0.52}`} fill="none" stroke={colors.paperCurve} strokeWidth={2} />
+      </Svg>
+    </View>
+  );
+}
+
 export function Screen({
   children,
   footer,
@@ -101,6 +119,7 @@ export function Screen({
   const keyboardOpen = useKeyboardOpen();
   return (
     <SafeAreaView style={s.screen} edges={['top', 'left', 'right']}>
+      <GridPaper />
       {scroll ? (
         <ScrollView
           contentContainerStyle={[pad && s.screenPad, { gap: space.md, paddingBottom: 32 }]}

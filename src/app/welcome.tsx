@@ -6,7 +6,7 @@ import Svg, { Circle, Line, Path, Rect, Text as SvgText } from 'react-native-svg
 import { useProgress } from '../engine/progress.tsx';
 import { totalConcepts } from '../content/index.ts';
 import { applyReminder, reminderTimes } from '../engine/reminders.ts';
-import { Body, Button, H1, Kicker, Label, Mono, Muted, Segmented } from '../components/ui.tsx';
+import { Body, Button, H1, Kicker, Label, Mono, Muted, Segmented, GridPaper } from '../components/ui.tsx';
 import { colors, fonts, roleColor } from '../theme/tokens.ts';
 import { MontySays } from '../components/monty.tsx';
 
@@ -139,6 +139,7 @@ export default function Welcome() {
 
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg }}>
+        <GridPaper />
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingHorizontal: 20, height: 48 }}>
         <Mono style={{ fontSize: 12, color: colors.muted }}>MONTY</Mono>
         {page < pages - 1 ? (
