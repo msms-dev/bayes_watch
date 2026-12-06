@@ -11,16 +11,28 @@ export interface Profile {
   /** 'basics' = start from the very beginning, otherwise a self-rating per area. */
   level: 'basics' | Partial<Record<AreaId, AreaLevel>>;
   interests: InterestId[];
+  /** The overall starting point picked on the goal page, if any. */
+  start?: StartLevel;
   at: number;
 }
 
 export const goals: { id: GoalId; title: string; sub: string; layers: string[]; extra?: string[] }[] = [
-  { id: 'ai', title: 'Understand AI and LLMs', sub: 'How models like ChatGPT and agents actually work', layers: ['9', '13'] },
-  { id: 'analyst', title: 'Data analyst', sub: 'Summarise data, test ideas, tell the story', layers: ['1', '2A', '3', '10B', '11'], extra: ['sql', 'data-modelling', 'visualising-data'] },
+  { id: 'curious', title: 'The full journey', sub: 'Everything, from the basics to AI agents', layers: [] },
   { id: 'scientist', title: 'Data scientist', sub: 'Statistics, models and sound judgement', layers: ['1', '2A', '2B', '2C', '3', '5', '6', '7', '8', '10A', '10B', '11'], extra: ['sql'] },
   { id: 'ml', title: 'ML specialist', sub: 'Build, train and ship models, up to deep learning', layers: ['4A', '4B', '5', '6', '7', '8', '9', '12'] },
+  { id: 'ai', title: 'Understand AI and LLMs', sub: 'How models like ChatGPT and agents actually work', layers: ['9', '13'] },
+  { id: 'analyst', title: 'Data analyst', sub: 'Summarise data, test ideas, tell the story', layers: ['1', '2A', '3', '10B', '11'], extra: ['sql', 'data-modelling', 'visualising-data'] },
   { id: 'decisions', title: 'Make better decisions with data', sub: 'Read numbers and studies without being fooled', layers: ['1', '2A', '2B', '3', '10A', '11'] },
-  { id: 'curious', title: 'Just curious', sub: 'A bit of everything, in a sensible order', layers: [] },
+];
+
+/** Where you're starting from overall. Picking one fills in the area ratings, which you can then fine-tune. */
+export type StartLevel = 'none' | 'beginner' | 'intermediate' | 'expert';
+
+export const startLevels: { id: StartLevel; title: string; level: Profile['level'] }[] = [
+  { id: 'none', title: 'No experience', level: 'basics' },
+  { id: 'beginner', title: 'Beginner', level: { maths: 'some', stats: 'some' } },
+  { id: 'intermediate', title: 'Intermediate', level: { maths: 'confident', stats: 'confident', core: 'some', models: 'some' } },
+  { id: 'expert', title: 'Expert', level: { maths: 'confident', stats: 'confident', core: 'confident', models: 'confident', ai: 'some', engineering: 'some' } },
 ];
 
 export const areas: { id: AreaId; title: string; sub: string; layers: string[] }[] = [

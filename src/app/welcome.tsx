@@ -9,7 +9,7 @@ import { applyReminder, reminderTimes } from '../engine/reminders.ts';
 import { Body, Button, H1, Kicker, Label, Mono, Muted, Segmented, GridPaper } from '../components/ui.tsx';
 import { colors, fonts, roleColor } from '../theme/tokens.ts';
 import { Monty, MontySays } from '../components/monty.tsx';
-import { GoalPicker, InterestPicker, LevelPicker, PathPreview } from '../components/profileQuestions.tsx';
+import { GoalPicker, InterestPicker, LevelPicker, PathPreview, StartPicker } from '../components/profileQuestions.tsx';
 import type { Profile } from '../engine/profile.ts';
 
 const steps = [
@@ -281,6 +281,7 @@ export default function Welcome() {
             <Kicker>ABOUT YOU · 1 OF 3</Kicker>
             <H1>Where do you want to get to?</H1>
             <GoalPicker value={goalChosen ? draft.goal : undefined} onChange={(goal) => { setDraft((d) => ({ ...d, goal })); setGoalChosen(true); }} />
+            <StartPicker value={draft.start} onChange={(start, level) => setDraft((d) => ({ ...d, start, level }))} />
           </>,
         )}
         {pageScroll(

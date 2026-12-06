@@ -3,7 +3,7 @@ import { useRouter } from 'expo-router';
 import { useProgress } from '../engine/progress.tsx';
 import type { Profile } from '../engine/profile.ts';
 import { Body, Button, H1, Kicker, Label, Muted, Screen } from '../components/ui.tsx';
-import { GoalPicker, InterestPicker, LevelPicker, PathPreview } from '../components/profileQuestions.tsx';
+import { GoalPicker, InterestPicker, LevelPicker, PathPreview, StartPicker } from '../components/profileQuestions.tsx';
 import { MontySays } from '../components/monty.tsx';
 import { colors } from '../theme/tokens.ts';
 
@@ -33,6 +33,7 @@ export default function ProfileScreen() {
       </MontySays>
       <Label>where do you want to get to?</Label>
       <GoalPicker value={draft.goal} onChange={(goal) => setDraft((d) => ({ ...d, goal }))} />
+            <StartPicker value={draft.start} onChange={(start, level) => setDraft((d) => ({ ...d, start, level }))} />
       <Label>what do you already know?</Label>
       <Body style={{ color: colors.inkSoft, fontSize: 14 }}>Areas you’re confident in come off your path. The Gym still checks them now and then.</Body>
       <LevelPicker value={draft.level} onChange={(level) => setDraft((d) => ({ ...d, level }))} />

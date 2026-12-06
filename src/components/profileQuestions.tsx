@@ -1,19 +1,19 @@
 import React from 'react';
 import { Pressable, View } from 'react-native';
-import { areas, goals, interests, type AreaId, type AreaLevel, type GoalId, type InterestId, type Profile } from '../engine/profile.ts';
+import { areas, goals, interests, startLevels, type AreaId, type AreaLevel, type GoalId, type InterestId, type Profile, type StartLevel } from '../engine/profile.ts';
 import { pathFor } from '../engine/path.ts';
 import { layerById } from '../content/index.ts';
 import { colors, fonts, radius } from '../theme/tokens.ts';
 import { Body, Muted, Segmented, Mono } from './ui.tsx';
 
 /** A tappable option row: a radio for single choice, a tick box for multiple. */
-export function OptionRow({ title, sub, on, multi, onPress }: { title: string; sub?: string; on: boolean; multi?: boolean; onPress: () => void }) {
+export function OptionRow({ title, sub, on, multi, emphasis, onPress }: { title: string; sub?: string; on: boolean; multi?: boolean; emphasis?: boolean; onPress: () => void }) {
   return (
     <Pressable
       accessibilityRole={multi ? 'checkbox' : 'radio'}
       accessibilityState={{ checked: on }}
       onPress={onPress}
-      style={{ flexDirection: 'row', gap: 12, alignItems: 'center', minHeight: 52, paddingVertical: 10, paddingHorizontal: 14, borderRadius: radius.sm, borderWidth: on ? 2 : 1, borderColor: on ? colors.accent : colors.border, backgroundColor: on ? colors.learningFill : colors.surface }}
+      style={{ flexDirection: 'row', gap: 12, alignItems: 'center', minHeight: 52, paddingVertical: 10, paddingHorizontal: 14, borderRadius: radius.sm, borderWidth: on ? 2 : 1, borderColor: on ? colors.accent : emphasis ? colors.borderStrong : colors.border, backgroundColor: on ? colors.learningFill : colors.surface }}
     >
       <View style={{ width: 20, height: 20, borderRadius: multi ? 5 : 10, borderWidth: 2, borderColor: on ? colors.accent : colors.borderStrong, alignItems: 'center', justifyContent: 'center', backgroundColor: on && multi ? colors.accent : 'transparent' }}>
         {on ? multi ? <Mono style={{ color: colors.onAccent, fontSize: 12, fontFamily: fonts.monoBold, lineHeight: 14 }}>✓</Mono> : <View style={{ width: 9, height: 9, borderRadius: 5, backgroundColor: colors.accent }} /> : null}
@@ -30,7 +30,7 @@ export function GoalPicker({ value, onChange }: { value?: GoalId; onChange: (g: 
   return (
     <View style={{ gap: 8 }}>
       {goals.map((g) => (
-        <OptionRow key={g.id} title={g.title} sub={g.sub} on={value === g.id} onPress={() => onChange(g.id)} />
+        <OptionRow key={g.id} title={g.title} sub={g.sub} emphasis={g.id === 'curious'} on={value === g.id} onPress={() => onChange(g.id)} />
       ))}
     </View>
   );
@@ -82,6 +82,32 @@ export function InterestPicker({ value, onChange }: { value: InterestId[]; onCha
   );
 }
 
+/** "Where are you starting from?": one tap that fills in the area ratings on the next question. */
+export function StartPicker({ value, onChange }: { value?: StartLevel; onChange: (s: StartLevel, level: Profile['level']) => void }) {
+  return (
+    <View style={{ gap: 8 }}>
+      <Body style={{ fontFamily: fonts.sansSemi, fontSize: 15 }}>And where are you starting from?</Body>
+      <View accessibilityRole="radiogroup" accessibilityLabel="Where are you starting from?" style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+        {startLevels.map((s) => {
+          const on = value === s.id;
+          return (
+            <Pressable
+              key={s.id}
+              accessibilityRole="radio"
+              accessibilityState={{ checked: on }}
+              onPress={() => onChange(s.id, s.level)}
+              style={{ flexBasis: '47%', flexGrow: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center', borderRadius: radius.sm, borderWidth: 1, borderColor: on ? colors.accent : colors.border, backgroundColor: on ? colors.accent : colors.bg }}
+            >
+              <Body style={{ fontSize: 14, fontFamily: fonts.sansMedium, color: on ? colors.onAccent : colors.inkSoft }}>{s.title}</Body>
+            </Pressable>
+          );
+        })}
+      </View>
+      <Muted style={{ fontSize: 13 }}>This fills in the next question for you. You can fine-tune each area there.</Muted>
+    </View>
+  );
+}
+
 /** What the answers add up to: shown at the end of the walk-through and after editing. */
 export function PathPreview({ profile }: { profile: Profile }) {
   const path = pathFor(profile);
@@ -93,11 +119,11 @@ export function PathPreview({ profile }: { profile: Profile }) {
       <Body style={{ fontFamily: fonts.sansSemi, fontSize: 20, lineHeight: 26 }}>{goal.title}</Body>
       <View style={{ flexDirection: 'row', gap: 16 }}>
         <View>
-          <Mono style={{ fontSize: 26, color: colors.accent, fontFamily: fonts.monoBold }}>{path.length}</Mono>
+          <Mono style={{ fontSize: 26, lineHeight: 34, color: colors.accent, fontFamily: fonts.monoBold }}>{path.length}</Mono>
           <Muted>concepts</Muted>
         </View>
         <View>
-          <Mono style={{ fontSize: 26, color: colors.accent, fontFamily: fonts.monoBold }}>{sections.length}</Mono>
+          <Mono style={{ fontSize: 26, lineHeight: 34, color: colors.accent, fontFamily: fonts.monoBold }}>{sections.length}</Mono>
           <Muted>milestones</Muted>
         </View>
       </View>
