@@ -1,17 +1,17 @@
-// Gradient descent: Leo's ice cream van, in the Pastel Lab infographic style.
+// Gradient descent: Monty helps an ice cream van, in the Pastel Lab infographic style.
 // Script: video/scripts/gradient-descent.md
 (() => {
   const { C, F, Z, lerp, ease, easeOut, back, quad, prog, at, beat, text, card, tile, roundRect, clamp, dot, arrow, equation } = E;
   const CX = Z.cx, win = E.window;
 
   const T = {
-    walks: at('walks'), leo: at('leo'), he: at('he', 6), predict: at('predict'), temp1: at('temperature', 10),
-    b2: beat(2), cones: at('cones', 14), weight: at('weight', 18), guess: at('guess'), two: at('2', 21), twenty: at('20', 23), predicts: at('predicts'), sixty: at('60', 26),
-    b3: beat(3), misses: at('misses'), total: at('total'), loss: at('loss', 35), now: at('now'), valley: at('valley', 39), best: at('best'),
-    b4: beat(4), cant: at("can't"), fog: at('fog'), slope: at('slope', 50), step1: at('step', 53), feel2: at('feel', 55), step2: at('step', 56),
-    b5: beat(5), gradient: at('gradient'), New: at('new', 62), eq: at('equals', 62.8), old: at('old'), minus: at('minus', 64), stepSize: at('step', 64.8), times: at('times', 65.5), slope2: at('slope', 66), sign: at('minus', 67), learning: at('learning', 70),
-    b6: beat(6), make: at('make'), small: at('small', 76), tooBig: at('too', 79), get: at('get', 82), until: at('until'), fits: at('fits'),
-    b7: beat(7), millions: at('millions'), feel3: at('feel', 94), step3: at('step', 95), repeat: at('repeat'),
+    walks: at('walks'), leo: at('monty'), he: at('he', 19.0), predict: at('predict'), temp1: at('temperature', 9.2),
+    b2: beat(2), cones: at('cones', 13.4), weight: at('weight', 17.7), guess: at('guess'), two: at('2', 20.2), twenty: at('20', 22.4), predicts: at('predicts'), sixty: at('60', 26.4),
+    b3: beat(3), misses: at('misses'), total: at('total'), loss: at('loss', 34.2), now: at('now'), valley: at('valley', 38.8), best: at('best'),
+    b4: beat(4), cant: at("can't"), fog: at('fog'), slope: at('slope', 49.5), step1: at('step', 52.4), feel2: at('feel', 54.0), step2: at('step', 55.0),
+    b5: beat(5), gradient: at('gradient'), New: at('new', 61.3), eq: at('equals', 61.8), old: at('old'), minus: at('minus', 63.3), stepSize: at('step', 63.9), times: at('times', 64.5), slope2: at('slope', 64.9), sign: at('minus', 66.3), learning: at('learning', 70.5),
+    b6: beat(6), make: at('make'), small: at('small', 75.9), tooBig: at('too', 78.5), get: at('get', 82.0), until: at('until'), fits: at('fits'),
+    b7: beat(7), millions: at('millions'), feel3: at('feel', 93.7), step3: at('step', 94.9), repeat: at('repeat'),
   };
   const fadeOut = (t, t0, d = 0.5) => 1 - prog(t, t0, d);
   const pop = (t, t0, d = 0.6) => back(prog(t, t0, d, clamp));
@@ -56,7 +56,7 @@
     const hy = b.y + 50, swap = prog(t, T.cones - 0.4, 0.4);
     if (header === 'leo') {
       cone(ctx, b.x + 62, hy - 4, 0.8, a * (1 - swap));
-      text(ctx, "Leo's ice cream van", b.x + 110, hy, { font: F.semi(40), color: C.ink, align: 'left', alpha: a * (1 - swap) });
+      text(ctx, 'The ice cream van', b.x + 110, hy, { font: F.semi(40), color: C.ink, align: 'left', alpha: a * (1 - swap) });
     }
     if (swap > 0 || header === 'formula') {
       const segs = [['cones sold = ', C.ink], ['weight', C.lavDeep], [' × temperature', C.ink]];
@@ -132,6 +132,7 @@
     const showLine = t > T.guess - 0.1;
     const res = chart(ctx, t, b, { a, w: showLine ? lineW(t) : null, axesK: prog(t, T.predict - 0.2, 0.8), dotsAt: (i) => back(prog(t, T.predict + 0.6 + i * 0.16, 0.5, clamp)) });
     ctx.restore();
+    E.montyAt(ctx, t, b.x + b.w - 60, b.y + 50, 90, T.leo, { alpha: a * fadeOut(t, T.cones - 0.4, 0.4), hops: [T.leo + 0.8] });
     if (!res) return;
     const { X, Y } = res;
     // Beat 2: the 20 degree day.

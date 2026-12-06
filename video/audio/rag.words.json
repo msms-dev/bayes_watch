@@ -1,0 +1,828 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 64.862041,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The guess",
+   "start": 8.395
+  },
+  {
+   "title": "3 · Retrieve",
+   "start": 21.387
+  },
+  {
+   "title": "4 · Augment",
+   "start": 36.841
+  },
+  {
+   "title": "5 · Generate",
+   "start": 45.979
+  },
+  {
+   "title": "6 · Name it",
+   "start": 54.466
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.163
+  },
+  {
+   "text": "do",
+   "start": 0.197,
+   "end": 0.255
+  },
+  {
+   "text": "you",
+   "start": 0.29,
+   "end": 0.36
+  },
+  {
+   "text": "stop",
+   "start": 0.406,
+   "end": 0.604
+  },
+  {
+   "text": "a",
+   "start": 0.662,
+   "end": 0.685
+  },
+  {
+   "text": "chatbot",
+   "start": 0.743,
+   "end": 1.149
+  },
+  {
+   "text": "making",
+   "start": 1.207,
+   "end": 1.451
+  },
+  {
+   "text": "things",
+   "start": 1.509,
+   "end": 1.73
+  },
+  {
+   "text": "up",
+   "start": 1.776,
+   "end": 1.869
+  },
+  {
+   "text": "about",
+   "start": 1.916,
+   "end": 2.113
+  },
+  {
+   "text": "your",
+   "start": 2.148,
+   "end": 2.264
+  },
+  {
+   "text": "own",
+   "start": 2.31,
+   "end": 2.45
+  },
+  {
+   "text": "business?",
+   "start": 2.508,
+   "end": 3.135
+  },
+  {
+   "text": "Monty's",
+   "start": 4.087,
+   "end": 4.447
+  },
+  {
+   "text": "helping",
+   "start": 4.481,
+   "end": 4.725
+  },
+  {
+   "text": "a",
+   "start": 4.783,
+   "end": 4.807
+  },
+  {
+   "text": "hardware",
+   "start": 4.876,
+   "end": 5.236
+  },
+  {
+   "text": "store",
+   "start": 5.271,
+   "end": 5.503
+  },
+  {
+   "text": "build",
+   "start": 5.538,
+   "end": 5.724
+  },
+  {
+   "text": "a",
+   "start": 5.77,
+   "end": 5.793
+  },
+  {
+   "text": "chatbot",
+   "start": 5.851,
+   "end": 6.327
+  },
+  {
+   "text": "for",
+   "start": 6.374,
+   "end": 6.478
+  },
+  {
+   "text": "its",
+   "start": 6.525,
+   "end": 6.618
+  },
+  {
+   "text": "customers.",
+   "start": 6.664,
+   "end": 7.895
+  },
+  {
+   "text": "A",
+   "start": 8.395,
+   "end": 8.488
+  },
+  {
+   "text": "customer",
+   "start": 8.558,
+   "end": 8.929
+  },
+  {
+   "text": "asks:",
+   "start": 8.999,
+   "end": 9.475
+  },
+  {
+   "text": "what's",
+   "start": 9.649,
+   "end": 9.893
+  },
+  {
+   "text": "the",
+   "start": 9.928,
+   "end": 9.997
+  },
+  {
+   "text": "warranty",
+   "start": 10.032,
+   "end": 10.415
+  },
+  {
+   "text": "on",
+   "start": 10.473,
+   "end": 10.531
+  },
+  {
+   "text": "the",
+   "start": 10.566,
+   "end": 10.636
+  },
+  {
+   "text": "Turbo",
+   "start": 10.671,
+   "end": 10.984
+  },
+  {
+   "text": "500",
+   "start": 11.065,
+   "end": 11.541
+  },
+  {
+   "text": "drill?",
+   "start": 11.588,
+   "end": 12.041
+  },
+  {
+   "text": "A",
+   "start": 12.644,
+   "end": 12.714
+  },
+  {
+   "text": "plain",
+   "start": 12.784,
+   "end": 13.016
+  },
+  {
+   "text": "language",
+   "start": 13.085,
+   "end": 13.434
+  },
+  {
+   "text": "model",
+   "start": 13.469,
+   "end": 13.712
+  },
+  {
+   "text": "has",
+   "start": 13.759,
+   "end": 13.863
+  },
+  {
+   "text": "never",
+   "start": 13.945,
+   "end": 14.212
+  },
+  {
+   "text": "seen",
+   "start": 14.27,
+   "end": 14.444
+  },
+  {
+   "text": "the",
+   "start": 14.479,
+   "end": 14.548
+  },
+  {
+   "text": "store's",
+   "start": 14.572,
+   "end": 14.862
+  },
+  {
+   "text": "manuals.",
+   "start": 14.92,
+   "end": 15.535
+  },
+  {
+   "text": "So",
+   "start": 15.814,
+   "end": 15.953
+  },
+  {
+   "text": "it",
+   "start": 16.023,
+   "end": 16.092
+  },
+  {
+   "text": "guesses.",
+   "start": 16.139,
+   "end": 16.685
+  },
+  {
+   "text": "Two",
+   "start": 17.068,
+   "end": 17.277
+  },
+  {
+   "text": "years,",
+   "start": 17.358,
+   "end": 17.683
+  },
+  {
+   "text": "it",
+   "start": 17.706,
+   "end": 17.776
+  },
+  {
+   "text": "says.",
+   "start": 17.822,
+   "end": 18.298
+  },
+  {
+   "text": "The",
+   "start": 18.507,
+   "end": 18.623
+  },
+  {
+   "text": "real",
+   "start": 18.693,
+   "end": 18.89
+  },
+  {
+   "text": "answer",
+   "start": 18.948,
+   "end": 19.239
+  },
+  {
+   "text": "is",
+   "start": 19.355,
+   "end": 19.471
+  },
+  {
+   "text": "three.",
+   "start": 19.541,
+   "end": 20.887
+  },
+  {
+   "text": "So",
+   "start": 21.387,
+   "end": 21.55
+  },
+  {
+   "text": "Monty",
+   "start": 21.631,
+   "end": 21.979
+  },
+  {
+   "text": "adds",
+   "start": 22.037,
+   "end": 22.235
+  },
+  {
+   "text": "a",
+   "start": 22.269,
+   "end": 22.304
+  },
+  {
+   "text": "step.",
+   "start": 22.351,
+   "end": 22.815
+  },
+  {
+   "text": "First,",
+   "start": 24.115,
+   "end": 24.673
+  },
+  {
+   "text": "search",
+   "start": 24.789,
+   "end": 25.067
+  },
+  {
+   "text": "the",
+   "start": 25.125,
+   "end": 25.195
+  },
+  {
+   "text": "store's",
+   "start": 25.242,
+   "end": 25.555
+  },
+  {
+   "text": "own",
+   "start": 25.625,
+   "end": 25.799
+  },
+  {
+   "text": "documents",
+   "start": 25.857,
+   "end": 26.356
+  },
+  {
+   "text": "for",
+   "start": 26.391,
+   "end": 26.484
+  },
+  {
+   "text": "the",
+   "start": 26.519,
+   "end": 26.588
+  },
+  {
+   "text": "parts",
+   "start": 26.635,
+   "end": 26.902
+  },
+  {
+   "text": "most",
+   "start": 26.983,
+   "end": 27.215
+  },
+  {
+   "text": "relevant",
+   "start": 27.285,
+   "end": 27.656
+  },
+  {
+   "text": "to",
+   "start": 27.691,
+   "end": 27.738
+  },
+  {
+   "text": "the",
+   "start": 27.784,
+   "end": 27.854
+  },
+  {
+   "text": "question.",
+   "start": 27.889,
+   "end": 28.527
+  },
+  {
+   "text": "The",
+   "start": 29.224,
+   "end": 29.34
+  },
+  {
+   "text": "manuals,",
+   "start": 29.398,
+   "end": 29.978
+  },
+  {
+   "text": "the",
+   "start": 30.025,
+   "end": 30.129
+  },
+  {
+   "text": "warranty",
+   "start": 30.176,
+   "end": 30.57
+  },
+  {
+   "text": "policy,",
+   "start": 30.629,
+   "end": 31.174
+  },
+  {
+   "text": "the",
+   "start": 31.221,
+   "end": 31.325
+  },
+  {
+   "text": "product",
+   "start": 31.372,
+   "end": 31.697
+  },
+  {
+   "text": "pages.",
+   "start": 31.72,
+   "end": 32.3
+  },
+  {
+   "text": "It",
+   "start": 32.811,
+   "end": 32.951
+  },
+  {
+   "text": "finds",
+   "start": 33.009,
+   "end": 33.287
+  },
+  {
+   "text": "the",
+   "start": 33.334,
+   "end": 33.403
+  },
+  {
+   "text": "warranty",
+   "start": 33.45,
+   "end": 33.833
+  },
+  {
+   "text": "page",
+   "start": 33.891,
+   "end": 34.158
+  },
+  {
+   "text": "for",
+   "start": 34.193,
+   "end": 34.286
+  },
+  {
+   "text": "the",
+   "start": 34.321,
+   "end": 34.39
+  },
+  {
+   "text": "Turbo",
+   "start": 34.425,
+   "end": 34.75
+  },
+  {
+   "text": "500.",
+   "start": 34.82,
+   "end": 36.341
+  },
+  {
+   "text": "Then",
+   "start": 36.841,
+   "end": 37.12
+  },
+  {
+   "text": "paste",
+   "start": 37.213,
+   "end": 37.468
+  },
+  {
+   "text": "those",
+   "start": 37.503,
+   "end": 37.689
+  },
+  {
+   "text": "passages",
+   "start": 37.735,
+   "end": 38.234
+  },
+  {
+   "text": "into",
+   "start": 38.269,
+   "end": 38.397
+  },
+  {
+   "text": "the",
+   "start": 38.443,
+   "end": 38.513
+  },
+  {
+   "text": "prompt,",
+   "start": 38.559,
+   "end": 39.059
+  },
+  {
+   "text": "right",
+   "start": 39.442,
+   "end": 39.651
+  },
+  {
+   "text": "alongside",
+   "start": 39.685,
+   "end": 40.185
+  },
+  {
+   "text": "the",
+   "start": 40.208,
+   "end": 40.278
+  },
+  {
+   "text": "question.",
+   "start": 40.312,
+   "end": 40.87
+  },
+  {
+   "text": "Answer",
+   "start": 41.984,
+   "end": 42.449
+  },
+  {
+   "text": "using",
+   "start": 42.623,
+   "end": 42.925
+  },
+  {
+   "text": "only",
+   "start": 43.006,
+   "end": 43.343
+  },
+  {
+   "text": "this",
+   "start": 43.401,
+   "end": 43.54
+  },
+  {
+   "text": "information.",
+   "start": 43.598,
+   "end": 45.479
+  },
+  {
+   "text": "Now",
+   "start": 45.979,
+   "end": 46.153
+  },
+  {
+   "text": "the",
+   "start": 46.2,
+   "end": 46.269
+  },
+  {
+   "text": "model",
+   "start": 46.316,
+   "end": 46.559
+  },
+  {
+   "text": "writes",
+   "start": 46.606,
+   "end": 46.873
+  },
+  {
+   "text": "its",
+   "start": 46.908,
+   "end": 47.024
+  },
+  {
+   "text": "reply",
+   "start": 47.059,
+   "end": 47.384
+  },
+  {
+   "text": "from",
+   "start": 47.453,
+   "end": 47.581
+  },
+  {
+   "text": "the",
+   "start": 47.628,
+   "end": 47.697
+  },
+  {
+   "text": "real",
+   "start": 47.744,
+   "end": 47.918
+  },
+  {
+   "text": "text.",
+   "start": 47.976,
+   "end": 48.522
+  },
+  {
+   "text": "Three",
+   "start": 48.8,
+   "end": 49.09
+  },
+  {
+   "text": "years,",
+   "start": 49.137,
+   "end": 49.543
+  },
+  {
+   "text": "parts",
+   "start": 49.659,
+   "end": 49.984
+  },
+  {
+   "text": "and",
+   "start": 50.031,
+   "end": 50.112
+  },
+  {
+   "text": "labour.",
+   "start": 50.17,
+   "end": 50.681
+  },
+  {
+   "text": "And",
+   "start": 51.494,
+   "end": 51.691
+  },
+  {
+   "text": "it",
+   "start": 51.749,
+   "end": 51.807
+  },
+  {
+   "text": "can",
+   "start": 51.842,
+   "end": 51.97
+  },
+  {
+   "text": "show",
+   "start": 52.028,
+   "end": 52.214
+  },
+  {
+   "text": "where",
+   "start": 52.26,
+   "end": 52.446
+  },
+  {
+   "text": "the",
+   "start": 52.481,
+   "end": 52.55
+  },
+  {
+   "text": "answer",
+   "start": 52.608,
+   "end": 52.852
+  },
+  {
+   "text": "came",
+   "start": 52.91,
+   "end": 53.108
+  },
+  {
+   "text": "from.",
+   "start": 53.142,
+   "end": 53.967
+  },
+  {
+   "text": "That's",
+   "start": 54.466,
+   "end": 54.756
+  },
+  {
+   "text": "retrieval",
+   "start": 54.814,
+   "end": 55.232
+  },
+  {
+   "text": "augmented",
+   "start": 55.29,
+   "end": 55.685
+  },
+  {
+   "text": "generation.",
+   "start": 55.72,
+   "end": 56.428
+  },
+  {
+   "text": "Retrieve",
+   "start": 56.869,
+   "end": 57.229
+  },
+  {
+   "text": "the",
+   "start": 57.252,
+   "end": 57.322
+  },
+  {
+   "text": "facts,",
+   "start": 57.368,
+   "end": 57.879
+  },
+  {
+   "text": "add",
+   "start": 58.088,
+   "end": 58.309
+  },
+  {
+   "text": "them",
+   "start": 58.344,
+   "end": 58.448
+  },
+  {
+   "text": "to",
+   "start": 58.495,
+   "end": 58.541
+  },
+  {
+   "text": "the",
+   "start": 58.588,
+   "end": 58.657
+  },
+  {
+   "text": "prompt,",
+   "start": 58.692,
+   "end": 59.145
+  },
+  {
+   "text": "then",
+   "start": 59.296,
+   "end": 59.493
+  },
+  {
+   "text": "generate.",
+   "start": 59.563,
+   "end": 60.12
+  },
+  {
+   "text": "When",
+   "start": 60.561,
+   "end": 60.735
+  },
+  {
+   "text": "the",
+   "start": 60.759,
+   "end": 60.828
+  },
+  {
+   "text": "manuals",
+   "start": 60.863,
+   "end": 61.269
+  },
+  {
+   "text": "change,",
+   "start": 61.327,
+   "end": 61.804
+  },
+  {
+   "text": "you",
+   "start": 61.85,
+   "end": 61.943
+  },
+  {
+   "text": "just",
+   "start": 62.012,
+   "end": 62.152
+  },
+  {
+   "text": "update",
+   "start": 62.21,
+   "end": 62.593
+  },
+  {
+   "text": "the",
+   "start": 62.616,
+   "end": 62.686
+  },
+  {
+   "text": "documents.",
+   "start": 62.732,
+   "end": 63.359
+  },
+  {
+   "text": "No",
+   "start": 63.533,
+   "end": 63.673
+  },
+  {
+   "text": "retraining",
+   "start": 63.766,
+   "end": 64.195
+  },
+  {
+   "text": "needed.",
+   "start": 64.242,
+   "end": 64.822
+  }
+ ]
+}

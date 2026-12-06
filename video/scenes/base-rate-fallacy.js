@@ -1,16 +1,16 @@
-// The base rate: Nadia's plant shop and her fraud checker, in the Pastel Lab infographic style.
+// The base rate: Monty helps a plant shop and her fraud checker, in the Pastel Lab infographic style.
 // Script: video/scripts/base-rate-fallacy.md
 (() => {
   const { C, F, Z, lerp, ease, easeOut, back, quad, prog, at, beat, text, card, tile, roundRect, clamp } = E;
   const CX = Z.cx, win = E.window;
 
   const T = {
-    alarm: at('alarm'), p99: at('99'), accurate: at('accurate'), how: at('how'), right: at('right'), say: at('say'), p99b: at('99', 5), closer: at('closer'), nine: at('9', 8), nadia: at('nadia'),
-    b2: beat(2), k1000: at('1000', 13), fraud: at('fraud', 15), scam: at('scam'), checker: at('checker'), catches: at('catches'),
-    b3: beat(3), other: at('other'), honest: at('honest'), wrong: at('wrong'), about: at('about', 30), ten: at('10', 31), flagged: at('flagged', 33),
-    b4: beat(4), gather: at('gather'), eleven: at('11', 37), really: at('really'), one: at('1', 41), nine2: at('9', 42),
-    b5: beat(5), fail: at('fail'), outnumber: at('outnumber'), scams: at('scams'), base: at('base'), matters: at('matters'), alarm2: at('alarm', 58),
-    b6: beat(6), cancel: at('cancel'), checks: at('checks'), medical: at('medical'), spam: at('spam'), churn: at('churn'), ask: at('ask'), begin: at('begin', 72),
+    alarm: at('alarm'), p99: at('99'), accurate: at('accurate'), how: at('how'), right: at('right'), say: at('say'), p99b: at('99', 5.7), closer: at('closer'), nine: at('9', 8.2), nadia: at("monty's"),
+    b2: beat(2), k1000: at('1000', 14.0), fraud: at('fraud', 16.3), scam: at('scam'), checker: at('checker'), catches: at('catches'),
+    b3: beat(3), other: at('other'), honest: at('honest'), wrong: at('wrong'), about: at('about', 31.9), ten: at('10', 32.1), flagged: at('flagged', 34.4),
+    b4: beat(4), gather: at('gather'), eleven: at('11', 38.4), really: at('really'), one: at('1', 42.6), nine2: at('9', 43.7),
+    b5: beat(5), fail: at('fail'), outnumber: at('outnumber'), scams: at('scams'), base: at('base'), matters: at('matters'), alarm2: at('alarm', 59.5),
+    b6: beat(6), cancel: at('cancel'), checks: at('checks'), medical: at('medical'), spam: at('spam'), churn: at('churn'), ask: at('ask'), begin: at('begin', 73.3),
   };
   const fadeOut = (t, t0, d = 0.5) => 1 - prog(t, t0, d);
   const pop = (t, t0, d = 0.6) => back(prog(t, t0, d, clamp));
@@ -100,13 +100,13 @@
     const k = pop(t, T.nadia - 0.2, 0.7);
     ctx.save(); ctx.translate(CX, 800); ctx.scale(k, k); ctx.translate(-CX, -800);
     card(ctx, 70, 420, 940, 760, { alpha: a });
-    leaf(ctx, 125, 465, 1, a);
-    text(ctx, "Nadia's plant shop", 165, 467, { font: F.semi(40), color: C.ink, align: 'left', alpha: a });
+    text(ctx, 'The plant shop', 175, 467, { font: F.semi(40), color: C.ink, align: 'left', alpha: a });
     // Header counter: orders, then false alarms.
     const nOrders = Math.round(1000 * easeOut(prog(t, T.k1000 - 0.1, 1.4, clamp)));
     const swap = prog(t, T.about - 0.3, 0.4);
     if (t > T.k1000 - 0.2) text(ctx, `${nOrders.toLocaleString('en-GB')} orders`, 970, 469, { font: F.mono(30), color: C.muted, align: 'right', alpha: a * prog(t, T.k1000 - 0.2, 0.3) * (1 - swap) });
     ctx.restore();
+    E.montyAt(ctx, t, 120, 465, 90, T.nadia, { alpha: a, hops: [T.nadia + 0.8, T.catches] });
     if (k < 0.95 && t < T.k1000) return;
     // The scan line (beat 3).
     const scanK = prog(t, T.wrong - 0.6, T.flagged - T.wrong + 0.4, (x) => clamp(x));
@@ -242,7 +242,7 @@
       ctx.save(); ctx.translate(CX, 530); ctx.scale(k, k); ctx.translate(-CX, -530);
       card(ctx, 70, 420, 940, 220, { alpha: a });
       leaf(ctx, 125, 465, 1, a);
-      text(ctx, "Nadia's plant shop", 165, 467, { font: F.semi(40), color: C.ink, align: 'left', alpha: a });
+      text(ctx, 'The plant shop', 165, 467, { font: F.semi(40), color: C.ink, align: 'left', alpha: a });
       tile(ctx, 'flagged', 230, 570, { fill: C.peach, color: C.ink, size: 32, alpha: a });
       tile(ctx, 'cancel', 470, 570, { fill: C.salmonTint, color: C.salmonDeep, size: 32, alpha: a, scale: pop(t, T.cancel - 0.2, 0.5) });
       strokeOn(ctx, [[400, 572], [540, 568]], prog(t, T.cancel + 0.5, 0.4), C.salmonDeep, 6, a);

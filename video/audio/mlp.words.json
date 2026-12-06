@@ -1,0 +1,1058 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 86.413061,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · One neuron",
+   "start": 15.221
+  },
+  {
+   "title": "3 · A layer",
+   "start": 29.839
+  },
+  {
+   "title": "4 · More layers",
+   "start": 42.878
+  },
+  {
+   "title": "5 · Training",
+   "start": 57.589
+  },
+  {
+   "title": "6 · Name it",
+   "start": 73.692
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.197
+  },
+  {
+   "text": "does",
+   "start": 0.255,
+   "end": 0.395
+  },
+  {
+   "text": "a",
+   "start": 0.43,
+   "end": 0.453
+  },
+  {
+   "text": "neural",
+   "start": 0.569,
+   "end": 0.871
+  },
+  {
+   "text": "network",
+   "start": 0.94,
+   "end": 1.324
+  },
+  {
+   "text": "actually",
+   "start": 1.393,
+   "end": 1.916
+  },
+  {
+   "text": "make",
+   "start": 1.974,
+   "end": 2.136
+  },
+  {
+   "text": "a",
+   "start": 2.159,
+   "end": 2.183
+  },
+  {
+   "text": "decision?",
+   "start": 2.229,
+   "end": 2.891
+  },
+  {
+   "text": "Monty's",
+   "start": 4.191,
+   "end": 4.609
+  },
+  {
+   "text": "helping",
+   "start": 4.656,
+   "end": 4.923
+  },
+  {
+   "text": "a",
+   "start": 4.969,
+   "end": 4.992
+  },
+  {
+   "text": "craft",
+   "start": 5.062,
+   "end": 5.387
+  },
+  {
+   "text": "brewery.",
+   "start": 5.445,
+   "end": 6.084
+  },
+  {
+   "text": "Sensors",
+   "start": 6.687,
+   "end": 7.105
+  },
+  {
+   "text": "measure",
+   "start": 7.163,
+   "end": 7.442
+  },
+  {
+   "text": "every",
+   "start": 7.5,
+   "end": 7.802
+  },
+  {
+   "text": "batch:",
+   "start": 7.86,
+   "end": 8.394
+  },
+  {
+   "text": "temperature,",
+   "start": 8.603,
+   "end": 9.265
+  },
+  {
+   "text": "sugar",
+   "start": 9.381,
+   "end": 9.764
+  },
+  {
+   "text": "and",
+   "start": 9.857,
+   "end": 9.996
+  },
+  {
+   "text": "acidity.",
+   "start": 10.054,
+   "end": 10.704
+  },
+  {
+   "text": "Is",
+   "start": 11.517,
+   "end": 11.691
+  },
+  {
+   "text": "the",
+   "start": 11.738,
+   "end": 11.807
+  },
+  {
+   "text": "batch",
+   "start": 11.854,
+   "end": 12.109
+  },
+  {
+   "text": "good,",
+   "start": 12.167,
+   "end": 12.481
+  },
+  {
+   "text": "or",
+   "start": 12.574,
+   "end": 12.725
+  },
+  {
+   "text": "should",
+   "start": 12.771,
+   "end": 12.934
+  },
+  {
+   "text": "it",
+   "start": 12.957,
+   "end": 13.003
+  },
+  {
+   "text": "be",
+   "start": 13.038,
+   "end": 13.108
+  },
+  {
+   "text": "poured",
+   "start": 13.142,
+   "end": 13.375
+  },
+  {
+   "text": "away?",
+   "start": 13.398,
+   "end": 14.721
+  },
+  {
+   "text": "Start",
+   "start": 15.221,
+   "end": 15.581
+  },
+  {
+   "text": "with",
+   "start": 15.627,
+   "end": 15.767
+  },
+  {
+   "text": "one",
+   "start": 15.883,
+   "end": 16.138
+  },
+  {
+   "text": "neuron.",
+   "start": 16.196,
+   "end": 16.823
+  },
+  {
+   "text": "It",
+   "start": 17.264,
+   "end": 17.404
+  },
+  {
+   "text": "takes",
+   "start": 17.439,
+   "end": 17.671
+  },
+  {
+   "text": "the",
+   "start": 17.706,
+   "end": 17.775
+  },
+  {
+   "text": "three",
+   "start": 17.822,
+   "end": 18.077
+  },
+  {
+   "text": "readings,",
+   "start": 18.147,
+   "end": 18.623
+  },
+  {
+   "text": "multiplies",
+   "start": 18.681,
+   "end": 19.261
+  },
+  {
+   "text": "each",
+   "start": 19.343,
+   "end": 19.54
+  },
+  {
+   "text": "by",
+   "start": 19.598,
+   "end": 19.726
+  },
+  {
+   "text": "a",
+   "start": 19.795,
+   "end": 19.83
+  },
+  {
+   "text": "weight,",
+   "start": 19.888,
+   "end": 20.271
+  },
+  {
+   "text": "adds",
+   "start": 20.55,
+   "end": 20.863
+  },
+  {
+   "text": "them",
+   "start": 20.91,
+   "end": 21.026
+  },
+  {
+   "text": "up,",
+   "start": 21.084,
+   "end": 21.374
+  },
+  {
+   "text": "and",
+   "start": 21.583,
+   "end": 21.746
+  },
+  {
+   "text": "squashes",
+   "start": 21.827,
+   "end": 22.338
+  },
+  {
+   "text": "the",
+   "start": 22.384,
+   "end": 22.454
+  },
+  {
+   "text": "total",
+   "start": 22.512,
+   "end": 22.837
+  },
+  {
+   "text": "into",
+   "start": 22.907,
+   "end": 23.058
+  },
+  {
+   "text": "a",
+   "start": 23.127,
+   "end": 23.151
+  },
+  {
+   "text": "score",
+   "start": 23.197,
+   "end": 23.464
+  },
+  {
+   "text": "between",
+   "start": 23.499,
+   "end": 23.789
+  },
+  {
+   "text": "0",
+   "start": 23.963,
+   "end": 24.288
+  },
+  {
+   "text": "and",
+   "start": 24.358,
+   "end": 24.439
+  },
+  {
+   "text": "1.",
+   "start": 24.497,
+   "end": 24.88
+  },
+  {
+   "text": "On",
+   "start": 25.391,
+   "end": 25.554
+  },
+  {
+   "text": "its",
+   "start": 25.6,
+   "end": 25.716
+  },
+  {
+   "text": "own,",
+   "start": 25.763,
+   "end": 25.925
+  },
+  {
+   "text": "it",
+   "start": 25.949,
+   "end": 25.995
+  },
+  {
+   "text": "can",
+   "start": 26.03,
+   "end": 26.146
+  },
+  {
+   "text": "only",
+   "start": 26.216,
+   "end": 26.494
+  },
+  {
+   "text": "draw",
+   "start": 26.552,
+   "end": 26.761
+  },
+  {
+   "text": "one",
+   "start": 26.877,
+   "end": 27.133
+  },
+  {
+   "text": "straight",
+   "start": 27.191,
+   "end": 27.493
+  },
+  {
+   "text": "dividing",
+   "start": 27.539,
+   "end": 27.911
+  },
+  {
+   "text": "line.",
+   "start": 27.969,
+   "end": 29.339
+  },
+  {
+   "text": "So",
+   "start": 29.839,
+   "end": 30.025
+  },
+  {
+   "text": "put",
+   "start": 30.083,
+   "end": 30.245
+  },
+  {
+   "text": "several",
+   "start": 30.292,
+   "end": 30.57
+  },
+  {
+   "text": "neurons",
+   "start": 30.628,
+   "end": 31
+  },
+  {
+   "text": "side",
+   "start": 31.035,
+   "end": 31.29
+  },
+  {
+   "text": "by",
+   "start": 31.325,
+   "end": 31.43
+  },
+  {
+   "text": "side.",
+   "start": 31.511,
+   "end": 32.033
+  },
+  {
+   "text": "One",
+   "start": 32.544,
+   "end": 32.788
+  },
+  {
+   "text": "learns",
+   "start": 32.823,
+   "end": 33.055
+  },
+  {
+   "text": "to",
+   "start": 33.101,
+   "end": 33.171
+  },
+  {
+   "text": "spot",
+   "start": 33.229,
+   "end": 33.531
+  },
+  {
+   "text": "when",
+   "start": 33.566,
+   "end": 33.67
+  },
+  {
+   "text": "it's",
+   "start": 33.705,
+   "end": 33.833
+  },
+  {
+   "text": "too",
+   "start": 33.868,
+   "end": 33.995
+  },
+  {
+   "text": "warm.",
+   "start": 34.053,
+   "end": 34.553
+  },
+  {
+   "text": "Another,",
+   "start": 34.994,
+   "end": 35.389
+  },
+  {
+   "text": "too",
+   "start": 35.412,
+   "end": 35.563
+  },
+  {
+   "text": "sweet.",
+   "start": 35.621,
+   "end": 36.097
+  },
+  {
+   "text": "Another,",
+   "start": 36.608,
+   "end": 37.002
+  },
+  {
+   "text": "too",
+   "start": 37.026,
+   "end": 37.177
+  },
+  {
+   "text": "sour.",
+   "start": 37.246,
+   "end": 37.769
+  },
+  {
+   "text": "That's",
+   "start": 38.21,
+   "end": 38.488
+  },
+  {
+   "text": "a",
+   "start": 38.523,
+   "end": 38.558
+  },
+  {
+   "text": "layer.",
+   "start": 38.605,
+   "end": 39.069
+  },
+  {
+   "text": "Each",
+   "start": 39.673,
+   "end": 39.893
+  },
+  {
+   "text": "neuron",
+   "start": 39.963,
+   "end": 40.23
+  },
+  {
+   "text": "looks",
+   "start": 40.288,
+   "end": 40.497
+  },
+  {
+   "text": "for",
+   "start": 40.532,
+   "end": 40.636
+  },
+  {
+   "text": "its",
+   "start": 40.694,
+   "end": 40.822
+  },
+  {
+   "text": "own",
+   "start": 40.88,
+   "end": 41.124
+  },
+  {
+   "text": "pattern.",
+   "start": 41.194,
+   "end": 42.378
+  },
+  {
+   "text": "Then",
+   "start": 42.878,
+   "end": 43.099
+  },
+  {
+   "text": "add",
+   "start": 43.168,
+   "end": 43.308
+  },
+  {
+   "text": "a",
+   "start": 43.342,
+   "end": 43.366
+  },
+  {
+   "text": "second",
+   "start": 43.447,
+   "end": 43.714
+  },
+  {
+   "text": "layer",
+   "start": 43.76,
+   "end": 43.946
+  },
+  {
+   "text": "that",
+   "start": 43.981,
+   "end": 44.097
+  },
+  {
+   "text": "listens",
+   "start": 44.143,
+   "end": 44.434
+  },
+  {
+   "text": "to",
+   "start": 44.48,
+   "end": 44.538
+  },
+  {
+   "text": "the",
+   "start": 44.596,
+   "end": 44.666
+  },
+  {
+   "text": "first.",
+   "start": 44.712,
+   "end": 45.235
+  },
+  {
+   "text": "It",
+   "start": 45.931,
+   "end": 46.071
+  },
+  {
+   "text": "combines",
+   "start": 46.129,
+   "end": 46.674
+  },
+  {
+   "text": "those",
+   "start": 46.733,
+   "end": 46.93
+  },
+  {
+   "text": "clues.",
+   "start": 46.976,
+   "end": 47.557
+  },
+  {
+   "text": "Too",
+   "start": 48.509,
+   "end": 48.718
+  },
+  {
+   "text": "warm",
+   "start": 48.799,
+   "end": 49.136
+  },
+  {
+   "text": "and",
+   "start": 49.205,
+   "end": 49.298
+  },
+  {
+   "text": "too",
+   "start": 49.356,
+   "end": 49.554
+  },
+  {
+   "text": "sweet",
+   "start": 49.635,
+   "end": 49.879
+  },
+  {
+   "text": "together",
+   "start": 49.925,
+   "end": 50.274
+  },
+  {
+   "text": "is",
+   "start": 50.332,
+   "end": 50.401
+  },
+  {
+   "text": "a",
+   "start": 50.448,
+   "end": 50.471
+  },
+  {
+   "text": "bad",
+   "start": 50.529,
+   "end": 50.75
+  },
+  {
+   "text": "sign.",
+   "start": 50.819,
+   "end": 51.307
+  },
+  {
+   "text": "Stack",
+   "start": 52.12,
+   "end": 52.445
+  },
+  {
+   "text": "layers",
+   "start": 52.514,
+   "end": 52.77
+  },
+  {
+   "text": "like",
+   "start": 52.816,
+   "end": 52.979
+  },
+  {
+   "text": "this,",
+   "start": 53.014,
+   "end": 53.327
+  },
+  {
+   "text": "and",
+   "start": 53.362,
+   "end": 53.455
+  },
+  {
+   "text": "the",
+   "start": 53.501,
+   "end": 53.571
+  },
+  {
+   "text": "network",
+   "start": 53.629,
+   "end": 53.966
+  },
+  {
+   "text": "can",
+   "start": 54,
+   "end": 54.116
+  },
+  {
+   "text": "learn",
+   "start": 54.163,
+   "end": 54.36
+  },
+  {
+   "text": "really",
+   "start": 54.685,
+   "end": 54.976
+  },
+  {
+   "text": "curvy",
+   "start": 55.045,
+   "end": 55.359
+  },
+  {
+   "text": "dividing",
+   "start": 55.417,
+   "end": 55.823
+  },
+  {
+   "text": "lines.",
+   "start": 55.881,
+   "end": 57.089
+  },
+  {
+   "text": "At",
+   "start": 57.589,
+   "end": 57.775
+  },
+  {
+   "text": "first,",
+   "start": 57.833,
+   "end": 58.146
+  },
+  {
+   "text": "all",
+   "start": 58.169,
+   "end": 58.344
+  },
+  {
+   "text": "the",
+   "start": 58.39,
+   "end": 58.46
+  },
+  {
+   "text": "weights",
+   "start": 58.495,
+   "end": 58.704
+  },
+  {
+   "text": "are",
+   "start": 58.738,
+   "end": 58.843
+  },
+  {
+   "text": "random,",
+   "start": 58.889,
+   "end": 59.412
+  },
+  {
+   "text": "and",
+   "start": 59.528,
+   "end": 59.667
+  },
+  {
+   "text": "it",
+   "start": 59.725,
+   "end": 59.772
+  },
+  {
+   "text": "guesses",
+   "start": 59.818,
+   "end": 60.143
+  },
+  {
+   "text": "badly.",
+   "start": 60.213,
+   "end": 60.828
+  },
+  {
+   "text": "So",
+   "start": 61.641,
+   "end": 61.769
+  },
+  {
+   "text": "it",
+   "start": 61.827,
+   "end": 61.873
+  },
+  {
+   "text": "compares",
+   "start": 61.908,
+   "end": 62.291
+  },
+  {
+   "text": "each",
+   "start": 62.407,
+   "end": 62.605
+  },
+  {
+   "text": "guess",
+   "start": 62.663,
+   "end": 62.895
+  },
+  {
+   "text": "with",
+   "start": 62.93,
+   "end": 63.046
+  },
+  {
+   "text": "the",
+   "start": 63.081,
+   "end": 63.15
+  },
+  {
+   "text": "brewer's",
+   "start": 63.197,
+   "end": 63.545
+  },
+  {
+   "text": "verdict,",
+   "start": 63.591,
+   "end": 64.114
+  },
+  {
+   "text": "and",
+   "start": 64.358,
+   "end": 64.52
+  },
+  {
+   "text": "nudges",
+   "start": 64.613,
+   "end": 64.973
+  },
+  {
+   "text": "every",
+   "start": 65.054,
+   "end": 65.368
+  },
+  {
+   "text": "weight",
+   "start": 65.426,
+   "end": 65.646
+  },
+  {
+   "text": "a",
+   "start": 65.681,
+   "end": 65.716
+  },
+  {
+   "text": "little",
+   "start": 65.774,
+   "end": 66.064
+  },
+  {
+   "text": "to",
+   "start": 66.099,
+   "end": 66.157
+  },
+  {
+   "text": "be",
+   "start": 66.215,
+   "end": 66.308
+  },
+  {
+   "text": "less",
+   "start": 66.401,
+   "end": 66.622
+  },
+  {
+   "text": "wrong.",
+   "start": 66.656,
+   "end": 67.156
+  },
+  {
+   "text": "That's",
+   "start": 68.108,
+   "end": 68.433
+  },
+  {
+   "text": "backpropagation.",
+   "start": 68.642,
+   "end": 69.942
+  },
+  {
+   "text": "After",
+   "start": 70.639,
+   "end": 70.906
+  },
+  {
+   "text": "thousands",
+   "start": 70.975,
+   "end": 71.463
+  },
+  {
+   "text": "of",
+   "start": 71.498,
+   "end": 71.544
+  },
+  {
+   "text": "batches,",
+   "start": 71.602,
+   "end": 72.09
+  },
+  {
+   "text": "it",
+   "start": 72.125,
+   "end": 72.194
+  },
+  {
+   "text": "gets",
+   "start": 72.241,
+   "end": 72.403
+  },
+  {
+   "text": "good.",
+   "start": 72.45,
+   "end": 73.193
+  },
+  {
+   "text": "That's",
+   "start": 73.692,
+   "end": 73.994
+  },
+  {
+   "text": "a",
+   "start": 74.04,
+   "end": 74.064
+  },
+  {
+   "text": "neural",
+   "start": 74.133,
+   "end": 74.377
+  },
+  {
+   "text": "network,",
+   "start": 74.435,
+   "end": 74.957
+  },
+  {
+   "text": "or",
+   "start": 74.992,
+   "end": 75.178
+  },
+  {
+   "text": "multi-layer",
+   "start": 75.294,
+   "end": 75.91
+  },
+  {
+   "text": "perceptron.",
+   "start": 75.979,
+   "end": 76.769
+  },
+  {
+   "text": "Simple",
+   "start": 77.581,
+   "end": 77.941
+  },
+  {
+   "text": "neurons,",
+   "start": 77.988,
+   "end": 78.499
+  },
+  {
+   "text": "stacked",
+   "start": 78.615,
+   "end": 78.986
+  },
+  {
+   "text": "in",
+   "start": 79.021,
+   "end": 79.079
+  },
+  {
+   "text": "layers,",
+   "start": 79.149,
+   "end": 79.66
+  },
+  {
+   "text": "learning",
+   "start": 79.985,
+   "end": 80.275
+  },
+  {
+   "text": "their",
+   "start": 80.31,
+   "end": 80.437
+  },
+  {
+   "text": "weights",
+   "start": 80.484,
+   "end": 80.704
+  },
+  {
+   "text": "from",
+   "start": 80.739,
+   "end": 80.879
+  },
+  {
+   "text": "examples.",
+   "start": 80.937,
+   "end": 81.587
+  },
+  {
+   "text": "The",
+   "start": 82.399,
+   "end": 82.527
+  },
+  {
+   "text": "same",
+   "start": 82.585,
+   "end": 82.806
+  },
+  {
+   "text": "idea,",
+   "start": 82.852,
+   "end": 83.259
+  },
+  {
+   "text": "scaled",
+   "start": 83.305,
+   "end": 83.665
+  },
+  {
+   "text": "up,",
+   "start": 83.723,
+   "end": 84.002
+  },
+  {
+   "text": "powers",
+   "start": 84.211,
+   "end": 84.571
+  },
+  {
+   "text": "image",
+   "start": 84.652,
+   "end": 84.977
+  },
+  {
+   "text": "and",
+   "start": 85.023,
+   "end": 85.116
+  },
+  {
+   "text": "speech",
+   "start": 85.174,
+   "end": 85.476
+  },
+  {
+   "text": "recognition.",
+   "start": 85.523,
+   "end": 86.37
+  }
+ ]
+}

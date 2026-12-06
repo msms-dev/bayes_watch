@@ -1,16 +1,16 @@
-// Decision trees: Monty's coffee subscription, in the Pastel Lab infographic style.
+// Decision trees: Monty helps a coffee subscription, in the Pastel Lab infographic style.
 // Script: video/scripts/decision-trees.md
 (() => {
   const { C, F, Z, lerp, ease, easeOut, back, quad, prog, at, beat, text, card, tile, roundRect, clamp } = E;
   const CX = Z.cx, win = E.window;
 
   const T = {
-    idea: at('idea'), loans: at('loans'), fraud: at('fraud'), cancel: at('cancel'), build: at('build'), monty: at('monty'), here: at('here'), green: at('green'), red: at('red'),
-    b2: beat(2), question: at('question', 19.5), have: at('have'), months: at('months'), yes: at('yeses'), no: at('nos'), n30: at('30'), only: at('only'), tidier: at('tidier'),
-    b3: beat(3), measure: at('measure', 38.5), pick: at('pick'), match: at('match'), coin: at('coin'),
+    idea: at('idea'), loans: at('loans'), fraud: at('fraud'), cancel: at('cancel'), build: at('build'), monty: at("monty's"), here: at('here'), green: at('green'), red: at('red'),
+    b2: beat(2), question: at('question', 20.4), have: at('have'), months: at('months'), yes: at('yeses'), no: at('nos'), n30: at('30'), only: at('only'), tidier: at('tidier'),
+    b3: beat(3), measure: at('measure', 39.2), pick: at('pick'), match: at('match'), coin: at('coin'),
     b4: beat(4), gini: at('gini'), zero: at('zero'), half: at('half'), scores: at('scores'), lowest: at('lowest'),
-    b5: beat(5), did: at('did', 68), when: at('when', 70), follows: at('follows'), treeEnd: at('tree', 74.5),
-    b6: beat(6), memorise: at('memorise'), grow: at('grow', 80), vote: at('vote', 82), random: at('random', 84), reliable: at('reliable'),
+    b5: beat(5), did: at('did', 68.8), when: at('when', 71.7), follows: at('follows'), treeEnd: at('tree', 75.4),
+    b6: beat(6), memorise: at('memorise'), grow: at('grow', 80.5), vote: at('vote', 83.1), random: at('random', 84.8), reliable: at('reliable'),
   };
   const fadeOut = (t, t0, d = 0.5) => 1 - prog(t, t0, d);
   const pop = (t, t0, d = 0.6) => back(prog(t, t0, d, clamp));
@@ -88,10 +88,11 @@
       ctx.save(); ctx.translate(CX, 800); ctx.scale(kc, kc); ctx.translate(-CX, -800);
       card(ctx, 70, 420, 940, 760, { alpha: cardA });
       const head = cardA * fadeOut(t, T.question - 0.5, 0.4);
-      text(ctx, "Monty's coffee club", 110, 475, { font: F.semi(40), color: C.ink, align: 'left', alpha: head });
+      text(ctx, 'The coffee club', 190, 475, { font: F.semi(40), color: C.ink, align: 'left', alpha: head });
       text(ctx, '100 customers', 970, 477, { font: F.mono(28), color: C.muted, align: 'right', alpha: head });
       ctx.restore();
     }
+    E.montyAt(ctx, t, 130, 472, 100, T.monty, { alpha: cardA * fadeOut(t, T.question - 0.5, 0.4), hops: [T.monty + 0.8] });
     // Group cards.
     const ky = pop(t, T.yes - 0.4, 0.6), kn = pop(t, T.no - 0.4, 0.6);
     [[50, 'yes · new', ky, C.salmonDeep], [550, 'no · long-standing', kn, C.greenDeep]].forEach(([x, label, k, col]) => {

@@ -1,0 +1,888 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 71.444898,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Just letters",
+   "start": 10.81
+  },
+  {
+   "title": "3 · A map",
+   "start": 21.666
+  },
+  {
+   "title": "4 · Nearby means similar",
+   "start": 37.909
+  },
+  {
+   "title": "5 · Many dimensions",
+   "start": 49.647
+  },
+  {
+   "title": "6 · Use it",
+   "start": 59.714
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.163
+  },
+  {
+   "text": "does",
+   "start": 0.209,
+   "end": 0.348
+  },
+  {
+   "text": "a",
+   "start": 0.383,
+   "end": 0.406
+  },
+  {
+   "text": "computer",
+   "start": 0.464,
+   "end": 0.848
+  },
+  {
+   "text": "know",
+   "start": 0.894,
+   "end": 1.022
+  },
+  {
+   "text": "that",
+   "start": 1.08,
+   "end": 1.184
+  },
+  {
+   "text": "pizza",
+   "start": 1.242,
+   "end": 1.602
+  },
+  {
+   "text": "is",
+   "start": 1.66,
+   "end": 1.753
+  },
+  {
+   "text": "more",
+   "start": 1.834,
+   "end": 2.02
+  },
+  {
+   "text": "like",
+   "start": 2.055,
+   "end": 2.206
+  },
+  {
+   "text": "pasta",
+   "start": 2.252,
+   "end": 2.67
+  },
+  {
+   "text": "than",
+   "start": 2.717,
+   "end": 2.833
+  },
+  {
+   "text": "a",
+   "start": 2.868,
+   "end": 2.891
+  },
+  {
+   "text": "salad?",
+   "start": 2.949,
+   "end": 3.518
+  },
+  {
+   "text": "Monty's",
+   "start": 4.214,
+   "end": 4.632
+  },
+  {
+   "text": "helping",
+   "start": 4.679,
+   "end": 4.946
+  },
+  {
+   "text": "a",
+   "start": 4.992,
+   "end": 5.016
+  },
+  {
+   "text": "meal",
+   "start": 5.097,
+   "end": 5.306
+  },
+  {
+   "text": "kit",
+   "start": 5.375,
+   "end": 5.538
+  },
+  {
+   "text": "company.",
+   "start": 5.596,
+   "end": 6.177
+  },
+  {
+   "text": "They",
+   "start": 6.78,
+   "end": 6.931
+  },
+  {
+   "text": "want",
+   "start": 6.966,
+   "end": 7.105
+  },
+  {
+   "text": "to",
+   "start": 7.129,
+   "end": 7.175
+  },
+  {
+   "text": "suggest",
+   "start": 7.233,
+   "end": 7.593
+  },
+  {
+   "text": "dishes",
+   "start": 7.709,
+   "end": 8.081
+  },
+  {
+   "text": "their",
+   "start": 8.127,
+   "end": 8.266
+  },
+  {
+   "text": "customers",
+   "start": 8.313,
+   "end": 8.766
+  },
+  {
+   "text": "will",
+   "start": 8.8,
+   "end": 8.951
+  },
+  {
+   "text": "love.",
+   "start": 8.998,
+   "end": 10.31
+  },
+  {
+   "text": "To",
+   "start": 10.81,
+   "end": 10.961
+  },
+  {
+   "text": "a",
+   "start": 11.042,
+   "end": 11.065
+  },
+  {
+   "text": "computer,",
+   "start": 11.112,
+   "end": 11.634
+  },
+  {
+   "text": "a",
+   "start": 11.658,
+   "end": 11.692
+  },
+  {
+   "text": "dish",
+   "start": 11.808,
+   "end": 12.041
+  },
+  {
+   "text": "name",
+   "start": 12.099,
+   "end": 12.331
+  },
+  {
+   "text": "is",
+   "start": 12.389,
+   "end": 12.482
+  },
+  {
+   "text": "just",
+   "start": 12.551,
+   "end": 12.772
+  },
+  {
+   "text": "letters.",
+   "start": 12.842,
+   "end": 13.411
+  },
+  {
+   "text": "Lasagne",
+   "start": 13.852,
+   "end": 14.386
+  },
+  {
+   "text": "and",
+   "start": 14.444,
+   "end": 14.537
+  },
+  {
+   "text": "lassi",
+   "start": 14.606,
+   "end": 15.001
+  },
+  {
+   "text": "look",
+   "start": 15.059,
+   "end": 15.222
+  },
+  {
+   "text": "similar,",
+   "start": 15.28,
+   "end": 15.663
+  },
+  {
+   "text": "but",
+   "start": 15.686,
+   "end": 15.802
+  },
+  {
+   "text": "taste",
+   "start": 15.837,
+   "end": 16.197
+  },
+  {
+   "text": "nothing",
+   "start": 16.313,
+   "end": 16.638
+  },
+  {
+   "text": "alike.",
+   "start": 16.696,
+   "end": 17.219
+  },
+  {
+   "text": "It",
+   "start": 18.031,
+   "end": 18.159
+  },
+  {
+   "text": "needs",
+   "start": 18.206,
+   "end": 18.415
+  },
+  {
+   "text": "a",
+   "start": 18.449,
+   "end": 18.484
+  },
+  {
+   "text": "better",
+   "start": 18.542,
+   "end": 18.798
+  },
+  {
+   "text": "way",
+   "start": 18.856,
+   "end": 18.995
+  },
+  {
+   "text": "to",
+   "start": 19.053,
+   "end": 19.1
+  },
+  {
+   "text": "describe",
+   "start": 19.158,
+   "end": 19.61
+  },
+  {
+   "text": "each",
+   "start": 19.645,
+   "end": 19.819
+  },
+  {
+   "text": "dish.",
+   "start": 19.877,
+   "end": 21.166
+  },
+  {
+   "text": "So",
+   "start": 21.666,
+   "end": 21.852
+  },
+  {
+   "text": "give",
+   "start": 21.921,
+   "end": 22.084
+  },
+  {
+   "text": "every",
+   "start": 22.142,
+   "end": 22.432
+  },
+  {
+   "text": "dish",
+   "start": 22.49,
+   "end": 22.688
+  },
+  {
+   "text": "a",
+   "start": 22.734,
+   "end": 22.757
+  },
+  {
+   "text": "position",
+   "start": 22.815,
+   "end": 23.222
+  },
+  {
+   "text": "on",
+   "start": 23.268,
+   "end": 23.338
+  },
+  {
+   "text": "a",
+   "start": 23.373,
+   "end": 23.407
+  },
+  {
+   "text": "map.",
+   "start": 23.466,
+   "end": 23.918
+  },
+  {
+   "text": "Monty",
+   "start": 24.87,
+   "end": 25.184
+  },
+  {
+   "text": "starts",
+   "start": 25.23,
+   "end": 25.486
+  },
+  {
+   "text": "with",
+   "start": 25.509,
+   "end": 25.625
+  },
+  {
+   "text": "two",
+   "start": 25.66,
+   "end": 25.846
+  },
+  {
+   "text": "directions.",
+   "start": 25.892,
+   "end": 26.635
+  },
+  {
+   "text": "How",
+   "start": 26.786,
+   "end": 26.96
+  },
+  {
+   "text": "spicy,",
+   "start": 27.03,
+   "end": 27.703
+  },
+  {
+   "text": "and",
+   "start": 27.912,
+   "end": 28.075
+  },
+  {
+   "text": "how",
+   "start": 28.133,
+   "end": 28.237
+  },
+  {
+   "text": "hearty.",
+   "start": 28.307,
+   "end": 28.818
+  },
+  {
+   "text": "Curry",
+   "start": 29.201,
+   "end": 29.491
+  },
+  {
+   "text": "lands",
+   "start": 29.561,
+   "end": 29.839
+  },
+  {
+   "text": "top",
+   "start": 29.897,
+   "end": 30.13
+  },
+  {
+   "text": "right.",
+   "start": 30.211,
+   "end": 30.606
+  },
+  {
+   "text": "Salad,",
+   "start": 30.989,
+   "end": 31.488
+  },
+  {
+   "text": "bottom",
+   "start": 31.604,
+   "end": 31.918
+  },
+  {
+   "text": "left.",
+   "start": 31.976,
+   "end": 32.44
+  },
+  {
+   "text": "Each",
+   "start": 33.044,
+   "end": 33.264
+  },
+  {
+   "text": "dish",
+   "start": 33.322,
+   "end": 33.52
+  },
+  {
+   "text": "becomes",
+   "start": 33.578,
+   "end": 33.891
+  },
+  {
+   "text": "a",
+   "start": 33.938,
+   "end": 33.961
+  },
+  {
+   "text": "list",
+   "start": 34.031,
+   "end": 34.251
+  },
+  {
+   "text": "of",
+   "start": 34.298,
+   "end": 34.356
+  },
+  {
+   "text": "numbers,",
+   "start": 34.437,
+   "end": 34.971
+  },
+  {
+   "text": "its",
+   "start": 35.029,
+   "end": 35.192
+  },
+  {
+   "text": "coordinates.",
+   "start": 35.25,
+   "end": 36.004
+  },
+  {
+   "text": "That's",
+   "start": 36.446,
+   "end": 36.701
+  },
+  {
+   "text": "an",
+   "start": 36.724,
+   "end": 36.794
+  },
+  {
+   "text": "embedding.",
+   "start": 36.829,
+   "end": 37.409
+  },
+  {
+   "text": "Now,",
+   "start": 37.909,
+   "end": 38.304
+  },
+  {
+   "text": "dishes",
+   "start": 38.35,
+   "end": 38.664
+  },
+  {
+   "text": "that",
+   "start": 38.698,
+   "end": 38.803
+  },
+  {
+   "text": "people",
+   "start": 38.838,
+   "end": 39.116
+  },
+  {
+   "text": "order",
+   "start": 39.163,
+   "end": 39.372
+  },
+  {
+   "text": "together",
+   "start": 39.43,
+   "end": 39.767
+  },
+  {
+   "text": "drift",
+   "start": 39.848,
+   "end": 40.115
+  },
+  {
+   "text": "closer.",
+   "start": 40.161,
+   "end": 40.765
+  },
+  {
+   "text": "Lasagne",
+   "start": 41.462,
+   "end": 41.938
+  },
+  {
+   "text": "moves",
+   "start": 42.007,
+   "end": 42.298
+  },
+  {
+   "text": "next",
+   "start": 42.356,
+   "end": 42.553
+  },
+  {
+   "text": "to",
+   "start": 42.576,
+   "end": 42.634
+  },
+  {
+   "text": "pasta",
+   "start": 42.704,
+   "end": 43.041
+  },
+  {
+   "text": "bake.",
+   "start": 43.087,
+   "end": 43.493
+  },
+  {
+   "text": "Pad",
+   "start": 44.097,
+   "end": 44.399
+  },
+  {
+   "text": "thai",
+   "start": 44.457,
+   "end": 44.701
+  },
+  {
+   "text": "joins",
+   "start": 44.77,
+   "end": 45.026
+  },
+  {
+   "text": "the",
+   "start": 45.072,
+   "end": 45.142
+  },
+  {
+   "text": "curries.",
+   "start": 45.177,
+   "end": 45.792
+  },
+  {
+   "text": "Nearby",
+   "start": 46.489,
+   "end": 46.849
+  },
+  {
+   "text": "on",
+   "start": 46.907,
+   "end": 46.965
+  },
+  {
+   "text": "the",
+   "start": 47,
+   "end": 47.069
+  },
+  {
+   "text": "map",
+   "start": 47.104,
+   "end": 47.29
+  },
+  {
+   "text": "means",
+   "start": 47.348,
+   "end": 47.557
+  },
+  {
+   "text": "similar.",
+   "start": 47.603,
+   "end": 49.147
+  },
+  {
+   "text": "Real",
+   "start": 49.647,
+   "end": 49.891
+  },
+  {
+   "text": "embeddings",
+   "start": 49.937,
+   "end": 50.344
+  },
+  {
+   "text": "don't",
+   "start": 50.39,
+   "end": 50.587
+  },
+  {
+   "text": "stop",
+   "start": 50.634,
+   "end": 50.843
+  },
+  {
+   "text": "at",
+   "start": 50.889,
+   "end": 50.947
+  },
+  {
+   "text": "two",
+   "start": 50.982,
+   "end": 51.11
+  },
+  {
+   "text": "directions.",
+   "start": 51.156,
+   "end": 51.841
+  },
+  {
+   "text": "They",
+   "start": 52.166,
+   "end": 52.317
+  },
+  {
+   "text": "use",
+   "start": 52.375,
+   "end": 52.549
+  },
+  {
+   "text": "hundreds,",
+   "start": 52.596,
+   "end": 53.165
+  },
+  {
+   "text": "learned",
+   "start": 53.258,
+   "end": 53.525
+  },
+  {
+   "text": "automatically,",
+   "start": 53.56,
+   "end": 54.395
+  },
+  {
+   "text": "capturing",
+   "start": 54.674,
+   "end": 55.104
+  },
+  {
+   "text": "things",
+   "start": 55.162,
+   "end": 55.382
+  },
+  {
+   "text": "nobody",
+   "start": 55.464,
+   "end": 55.754
+  },
+  {
+   "text": "named,",
+   "start": 55.824,
+   "end": 56.253
+  },
+  {
+   "text": "like",
+   "start": 56.578,
+   "end": 56.764
+  },
+  {
+   "text": "comfort",
+   "start": 56.81,
+   "end": 57.17
+  },
+  {
+   "text": "food,",
+   "start": 57.217,
+   "end": 57.588
+  },
+  {
+   "text": "or",
+   "start": 57.635,
+   "end": 57.797
+  },
+  {
+   "text": "summer",
+   "start": 57.855,
+   "end": 58.087
+  },
+  {
+   "text": "dinner.",
+   "start": 58.134,
+   "end": 59.214
+  },
+  {
+   "text": "So",
+   "start": 59.714,
+   "end": 60.016
+  },
+  {
+   "text": "when",
+   "start": 60.086,
+   "end": 60.248
+  },
+  {
+   "text": "a",
+   "start": 60.283,
+   "end": 60.306
+  },
+  {
+   "text": "customer",
+   "start": 60.364,
+   "end": 60.771
+  },
+  {
+   "text": "loves",
+   "start": 60.887,
+   "end": 61.188
+  },
+  {
+   "text": "the",
+   "start": 61.223,
+   "end": 61.293
+  },
+  {
+   "text": "katsu",
+   "start": 61.339,
+   "end": 61.711
+  },
+  {
+   "text": "curry,",
+   "start": 61.769,
+   "end": 62.245
+  },
+  {
+   "text": "Monty",
+   "start": 62.686,
+   "end": 62.988
+  },
+  {
+   "text": "just",
+   "start": 63.046,
+   "end": 63.197
+  },
+  {
+   "text": "looks",
+   "start": 63.232,
+   "end": 63.441
+  },
+  {
+   "text": "for",
+   "start": 63.476,
+   "end": 63.569
+  },
+  {
+   "text": "its",
+   "start": 63.615,
+   "end": 63.731
+  },
+  {
+   "text": "nearest",
+   "start": 63.789,
+   "end": 64.149
+  },
+  {
+   "text": "neighbours",
+   "start": 64.265,
+   "end": 64.671
+  },
+  {
+   "text": "on",
+   "start": 64.73,
+   "end": 64.799
+  },
+  {
+   "text": "the",
+   "start": 64.834,
+   "end": 64.904
+  },
+  {
+   "text": "map.",
+   "start": 64.938,
+   "end": 65.368
+  },
+  {
+   "text": "The",
+   "start": 66.32,
+   "end": 66.436
+  },
+  {
+   "text": "same",
+   "start": 66.494,
+   "end": 66.692
+  },
+  {
+   "text": "trick",
+   "start": 66.726,
+   "end": 66.924
+  },
+  {
+   "text": "powers",
+   "start": 66.97,
+   "end": 67.307
+  },
+  {
+   "text": "search,",
+   "start": 67.435,
+   "end": 67.969
+  },
+  {
+   "text": "recommendations,",
+   "start": 68.062,
+   "end": 68.979
+  },
+  {
+   "text": "and",
+   "start": 69.002,
+   "end": 69.095
+  },
+  {
+   "text": "how",
+   "start": 69.165,
+   "end": 69.281
+  },
+  {
+   "text": "language",
+   "start": 69.397,
+   "end": 69.791
+  },
+  {
+   "text": "models",
+   "start": 69.838,
+   "end": 70.14
+  },
+  {
+   "text": "understand",
+   "start": 70.209,
+   "end": 70.709
+  },
+  {
+   "text": "words.",
+   "start": 70.778,
+   "end": 71.417
+  }
+ ]
+}

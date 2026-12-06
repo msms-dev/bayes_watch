@@ -6,7 +6,7 @@ takeaway: Ask the question that tidies things up most. Then ask again.
 
 ## 1 · Hook
 VISUAL: Section pill "DECISION TREES". A root card draws on, and thick teal branches grow to three use-case cards: "Loans", "Fraud", "Churn". The cards fold away into one white card, "Monty's coffee club · 100 customers", holding a 10 × 10 grid of grey tiles. On "green" and "red", a colour wave flips the tiles to pastel green and salmon.
-SAY: How does a decision tree actually work? It's the idea behind models that approve loans, flag fraud, and predict who's about to cancel. Let's build one with Monty. He runs a coffee subscription, and here are 100 of his customers. Green ones stayed, and red ones left.
+SAY: How does a decision tree actually work? It's the idea behind models that approve loans, flag fraud, and predict who's about to cancel. Let's build one. Monty's helping a coffee subscription, and here are 100 of its customers. Green ones stayed, and red ones left.
 
 ## 2 · The first question
 VISUAL: Pill "THE FIRST QUESTION". The question card types in. The grid splits: tiles fly into two cards, "yes · new" and "no · long-standing", sorting by colour as they land. Under each card, a meter fills and a counter ticks: "30 of 40 left", "5 of 60 left".

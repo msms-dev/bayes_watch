@@ -1,0 +1,878 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 61.884082,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Which \"it\"?",
+   "start": 12.481
+  },
+  {
+   "title": "3 · Attention",
+   "start": 21.248
+  },
+  {
+   "title": "4 · Blend",
+   "start": 33.311
+  },
+  {
+   "title": "5 · Layers",
+   "start": 42.681
+  },
+  {
+   "title": "6 · Use it",
+   "start": 53.77
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.197
+  },
+  {
+   "text": "does",
+   "start": 0.244,
+   "end": 0.383
+  },
+  {
+   "text": "an",
+   "start": 0.418,
+   "end": 0.476
+  },
+  {
+   "text": "AI",
+   "start": 0.557,
+   "end": 0.894
+  },
+  {
+   "text": "work",
+   "start": 0.975,
+   "end": 1.184
+  },
+  {
+   "text": "out",
+   "start": 1.242,
+   "end": 1.358
+  },
+  {
+   "text": "what",
+   "start": 1.405,
+   "end": 1.533
+  },
+  {
+   "text": "a",
+   "start": 1.567,
+   "end": 1.602
+  },
+  {
+   "text": "word",
+   "start": 1.672,
+   "end": 1.95
+  },
+  {
+   "text": "means",
+   "start": 2.02,
+   "end": 2.276
+  },
+  {
+   "text": "from",
+   "start": 2.31,
+   "end": 2.438
+  },
+  {
+   "text": "the",
+   "start": 2.473,
+   "end": 2.543
+  },
+  {
+   "text": "words",
+   "start": 2.577,
+   "end": 2.81
+  },
+  {
+   "text": "around",
+   "start": 2.844,
+   "end": 3.135
+  },
+  {
+   "text": "it?",
+   "start": 3.193,
+   "end": 3.437
+  },
+  {
+   "text": "Monty's",
+   "start": 4.389,
+   "end": 4.772
+  },
+  {
+   "text": "helping",
+   "start": 4.807,
+   "end": 5.062
+  },
+  {
+   "text": "a",
+   "start": 5.108,
+   "end": 5.132
+  },
+  {
+   "text": "furniture",
+   "start": 5.213,
+   "end": 5.608
+  },
+  {
+   "text": "shop's",
+   "start": 5.631,
+   "end": 5.909
+  },
+  {
+   "text": "support",
+   "start": 5.933,
+   "end": 6.293
+  },
+  {
+   "text": "desk.",
+   "start": 6.351,
+   "end": 6.815
+  },
+  {
+   "text": "A",
+   "start": 7.256,
+   "end": 7.338
+  },
+  {
+   "text": "customer",
+   "start": 7.407,
+   "end": 7.814
+  },
+  {
+   "text": "writes:",
+   "start": 7.86,
+   "end": 8.394
+  },
+  {
+   "text": "The",
+   "start": 8.568,
+   "end": 8.684
+  },
+  {
+   "text": "sofa",
+   "start": 8.742,
+   "end": 9.056
+  },
+  {
+   "text": "arrived",
+   "start": 9.114,
+   "end": 9.451
+  },
+  {
+   "text": "with",
+   "start": 9.474,
+   "end": 9.578
+  },
+  {
+   "text": "the",
+   "start": 9.613,
+   "end": 9.683
+  },
+  {
+   "text": "cushion,",
+   "start": 9.718,
+   "end": 10.136
+  },
+  {
+   "text": "but",
+   "start": 10.17,
+   "end": 10.275
+  },
+  {
+   "text": "it",
+   "start": 10.298,
+   "end": 10.356
+  },
+  {
+   "text": "was",
+   "start": 10.379,
+   "end": 10.472
+  },
+  {
+   "text": "torn.",
+   "start": 10.542,
+   "end": 11.981
+  },
+  {
+   "text": "What",
+   "start": 12.481,
+   "end": 12.69
+  },
+  {
+   "text": "does",
+   "start": 12.725,
+   "end": 12.829
+  },
+  {
+   "text": "it",
+   "start": 12.864,
+   "end": 12.922
+  },
+  {
+   "text": "mean",
+   "start": 12.969,
+   "end": 13.143
+  },
+  {
+   "text": "here?",
+   "start": 13.212,
+   "end": 13.538
+  },
+  {
+   "text": "The",
+   "start": 13.712,
+   "end": 13.863
+  },
+  {
+   "text": "sofa,",
+   "start": 13.944,
+   "end": 14.49
+  },
+  {
+   "text": "or",
+   "start": 14.524,
+   "end": 14.652
+  },
+  {
+   "text": "the",
+   "start": 14.71,
+   "end": 14.78
+  },
+  {
+   "text": "cushion?",
+   "start": 14.826,
+   "end": 15.383
+  },
+  {
+   "text": "You",
+   "start": 15.987,
+   "end": 16.103
+  },
+  {
+   "text": "can",
+   "start": 16.15,
+   "end": 16.254
+  },
+  {
+   "text": "tell",
+   "start": 16.301,
+   "end": 16.452
+  },
+  {
+   "text": "from",
+   "start": 16.51,
+   "end": 16.649
+  },
+  {
+   "text": "context.",
+   "start": 16.73,
+   "end": 17.462
+  },
+  {
+   "text": "But",
+   "start": 17.903,
+   "end": 18.054
+  },
+  {
+   "text": "a",
+   "start": 18.089,
+   "end": 18.112
+  },
+  {
+   "text": "computer",
+   "start": 18.158,
+   "end": 18.553
+  },
+  {
+   "text": "has",
+   "start": 18.611,
+   "end": 18.762
+  },
+  {
+   "text": "to",
+   "start": 18.82,
+   "end": 18.866
+  },
+  {
+   "text": "look",
+   "start": 18.959,
+   "end": 19.145
+  },
+  {
+   "text": "back",
+   "start": 19.203,
+   "end": 19.435
+  },
+  {
+   "text": "and",
+   "start": 19.493,
+   "end": 19.563
+  },
+  {
+   "text": "decide.",
+   "start": 19.621,
+   "end": 20.747
+  },
+  {
+   "text": "That's",
+   "start": 21.248,
+   "end": 21.515
+  },
+  {
+   "text": "what",
+   "start": 21.538,
+   "end": 21.631
+  },
+  {
+   "text": "attention",
+   "start": 21.666,
+   "end": 22.061
+  },
+  {
+   "text": "does.",
+   "start": 22.119,
+   "end": 22.595
+  },
+  {
+   "text": "Every",
+   "start": 23.198,
+   "end": 23.489
+  },
+  {
+   "text": "word",
+   "start": 23.535,
+   "end": 23.744
+  },
+  {
+   "text": "asks",
+   "start": 23.802,
+   "end": 24.15
+  },
+  {
+   "text": "every",
+   "start": 24.209,
+   "end": 24.406
+  },
+  {
+   "text": "other",
+   "start": 24.464,
+   "end": 24.615
+  },
+  {
+   "text": "word,",
+   "start": 24.661,
+   "end": 25.079
+  },
+  {
+   "text": "how",
+   "start": 25.358,
+   "end": 25.509
+  },
+  {
+   "text": "relevant",
+   "start": 25.625,
+   "end": 25.996
+  },
+  {
+   "text": "are",
+   "start": 26.043,
+   "end": 26.147
+  },
+  {
+   "text": "you",
+   "start": 26.182,
+   "end": 26.264
+  },
+  {
+   "text": "to",
+   "start": 26.31,
+   "end": 26.356
+  },
+  {
+   "text": "me?",
+   "start": 26.414,
+   "end": 26.763
+  },
+  {
+   "text": "It",
+   "start": 27.366,
+   "end": 27.506
+  },
+  {
+   "text": "scores",
+   "start": 27.552,
+   "end": 27.901
+  },
+  {
+   "text": "each",
+   "start": 27.947,
+   "end": 28.098
+  },
+  {
+   "text": "one.",
+   "start": 28.168,
+   "end": 28.539
+  },
+  {
+   "text": "Here,",
+   "start": 29.143,
+   "end": 29.538
+  },
+  {
+   "text": "it",
+   "start": 29.561,
+   "end": 29.63
+  },
+  {
+   "text": "looks",
+   "start": 29.665,
+   "end": 29.863
+  },
+  {
+   "text": "hardest",
+   "start": 29.921,
+   "end": 30.234
+  },
+  {
+   "text": "at",
+   "start": 30.281,
+   "end": 30.35
+  },
+  {
+   "text": "cushion,",
+   "start": 30.408,
+   "end": 31.012
+  },
+  {
+   "text": "and",
+   "start": 31.035,
+   "end": 31.186
+  },
+  {
+   "text": "a",
+   "start": 31.233,
+   "end": 31.256
+  },
+  {
+   "text": "bit",
+   "start": 31.302,
+   "end": 31.43
+  },
+  {
+   "text": "at",
+   "start": 31.465,
+   "end": 31.534
+  },
+  {
+   "text": "sofa.",
+   "start": 31.592,
+   "end": 32.812
+  },
+  {
+   "text": "Then",
+   "start": 33.311,
+   "end": 33.532
+  },
+  {
+   "text": "it",
+   "start": 33.578,
+   "end": 33.624
+  },
+  {
+   "text": "blends",
+   "start": 33.671,
+   "end": 33.961
+  },
+  {
+   "text": "in",
+   "start": 34.008,
+   "end": 34.077
+  },
+  {
+   "text": "meaning",
+   "start": 34.147,
+   "end": 34.426
+  },
+  {
+   "text": "from",
+   "start": 34.484,
+   "end": 34.6
+  },
+  {
+   "text": "the",
+   "start": 34.635,
+   "end": 34.704
+  },
+  {
+   "text": "words",
+   "start": 34.751,
+   "end": 34.983
+  },
+  {
+   "text": "it",
+   "start": 35.018,
+   "end": 35.087
+  },
+  {
+   "text": "paid",
+   "start": 35.122,
+   "end": 35.285
+  },
+  {
+   "text": "attention",
+   "start": 35.32,
+   "end": 35.691
+  },
+  {
+   "text": "to.",
+   "start": 35.749,
+   "end": 36.144
+  },
+  {
+   "text": "So",
+   "start": 36.655,
+   "end": 36.794
+  },
+  {
+   "text": "it",
+   "start": 36.864,
+   "end": 36.922
+  },
+  {
+   "text": "now",
+   "start": 36.98,
+   "end": 37.119
+  },
+  {
+   "text": "carries",
+   "start": 37.2,
+   "end": 37.491
+  },
+  {
+   "text": "some",
+   "start": 37.525,
+   "end": 37.688
+  },
+  {
+   "text": "cushion",
+   "start": 37.734,
+   "end": 38.025
+  },
+  {
+   "text": "inside",
+   "start": 38.071,
+   "end": 38.408
+  },
+  {
+   "text": "it.",
+   "start": 38.443,
+   "end": 38.686
+  },
+  {
+   "text": "Every",
+   "start": 39.29,
+   "end": 39.569
+  },
+  {
+   "text": "word",
+   "start": 39.615,
+   "end": 39.789
+  },
+  {
+   "text": "does",
+   "start": 39.836,
+   "end": 39.987
+  },
+  {
+   "text": "this",
+   "start": 40.01,
+   "end": 40.149
+  },
+  {
+   "text": "at",
+   "start": 40.196,
+   "end": 40.265
+  },
+  {
+   "text": "once,",
+   "start": 40.335,
+   "end": 40.765
+  },
+  {
+   "text": "in",
+   "start": 40.788,
+   "end": 40.857
+  },
+  {
+   "text": "parallel.",
+   "start": 40.927,
+   "end": 42.181
+  },
+  {
+   "text": "A",
+   "start": 42.681,
+   "end": 42.785
+  },
+  {
+   "text": "transformer",
+   "start": 42.844,
+   "end": 43.401
+  },
+  {
+   "text": "stacks",
+   "start": 43.447,
+   "end": 43.749
+  },
+  {
+   "text": "many",
+   "start": 43.819,
+   "end": 44.063
+  },
+  {
+   "text": "layers",
+   "start": 44.121,
+   "end": 44.388
+  },
+  {
+   "text": "of",
+   "start": 44.422,
+   "end": 44.469
+  },
+  {
+   "text": "attention.",
+   "start": 44.515,
+   "end": 45.177
+  },
+  {
+   "text": "Early",
+   "start": 45.618,
+   "end": 45.92
+  },
+  {
+   "text": "layers",
+   "start": 45.978,
+   "end": 46.268
+  },
+  {
+   "text": "link",
+   "start": 46.338,
+   "end": 46.512
+  },
+  {
+   "text": "nearby",
+   "start": 46.582,
+   "end": 46.93
+  },
+  {
+   "text": "words.",
+   "start": 47,
+   "end": 47.546
+  },
+  {
+   "text": "Later",
+   "start": 48.056,
+   "end": 48.347
+  },
+  {
+   "text": "ones",
+   "start": 48.416,
+   "end": 48.637
+  },
+  {
+   "text": "pick",
+   "start": 48.695,
+   "end": 48.858
+  },
+  {
+   "text": "up",
+   "start": 48.904,
+   "end": 48.985
+  },
+  {
+   "text": "the",
+   "start": 49.032,
+   "end": 49.101
+  },
+  {
+   "text": "bigger",
+   "start": 49.136,
+   "end": 49.345
+  },
+  {
+   "text": "picture,",
+   "start": 49.392,
+   "end": 49.879
+  },
+  {
+   "text": "like",
+   "start": 50.204,
+   "end": 50.378
+  },
+  {
+   "text": "the",
+   "start": 50.413,
+   "end": 50.483
+  },
+  {
+   "text": "fact",
+   "start": 50.553,
+   "end": 50.762
+  },
+  {
+   "text": "this",
+   "start": 50.796,
+   "end": 50.912
+  },
+  {
+   "text": "is",
+   "start": 50.959,
+   "end": 51.029
+  },
+  {
+   "text": "a",
+   "start": 51.063,
+   "end": 51.098
+  },
+  {
+   "text": "complaint",
+   "start": 51.145,
+   "end": 51.574
+  },
+  {
+   "text": "about",
+   "start": 51.609,
+   "end": 51.841
+  },
+  {
+   "text": "damage.",
+   "start": 51.899,
+   "end": 53.269
+  },
+  {
+   "text": "So",
+   "start": 53.77,
+   "end": 53.944
+  },
+  {
+   "text": "the",
+   "start": 54.002,
+   "end": 54.072
+  },
+  {
+   "text": "support",
+   "start": 54.118,
+   "end": 54.455
+  },
+  {
+   "text": "desk",
+   "start": 54.501,
+   "end": 54.734
+  },
+  {
+   "text": "can",
+   "start": 54.768,
+   "end": 54.873
+  },
+  {
+   "text": "sort",
+   "start": 54.931,
+   "end": 55.14
+  },
+  {
+   "text": "messages,",
+   "start": 55.198,
+   "end": 55.871
+  },
+  {
+   "text": "spot",
+   "start": 56.046,
+   "end": 56.394
+  },
+  {
+   "text": "complaints,",
+   "start": 56.452,
+   "end": 56.986
+  },
+  {
+   "text": "and",
+   "start": 57.009,
+   "end": 57.125
+  },
+  {
+   "text": "draft",
+   "start": 57.183,
+   "end": 57.497
+  },
+  {
+   "text": "replies.",
+   "start": 57.543,
+   "end": 58.135
+  },
+  {
+   "text": "And",
+   "start": 58.577,
+   "end": 58.762
+  },
+  {
+   "text": "the",
+   "start": 58.82,
+   "end": 58.89
+  },
+  {
+   "text": "same",
+   "start": 58.936,
+   "end": 59.134
+  },
+  {
+   "text": "design,",
+   "start": 59.169,
+   "end": 59.563
+  },
+  {
+   "text": "the",
+   "start": 59.598,
+   "end": 59.668
+  },
+  {
+   "text": "transformer,",
+   "start": 59.714,
+   "end": 60.411
+  },
+  {
+   "text": "is",
+   "start": 60.446,
+   "end": 60.515
+  },
+  {
+   "text": "the",
+   "start": 60.573,
+   "end": 60.643
+  },
+  {
+   "text": "T",
+   "start": 60.701,
+   "end": 60.817
+  },
+  {
+   "text": "in",
+   "start": 60.968,
+   "end": 61.015
+  },
+  {
+   "text": "GPT.",
+   "start": 61.084,
+   "end": 61.851
+  }
+ ]
+}

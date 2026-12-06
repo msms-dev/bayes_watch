@@ -1,7 +1,7 @@
 {
  "voice": "UgBBYS2sOqTuMpoF3BR0",
  "model": "eleven_multilingual_v2",
- "duration": 97.541224,
+ "duration": 97.07102,
  "beats": [
   {
    "title": "1 · Hook",
@@ -9,27 +9,27 @@
   },
   {
    "title": "2 · A first guess",
-   "start": 12.946
+   "start": 11.553
   },
   {
    "title": "3 · The loss valley",
-   "start": 28.818
+   "start": 28.446
   },
   {
    "title": "4 · Feel the slope",
-   "start": 43.993
+   "start": 43.11
   },
   {
    "title": "5 · Name it",
-   "start": 57.914
+   "start": 57.031
   },
   {
    "title": "6 · Step size",
-   "start": 73.692
+   "start": 72.809
   },
   {
    "title": "7 · Every model",
-   "start": 88.775
+   "start": 88.309
   }
  ],
  "words": [
@@ -40,1283 +40,1278 @@
   },
   {
    "text": "does",
-   "start": 0.209,
-   "end": 0.348
+   "start": 0.197,
+   "end": 0.313
   },
   {
    "text": "a",
-   "start": 0.383,
-   "end": 0.406
+   "start": 0.348,
+   "end": 0.372
   },
   {
    "text": "machine",
-   "start": 0.476,
-   "end": 0.824
+   "start": 0.43,
+   "end": 0.766
   },
   {
    "text": "learning",
-   "start": 0.859,
-   "end": 1.115
+   "start": 0.801,
+   "end": 1.045
   },
   {
    "text": "model",
-   "start": 1.184,
-   "end": 1.428
+   "start": 1.103,
+   "end": 1.347
   },
   {
    "text": "actually",
-   "start": 1.498,
-   "end": 2.02
+   "start": 1.416,
+   "end": 1.939
   },
   {
    "text": "learn?",
-   "start": 2.078,
-   "end": 2.543
+   "start": 2.009,
+   "end": 2.426
   },
   {
    "text": "It",
-   "start": 3.239,
-   "end": 3.379
+   "start": 3.123,
+   "end": 3.251
   },
   {
    "text": "walks",
-   "start": 3.437,
-   "end": 3.715
+   "start": 3.309,
+   "end": 3.587
   },
   {
    "text": "downhill.",
-   "start": 3.762,
-   "end": 4.377
+   "start": 3.634,
+   "end": 4.272
   },
   {
    "text": "Let's",
-   "start": 5.19,
-   "end": 5.399
+   "start": 5.085,
+   "end": 5.294
   },
   {
    "text": "see",
-   "start": 5.422,
-   "end": 5.526
+   "start": 5.317,
+   "end": 5.422
   },
   {
    "text": "it",
-   "start": 5.561,
-   "end": 5.608
+   "start": 5.457,
+   "end": 5.503
   },
   {
    "text": "with",
-   "start": 5.631,
-   "end": 5.747
+   "start": 5.526,
+   "end": 5.642
   },
   {
-   "text": "Leo.",
-   "start": 5.793,
-   "end": 6.281
+   "text": "Monty.",
+   "start": 5.689,
+   "end": 6.188
   },
   {
-   "text": "He",
-   "start": 6.722,
+   "text": "He's",
+   "start": 6.362,
+   "end": 6.56
+  },
+  {
+   "text": "helping",
+   "start": 6.594,
    "end": 6.838
   },
   {
-   "text": "runs",
-   "start": 6.896,
-   "end": 7.094
-  },
-  {
    "text": "an",
-   "start": 7.129,
-   "end": 7.187
+   "start": 6.873,
+   "end": 6.931
   },
   {
    "text": "ice",
-   "start": 7.256,
-   "end": 7.442
+   "start": 7.001,
+   "end": 7.187
   },
   {
    "text": "cream",
+   "start": 7.221,
+   "end": 7.419
+  },
+  {
+   "text": "van",
    "start": 7.477,
-   "end": 7.674
-  },
-  {
-   "text": "van,",
-   "start": 7.732,
-   "end": 8.127
-  },
-  {
-   "text": "and",
-   "start": 8.336,
-   "end": 8.475
-  },
-  {
-   "text": "he",
-   "start": 8.522,
-   "end": 8.568
-  },
-  {
-   "text": "wants",
-   "start": 8.626,
-   "end": 8.812
-  },
-  {
-   "text": "to",
-   "start": 8.847,
-   "end": 8.905
+   "end": 7.697
   },
   {
    "text": "predict",
-   "start": 8.951,
-   "end": 9.23
+   "start": 7.767,
+   "end": 8.069
   },
   {
    "text": "how",
-   "start": 9.288,
-   "end": 9.427
+   "start": 8.104,
+   "end": 8.208
   },
   {
    "text": "many",
-   "start": 9.474,
-   "end": 9.625
+   "start": 8.255,
+   "end": 8.406
   },
   {
    "text": "cones",
-   "start": 9.683,
-   "end": 9.961
+   "start": 8.475,
+   "end": 8.766
   },
   {
-   "text": "he'll",
-   "start": 9.996,
-   "end": 10.159
+   "text": "it'll",
+   "start": 8.8,
+   "end": 8.975
   },
   {
    "text": "sell",
-   "start": 10.205,
-   "end": 10.379
+   "start": 9.009,
+   "end": 9.183
   },
   {
    "text": "from",
-   "start": 10.437,
-   "end": 10.553
+   "start": 9.242,
+   "end": 9.358
   },
   {
    "text": "the",
-   "start": 10.588,
-   "end": 10.658
+   "start": 9.392,
+   "end": 9.462
   },
   {
    "text": "temperature.",
-   "start": 10.693,
-   "end": 12.446
+   "start": 9.497,
+   "end": 11.053
   },
   {
-   "text": "Leo's",
-   "start": 12.946,
-   "end": 13.352
+   "text": "Monty's",
+   "start": 11.553,
+   "end": 11.936
   },
   {
    "text": "model",
-   "start": 13.399,
-   "end": 13.666
+   "start": 11.983,
+   "end": 12.215
   },
   {
    "text": "is",
-   "start": 13.724,
-   "end": 13.794
+   "start": 12.273,
+   "end": 12.342
   },
   {
    "text": "simple.",
-   "start": 13.84,
-   "end": 14.351
+   "start": 12.389,
+   "end": 12.911
   },
   {
    "text": "Cones",
-   "start": 14.676,
-   "end": 15.082
+   "start": 13.724,
+   "end": 14.072
   },
   {
    "text": "sold",
-   "start": 15.129,
-   "end": 15.442
+   "start": 14.119,
+   "end": 14.444
   },
   {
    "text": "equals",
-   "start": 15.523,
-   "end": 15.872
+   "start": 14.514,
+   "end": 14.827
   },
   {
    "text": "some",
-   "start": 15.918,
-   "end": 16.127
+   "start": 14.862,
+   "end": 15.082
   },
   {
    "text": "number",
-   "start": 16.174,
-   "end": 16.441
+   "start": 15.129,
+   "end": 15.373
   },
   {
    "text": "times",
-   "start": 16.499,
-   "end": 16.812
+   "start": 15.431,
+   "end": 15.698
   },
   {
    "text": "the",
-   "start": 16.847,
-   "end": 16.917
+   "start": 15.733,
+   "end": 15.802
   },
   {
    "text": "temperature.",
-   "start": 16.951,
-   "end": 17.567
+   "start": 15.837,
+   "end": 16.452
   },
   {
    "text": "That",
-   "start": 18.263,
-   "end": 18.484
+   "start": 17.149,
+   "end": 17.37
   },
   {
    "text": "number",
-   "start": 18.554,
-   "end": 18.809
+   "start": 17.428,
+   "end": 17.671
   },
   {
    "text": "is",
-   "start": 18.879,
-   "end": 18.96
+   "start": 17.741,
+   "end": 17.834
   },
   {
    "text": "the",
-   "start": 19.006,
-   "end": 19.076
+   "start": 17.904,
+   "end": 17.973
   },
   {
    "text": "weight.",
-   "start": 19.123,
-   "end": 19.599
+   "start": 18.02,
+   "end": 18.461
   },
   {
    "text": "He",
-   "start": 20.109,
-   "end": 20.225
+   "start": 19.274,
+   "end": 19.39
   },
   {
    "text": "starts",
-   "start": 20.272,
-   "end": 20.527
+   "start": 19.436,
+   "end": 19.692
   },
   {
    "text": "with",
-   "start": 20.551,
-   "end": 20.667
+   "start": 19.715,
+   "end": 19.843
   },
   {
    "text": "a",
-   "start": 20.701,
-   "end": 20.725
+   "start": 19.877,
+   "end": 19.901
   },
   {
    "text": "guess,",
-   "start": 20.783,
-   "end": 21.201
+   "start": 19.959,
+   "end": 20.435
   },
   {
    "text": "2",
-   "start": 21.27,
-   "end": 21.445
+   "start": 20.516,
+   "end": 20.69
   },
   {
    "text": "cones",
-   "start": 21.503,
-   "end": 21.77
+   "start": 20.748,
+   "end": 21.015
   },
   {
    "text": "per",
-   "start": 21.828,
-   "end": 21.932
+   "start": 21.062,
+   "end": 21.178
   },
   {
    "text": "degree.",
-   "start": 21.979,
-   "end": 22.489
+   "start": 21.224,
+   "end": 21.781
   },
   {
    "text": "On",
-   "start": 23.186,
-   "end": 23.325
+   "start": 22.385,
+   "end": 22.536
   },
   {
    "text": "a",
-   "start": 23.36,
-   "end": 23.395
+   "start": 22.571,
+   "end": 22.606
   },
   {
    "text": "20",
-   "start": 23.453,
-   "end": 23.662
+   "start": 22.675,
+   "end": 22.896
   },
   {
    "text": "degree",
-   "start": 23.708,
-   "end": 23.952
+   "start": 22.942,
+   "end": 23.198
   },
   {
    "text": "day,",
-   "start": 23.999,
-   "end": 24.289
+   "start": 23.244,
+   "end": 23.569
   },
   {
    "text": "that",
-   "start": 24.324,
-   "end": 24.486
+   "start": 23.604,
+   "end": 23.743
   },
   {
    "text": "predicts",
-   "start": 24.544,
-   "end": 24.858
+   "start": 23.79,
+   "end": 24.104
   },
   {
    "text": "40",
-   "start": 24.974,
-   "end": 25.241
+   "start": 24.173,
+   "end": 24.441
   },
   {
    "text": "cones.",
-   "start": 25.311,
+   "start": 24.51,
+   "end": 25.079
+  },
+  {
+   "text": "The",
+   "start": 25.462,
+   "end": 25.578
+  },
+  {
+   "text": "van",
+   "start": 25.636,
    "end": 25.845
   },
   {
-   "text": "He",
-   "start": 26.17,
-   "end": 26.274
-  },
-  {
    "text": "actually",
-   "start": 26.332,
-   "end": 26.657
+   "start": 25.903,
+   "end": 26.275
   },
   {
    "text": "sold",
-   "start": 26.704,
-   "end": 26.924
+   "start": 26.345,
+   "end": 26.612
   },
   {
    "text": "60.",
-   "start": 26.982,
-   "end": 28.318
+   "start": 26.681,
+   "end": 27.947
   },
   {
    "text": "So",
-   "start": 28.818,
-   "end": 29.143
+   "start": 28.446,
+   "end": 28.643
   },
   {
    "text": "how",
-   "start": 29.236,
-   "end": 29.387
+   "start": 28.818,
+   "end": 28.968
   },
   {
    "text": "wrong",
-   "start": 29.457,
-   "end": 29.7
+   "start": 29.038,
+   "end": 29.259
   },
   {
    "text": "is",
-   "start": 29.758,
-   "end": 29.84
+   "start": 29.305,
+   "end": 29.375
   },
   {
-   "text": "he,",
-   "start": 29.898,
-   "end": 30.083
+   "text": "the",
+   "start": 29.421,
+   "end": 29.491
+  },
+  {
+   "text": "model,",
+   "start": 29.537,
+   "end": 29.862
   },
   {
    "text": "overall?",
-   "start": 30.153,
-   "end": 30.873
+   "start": 29.886,
+   "end": 30.489
   },
   {
    "text": "Add",
-   "start": 31.57,
-   "end": 31.767
+   "start": 31.441,
+   "end": 31.627
   },
   {
    "text": "up",
-   "start": 31.813,
-   "end": 31.895
+   "start": 31.662,
+   "end": 31.743
   },
   {
    "text": "the",
-   "start": 31.941,
-   "end": 32.011
+   "start": 31.79,
+   "end": 31.859
   },
   {
    "text": "misses",
-   "start": 32.057,
-   "end": 32.347
+   "start": 31.894,
+   "end": 32.161
   },
   {
    "text": "on",
-   "start": 32.405,
-   "end": 32.498
+   "start": 32.219,
+   "end": 32.289
   },
   {
    "text": "every",
-   "start": 32.591,
-   "end": 32.87
+   "start": 32.347,
+   "end": 32.521
   },
   {
    "text": "day.",
-   "start": 32.928,
-   "end": 33.323
+   "start": 32.568,
+   "end": 32.986
   },
   {
    "text": "That",
-   "start": 34.019,
-   "end": 34.24
+   "start": 33.427,
+   "end": 33.636
   },
   {
    "text": "total",
-   "start": 34.298,
-   "end": 34.6
+   "start": 33.694,
+   "end": 33.938
   },
   {
    "text": "is",
-   "start": 34.669,
-   "end": 34.739
+   "start": 33.984,
+   "end": 34.042
   },
   {
    "text": "called",
-   "start": 34.797,
-   "end": 35.053
+   "start": 34.088,
+   "end": 34.321
   },
   {
    "text": "the",
-   "start": 35.169,
-   "end": 35.308
+   "start": 34.344,
+   "end": 34.414
   },
   {
    "text": "loss.",
-   "start": 35.401,
-   "end": 36.005
+   "start": 34.472,
+   "end": 35.006
   },
   {
    "text": "Now",
-   "start": 36.33,
-   "end": 36.469
+   "start": 35.447,
+   "end": 35.586
   },
   {
    "text": "try",
-   "start": 36.515,
-   "end": 36.69
+   "start": 35.644,
+   "end": 35.83
   },
   {
    "text": "lots",
-   "start": 36.771,
-   "end": 37.073
+   "start": 35.923,
+   "end": 36.132
   },
   {
    "text": "of",
-   "start": 37.108,
-   "end": 37.154
+   "start": 36.167,
+   "end": 36.213
   },
   {
    "text": "different",
-   "start": 37.2,
-   "end": 37.456
+   "start": 36.26,
+   "end": 36.538
   },
   {
    "text": "weights,",
-   "start": 37.491,
-   "end": 37.92
+   "start": 36.573,
+   "end": 36.921
   },
   {
    "text": "and",
-   "start": 38.036,
-   "end": 38.187
+   "start": 36.945,
+   "end": 37.061
   },
   {
    "text": "plot",
-   "start": 38.245,
-   "end": 38.477
+   "start": 37.177,
+   "end": 37.432
   },
   {
    "text": "the",
-   "start": 38.524,
-   "end": 38.594
+   "start": 37.467,
+   "end": 37.537
   },
   {
    "text": "loss",
-   "start": 38.64,
-   "end": 38.849
+   "start": 37.583,
+   "end": 37.804
   },
   {
    "text": "for",
-   "start": 38.895,
-   "end": 39.012
+   "start": 37.85,
+   "end": 37.955
   },
   {
    "text": "each.",
-   "start": 39.07,
-   "end": 39.43
+   "start": 38.024,
+   "end": 38.419
   },
   {
    "text": "You",
-   "start": 39.708,
-   "end": 39.824
+   "start": 38.744,
+   "end": 38.86
   },
   {
    "text": "get",
-   "start": 39.882,
-   "end": 39.975
+   "start": 38.918,
+   "end": 39.023
   },
   {
    "text": "a",
-   "start": 40.01,
-   "end": 40.033
+   "start": 39.058,
+   "end": 39.081
   },
   {
    "text": "valley.",
-   "start": 40.08,
-   "end": 40.544
+   "start": 39.139,
+   "end": 39.638
   },
   {
    "text": "The",
-   "start": 41.148,
-   "end": 41.264
+   "start": 40.079,
+   "end": 40.207
   },
   {
    "text": "best",
-   "start": 41.334,
-   "end": 41.554
+   "start": 40.265,
+   "end": 40.463
   },
   {
    "text": "weight",
-   "start": 41.601,
-   "end": 41.81
+   "start": 40.509,
+   "end": 40.718
   },
   {
    "text": "sits",
-   "start": 41.856,
-   "end": 42.042
+   "start": 40.764,
+   "end": 40.973
   },
   {
    "text": "right",
-   "start": 42.111,
-   "end": 42.332
+   "start": 41.032,
+   "end": 41.229
   },
   {
    "text": "at",
-   "start": 42.355,
-   "end": 42.413
+   "start": 41.252,
+   "end": 41.31
   },
   {
    "text": "the",
-   "start": 42.448,
-   "end": 42.518
+   "start": 41.345,
+   "end": 41.415
   },
   {
    "text": "bottom.",
-   "start": 42.564,
-   "end": 43.493
+   "start": 41.461,
+   "end": 42.61
   },
   {
    "text": "But",
-   "start": 43.993,
-   "end": 44.19
+   "start": 43.11,
+   "end": 43.307
   },
   {
    "text": "the",
-   "start": 44.214,
-   "end": 44.283
+   "start": 43.331,
+   "end": 43.4
   },
   {
    "text": "computer",
-   "start": 44.318,
-   "end": 44.713
+   "start": 43.435,
+   "end": 43.83
   },
   {
    "text": "can't",
-   "start": 44.759,
-   "end": 44.991
+   "start": 43.876,
+   "end": 44.108
   },
   {
    "text": "see",
-   "start": 45.038,
-   "end": 45.166
+   "start": 44.155,
+   "end": 44.283
   },
   {
    "text": "the",
-   "start": 45.2,
-   "end": 45.27
+   "start": 44.317,
+   "end": 44.387
   },
   {
    "text": "whole",
-   "start": 45.305,
-   "end": 45.479
+   "start": 44.422,
+   "end": 44.596
   },
   {
    "text": "valley.",
-   "start": 45.526,
-   "end": 46.071
+   "start": 44.643,
+   "end": 45.188
   },
   {
    "text": "It's",
-   "start": 46.512,
-   "end": 46.71
+   "start": 45.629,
+   "end": 45.827
   },
   {
    "text": "like",
-   "start": 46.745,
-   "end": 46.895
+   "start": 45.862,
+   "end": 46.012
   },
   {
    "text": "standing",
-   "start": 46.93,
-   "end": 47.279
+   "start": 46.047,
+   "end": 46.396
   },
   {
    "text": "on",
-   "start": 47.325,
-   "end": 47.383
+   "start": 46.442,
+   "end": 46.5
   },
   {
    "text": "a",
-   "start": 47.43,
-   "end": 47.453
+   "start": 46.547,
+   "end": 46.57
   },
   {
    "text": "hillside",
-   "start": 47.511,
-   "end": 47.998
+   "start": 46.628,
+   "end": 47.115
   },
   {
    "text": "in",
-   "start": 48.033,
-   "end": 48.091
+   "start": 47.15,
+   "end": 47.208
   },
   {
    "text": "thick",
-   "start": 48.173,
-   "end": 48.405
+   "start": 47.29,
+   "end": 47.522
   },
   {
    "text": "fog.",
-   "start": 48.486,
-   "end": 48.997
+   "start": 47.603,
+   "end": 48.114
   },
   {
    "text": "All",
-   "start": 49.601,
-   "end": 49.81
+   "start": 48.718,
+   "end": 48.927
   },
   {
    "text": "you",
-   "start": 49.868,
-   "end": 49.937
+   "start": 48.985,
+   "end": 49.054
   },
   {
    "text": "can",
-   "start": 49.984,
-   "end": 50.1
+   "start": 49.101,
+   "end": 49.217
   },
   {
    "text": "feel",
-   "start": 50.17,
-   "end": 50.378
+   "start": 49.287,
+   "end": 49.495
   },
   {
    "text": "is",
-   "start": 50.425,
-   "end": 50.495
+   "start": 49.542,
+   "end": 49.612
   },
   {
    "text": "the",
-   "start": 50.541,
-   "end": 50.611
+   "start": 49.658,
+   "end": 49.728
   },
   {
    "text": "slope",
-   "start": 50.669,
-   "end": 50.971
+   "start": 49.786,
+   "end": 50.088
   },
   {
    "text": "under",
-   "start": 51.017,
-   "end": 51.18
+   "start": 50.134,
+   "end": 50.297
   },
   {
    "text": "your",
-   "start": 51.226,
-   "end": 51.342
+   "start": 50.343,
+   "end": 50.459
   },
   {
    "text": "feet.",
-   "start": 51.389,
-   "end": 51.783
+   "start": 50.506,
+   "end": 50.9
   },
   {
    "text": "So",
-   "start": 52.387,
-   "end": 52.631
+   "start": 51.504,
+   "end": 51.748
   },
   {
    "text": "you",
-   "start": 52.782,
-   "end": 52.863
+   "start": 51.899,
+   "end": 51.98
   },
   {
    "text": "take",
-   "start": 52.933,
-   "end": 53.095
+   "start": 52.05,
+   "end": 52.212
   },
   {
    "text": "a",
-   "start": 53.13,
-   "end": 53.153
+   "start": 52.247,
+   "end": 52.27
   },
   {
    "text": "small",
-   "start": 53.211,
-   "end": 53.478
+   "start": 52.328,
+   "end": 52.595
   },
   {
    "text": "step",
-   "start": 53.536,
-   "end": 53.745
+   "start": 52.653,
+   "end": 52.862
   },
   {
    "text": "downhill.",
-   "start": 53.815,
-   "end": 54.442
+   "start": 52.932,
+   "end": 53.559
   },
   {
    "text": "Then",
-   "start": 54.825,
-   "end": 54.999
+   "start": 53.942,
+   "end": 54.116
   },
   {
    "text": "you",
-   "start": 55.046,
-   "end": 55.115
+   "start": 54.163,
+   "end": 54.232
   },
   {
    "text": "feel",
-   "start": 55.185,
-   "end": 55.359
+   "start": 54.302,
+   "end": 54.476
   },
   {
    "text": "again,",
-   "start": 55.406,
-   "end": 55.893
+   "start": 54.523,
+   "end": 55.01
   },
   {
    "text": "and",
-   "start": 55.963,
-   "end": 56.125
+   "start": 55.08,
+   "end": 55.242
   },
   {
    "text": "step",
-   "start": 56.195,
-   "end": 56.427
+   "start": 55.312,
+   "end": 55.544
   },
   {
    "text": "again.",
-   "start": 56.485,
-   "end": 57.414
+   "start": 55.602,
+   "end": 56.531
   },
   {
    "text": "That's",
-   "start": 57.914,
-   "end": 58.227
+   "start": 57.031,
+   "end": 57.344
   },
   {
    "text": "gradient",
-   "start": 58.286,
-   "end": 58.692
+   "start": 57.403,
+   "end": 57.809
   },
   {
    "text": "descent.",
-   "start": 58.727,
-   "end": 59.296
+   "start": 57.844,
+   "end": 58.413
   },
   {
    "text": "Every",
-   "start": 60.248,
-   "end": 60.526
+   "start": 59.365,
+   "end": 59.643
   },
   {
    "text": "step",
-   "start": 60.573,
-   "end": 60.782
+   "start": 59.69,
+   "end": 59.899
   },
   {
    "text": "follows",
-   "start": 60.851,
-   "end": 61.165
+   "start": 59.968,
+   "end": 60.282
   },
   {
    "text": "one",
-   "start": 61.246,
-   "end": 61.409
+   "start": 60.363,
+   "end": 60.526
   },
   {
    "text": "rule.",
-   "start": 61.455,
-   "end": 61.873
+   "start": 60.572,
+   "end": 60.99
   },
   {
    "text": "New",
-   "start": 62.477,
-   "end": 62.674
+   "start": 61.594,
+   "end": 61.791
   },
   {
    "text": "weight",
-   "start": 62.732,
-   "end": 62.953
+   "start": 61.849,
+   "end": 62.07
   },
   {
    "text": "equals",
-   "start": 63.022,
-   "end": 63.382
+   "start": 62.139,
+   "end": 62.499
   },
   {
    "text": "old",
-   "start": 63.464,
-   "end": 63.684
+   "start": 62.581,
+   "end": 62.801
   },
   {
    "text": "weight,",
-   "start": 63.742,
-   "end": 64.183
+   "start": 62.859,
+   "end": 63.3
   },
   {
    "text": "minus",
-   "start": 64.508,
-   "end": 64.868
+   "start": 63.625,
+   "end": 63.985
   },
   {
    "text": "the",
-   "start": 64.926,
-   "end": 64.996
+   "start": 64.043,
+   "end": 64.113
   },
   {
    "text": "step",
-   "start": 65.043,
-   "end": 65.263
+   "start": 64.16,
+   "end": 64.38
   },
   {
    "text": "size",
-   "start": 65.333,
-   "end": 65.623
+   "start": 64.45,
+   "end": 64.74
   },
   {
    "text": "times",
-   "start": 65.658,
-   "end": 65.936
+   "start": 64.775,
+   "end": 65.053
   },
   {
    "text": "the",
-   "start": 65.971,
-   "end": 66.041
+   "start": 65.088,
+   "end": 65.158
   },
   {
    "text": "slope.",
-   "start": 66.076,
-   "end": 66.587
+   "start": 65.193,
+   "end": 65.704
   },
   {
    "text": "The",
-   "start": 67.283,
-   "end": 67.411
+   "start": 66.4,
+   "end": 66.528
   },
   {
    "text": "minus",
-   "start": 67.469,
-   "end": 67.748
+   "start": 66.586,
+   "end": 66.865
   },
   {
    "text": "sign",
-   "start": 67.794,
-   "end": 68.073
+   "start": 66.911,
+   "end": 67.19
   },
   {
    "text": "sends",
-   "start": 68.142,
-   "end": 68.351
+   "start": 67.259,
+   "end": 67.468
   },
   {
    "text": "you",
-   "start": 68.386,
-   "end": 68.467
+   "start": 67.503,
+   "end": 67.584
   },
   {
    "text": "downhill.",
-   "start": 68.537,
-   "end": 69.28
+   "start": 67.654,
+   "end": 68.397
   },
   {
    "text": "And",
-   "start": 69.791,
-   "end": 69.942
+   "start": 68.908,
+   "end": 69.059
   },
   {
    "text": "the",
-   "start": 69.988,
-   "end": 70.058
+   "start": 69.105,
+   "end": 69.175
   },
   {
    "text": "step",
-   "start": 70.093,
-   "end": 70.302
+   "start": 69.21,
+   "end": 69.419
   },
   {
    "text": "size",
-   "start": 70.36,
-   "end": 70.615
+   "start": 69.477,
+   "end": 69.732
   },
   {
    "text": "has",
-   "start": 70.65,
-   "end": 70.766
+   "start": 69.767,
+   "end": 69.883
   },
   {
    "text": "a",
-   "start": 70.824,
-   "end": 70.859
+   "start": 69.941,
+   "end": 69.976
   },
   {
    "text": "name,",
-   "start": 70.917,
-   "end": 71.324
+   "start": 70.034,
+   "end": 70.441
   },
   {
    "text": "the",
-   "start": 71.498,
-   "end": 71.614
+   "start": 70.615,
+   "end": 70.731
   },
   {
    "text": "learning",
-   "start": 71.683,
-   "end": 71.939
+   "start": 70.8,
+   "end": 71.056
   },
   {
    "text": "rate.",
-   "start": 71.997,
-   "end": 73.193
+   "start": 71.114,
+   "end": 72.31
   },
   {
    "text": "There's",
-   "start": 73.692,
-   "end": 73.982
+   "start": 72.809,
+   "end": 73.122
   },
   {
    "text": "just",
-   "start": 74.029,
-   "end": 74.214
+   "start": 73.157,
+   "end": 73.331
   },
   {
    "text": "one",
-   "start": 74.296,
-   "end": 74.551
+   "start": 73.413,
+   "end": 73.668
   },
   {
    "text": "catch.",
-   "start": 74.609,
-   "end": 75.166
+   "start": 73.726,
+   "end": 74.26
   },
   {
    "text": "Make",
-   "start": 76.118,
-   "end": 76.316
+   "start": 75.375,
+   "end": 75.572
   },
   {
    "text": "the",
-   "start": 76.351,
-   "end": 76.42
+   "start": 75.607,
+   "end": 75.677
   },
   {
    "text": "steps",
-   "start": 76.455,
-   "end": 76.722
+   "start": 75.711,
+   "end": 75.979
   },
   {
    "text": "too",
-   "start": 76.769,
-   "end": 76.92
+   "start": 76.025,
+   "end": 76.164
   },
   {
    "text": "small,",
-   "start": 76.978,
+   "start": 76.222,
+   "end": 76.756
+  },
+  {
+   "text": "and",
+   "start": 76.931,
+   "end": 77.081
+  },
+  {
+   "text": "Monty",
+   "start": 77.151,
    "end": 77.465
   },
   {
-   "text": "and",
-   "start": 77.5,
-   "end": 77.651
-  },
-  {
-   "text": "Leo",
-   "start": 77.732,
-   "end": 77.976
-  },
-  {
    "text": "waits",
-   "start": 78.057,
-   "end": 78.29
+   "start": 77.523,
+   "end": 77.732
   },
   {
    "text": "forever.",
-   "start": 78.336,
-   "end": 78.916
+   "start": 77.778,
+   "end": 78.359
   },
   {
    "text": "Too",
-   "start": 79.358,
-   "end": 79.567
+   "start": 78.8,
+   "end": 79.02
   },
   {
    "text": "big,",
-   "start": 79.636,
-   "end": 80.077
+   "start": 79.09,
+   "end": 79.496
   },
   {
    "text": "and",
-   "start": 80.194,
-   "end": 80.345
+   "start": 79.775,
+   "end": 79.926
   },
   {
    "text": "he",
-   "start": 80.403,
-   "end": 80.461
+   "start": 79.972,
+   "end": 80.03
   },
   {
    "text": "leaps",
-   "start": 80.542,
-   "end": 80.774
+   "start": 80.112,
+   "end": 80.355
   },
   {
    "text": "right",
-   "start": 80.844,
-   "end": 81.064
+   "start": 80.472,
+   "end": 80.704
   },
   {
    "text": "over",
-   "start": 81.099,
-   "end": 81.227
+   "start": 80.739,
+   "end": 80.878
   },
   {
    "text": "the",
-   "start": 81.262,
-   "end": 81.331
+   "start": 80.913,
+   "end": 80.982
   },
   {
    "text": "valley.",
-   "start": 81.366,
-   "end": 81.877
+   "start": 81.029,
+   "end": 81.516
   },
   {
    "text": "Get",
-   "start": 82.481,
-   "end": 82.643
+   "start": 82.329,
+   "end": 82.515
   },
   {
    "text": "it",
-   "start": 82.69,
-   "end": 82.759
+   "start": 82.561,
+   "end": 82.631
   },
   {
    "text": "right,",
-   "start": 82.817,
-   "end": 83.282
+   "start": 82.689,
+   "end": 83.142
   },
   {
    "text": "and",
-   "start": 83.456,
-   "end": 83.595
+   "start": 83.316,
+   "end": 83.467
   },
   {
    "text": "the",
-   "start": 83.642,
-   "end": 83.711
+   "start": 83.513,
+   "end": 83.583
   },
   {
    "text": "steps",
-   "start": 83.746,
-   "end": 84.036
+   "start": 83.618,
+   "end": 83.897
   },
   {
    "text": "shrink",
-   "start": 84.083,
-   "end": 84.42
+   "start": 83.955,
+   "end": 84.303
   },
   {
    "text": "as",
-   "start": 84.466,
-   "end": 84.536
+   "start": 84.349,
+   "end": 84.419
   },
   {
    "text": "the",
-   "start": 84.582,
-   "end": 84.652
+   "start": 84.477,
+   "end": 84.547
   },
   {
    "text": "ground",
-   "start": 84.698,
-   "end": 84.965
+   "start": 84.593,
+   "end": 84.86
   },
   {
    "text": "flattens,",
-   "start": 85.035,
-   "end": 85.581
+   "start": 84.93,
+   "end": 85.441
   },
   {
    "text": "until",
-   "start": 85.615,
-   "end": 85.836
+   "start": 85.476,
+   "end": 85.696
   },
   {
    "text": "the",
-   "start": 85.882,
-   "end": 85.952
+   "start": 85.743,
+   "end": 85.813
   },
   {
    "text": "line",
-   "start": 86.01,
-   "end": 86.289
+   "start": 85.882,
+   "end": 86.149
   },
   {
    "text": "fits",
-   "start": 86.347,
-   "end": 86.591
+   "start": 86.196,
+   "end": 86.416
   },
   {
-   "text": "his",
-   "start": 86.626,
-   "end": 86.73
+   "text": "the",
+   "start": 86.463,
+   "end": 86.532
+  },
+  {
+   "text": "van's",
+   "start": 86.579,
+   "end": 86.846
   },
   {
    "text": "days.",
-   "start": 86.788,
-   "end": 88.274
+   "start": 86.892,
+   "end": 87.809
   },
   {
    "text": "Real",
-   "start": 88.775,
-   "end": 89.042
+   "start": 88.309,
+   "end": 88.576
   },
   {
    "text": "models",
-   "start": 89.1,
-   "end": 89.402
+   "start": 88.634,
+   "end": 88.936
   },
   {
    "text": "have",
-   "start": 89.448,
-   "end": 89.588
+   "start": 88.982,
+   "end": 89.122
   },
   {
    "text": "millions",
-   "start": 89.646,
-   "end": 90.04
+   "start": 89.18,
+   "end": 89.574
   },
   {
    "text": "of",
-   "start": 90.075,
-   "end": 90.133
+   "start": 89.609,
+   "end": 89.667
   },
   {
    "text": "weights,",
-   "start": 90.203,
-   "end": 90.551
+   "start": 89.737,
+   "end": 90.085
   },
   {
    "text": "not",
-   "start": 90.586,
-   "end": 90.737
+   "start": 90.12,
+   "end": 90.271
   },
   {
    "text": "just",
-   "start": 90.784,
-   "end": 90.934
+   "start": 90.318,
+   "end": 90.468
   },
   {
    "text": "one.",
-   "start": 91.004,
-   "end": 91.399
+   "start": 90.538,
+   "end": 90.933
   },
   {
    "text": "But",
-   "start": 91.84,
-   "end": 92.003
+   "start": 91.374,
+   "end": 91.537
   },
   {
    "text": "every",
-   "start": 92.072,
-   "end": 92.351
+   "start": 91.606,
+   "end": 91.885
   },
   {
    "text": "one",
-   "start": 92.409,
-   "end": 92.525
+   "start": 91.943,
+   "end": 92.059
   },
   {
    "text": "of",
-   "start": 92.56,
-   "end": 92.606
+   "start": 92.094,
+   "end": 92.14
   },
   {
    "text": "them",
-   "start": 92.641,
-   "end": 92.757
+   "start": 92.175,
+   "end": 92.291
   },
   {
    "text": "learns",
-   "start": 92.815,
-   "end": 93.059
+   "start": 92.349,
+   "end": 92.593
   },
   {
    "text": "the",
-   "start": 93.117,
-   "end": 93.187
+   "start": 92.651,
+   "end": 92.721
   },
   {
    "text": "same",
-   "start": 93.233,
-   "end": 93.454
+   "start": 92.767,
+   "end": 92.988
   },
   {
    "text": "way.",
-   "start": 93.5,
-   "end": 93.895
+   "start": 93.034,
+   "end": 93.429
   },
   {
    "text": "Feel",
-   "start": 94.499,
-   "end": 94.731
+   "start": 94.033,
+   "end": 94.265
   },
   {
    "text": "the",
-   "start": 94.789,
-   "end": 94.859
+   "start": 94.323,
+   "end": 94.393
   },
   {
    "text": "slope,",
-   "start": 94.905,
-   "end": 95.393
+   "start": 94.439,
+   "end": 94.927
   },
   {
    "text": "step",
-   "start": 95.671,
-   "end": 95.938
+   "start": 95.205,
+   "end": 95.472
   },
   {
    "text": "downhill,",
-   "start": 96.008,
-   "end": 96.635
+   "start": 95.542,
+   "end": 96.169
   },
   {
    "text": "repeat.",
-   "start": 96.809,
-   "end": 97.506
+   "start": 96.343,
+   "end": 97.04
   }
  ]
 }

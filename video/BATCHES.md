@@ -31,11 +31,11 @@ caption band. Already used businesses: ice cream van, plant shop, coffee subscri
 | 13 | 3 | hypothesis-tests | a candle shop | Does the new scent really sell more, or was it luck? Shuffle the labels | done |
 | 14 | 3 | ab-testing | a sock subscription site | Two checkout buttons, a fair split, and when to stop | done |
 | 15 | 3 | data-leakage | a car-repair garage | A no-show model that secretly used "cancellation fee charged" | done |
-| 16 | 4 | mlp | a craft brewery | Layers of simple neurons judge a batch from sensor readings | todo |
-| 17 | 4 | embeddings | a meal-kit company | Dishes placed on a flavour map; nearby means similar | todo |
-| 18 | 4 | transformers | a furniture shop's support desk | Attention works out that "it" means the sofa | todo |
-| 19 | 4 | llms | a travel agency | Drafting replies by predicting the next word, again and again | todo |
-| 20 | 4 | rag | a hardware store | A chatbot that looks up the store's own manuals before answering | todo |
+| 16 | 4 | mlp | a craft brewery | Layers of simple neurons judge a batch from sensor readings | done |
+| 17 | 4 | embeddings | a meal-kit company | Dishes placed on a flavour map; nearby means similar | done |
+| 18 | 4 | transformers | a furniture shop's support desk | Attention works out that "it" means the sofa | done |
+| 19 | 4 | llms | a travel agency | Drafting replies by predicting the next word, again and again | done |
+| 20 | 4 | rag | a hardware store | A chatbot that looks up the store's own manuals before answering | done |
 
 ## After batch 4: bring the first three in line
 
@@ -44,7 +44,7 @@ and the names on screen change, not the animation.
 - decision-trees: "Monty runs a coffee subscription" → "Monty's helping a coffee subscription"; the card title "Monty's coffee club" → "The coffee club".
 - gradient-descent: Leo → Monty, helping an ice cream van ("Leo's ice cream van" card → "The ice cream van"); draw Monty in the hook.
 - base-rate-fallacy: Nadia → Monty, helping an online plant shop ("Nadia's plant shop" → "The plant shop"); draw Monty in the hook.
-Status: todo
+Status: done
 
 ## Each video
 

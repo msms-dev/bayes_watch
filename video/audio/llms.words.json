@@ -1,0 +1,933 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 76.982857,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Next word",
+   "start": 9.277
+  },
+  {
+   "title": "3 · Probabilities",
+   "start": 29.282
+  },
+  {
+   "title": "4 · Training",
+   "start": 44.178
+  },
+  {
+   "title": "5 · Limits",
+   "start": 58.007
+  },
+  {
+   "title": "6 · Name it",
+   "start": 69.791
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.174
+  },
+  {
+   "text": "does",
+   "start": 0.209,
+   "end": 0.325
+  },
+  {
+   "text": "a",
+   "start": 0.36,
+   "end": 0.395
+  },
+  {
+   "text": "chatbot",
+   "start": 0.441,
+   "end": 0.871
+  },
+  {
+   "text": "write",
+   "start": 0.917,
+   "end": 1.126
+  },
+  {
+   "text": "a",
+   "start": 1.161,
+   "end": 1.196
+  },
+  {
+   "text": "whole",
+   "start": 1.242,
+   "end": 1.533
+  },
+  {
+   "text": "reply?",
+   "start": 1.591,
+   "end": 2.218
+  },
+  {
+   "text": "One",
+   "start": 3.332,
+   "end": 3.564
+  },
+  {
+   "text": "word",
+   "start": 3.599,
+   "end": 3.785
+  },
+  {
+   "text": "at",
+   "start": 3.831,
+   "end": 3.889
+  },
+  {
+   "text": "a",
+   "start": 3.924,
+   "end": 3.959
+  },
+  {
+   "text": "time.",
+   "start": 4.005,
+   "end": 4.505
+  },
+  {
+   "text": "Monty's",
+   "start": 5.317,
+   "end": 5.712
+  },
+  {
+   "text": "helping",
+   "start": 5.747,
+   "end": 5.991
+  },
+  {
+   "text": "a",
+   "start": 6.037,
+   "end": 6.06
+  },
+  {
+   "text": "travel",
+   "start": 6.107,
+   "end": 6.42
+  },
+  {
+   "text": "agency",
+   "start": 6.467,
+   "end": 6.827
+  },
+  {
+   "text": "draft",
+   "start": 6.885,
+   "end": 7.175
+  },
+  {
+   "text": "replies",
+   "start": 7.221,
+   "end": 7.57
+  },
+  {
+   "text": "to",
+   "start": 7.605,
+   "end": 7.663
+  },
+  {
+   "text": "customers.",
+   "start": 7.721,
+   "end": 8.777
+  },
+  {
+   "text": "A",
+   "start": 9.277,
+   "end": 9.393
+  },
+  {
+   "text": "customer",
+   "start": 9.463,
+   "end": 9.869
+  },
+  {
+   "text": "asks:",
+   "start": 9.939,
+   "end": 10.496
+  },
+  {
+   "text": "is",
+   "start": 11.193,
+   "end": 11.344
+  },
+  {
+   "text": "Lisbon",
+   "start": 11.425,
+   "end": 11.75
+  },
+  {
+   "text": "warm",
+   "start": 11.82,
+   "end": 12.098
+  },
+  {
+   "text": "in",
+   "start": 12.145,
+   "end": 12.203
+  },
+  {
+   "text": "May?",
+   "start": 12.261,
+   "end": 12.748
+  },
+  {
+   "text": "The",
+   "start": 13.561,
+   "end": 13.677
+  },
+  {
+   "text": "language",
+   "start": 13.735,
+   "end": 14.072
+  },
+  {
+   "text": "model",
+   "start": 14.118,
+   "end": 14.339
+  },
+  {
+   "text": "reads",
+   "start": 14.397,
+   "end": 14.606
+  },
+  {
+   "text": "the",
+   "start": 14.652,
+   "end": 14.722
+  },
+  {
+   "text": "question,",
+   "start": 14.757,
+   "end": 15.279
+  },
+  {
+   "text": "and",
+   "start": 15.454,
+   "end": 15.604
+  },
+  {
+   "text": "predicts",
+   "start": 15.662,
+   "end": 15.999
+  },
+  {
+   "text": "the",
+   "start": 16.046,
+   "end": 16.115
+  },
+  {
+   "text": "most",
+   "start": 16.162,
+   "end": 16.336
+  },
+  {
+   "text": "likely",
+   "start": 16.406,
+   "end": 16.742
+  },
+  {
+   "text": "next",
+   "start": 16.812,
+   "end": 17.021
+  },
+  {
+   "text": "word.",
+   "start": 17.079,
+   "end": 17.497
+  },
+  {
+   "text": "Yes.",
+   "start": 18.193,
+   "end": 18.751
+  },
+  {
+   "text": "Then",
+   "start": 19.134,
+   "end": 19.32
+  },
+  {
+   "text": "it",
+   "start": 19.366,
+   "end": 19.436
+  },
+  {
+   "text": "adds",
+   "start": 19.482,
+   "end": 19.703
+  },
+  {
+   "text": "that",
+   "start": 19.749,
+   "end": 19.9
+  },
+  {
+   "text": "word,",
+   "start": 19.958,
+   "end": 20.341
+  },
+  {
+   "text": "and",
+   "start": 20.423,
+   "end": 20.574
+  },
+  {
+   "text": "predicts",
+   "start": 20.62,
+   "end": 20.934
+  },
+  {
+   "text": "the",
+   "start": 20.969,
+   "end": 21.038
+  },
+  {
+   "text": "next",
+   "start": 21.085,
+   "end": 21.282
+  },
+  {
+   "text": "one.",
+   "start": 21.352,
+   "end": 21.677
+  },
+  {
+   "text": "Lisbon.",
+   "start": 22.489,
+   "end": 23.14
+  },
+  {
+   "text": "Then,",
+   "start": 23.836,
+   "end": 24.324
+  },
+  {
+   "text": "is.",
+   "start": 24.765,
+   "end": 25.357
+  },
+  {
+   "text": "Then,",
+   "start": 26.054,
+   "end": 26.599
+  },
+  {
+   "text": "usually.",
+   "start": 27.203,
+   "end": 28.782
+  },
+  {
+   "text": "At",
+   "start": 29.282,
+   "end": 29.468
+  },
+  {
+   "text": "each",
+   "start": 29.503,
+   "end": 29.654
+  },
+  {
+   "text": "step,",
+   "start": 29.688,
+   "end": 29.967
+  },
+  {
+   "text": "it",
+   "start": 29.99,
+   "end": 30.048
+  },
+  {
+   "text": "gives",
+   "start": 30.095,
+   "end": 30.28
+  },
+  {
+   "text": "every",
+   "start": 30.397,
+   "end": 30.698
+  },
+  {
+   "text": "possible",
+   "start": 30.768,
+   "end": 31.198
+  },
+  {
+   "text": "word",
+   "start": 31.232,
+   "end": 31.43
+  },
+  {
+   "text": "a",
+   "start": 31.465,
+   "end": 31.488
+  },
+  {
+   "text": "probability.",
+   "start": 31.534,
+   "end": 32.335
+  },
+  {
+   "text": "After",
+   "start": 33.148,
+   "end": 33.404
+  },
+  {
+   "text": "Lisbon",
+   "start": 33.462,
+   "end": 33.752
+  },
+  {
+   "text": "is",
+   "start": 33.798,
+   "end": 33.868
+  },
+  {
+   "text": "usually,",
+   "start": 33.949,
+   "end": 34.425
+  },
+  {
+   "text": "warm",
+   "start": 34.472,
+   "end": 34.762
+  },
+  {
+   "text": "might",
+   "start": 34.82,
+   "end": 35.006
+  },
+  {
+   "text": "get",
+   "start": 35.052,
+   "end": 35.203
+  },
+  {
+   "text": "60%,",
+   "start": 35.261,
+   "end": 36.097
+  },
+  {
+   "text": "sunny",
+   "start": 36.155,
+   "end": 36.411
+  },
+  {
+   "text": "25%,",
+   "start": 36.48,
+   "end": 37.363
+  },
+  {
+   "text": "cold",
+   "start": 37.432,
+   "end": 37.722
+  },
+  {
+   "text": "just",
+   "start": 37.769,
+   "end": 37.943
+  },
+  {
+   "text": "1%.",
+   "start": 38.013,
+   "end": 38.814
+  },
+  {
+   "text": "It",
+   "start": 39.626,
+   "end": 39.766
+  },
+  {
+   "text": "picks",
+   "start": 39.812,
+   "end": 40.044
+  },
+  {
+   "text": "one,",
+   "start": 40.102,
+   "end": 40.485
+  },
+  {
+   "text": "often",
+   "start": 40.66,
+   "end": 40.95
+  },
+  {
+   "text": "the",
+   "start": 40.973,
+   "end": 41.043
+  },
+  {
+   "text": "most",
+   "start": 41.078,
+   "end": 41.252
+  },
+  {
+   "text": "likely,",
+   "start": 41.298,
+   "end": 41.658
+  },
+  {
+   "text": "sometimes",
+   "start": 41.681,
+   "end": 42.076
+  },
+  {
+   "text": "with",
+   "start": 42.099,
+   "end": 42.215
+  },
+  {
+   "text": "a",
+   "start": 42.25,
+   "end": 42.273
+  },
+  {
+   "text": "little",
+   "start": 42.308,
+   "end": 42.506
+  },
+  {
+   "text": "randomness.",
+   "start": 42.54,
+   "end": 43.678
+  },
+  {
+   "text": "How",
+   "start": 44.178,
+   "end": 44.352
+  },
+  {
+   "text": "does",
+   "start": 44.399,
+   "end": 44.515
+  },
+  {
+   "text": "it",
+   "start": 44.561,
+   "end": 44.619
+  },
+  {
+   "text": "know?",
+   "start": 44.654,
+   "end": 45.084
+  },
+  {
+   "text": "It",
+   "start": 45.78,
+   "end": 45.908
+  },
+  {
+   "text": "was",
+   "start": 45.943,
+   "end": 46.047
+  },
+  {
+   "text": "trained",
+   "start": 46.105,
+   "end": 46.372
+  },
+  {
+   "text": "on",
+   "start": 46.407,
+   "end": 46.465
+  },
+  {
+   "text": "a",
+   "start": 46.5,
+   "end": 46.535
+  },
+  {
+   "text": "huge",
+   "start": 46.604,
+   "end": 46.941
+  },
+  {
+   "text": "amount",
+   "start": 46.964,
+   "end": 47.173
+  },
+  {
+   "text": "of",
+   "start": 47.208,
+   "end": 47.255
+  },
+  {
+   "text": "text,",
+   "start": 47.313,
+   "end": 47.684
+  },
+  {
+   "text": "playing",
+   "start": 47.719,
+   "end": 47.998
+  },
+  {
+   "text": "one",
+   "start": 48.079,
+   "end": 48.241
+  },
+  {
+   "text": "game.",
+   "start": 48.288,
+   "end": 48.752
+  },
+  {
+   "text": "Guess",
+   "start": 49.194,
+   "end": 49.449
+  },
+  {
+   "text": "the",
+   "start": 49.495,
+   "end": 49.565
+  },
+  {
+   "text": "next",
+   "start": 49.611,
+   "end": 49.809
+  },
+  {
+   "text": "word.",
+   "start": 49.855,
+   "end": 50.262
+  },
+  {
+   "text": "Billions",
+   "start": 51.376,
+   "end": 51.829
+  },
+  {
+   "text": "of",
+   "start": 51.864,
+   "end": 51.91
+  },
+  {
+   "text": "times.",
+   "start": 51.968,
+   "end": 52.514
+  },
+  {
+   "text": "To",
+   "start": 53.025,
+   "end": 53.164
+  },
+  {
+   "text": "win,",
+   "start": 53.234,
+   "end": 53.536
+  },
+  {
+   "text": "it",
+   "start": 53.559,
+   "end": 53.663
+  },
+  {
+   "text": "had",
+   "start": 53.71,
+   "end": 53.814
+  },
+  {
+   "text": "to",
+   "start": 53.849,
+   "end": 53.896
+  },
+  {
+   "text": "soak",
+   "start": 53.954,
+   "end": 54.186
+  },
+  {
+   "text": "up",
+   "start": 54.244,
+   "end": 54.337
+  },
+  {
+   "text": "grammar,",
+   "start": 54.406,
+   "end": 54.917
+  },
+  {
+   "text": "facts,",
+   "start": 55.068,
+   "end": 55.579
+  },
+  {
+   "text": "and",
+   "start": 55.602,
+   "end": 55.695
+  },
+  {
+   "text": "how",
+   "start": 55.776,
+   "end": 55.892
+  },
+  {
+   "text": "people",
+   "start": 55.974,
+   "end": 56.229
+  },
+  {
+   "text": "talk.",
+   "start": 56.276,
+   "end": 57.506
+  },
+  {
+   "text": "But",
+   "start": 58.007,
+   "end": 58.193
+  },
+  {
+   "text": "it",
+   "start": 58.239,
+   "end": 58.309
+  },
+  {
+   "text": "predicts",
+   "start": 58.355,
+   "end": 58.692
+  },
+  {
+   "text": "what",
+   "start": 58.727,
+   "end": 58.901
+  },
+  {
+   "text": "sounds",
+   "start": 58.982,
+   "end": 59.342
+  },
+  {
+   "text": "right,",
+   "start": 59.412,
+   "end": 59.876
+  },
+  {
+   "text": "not",
+   "start": 60.085,
+   "end": 60.271
+  },
+  {
+   "text": "what's",
+   "start": 60.317,
+   "end": 60.515
+  },
+  {
+   "text": "been",
+   "start": 60.55,
+   "end": 60.689
+  },
+  {
+   "text": "checked.",
+   "start": 60.724,
+   "end": 61.188
+  },
+  {
+   "text": "So",
+   "start": 62.14,
+   "end": 62.279
+  },
+  {
+   "text": "it",
+   "start": 62.349,
+   "end": 62.407
+  },
+  {
+   "text": "can",
+   "start": 62.442,
+   "end": 62.558
+  },
+  {
+   "text": "confidently",
+   "start": 62.639,
+   "end": 63.231
+  },
+  {
+   "text": "make",
+   "start": 63.29,
+   "end": 63.452
+  },
+  {
+   "text": "things",
+   "start": 63.487,
+   "end": 63.731
+  },
+  {
+   "text": "up.",
+   "start": 63.8,
+   "end": 64.137
+  },
+  {
+   "text": "Monty",
+   "start": 64.95,
+   "end": 65.286
+  },
+  {
+   "text": "always",
+   "start": 65.345,
+   "end": 65.6
+  },
+  {
+   "text": "has",
+   "start": 65.635,
+   "end": 65.762
+  },
+  {
+   "text": "the",
+   "start": 65.821,
+   "end": 65.89
+  },
+  {
+   "text": "agency",
+   "start": 65.96,
+   "end": 66.401
+  },
+  {
+   "text": "check",
+   "start": 66.459,
+   "end": 66.668
+  },
+  {
+   "text": "the",
+   "start": 66.738,
+   "end": 66.807
+  },
+  {
+   "text": "details,",
+   "start": 66.865,
+   "end": 67.469
+  },
+  {
+   "text": "like",
+   "start": 67.504,
+   "end": 67.666
+  },
+  {
+   "text": "prices",
+   "start": 67.725,
+   "end": 68.189
+  },
+  {
+   "text": "and",
+   "start": 68.235,
+   "end": 68.317
+  },
+  {
+   "text": "dates.",
+   "start": 68.386,
+   "end": 69.292
+  },
+  {
+   "text": "That's",
+   "start": 69.791,
+   "end": 70.035
+  },
+  {
+   "text": "a",
+   "start": 70.07,
+   "end": 70.093
+  },
+  {
+   "text": "large",
+   "start": 70.163,
+   "end": 70.464
+  },
+  {
+   "text": "language",
+   "start": 70.511,
+   "end": 70.848
+  },
+  {
+   "text": "model.",
+   "start": 70.894,
+   "end": 71.335
+  },
+  {
+   "text": "A",
+   "start": 72.032,
+   "end": 72.101
+  },
+  {
+   "text": "next",
+   "start": 72.194,
+   "end": 72.415
+  },
+  {
+   "text": "word",
+   "start": 72.461,
+   "end": 72.659
+  },
+  {
+   "text": "predictor,",
+   "start": 72.705,
+   "end": 73.17
+  },
+  {
+   "text": "trained",
+   "start": 73.193,
+   "end": 73.495
+  },
+  {
+   "text": "on",
+   "start": 73.529,
+   "end": 73.611
+  },
+  {
+   "text": "so",
+   "start": 73.704,
+   "end": 73.866
+  },
+  {
+   "text": "much",
+   "start": 73.947,
+   "end": 74.11
+  },
+  {
+   "text": "text",
+   "start": 74.168,
+   "end": 74.47
+  },
+  {
+   "text": "that",
+   "start": 74.493,
+   "end": 74.598
+  },
+  {
+   "text": "its",
+   "start": 74.632,
+   "end": 74.737
+  },
+  {
+   "text": "predictions",
+   "start": 74.783,
+   "end": 75.294
+  },
+  {
+   "text": "read",
+   "start": 75.375,
+   "end": 75.55
+  },
+  {
+   "text": "like",
+   "start": 75.596,
+   "end": 75.77
+  },
+  {
+   "text": "real",
+   "start": 75.886,
+   "end": 76.13
+  },
+  {
+   "text": "answers.",
+   "start": 76.2,
+   "end": 76.943
+  }
+ ]
+}

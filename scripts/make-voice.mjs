@@ -5,7 +5,7 @@
 // Each beat is recorded separately, with the neighbouring beats passed as context so the
 // delivery flows, then the beats are joined with real silence. (Pause tags and speed changes
 // inside one long request caused small repeats and skips.)
-import { readFileSync, writeFileSync, mkdirSync, mkdtempSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, existsSync, copyFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -63,7 +63,27 @@ async function make(id) {
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', String(GAP), join(dir, 'gap.wav')]);
   const words = [], beatTimes = [], list = [];
   let offset = 0, chars = 0;
+  // Reuse unchanged beats from the previous recording (same words), so only edited beats cost credits.
+  const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  let prevRec = null;
+  if (existsSync(`video/audio/${id}.words.json`) && existsSync(`video/audio/${id}.mp3`)) {
+    const o = JSON.parse(readFileSync(`video/audio/${id}.words.json`, 'utf8'));
+    prevRec = o.beats.map((b, j) => { const end = j + 1 < o.beats.length ? o.beats[j + 1].start - GAP : o.duration; const ws = o.words.filter((w) => w.start >= b.start - 0.01 && w.start < end); return { start: b.start, end, words: ws, text: norm(ws.map((w) => w.text).join(' ')) }; });
+    copyFileSync(`video/audio/${id}.mp3`, join(dir, 'old.mp3'));
+  }
   for (let i = 0; i < beats.length; i++) {
+    const old = prevRec?.find((r) => r.text === norm(beats[i].say));
+    if (old) {
+      const wav = join(dir, `b${i}.wav`);
+      execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', join(dir, 'old.mp3'), '-ss', String(old.start), '-to', String(old.end), '-ac', '1', '-ar', '44100', wav]);
+      beatTimes.push({ title: beats[i].title, start: +offset.toFixed(3) });
+      words.push(...old.words.map((w) => ({ text: w.text, start: +(w.start - old.start + offset).toFixed(3), end: +(w.end - old.start + offset).toFixed(3) })));
+      list.push(`file '${wav}'`);
+      offset += duration(wav);
+      if (i < beats.length - 1) { list.push(`file '${join(dir, 'gap.wav')}'`); offset += GAP; }
+      console.log(`  beat ${i + 1}: reused`);
+      continue;
+    }
     const prev = beats.slice(0, i).map((b) => b.say).join(' ').slice(-600);
     const next = beats[i + 1]?.say ?? '';
     const data = await speak(beats[i].say, prev, next);
