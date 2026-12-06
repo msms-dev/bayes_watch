@@ -45,11 +45,11 @@ links, add the ids and lengths to `src/content/videos.ts`, run tsc and the tests
 
 | # | Batch | Concept id | Business Monty helps | Story seed | Status |
 |---|---|---|---|---|---|
-| 21 | 5 | functions | a taxi firm | Fare as a function of distance: a machine that takes miles in and gives pounds out | todo |
-| 22 | 5 | straight-lines | a plumber | A call-out fee plus an hourly rate: intercept and slope on one line | todo |
-| 23 | 5 | slope | a gym | Members gained per month: rise over run, steep vs flat months | todo |
-| 24 | 5 | area-under-curve | a solar panel installer | Power through the day; the area under the curve is the energy made | todo |
-| 25 | 5 | exponentials | a nail salon going viral | Followers doubling every week vs adding a fixed number | todo |
+| 21 | 5 | functions | a taxi firm | Fare as a function of distance: a machine that takes miles in and gives pounds out | done |
+| 22 | 5 | straight-lines | a plumber | A call-out fee plus an hourly rate: intercept and slope on one line | done |
+| 23 | 5 | slope | a gym | Members gained per month: rise over run, steep vs flat months | done |
+| 24 | 5 | area-under-curve | a solar panel installer | Power through the day; the area under the curve is the energy made | done |
+| 25 | 5 | exponentials | a nail salon going viral | Followers doubling every week vs adding a fixed number | done |
 | 26 | 6 | logarithms | an indie record label | Streams from 10 to 10 million: a log scale makes them fit on one chart | todo |
 | 27 | 6 | sigma | a market stall | Adding up a week of takings: what Σ actually means | todo |
 | 28 | 6 | counting-sets | a burrito bar | How many different burritos from the fillings, and overlaps between sets of customers | todo |

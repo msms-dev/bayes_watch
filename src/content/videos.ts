@@ -27,6 +27,11 @@ export const videoSeconds: Record<string, number> = {
   'roc-auc': 72,
   'simpsons-paradox': 75,
   'transformers': 65,
+  'functions': 70,
+  'straight-lines': 57,
+  'slope': 55,
+  'area-under-curve': 66,
+  'exponentials': 59,
 };
 
 export const hasVideo = (id: string) => id in videoSeconds;
