@@ -7,7 +7,7 @@ import { drawn3 } from './drawn3.tsx';
 import { drawn4 } from './drawn4.tsx';
 import { byPlayground, playgroundOverrides } from './drawn5.tsx';
 
-// Second batch of drawn "See it" pictures.
+// Second batch of drawn "Unpack it" pictures.
 
 const bell = (mu: number, sd: number, h: number, base: number, x0 = 10, x1 = 320): [number, number][] =>
   Array.from({ length: 80 }, (_, i) => {

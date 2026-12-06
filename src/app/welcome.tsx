@@ -11,7 +11,8 @@ import { colors, fonts, roleColor } from '../theme/tokens.ts';
 import { MontySays } from '../components/monty.tsx';
 
 const steps = [
-  { name: 'See it', sub: 'a picture, and the idea in plain words', color: colors.accent },
+  { name: 'Watch it', sub: 'a short video with Monty, where there is one', color: colors.gradient },
+  { name: 'Unpack it', sub: 'a picture, and the idea in plain words', color: colors.accent },
   { name: 'Try it', sub: 'follow one example, then try your own', color: roleColor.param },
   { name: 'Play with it', sub: 'move the numbers, watch the graph', color: roleColor.hyper },
   { name: 'Prove it', sub: 'why it works, numbers first', color: roleColor.gradient },
@@ -29,7 +30,7 @@ function Ladder({ active, still }: { active: boolean; still: boolean }) {
     ).start();
   }, [active, still, anims]);
   return (
-    <View style={{ gap: 10 }}>
+    <View style={{ gap: 6 }}>
       {steps.map((st, i) => (
         <Animated.View
           key={st.name}
@@ -39,7 +40,8 @@ function Ladder({ active, still }: { active: boolean; still: boolean }) {
             flexDirection: 'row',
             alignItems: 'center',
             gap: 12,
-            padding: 12,
+            paddingVertical: 7,
+            paddingHorizontal: 12,
             borderRadius: 10,
             borderWidth: 1,
             borderColor: colors.border,
@@ -50,8 +52,8 @@ function Ladder({ active, still }: { active: boolean; still: boolean }) {
             <Mono style={{ fontSize: 12, color: st.color, fontFamily: fonts.monoBold }}>{i + 1}</Mono>
           </View>
           <View style={{ flex: 1 }}>
-            <Body style={{ fontFamily: fonts.sansSemi }}>{st.name}</Body>
-            <Muted>{st.sub}</Muted>
+            <Body style={{ fontFamily: fonts.sansSemi, lineHeight: 21 }}>{st.name}</Body>
+            <Muted style={{ fontSize: 13, lineHeight: 17 }}>{st.sub}</Muted>
           </View>
         </Animated.View>
       ))}
@@ -160,8 +162,8 @@ export default function Welcome() {
           <MontySays mood={page === 0 ? 'cheer' : 'happy'} size={72}>Hi, I’m Monty. I’ll help you learn data science and AI properly, a few minutes at a time.</MontySays>
           {slide(
           '1 OF 4 · HOW IT WORKS',
-          'Five steps to really understand',
-          'Every concept, from the average to AI models, follows the same five steps. Go as deep as you like.',
+          'Six steps to really understand',
+          'Every concept, from the average to AI models, follows the same steps. Go as deep as you like.',
           <Ladder active={page === 0} still={st.reduceMotion} />,
           true,
         )}
@@ -201,7 +203,7 @@ export default function Welcome() {
             value={st.startAt}
             onChange={(startAt) => updateSettings({ startAt })}
             options={[
-              { value: 'see', label: 'See it' },
+              { value: 'see', label: 'Unpack it' },
               { value: 'try', label: 'Try it' },
             ]}
           />

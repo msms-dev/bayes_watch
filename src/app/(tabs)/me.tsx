@@ -154,7 +154,7 @@ export default function Me() {
             value={st.startAt}
             onChange={(startAt) => updateSettings({ startAt })}
             options={[
-              { value: 'see', label: 'See it' },
+              { value: 'see', label: 'Unpack it' },
               { value: 'try', label: 'Try it' },
             ]}
           />
@@ -163,7 +163,7 @@ export default function Me() {
         <SettingRow label="Show Prove it by default" help="Include the step that shows why each idea works.">
           <Toggle label="Show Prove it by default" value={st.proveDefault} onChange={(proveDefault) => updateSettings({ proveDefault })} />
         </SettingRow>
-        <SettingRow label="Code appendix" help={'A collapsed "the line you\'d write" note on See it pages.'}>
+        <SettingRow label="Code appendix" help={'A collapsed "the line you\'d write" note on Unpack it pages.'}>
           <Toggle label="Code appendix" value={st.code} onChange={(code) => updateSettings({ code })} />
         </SettingRow>
         {st.code ? (

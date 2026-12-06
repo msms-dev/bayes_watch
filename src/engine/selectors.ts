@@ -9,7 +9,7 @@ export const stepOrder: StepId[] = ['watch', 'see', 'try', 'play', 'prove', 'loc
 
 export const stepMeta: Record<StepId, { name: string; sub: string; n: number }> = {
   watch: { name: 'Watch it', sub: 'a short video', n: 1 },
-  see: { name: 'See it', sub: 'picture and explanation', n: 2 },
+  see: { name: 'Unpack it', sub: 'picture and explanation', n: 2 },
   try: { name: 'Try it', sub: 'by hand', n: 3 },
   play: { name: 'Play with it', sub: 'interactive formula', n: 4 },
   prove: { name: 'Prove it', sub: 'full maths', n: 5 },

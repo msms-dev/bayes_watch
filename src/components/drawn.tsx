@@ -3,7 +3,7 @@ import { Circle, G, Line, Path, Polygon, Rect, Text as SvgText } from 'react-nat
 import { colors, fonts } from '../theme/tokens.ts';
 import { mulberry32 as random } from '../engine/random.ts';
 
-// Drawn "See it" pictures, keyed by concept id. Each is a small schematic,
+// Drawn "Unpack it" pictures, keyed by concept id. Each is a small schematic,
 // 330 wide, using the formula colour code where it helps.
 
 export const T = ({ x, y, children, c = colors.muted, s = 10, a = 'middle' as 'start' | 'middle' | 'end' }: { x: number; y: number; children: React.ReactNode; c?: string; s?: number; a?: 'start' | 'middle' | 'end' }) => (

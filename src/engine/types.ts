@@ -104,7 +104,7 @@ export interface Concept {
   prereqs?: string[]; // concept ids
   formula?: Formula;
   playground?: string; // playground id
-  visual?: string; // visual id for See it
+  visual?: string; // visual id for Unpack it
   tryIt?: TryIt;
   prove?: ProveSection[];
   detail?: ConceptDetail;

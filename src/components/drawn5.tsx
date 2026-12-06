@@ -4,7 +4,7 @@ import { colors } from '../theme/tokens.ts';
 import { mulberry32 as random } from '../engine/random.ts';
 import { Arrow, line, series, T } from './drawn.tsx';
 
-// Drawn "See it" pictures for concepts that also have a playground.
+// Drawn "Unpack it" pictures for concepts that also have a playground.
 // Keyed by playground id: concepts sharing a playground share a picture,
 // and the playground lets you move it.
 

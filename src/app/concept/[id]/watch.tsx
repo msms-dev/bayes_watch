@@ -1,5 +1,6 @@
-import React, { useState } from 'react';
-import { ActivityIndicator, Pressable, View, useWindowDimensions } from 'react-native';
+import React, { useCallback, useEffect, useState } from 'react';
+import { ActivityIndicator, AppState, Pressable, View, useWindowDimensions } from 'react-native';
+import { useFocusEffect } from 'expo-router';
 import { useEvent, useEventListener } from 'expo';
 import { useVideoPlayer, VideoView } from 'expo-video';
 import { useProgress } from '../../../engine/progress.tsx';
@@ -20,10 +21,32 @@ function Watch({ id }: { id: string }) {
   const { width, height } = useWindowDimensions();
   const [ended, setEnded] = useState(false);
   const [retry, setRetry] = useState(0);
-  const player = useVideoPlayer(`${videoUrl(id)}${retry ? `?r=${retry}` : ''}`, (p) => {
+  const player = useVideoPlayer(`${videoUrl(id)}${retry ? `&r=${retry}` : ''}`, (p) => {
     p.loop = false;
   });
   const { status } = useEvent(player, 'statusChange', { status: player.status });
+  // Pause when you leave the page (moving on to the next step, going back or switching tab) and when the app goes to the background.
+  useFocusEffect(
+    useCallback(() => () => {
+      try {
+        player.pause();
+      } catch {
+        // The player may already be released if the page closed.
+      }
+    }, [player]),
+  );
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (s) => {
+      if (s !== 'active') {
+        try {
+          player.pause();
+        } catch {
+          // Already released.
+        }
+      }
+    });
+    return () => sub.remove();
+  }, [player]);
   useEventListener(player, 'playToEnd', () => {
     setEnded(true);
     completeStep(id, 'watch');

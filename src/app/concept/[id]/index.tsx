@@ -117,7 +117,7 @@ export default function ConceptOverview() {
       ) : null}
       {!isFull(c) ? (
         <Muted>
-          The full walkthrough for this concept (Try it, Play with it, Prove it) is still being written. See it and Lock it in work now, so you can start
+          The full walkthrough for this concept (Try it, Play with it, Prove it) is still being written. Unpack it and Lock it in work now, so you can start
           reviewing it in the Gym.
         </Muted>
       ) : null}

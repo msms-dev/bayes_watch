@@ -4,7 +4,7 @@ import { colors } from '../theme/tokens.ts';
 import { mulberry32 as random } from '../engine/random.ts';
 import { Arrow, Box, line, Node, series, T } from './drawn.tsx';
 
-// Fourth batch of drawn "See it" pictures: the remaining concepts.
+// Fourth batch of drawn "Unpack it" pictures: the remaining concepts.
 
 type Pic = { label: string; h?: number; render: () => React.ReactNode };
 
