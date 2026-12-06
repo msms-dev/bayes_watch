@@ -1,26 +1,40 @@
-// Night Lab design tokens (mirrors the Night Lab design system).
+// Pastel Lab design tokens: a light theme matched to the video style.
 export const colors = {
-  bg: '#0E1116',
-  surface: '#161A21',
-  surfaceInset: '#0E1116',
-  border: '#262C36',
-  borderStrong: '#3A4150',
-  gridLine: '#1E232C',
-  ink: '#E8EAEE',
-  inkSoft: '#C3C8D1',
-  muted: '#9AA3B2',
-  accent: '#2DD4BF',
-  onAccent: '#0E1116',
+  // Pastel Lab: a warm paper background, white cards and soft pastel colours.
+  bg: '#F4F2EC',
+  surface: '#FFFFFF',
+  surfaceInset: '#EFECE4',
+  border: '#E4DFD4',
+  borderStrong: '#CFC8BA',
+  gridLine: '#E9E5DC',
+  ink: '#1F2427',
+  inkSoft: '#3F4649',
+  muted: '#7A776F',
+  accent: '#3F9C94',
+  onAccent: '#FFFFFF',
   // Formula colour code: every part of a formula keeps one colour everywhere.
-  param: '#A5B4FC', // the thing being learned / current value
-  hyper: '#FBBF24', // a setting you choose
-  gradient: '#2DD4BF', // slopes and rates of change
-  op: '#FB7185', // operations that give direction
-  good: '#4ADE80',
-  warn: '#FBBF24',
-  bad: '#FB7185',
-  masteredFill: '#16261F',
-  learningFill: '#11292A',
+  // These are the deeper shades of the pastels, so they stay readable as text on the light background.
+  param: '#7466B8', // lavender: the thing being learned / current value
+  hyper: '#C97A3C', // peach: a setting you choose
+  gradient: '#3F9C94', // teal: slopes and rates of change
+  op: '#C9695B', // salmon: operations that give direction
+  good: '#4E9A68',
+  warn: '#C97A3C',
+  bad: '#C9695B',
+  masteredFill: '#DDEFE3',
+  learningFill: '#DAEEEC',
+} as const;
+
+/** The pastel fills behind chips, cards and bars (from the same palette). */
+export const pastel = {
+  teal: '#8AC6C0',
+  blue: '#AECCE4',
+  salmon: '#EAA296',
+  peach: '#F0BA90',
+  lavender: '#C0B4DE',
+  green: '#C4E4CD',
+  tealTint: '#D6EBE8',
+  salmonTint: '#F8DCD3',
 } as const;
 
 export type FormulaRole = 'param' | 'hyper' | 'gradient' | 'op' | 'plain';

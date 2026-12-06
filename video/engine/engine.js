@@ -15,7 +15,7 @@
     monoBold: (px) => `700 ${px}px "MonoBold"`,
   };
   // Layout zones (social safe areas: top 220, bottom 420, right 140).
-  const Z = { chipY: 270, stageTop: 340, stageBottom: 1160, capY: 1290, cx: 540 };
+  const Z = { chipY: 270, stageTop: 340, stageBottom: 1180, capY: 1300, cx: 540, fadeTop: 1200, fadeBottom: 1250 };
 
   const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
   const lerp = (a, b, k) => a + (b - a) * k;
@@ -41,16 +41,22 @@
   const beat = (n) => BEATS[n - 1].start;
 
   function background(ctx, t) {
-    ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, H);
-    const s = 60, off = (t * 4) % s;
-    ctx.strokeStyle = C.grid; ctx.lineWidth = 1.5;
-    ctx.beginPath();
-    for (let x = -s + off; x < W + s; x += s) { ctx.moveTo(x, 0); ctx.lineTo(x, H); }
-    for (let y = -s + off * 0.6; y < H + s; y += s) { ctx.moveTo(0, y); ctx.lineTo(W, y); }
-    ctx.stroke();
-    // Soft vignette.
-    const g = ctx.createRadialGradient(W / 2, H * 0.42, 200, W / 2, H * 0.45, 1200);
-    g.addColorStop(0, 'rgba(14,17,22,0)'); g.addColorStop(1, 'rgba(14,17,22,0.85)');
+    const g0 = ctx.createLinearGradient(0, 0, 0, H);
+    g0.addColorStop(0, '#0C1018'); g0.addColorStop(0.55, '#0E131C'); g0.addColorStop(1, '#0A0D13');
+    ctx.fillStyle = g0; ctx.fillRect(0, 0, W, H);
+    // A sparse floor grid in perspective, drifting slowly (few lines, like a distant floor).
+    const cam = camera({ cx: W / 2, cy: H * 0.5, scale: 260, yaw: 0.62 + t * 0.006, elev: 0.95, persp: 7 });
+    ctx.save(); ctx.strokeStyle = '#1B2230'; ctx.lineWidth = 2; ctx.beginPath();
+    for (let i = -8; i <= 8; i++) {
+      for (const [a, b] of [[[i, -8], [i, 8]], [[-8, i], [8, i]]]) {
+        const p1 = cam(a[0], a[1], 0), p2 = cam(b[0], b[1], 0);
+        if (p1[2] < -6 || p2[2] < -6) continue;
+        ctx.moveTo(p1[0], p1[1]); ctx.lineTo(p2[0], p2[1]);
+      }
+    }
+    ctx.stroke(); ctx.restore();
+    const g = ctx.createRadialGradient(W / 2, H * 0.4, 150, W / 2, H * 0.45, 1250);
+    g.addColorStop(0, 'rgba(12,16,24,0)'); g.addColorStop(1, 'rgba(10,13,19,0.9)');
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
   }
 
@@ -182,16 +188,25 @@
   window.loadTiming = (data) => { WORDS = data.words; DURATION = data.duration; BEATS = data.beats; E.duration = DURATION; E.words = WORDS; };
 
   window.renderFrame = (t) => {
-    const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+    const cv = document.getElementById('c'); let ctx = cv.getContext('2d');
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
     background(ctx, t);
     const S = window.SCENE, end = DURATION + 0.5;
     if (t < end + 0.7) {
+      // Draw the scene on its own layer, fading it out above the caption band so it never collides with captions.
+      const layer = (window.__layer ??= Object.assign(document.createElement('canvas'), { width: W, height: H }));
+      const lc = layer.getContext('2d'); lc.setTransform(1, 0, 0, 1, 0, 0); lc.globalAlpha = 1; lc.globalCompositeOperation = 'source-over'; lc.clearRect(0, 0, W, H);
+      const outer = ctx; ctx = lc;
       ctx.save();
       // Optional camera: { x, y, z } is the world point shown at the stage centre, and the zoom.
       const cam = S.camera?.(t);
       if (cam) { ctx.translate(Z.cx, 760); ctx.scale(cam.z, cam.z); ctx.translate(-cam.x, -cam.y); }
       S.draw(ctx, t, E); ctx.restore();
+      ctx.globalCompositeOperation = 'destination-in';
+      const m = ctx.createLinearGradient(0, 0, 0, H);
+      m.addColorStop(0, 'rgba(0,0,0,1)'); m.addColorStop(Z.fadeTop / H, 'rgba(0,0,0,1)'); m.addColorStop(Z.fadeBottom / H, 'rgba(0,0,0,0)'); m.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = m; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'source-over';
+      ctx = outer; ctx.drawImage(layer, 0, 0);
       chip(ctx, S.title);
       captions(ctx, t, S.keywords ?? {}, S.digits ?? {});
     }

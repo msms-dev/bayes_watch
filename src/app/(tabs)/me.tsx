@@ -50,7 +50,7 @@ export default function Me() {
     const m = state.activity[dayKey(t)] ?? 0;
     return { t, m, future: t > now, today: dayKey(t) === dayKey(now) };
   });
-  const shade = (m: number) => (m === 0 ? colors.gridLine : m < 8 ? '#134E4A' : m < 15 ? '#1E8C7E' : colors.accent);
+  const shade = (m: number) => (m === 0 ? colors.gridLine : m < 8 ? '#B9DEDA' : m < 15 ? '#7DBFB8' : colors.accent);
 
   const confirmReset = () => {
     if (Platform.OS === 'web') {

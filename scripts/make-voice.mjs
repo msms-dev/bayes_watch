@@ -13,7 +13,7 @@ import { join } from 'node:path';
 const VOICE_ID = 'UgBBYS2sOqTuMpoF3BR0'; // Mark – Natural Conversations
 const MODEL_ID = 'eleven_multilingual_v2';
 const GAP = 0.5; // seconds of silence between beats
-const SETTINGS = { stability: 0.55, similarity_boost: 0.75, style: 0, use_speaker_boost: true, speed: 1.05 };
+const SETTINGS = { stability: 0.75, similarity_boost: 0.8, style: 0, use_speaker_boost: true, speed: 1.0 };
 
 const key = process.env.ELEVENLABS_API_KEY;
 if (!key) throw new Error('Set ELEVENLABS_API_KEY first.');

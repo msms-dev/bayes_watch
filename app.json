@@ -5,14 +5,14 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "dark",
+    "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "dev.msms.bayeswatch"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#0E1116",
+        "backgroundColor": "#F4F2EC",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -28,12 +28,12 @@
       "expo-splash-screen"
     ],
     "scheme": "bayeswatch",
-    "backgroundColor": "#0E1116",
+    "backgroundColor": "#F4F2EC",
     "experiments": {
       "typedRoutes": true
     },
     "splash": {
-      "backgroundColor": "#0E1116"
+      "backgroundColor": "#F4F2EC"
     },
     "extra": {
       "router": {
