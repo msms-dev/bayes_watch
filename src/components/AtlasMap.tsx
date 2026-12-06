@@ -284,7 +284,7 @@ export function AtlasMap({
         const p = progressOf(b.id);
         return (
           <G key={b.id}>
-            <Rect x={b.x} y={b.y} width={b.w} height={b.h} rx={10} fill={colors.bg} stroke={colors.border} strokeWidth={px(1)} />
+            <Rect x={b.x} y={b.y} width={b.w} height={b.h} rx={10} fill={colors.surface} stroke={colors.borderStrong} strokeWidth={px(1.5)} />
             <Rect x={b.x} y={b.y + b.h - px(3)} width={b.w * p} height={px(3)} fill={colors.good} />
             {level === 1
               ? (() => {
