@@ -1,0 +1,593 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 45.453061,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Twins on paper",
+   "start": 7.048
+  },
+  {
+   "title": "3 · Plot every review",
+   "start": 14.096
+  },
+  {
+   "title": "4 · The hidden story",
+   "start": 22.677
+  },
+  {
+   "title": "5 · Anscombe's quartet",
+   "start": 28.192
+  },
+  {
+   "title": "6 · Plot first",
+   "start": 39.188
+  }
+ ],
+ "words": [
+  {
+   "text": "Can",
+   "start": 0,
+   "end": 0.186
+  },
+  {
+   "text": "two",
+   "start": 0.232,
+   "end": 0.383
+  },
+  {
+   "text": "hotels",
+   "start": 0.464,
+   "end": 0.848
+  },
+  {
+   "text": "with",
+   "start": 0.882,
+   "end": 0.998
+  },
+  {
+   "text": "identical",
+   "start": 1.045,
+   "end": 1.463
+  },
+  {
+   "text": "numbers",
+   "start": 1.521,
+   "end": 1.788
+  },
+  {
+   "text": "be",
+   "start": 1.846,
+   "end": 1.95
+  },
+  {
+   "text": "completely",
+   "start": 1.997,
+   "end": 2.485
+  },
+  {
+   "text": "different?",
+   "start": 2.531,
+   "end": 3.042
+  },
+  {
+   "text": "Monty's",
+   "start": 4.156,
+   "end": 4.563
+  },
+  {
+   "text": "helping",
+   "start": 4.598,
+   "end": 4.853
+  },
+  {
+   "text": "a",
+   "start": 4.899,
+   "end": 4.923
+  },
+  {
+   "text": "hotel",
+   "start": 4.981,
+   "end": 5.259
+  },
+  {
+   "text": "find",
+   "start": 5.329,
+   "end": 5.561
+  },
+  {
+   "text": "out.",
+   "start": 5.619,
+   "end": 6.548
+  },
+  {
+   "text": "The",
+   "start": 7.048,
+   "end": 7.199
+  },
+  {
+   "text": "hotel's",
+   "start": 7.257,
+   "end": 7.605
+  },
+  {
+   "text": "two",
+   "start": 7.652,
+   "end": 7.791
+  },
+  {
+   "text": "branches",
+   "start": 7.849,
+   "end": 8.232
+  },
+  {
+   "text": "both",
+   "start": 8.29,
+   "end": 8.488
+  },
+  {
+   "text": "average",
+   "start": 8.557,
+   "end": 8.94
+  },
+  {
+   "text": "4",
+   "start": 8.987,
+   "end": 9.161
+  },
+  {
+   "text": "stars,",
+   "start": 9.219,
+   "end": 9.683
+  },
+  {
+   "text": "from",
+   "start": 9.707,
+   "end": 9.846
+  },
+  {
+   "text": "8",
+   "start": 9.962,
+   "end": 10.136
+  },
+  {
+   "text": "reviews",
+   "start": 10.206,
+   "end": 10.531
+  },
+  {
+   "text": "each.",
+   "start": 10.589,
+   "end": 10.949
+  },
+  {
+   "text": "On",
+   "start": 11.646,
+   "end": 11.82
+  },
+  {
+   "text": "paper,",
+   "start": 11.901,
+   "end": 12.261
+  },
+  {
+   "text": "they're",
+   "start": 12.284,
+   "end": 12.47
+  },
+  {
+   "text": "twins.",
+   "start": 12.493,
+   "end": 13.596
+  },
+  {
+   "text": "Then",
+   "start": 14.096,
+   "end": 14.293
+  },
+  {
+   "text": "Monty",
+   "start": 14.363,
+   "end": 14.665
+  },
+  {
+   "text": "plots",
+   "start": 14.723,
+   "end": 15.013
+  },
+  {
+   "text": "every",
+   "start": 15.071,
+   "end": 15.35
+  },
+  {
+   "text": "review.",
+   "start": 15.408,
+   "end": 15.907
+  },
+  {
+   "text": "Branch",
+   "start": 16.418,
+   "end": 16.755
+  },
+  {
+   "text": "A's",
+   "start": 16.813,
+   "end": 17.01
+  },
+  {
+   "text": "scores",
+   "start": 17.057,
+   "end": 17.382
+  },
+  {
+   "text": "sit",
+   "start": 17.416,
+   "end": 17.579
+  },
+  {
+   "text": "snugly",
+   "start": 17.637,
+   "end": 18.009
+  },
+  {
+   "text": "around",
+   "start": 18.055,
+   "end": 18.264
+  },
+  {
+   "text": "4.",
+   "start": 18.345,
+   "end": 18.798
+  },
+  {
+   "text": "Branch",
+   "start": 19.123,
+   "end": 19.437
+  },
+  {
+   "text": "B's",
+   "start": 19.495,
+   "end": 19.727
+  },
+  {
+   "text": "are",
+   "start": 19.773,
+   "end": 19.866
+  },
+  {
+   "text": "mostly",
+   "start": 19.913,
+   "end": 20.238
+  },
+  {
+   "text": "fives,",
+   "start": 20.307,
+   "end": 20.702
+  },
+  {
+   "text": "plus",
+   "start": 20.737,
+   "end": 20.992
+  },
+  {
+   "text": "two",
+   "start": 21.039,
+   "end": 21.201
+  },
+  {
+   "text": "ones.",
+   "start": 21.294,
+   "end": 22.177
+  },
+  {
+   "text": "Those",
+   "start": 22.677,
+   "end": 22.956
+  },
+  {
+   "text": "ones",
+   "start": 23.002,
+   "end": 23.153
+  },
+  {
+   "text": "came",
+   "start": 23.199,
+   "end": 23.374
+  },
+  {
+   "text": "on",
+   "start": 23.397,
+   "end": 23.443
+  },
+  {
+   "text": "the",
+   "start": 23.49,
+   "end": 23.559
+  },
+  {
+   "text": "same",
+   "start": 23.606,
+   "end": 23.815
+  },
+  {
+   "text": "weekend,",
+   "start": 23.85,
+   "end": 24.21
+  },
+  {
+   "text": "when",
+   "start": 24.233,
+   "end": 24.349
+  },
+  {
+   "text": "the",
+   "start": 24.372,
+   "end": 24.442
+  },
+  {
+   "text": "boiler",
+   "start": 24.488,
+   "end": 24.778
+  },
+  {
+   "text": "broke.",
+   "start": 24.813,
+   "end": 25.185
+  },
+  {
+   "text": "The",
+   "start": 25.568,
+   "end": 25.696
+  },
+  {
+   "text": "average",
+   "start": 25.765,
+   "end": 26.125
+  },
+  {
+   "text": "hid",
+   "start": 26.16,
+   "end": 26.276
+  },
+  {
+   "text": "a",
+   "start": 26.311,
+   "end": 26.334
+  },
+  {
+   "text": "disaster.",
+   "start": 26.381,
+   "end": 27.693
+  },
+  {
+   "text": "A",
+   "start": 28.192,
+   "end": 28.285
+  },
+  {
+   "text": "famous",
+   "start": 28.401,
+   "end": 28.726
+  },
+  {
+   "text": "example,",
+   "start": 28.772,
+   "end": 29.353
+  },
+  {
+   "text": "Anscombe's",
+   "start": 29.399,
+   "end": 29.852
+  },
+  {
+   "text": "quartet,",
+   "start": 29.899,
+   "end": 30.549
+  },
+  {
+   "text": "has",
+   "start": 30.758,
+   "end": 30.92
+  },
+  {
+   "text": "four",
+   "start": 31.036,
+   "end": 31.303
+  },
+  {
+   "text": "datasets",
+   "start": 31.373,
+   "end": 31.919
+  },
+  {
+   "text": "with",
+   "start": 31.942,
+   "end": 32.058
+  },
+  {
+   "text": "the",
+   "start": 32.093,
+   "end": 32.163
+  },
+  {
+   "text": "same",
+   "start": 32.209,
+   "end": 32.464
+  },
+  {
+   "text": "averages",
+   "start": 32.499,
+   "end": 32.952
+  },
+  {
+   "text": "and",
+   "start": 33.022,
+   "end": 33.103
+  },
+  {
+   "text": "the",
+   "start": 33.149,
+   "end": 33.219
+  },
+  {
+   "text": "same",
+   "start": 33.277,
+   "end": 33.556
+  },
+  {
+   "text": "best-fit",
+   "start": 33.614,
+   "end": 34.09
+  },
+  {
+   "text": "line.",
+   "start": 34.148,
+   "end": 34.589
+  },
+  {
+   "text": "Plotted,",
+   "start": 35.402,
+   "end": 35.936
+  },
+  {
+   "text": "they're",
+   "start": 35.982,
+   "end": 36.203
+  },
+  {
+   "text": "four",
+   "start": 36.284,
+   "end": 36.609
+  },
+  {
+   "text": "totally",
+   "start": 36.702,
+   "end": 37.143
+  },
+  {
+   "text": "different",
+   "start": 37.178,
+   "end": 37.445
+  },
+  {
+   "text": "shapes.",
+   "start": 37.48,
+   "end": 38.687
+  },
+  {
+   "text": "So",
+   "start": 39.188,
+   "end": 39.374
+  },
+  {
+   "text": "before",
+   "start": 39.432,
+   "end": 39.676
+  },
+  {
+   "text": "any",
+   "start": 39.722,
+   "end": 39.861
+  },
+  {
+   "text": "model,",
+   "start": 39.919,
+   "end": 40.268
+  },
+  {
+   "text": "Monty",
+   "start": 40.291,
+   "end": 40.57
+  },
+  {
+   "text": "draws",
+   "start": 40.616,
+   "end": 40.86
+  },
+  {
+   "text": "a",
+   "start": 40.906,
+   "end": 40.929
+  },
+  {
+   "text": "few",
+   "start": 40.988,
+   "end": 41.138
+  },
+  {
+   "text": "quick",
+   "start": 41.197,
+   "end": 41.406
+  },
+  {
+   "text": "charts.",
+   "start": 41.464,
+   "end": 41.963
+  },
+  {
+   "text": "It",
+   "start": 42.288,
+   "end": 42.427
+  },
+  {
+   "text": "takes",
+   "start": 42.462,
+   "end": 42.671
+  },
+  {
+   "text": "a",
+   "start": 42.706,
+   "end": 42.729
+  },
+  {
+   "text": "minute,",
+   "start": 42.775,
+   "end": 43.124
+  },
+  {
+   "text": "and",
+   "start": 43.159,
+   "end": 43.275
+  },
+  {
+   "text": "it's",
+   "start": 43.321,
+   "end": 43.449
+  },
+  {
+   "text": "the",
+   "start": 43.495,
+   "end": 43.577
+  },
+  {
+   "text": "cheapest",
+   "start": 43.635,
+   "end": 44.041
+  },
+  {
+   "text": "check",
+   "start": 44.087,
+   "end": 44.308
+  },
+  {
+   "text": "in",
+   "start": 44.354,
+   "end": 44.412
+  },
+  {
+   "text": "data",
+   "start": 44.482,
+   "end": 44.703
+  },
+  {
+   "text": "science.",
+   "start": 44.749,
+   "end": 45.411
+  }
+ ]
+}

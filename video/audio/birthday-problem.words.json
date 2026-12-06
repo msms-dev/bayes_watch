@@ -1,0 +1,723 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 58.357551,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The guess",
+   "start": 6.398
+  },
+  {
+   "title": "3 · Count the pairs",
+   "start": 13.446
+  },
+  {
+   "title": "4 · Use not",
+   "start": 23.652
+  },
+  {
+   "title": "5 · Better than even",
+   "start": 36.505
+  },
+  {
+   "title": "6 · Coincidences",
+   "start": 49.219
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.151
+  },
+  {
+   "text": "many",
+   "start": 0.197,
+   "end": 0.348
+  },
+  {
+   "text": "people",
+   "start": 0.395,
+   "end": 0.615
+  },
+  {
+   "text": "before",
+   "start": 0.65,
+   "end": 0.906
+  },
+  {
+   "text": "two",
+   "start": 0.94,
+   "end": 1.091
+  },
+  {
+   "text": "share",
+   "start": 1.161,
+   "end": 1.335
+  },
+  {
+   "text": "a",
+   "start": 1.358,
+   "end": 1.382
+  },
+  {
+   "text": "birthday?",
+   "start": 1.416,
+   "end": 2.009
+  },
+  {
+   "text": "Monty's",
+   "start": 2.705,
+   "end": 3.065
+  },
+  {
+   "text": "helping",
+   "start": 3.1,
+   "end": 3.344
+  },
+  {
+   "text": "a",
+   "start": 3.39,
+   "end": 3.413
+  },
+  {
+   "text": "coworking",
+   "start": 3.483,
+   "end": 3.924
+  },
+  {
+   "text": "space",
+   "start": 3.971,
+   "end": 4.249
+  },
+  {
+   "text": "plan",
+   "start": 4.284,
+   "end": 4.458
+  },
+  {
+   "text": "its",
+   "start": 4.505,
+   "end": 4.609
+  },
+  {
+   "text": "birthday",
+   "start": 4.656,
+   "end": 4.981
+  },
+  {
+   "text": "cakes.",
+   "start": 5.027,
+   "end": 5.898
+  },
+  {
+   "text": "The",
+   "start": 6.398,
+   "end": 6.561
+  },
+  {
+   "text": "space",
+   "start": 6.607,
+   "end": 6.897
+  },
+  {
+   "text": "has",
+   "start": 6.932,
+   "end": 7.06
+  },
+  {
+   "text": "23",
+   "start": 7.141,
+   "end": 7.594
+  },
+  {
+   "text": "members.",
+   "start": 7.675,
+   "end": 8.221
+  },
+  {
+   "text": "Most",
+   "start": 8.662,
+   "end": 8.883
+  },
+  {
+   "text": "people",
+   "start": 8.917,
+   "end": 9.15
+  },
+  {
+   "text": "guess",
+   "start": 9.184,
+   "end": 9.359
+  },
+  {
+   "text": "you'd",
+   "start": 9.393,
+   "end": 9.544
+  },
+  {
+   "text": "need",
+   "start": 9.579,
+   "end": 9.73
+  },
+  {
+   "text": "around",
+   "start": 9.753,
+   "end": 9.962
+  },
+  {
+   "text": "180",
+   "start": 10.055,
+   "end": 10.694
+  },
+  {
+   "text": "for",
+   "start": 10.787,
+   "end": 10.891
+  },
+  {
+   "text": "a",
+   "start": 10.938,
+   "end": 10.961
+  },
+  {
+   "text": "shared",
+   "start": 11.019,
+   "end": 11.274
+  },
+  {
+   "text": "birthday",
+   "start": 11.321,
+   "end": 11.669
+  },
+  {
+   "text": "to",
+   "start": 11.715,
+   "end": 11.762
+  },
+  {
+   "text": "be",
+   "start": 11.808,
+   "end": 11.878
+  },
+  {
+   "text": "likely.",
+   "start": 11.936,
+   "end": 12.946
+  },
+  {
+   "text": "But",
+   "start": 13.446,
+   "end": 13.609
+  },
+  {
+   "text": "the",
+   "start": 13.643,
+   "end": 13.713
+  },
+  {
+   "text": "question",
+   "start": 13.748,
+   "end": 14.085
+  },
+  {
+   "text": "is",
+   "start": 14.119,
+   "end": 14.189
+  },
+  {
+   "text": "about",
+   "start": 14.224,
+   "end": 14.444
+  },
+  {
+   "text": "any",
+   "start": 14.526,
+   "end": 14.77
+  },
+  {
+   "text": "two",
+   "start": 14.839,
+   "end": 15.013
+  },
+  {
+   "text": "people,",
+   "start": 15.083,
+   "end": 15.559
+  },
+  {
+   "text": "not",
+   "start": 15.71,
+   "end": 15.896
+  },
+  {
+   "text": "about",
+   "start": 15.931,
+   "end": 16.14
+  },
+  {
+   "text": "you.",
+   "start": 16.198,
+   "end": 16.534
+  },
+  {
+   "text": "23",
+   "start": 17.486,
+   "end": 17.939
+  },
+  {
+   "text": "people",
+   "start": 18.009,
+   "end": 18.287
+  },
+  {
+   "text": "make",
+   "start": 18.334,
+   "end": 18.508
+  },
+  {
+   "text": "253",
+   "start": 18.566,
+   "end": 19.797
+  },
+  {
+   "text": "different",
+   "start": 19.878,
+   "end": 20.157
+  },
+  {
+   "text": "pairs,",
+   "start": 20.191,
+   "end": 20.691
+  },
+  {
+   "text": "and",
+   "start": 20.9,
+   "end": 21.039
+  },
+  {
+   "text": "every",
+   "start": 21.155,
+   "end": 21.492
+  },
+  {
+   "text": "pair",
+   "start": 21.561,
+   "end": 21.77
+  },
+  {
+   "text": "is",
+   "start": 21.817,
+   "end": 21.886
+  },
+  {
+   "text": "a",
+   "start": 21.933,
+   "end": 21.956
+  },
+  {
+   "text": "chance",
+   "start": 22.014,
+   "end": 22.281
+  },
+  {
+   "text": "to",
+   "start": 22.316,
+   "end": 22.386
+  },
+  {
+   "text": "match.",
+   "start": 22.455,
+   "end": 23.152
+  },
+  {
+   "text": "So",
+   "start": 23.652,
+   "end": 23.861
+  },
+  {
+   "text": "use",
+   "start": 23.942,
+   "end": 24.093
+  },
+  {
+   "text": "the",
+   "start": 24.128,
+   "end": 24.198
+  },
+  {
+   "text": "not",
+   "start": 24.256,
+   "end": 24.407
+  },
+  {
+   "text": "rule.",
+   "start": 24.453,
+   "end": 24.778
+  },
+  {
+   "text": "The",
+   "start": 24.801,
+   "end": 24.871
+  },
+  {
+   "text": "chance",
+   "start": 24.917,
+   "end": 25.196
+  },
+  {
+   "text": "nobody",
+   "start": 25.243,
+   "end": 25.521
+  },
+  {
+   "text": "shares",
+   "start": 25.568,
+   "end": 25.87
+  },
+  {
+   "text": "is",
+   "start": 25.939,
+   "end": 26.02
+  },
+  {
+   "text": "365",
+   "start": 26.078,
+   "end": 26.914
+  },
+  {
+   "text": "over",
+   "start": 27.031,
+   "end": 27.193
+  },
+  {
+   "text": "365,",
+   "start": 27.263,
+   "end": 28.319
+  },
+  {
+   "text": "times",
+   "start": 28.702,
+   "end": 28.993
+  },
+  {
+   "text": "364",
+   "start": 29.074,
+   "end": 30.014
+  },
+  {
+   "text": "over",
+   "start": 30.096,
+   "end": 30.258
+  },
+  {
+   "text": "365,",
+   "start": 30.328,
+   "end": 31.419
+  },
+  {
+   "text": "and",
+   "start": 31.744,
+   "end": 31.907
+  },
+  {
+   "text": "so",
+   "start": 31.988,
+   "end": 32.116
+  },
+  {
+   "text": "on",
+   "start": 32.197,
+   "end": 32.325
+  },
+  {
+   "text": "for",
+   "start": 32.383,
+   "end": 32.487
+  },
+  {
+   "text": "all",
+   "start": 32.545,
+   "end": 32.661
+  },
+  {
+   "text": "23.",
+   "start": 32.731,
+   "end": 33.393
+  },
+  {
+   "text": "That",
+   "start": 33.718,
+   "end": 33.904
+  },
+  {
+   "text": "comes",
+   "start": 33.962,
+   "end": 34.159
+  },
+  {
+   "text": "to",
+   "start": 34.194,
+   "end": 34.252
+  },
+  {
+   "text": "about",
+   "start": 34.322,
+   "end": 34.531
+  },
+  {
+   "text": "0.49.",
+   "start": 34.612,
+   "end": 36.005
+  },
+  {
+   "text": "So",
+   "start": 36.505,
+   "end": 36.842
+  },
+  {
+   "text": "the",
+   "start": 36.935,
+   "end": 37.004
+  },
+  {
+   "text": "chance",
+   "start": 37.051,
+   "end": 37.306
+  },
+  {
+   "text": "of",
+   "start": 37.329,
+   "end": 37.387
+  },
+  {
+   "text": "at",
+   "start": 37.434,
+   "end": 37.492
+  },
+  {
+   "text": "least",
+   "start": 37.538,
+   "end": 37.747
+  },
+  {
+   "text": "one",
+   "start": 37.863,
+   "end": 38.177
+  },
+  {
+   "text": "shared",
+   "start": 38.223,
+   "end": 38.525
+  },
+  {
+   "text": "birthday",
+   "start": 38.572,
+   "end": 39.048
+  },
+  {
+   "text": "is",
+   "start": 39.14,
+   "end": 39.303
+  },
+  {
+   "text": "about",
+   "start": 39.349,
+   "end": 39.651
+  },
+  {
+   "text": "0.51.",
+   "start": 39.733,
+   "end": 41.219
+  },
+  {
+   "text": "Better",
+   "start": 41.915,
+   "end": 42.205
+  },
+  {
+   "text": "than",
+   "start": 42.252,
+   "end": 42.368
+  },
+  {
+   "text": "even,",
+   "start": 42.426,
+   "end": 42.821
+  },
+  {
+   "text": "with",
+   "start": 42.902,
+   "end": 43.088
+  },
+  {
+   "text": "just",
+   "start": 43.239,
+   "end": 43.494
+  },
+  {
+   "text": "23",
+   "start": 43.61,
+   "end": 44.168
+  },
+  {
+   "text": "people.",
+   "start": 44.249,
+   "end": 44.748
+  },
+  {
+   "text": "With",
+   "start": 45.352,
+   "end": 45.526
+  },
+  {
+   "text": "50",
+   "start": 45.584,
+   "end": 45.851
+  },
+  {
+   "text": "members,",
+   "start": 45.921,
+   "end": 46.373
+  },
+  {
+   "text": "it's",
+   "start": 46.42,
+   "end": 46.606
+  },
+  {
+   "text": "97",
+   "start": 46.78,
+   "end": 47.384
+  },
+  {
+   "text": "percent.",
+   "start": 47.465,
+   "end": 48.719
+  },
+  {
+   "text": "Coincidences",
+   "start": 49.219,
+   "end": 49.95
+  },
+  {
+   "text": "feel",
+   "start": 50.008,
+   "end": 50.206
+  },
+  {
+   "text": "rare",
+   "start": 50.299,
+   "end": 50.531
+  },
+  {
+   "text": "because",
+   "start": 50.577,
+   "end": 50.833
+  },
+  {
+   "text": "we",
+   "start": 50.868,
+   "end": 50.96
+  },
+  {
+   "text": "think",
+   "start": 51.03,
+   "end": 51.251
+  },
+  {
+   "text": "about",
+   "start": 51.297,
+   "end": 51.483
+  },
+  {
+   "text": "ourselves.",
+   "start": 51.518,
+   "end": 52.272
+  },
+  {
+   "text": "Count",
+   "start": 52.714,
+   "end": 52.957
+  },
+  {
+   "text": "the",
+   "start": 53.004,
+   "end": 53.074
+  },
+  {
+   "text": "pairs,",
+   "start": 53.12,
+   "end": 53.526
+  },
+  {
+   "text": "and",
+   "start": 53.55,
+   "end": 53.666
+  },
+  {
+   "text": "they",
+   "start": 53.712,
+   "end": 53.84
+  },
+  {
+   "text": "turn",
+   "start": 53.898,
+   "end": 54.072
+  },
+  {
+   "text": "up",
+   "start": 54.118,
+   "end": 54.211
+  },
+  {
+   "text": "everywhere,",
+   "start": 54.281,
+   "end": 54.943
+  },
+  {
+   "text": "from",
+   "start": 55.094,
+   "end": 55.268
+  },
+  {
+   "text": "duplicate",
+   "start": 55.349,
+   "end": 55.837
+  },
+  {
+   "text": "IDs",
+   "start": 55.883,
+   "end": 56.348
+  },
+  {
+   "text": "to",
+   "start": 56.417,
+   "end": 56.498
+  },
+  {
+   "text": "suspicious",
+   "start": 56.58,
+   "end": 57.137
+  },
+  {
+   "text": "matches",
+   "start": 57.207,
+   "end": 57.555
+  },
+  {
+   "text": "in",
+   "start": 57.601,
+   "end": 57.671
+  },
+  {
+   "text": "data.",
+   "start": 57.741,
+   "end": 58.321
+  }
+ ]
+}

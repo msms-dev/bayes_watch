@@ -1,0 +1,593 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 45.635918,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Seat by seat",
+   "start": 5.051
+  },
+  {
+   "title": "3 · Permutations",
+   "start": 14.886
+  },
+  {
+   "title": "4 · Just pick three",
+   "start": 20.865
+  },
+  {
+   "title": "5 · Combinations",
+   "start": 32.557
+  },
+  {
+   "title": "6 · Why it matters",
+   "start": 39.373
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.163
+  },
+  {
+   "text": "many",
+   "start": 0.197,
+   "end": 0.337
+  },
+  {
+   "text": "ways",
+   "start": 0.383,
+   "end": 0.58
+  },
+  {
+   "text": "can",
+   "start": 0.615,
+   "end": 0.708
+  },
+  {
+   "text": "you",
+   "start": 0.743,
+   "end": 0.813
+  },
+  {
+   "text": "seat",
+   "start": 0.848,
+   "end": 0.987
+  },
+  {
+   "text": "a",
+   "start": 1.022,
+   "end": 1.045
+  },
+  {
+   "text": "top",
+   "start": 1.103,
+   "end": 1.312
+  },
+  {
+   "text": "table?",
+   "start": 1.358,
+   "end": 1.811
+  },
+  {
+   "text": "Monty's",
+   "start": 2.415,
+   "end": 2.775
+  },
+  {
+   "text": "helping",
+   "start": 2.81,
+   "end": 3.042
+  },
+  {
+   "text": "a",
+   "start": 3.088,
+   "end": 3.111
+  },
+  {
+   "text": "wedding",
+   "start": 3.158,
+   "end": 3.39
+  },
+  {
+   "text": "planner",
+   "start": 3.425,
+   "end": 3.692
+  },
+  {
+   "text": "count.",
+   "start": 3.762,
+   "end": 4.551
+  },
+  {
+   "text": "Three",
+   "start": 5.051,
+   "end": 5.353
+  },
+  {
+   "text": "seats,",
+   "start": 5.399,
+   "end": 5.864
+  },
+  {
+   "text": "ten",
+   "start": 5.98,
+   "end": 6.235
+  },
+  {
+   "text": "guests.",
+   "start": 6.316,
+   "end": 6.827
+  },
+  {
+   "text": "Ten",
+   "start": 7.21,
+   "end": 7.443
+  },
+  {
+   "text": "choices",
+   "start": 7.512,
+   "end": 7.895
+  },
+  {
+   "text": "for",
+   "start": 7.953,
+   "end": 8.046
+  },
+  {
+   "text": "the",
+   "start": 8.081,
+   "end": 8.151
+  },
+  {
+   "text": "first",
+   "start": 8.197,
+   "end": 8.418
+  },
+  {
+   "text": "seat,",
+   "start": 8.453,
+   "end": 8.824
+  },
+  {
+   "text": "nine",
+   "start": 9.149,
+   "end": 9.416
+  },
+  {
+   "text": "for",
+   "start": 9.451,
+   "end": 9.544
+  },
+  {
+   "text": "the",
+   "start": 9.579,
+   "end": 9.649
+  },
+  {
+   "text": "second,",
+   "start": 9.695,
+   "end": 10.171
+  },
+  {
+   "text": "eight",
+   "start": 10.415,
+   "end": 10.612
+  },
+  {
+   "text": "for",
+   "start": 10.659,
+   "end": 10.751
+  },
+  {
+   "text": "the",
+   "start": 10.786,
+   "end": 10.856
+  },
+  {
+   "text": "third.",
+   "start": 10.914,
+   "end": 11.344
+  },
+  {
+   "text": "That's",
+   "start": 11.785,
+   "end": 12.11
+  },
+  {
+   "text": "720",
+   "start": 12.284,
+   "end": 13.259
+  },
+  {
+   "text": "seatings.",
+   "start": 13.329,
+   "end": 14.385
+  },
+  {
+   "text": "Who",
+   "start": 14.886,
+   "end": 15.095
+  },
+  {
+   "text": "sits",
+   "start": 15.165,
+   "end": 15.362
+  },
+  {
+   "text": "where",
+   "start": 15.397,
+   "end": 15.594
+  },
+  {
+   "text": "matters",
+   "start": 15.641,
+   "end": 15.954
+  },
+  {
+   "text": "here,",
+   "start": 16.012,
+   "end": 16.314
+  },
+  {
+   "text": "so",
+   "start": 16.349,
+   "end": 16.477
+  },
+  {
+   "text": "each",
+   "start": 16.593,
+   "end": 16.802
+  },
+  {
+   "text": "order",
+   "start": 16.86,
+   "end": 17.069
+  },
+  {
+   "text": "counts",
+   "start": 17.138,
+   "end": 17.382
+  },
+  {
+   "text": "separately.",
+   "start": 17.429,
+   "end": 17.939
+  },
+  {
+   "text": "These",
+   "start": 17.963,
+   "end": 18.125
+  },
+  {
+   "text": "are",
+   "start": 18.148,
+   "end": 18.241
+  },
+  {
+   "text": "called",
+   "start": 18.265,
+   "end": 18.52
+  },
+  {
+   "text": "permutations.",
+   "start": 18.845,
+   "end": 20.366
+  },
+  {
+   "text": "Now",
+   "start": 20.865,
+   "end": 21.062
+  },
+  {
+   "text": "the",
+   "start": 21.109,
+   "end": 21.178
+  },
+  {
+   "text": "couple",
+   "start": 21.225,
+   "end": 21.492
+  },
+  {
+   "text": "picks",
+   "start": 21.527,
+   "end": 21.747
+  },
+  {
+   "text": "3",
+   "start": 21.829,
+   "end": 22.038
+  },
+  {
+   "text": "guests",
+   "start": 22.119,
+   "end": 22.374
+  },
+  {
+   "text": "to",
+   "start": 22.409,
+   "end": 22.467
+  },
+  {
+   "text": "give",
+   "start": 22.514,
+   "end": 22.653
+  },
+  {
+   "text": "speeches,",
+   "start": 22.688,
+   "end": 23.222
+  },
+  {
+   "text": "in",
+   "start": 23.257,
+   "end": 23.361
+  },
+  {
+   "text": "any",
+   "start": 23.442,
+   "end": 23.675
+  },
+  {
+   "text": "order.",
+   "start": 23.744,
+   "end": 24.151
+  },
+  {
+   "text": "Each",
+   "start": 24.847,
+   "end": 25.056
+  },
+  {
+   "text": "group",
+   "start": 25.103,
+   "end": 25.3
+  },
+  {
+   "text": "was",
+   "start": 25.346,
+   "end": 25.428
+  },
+  {
+   "text": "counted",
+   "start": 25.486,
+   "end": 25.788
+  },
+  {
+   "text": "6",
+   "start": 25.869,
+   "end": 26.078
+  },
+  {
+   "text": "times,",
+   "start": 26.148,
+   "end": 26.589
+  },
+  {
+   "text": "once",
+   "start": 26.635,
+   "end": 26.856
+  },
+  {
+   "text": "for",
+   "start": 26.891,
+   "end": 26.995
+  },
+  {
+   "text": "every",
+   "start": 27.053,
+   "end": 27.262
+  },
+  {
+   "text": "order.",
+   "start": 27.32,
+   "end": 27.738
+  },
+  {
+   "text": "So",
+   "start": 28.063,
+   "end": 28.203
+  },
+  {
+   "text": "720",
+   "start": 28.319,
+   "end": 29.027
+  },
+  {
+   "text": "divided",
+   "start": 29.085,
+   "end": 29.41
+  },
+  {
+   "text": "by",
+   "start": 29.445,
+   "end": 29.538
+  },
+  {
+   "text": "6",
+   "start": 29.619,
+   "end": 29.828
+  },
+  {
+   "text": "gives",
+   "start": 29.909,
+   "end": 30.107
+  },
+  {
+   "text": "120",
+   "start": 30.223,
+   "end": 30.815
+  },
+  {
+   "text": "groups.",
+   "start": 30.873,
+   "end": 32.057
+  },
+  {
+   "text": "When",
+   "start": 32.557,
+   "end": 32.801
+  },
+  {
+   "text": "order",
+   "start": 32.87,
+   "end": 33.149
+  },
+  {
+   "text": "doesn't",
+   "start": 33.207,
+   "end": 33.451
+  },
+  {
+   "text": "matter,",
+   "start": 33.497,
+   "end": 33.869
+  },
+  {
+   "text": "these",
+   "start": 33.904,
+   "end": 34.055
+  },
+  {
+   "text": "are",
+   "start": 34.078,
+   "end": 34.171
+  },
+  {
+   "text": "called",
+   "start": 34.206,
+   "end": 34.449
+  },
+  {
+   "text": "combinations.",
+   "start": 34.531,
+   "end": 35.587
+  },
+  {
+   "text": "Ten",
+   "start": 36.028,
+   "end": 36.33
+  },
+  {
+   "text": "choose",
+   "start": 36.4,
+   "end": 36.679
+  },
+  {
+   "text": "three",
+   "start": 36.725,
+   "end": 37.05
+  },
+  {
+   "text": "is",
+   "start": 37.097,
+   "end": 37.178
+  },
+  {
+   "text": "120.",
+   "start": 37.294,
+   "end": 38.873
+  },
+  {
+   "text": "Counting",
+   "start": 39.373,
+   "end": 39.71
+  },
+  {
+   "text": "like",
+   "start": 39.756,
+   "end": 39.895
+  },
+  {
+   "text": "this",
+   "start": 39.93,
+   "end": 40.081
+  },
+  {
+   "text": "sits",
+   "start": 40.128,
+   "end": 40.348
+  },
+  {
+   "text": "under",
+   "start": 40.383,
+   "end": 40.557
+  },
+  {
+   "text": "lots",
+   "start": 40.627,
+   "end": 40.917
+  },
+  {
+   "text": "of",
+   "start": 40.952,
+   "end": 40.998
+  },
+  {
+   "text": "probability:",
+   "start": 41.045,
+   "end": 41.788
+  },
+  {
+   "text": "the",
+   "start": 42.171,
+   "end": 42.287
+  },
+  {
+   "text": "ways",
+   "start": 42.345,
+   "end": 42.531
+  },
+  {
+   "text": "something",
+   "start": 42.566,
+   "end": 42.891
+  },
+  {
+   "text": "can",
+   "start": 42.926,
+   "end": 43.042
+  },
+  {
+   "text": "happen,",
+   "start": 43.1,
+   "end": 43.553
+  },
+  {
+   "text": "over",
+   "start": 43.669,
+   "end": 43.889
+  },
+  {
+   "text": "all",
+   "start": 43.959,
+   "end": 44.168
+  },
+  {
+   "text": "the",
+   "start": 44.214,
+   "end": 44.284
+  },
+  {
+   "text": "ways",
+   "start": 44.33,
+   "end": 44.563
+  },
+  {
+   "text": "anything",
+   "start": 44.644,
+   "end": 45.027
+  },
+  {
+   "text": "can.",
+   "start": 45.085,
+   "end": 45.596
+  }
+ ]
+}

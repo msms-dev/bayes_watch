@@ -1,0 +1,753 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 56.21551,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The argument",
+   "start": 6.398
+  },
+  {
+   "title": "3 · List everything",
+   "start": 16.697
+  },
+  {
+   "title": "4 · Count the pairs",
+   "start": 28.342
+  },
+  {
+   "title": "5 · Events",
+   "start": 40.545
+  },
+  {
+   "title": "6 · List first",
+   "start": 49.079
+  }
+ ],
+ "words": [
+  {
+   "text": "What's",
+   "start": 0,
+   "end": 0.255
+  },
+  {
+   "text": "the",
+   "start": 0.29,
+   "end": 0.36
+  },
+  {
+   "text": "most",
+   "start": 0.406,
+   "end": 0.557
+  },
+  {
+   "text": "likely",
+   "start": 0.615,
+   "end": 0.917
+  },
+  {
+   "text": "total",
+   "start": 0.987,
+   "end": 1.231
+  },
+  {
+   "text": "from",
+   "start": 1.265,
+   "end": 1.382
+  },
+  {
+   "text": "two",
+   "start": 1.44,
+   "end": 1.579
+  },
+  {
+   "text": "dice?",
+   "start": 1.637,
+   "end": 2.171
+  },
+  {
+   "text": "Monty's",
+   "start": 2.868,
+   "end": 3.239
+  },
+  {
+   "text": "helping",
+   "start": 3.274,
+   "end": 3.506
+  },
+  {
+   "text": "a",
+   "start": 3.541,
+   "end": 3.564
+  },
+  {
+   "text": "board",
+   "start": 3.622,
+   "end": 3.831
+  },
+  {
+   "text": "game",
+   "start": 3.866,
+   "end": 4.04
+  },
+  {
+   "text": "café",
+   "start": 4.075,
+   "end": 4.493
+  },
+  {
+   "text": "settle",
+   "start": 4.609,
+   "end": 4.888
+  },
+  {
+   "text": "an",
+   "start": 4.911,
+   "end": 4.969
+  },
+  {
+   "text": "argument.",
+   "start": 5.027,
+   "end": 5.898
+  },
+  {
+   "text": "The",
+   "start": 6.398,
+   "end": 6.537
+  },
+  {
+   "text": "regulars",
+   "start": 6.607,
+   "end": 7.013
+  },
+  {
+   "text": "swear",
+   "start": 7.048,
+   "end": 7.408
+  },
+  {
+   "text": "7",
+   "start": 7.524,
+   "end": 7.803
+  },
+  {
+   "text": "comes",
+   "start": 7.896,
+   "end": 8.105
+  },
+  {
+   "text": "up",
+   "start": 8.151,
+   "end": 8.244
+  },
+  {
+   "text": "most.",
+   "start": 8.314,
+   "end": 8.766
+  },
+  {
+   "text": "A",
+   "start": 9.463,
+   "end": 9.544
+  },
+  {
+   "text": "newcomer",
+   "start": 9.637,
+   "end": 10.009
+  },
+  {
+   "text": "says",
+   "start": 10.067,
+   "end": 10.253
+  },
+  {
+   "text": "every",
+   "start": 10.334,
+   "end": 10.624
+  },
+  {
+   "text": "total",
+   "start": 10.682,
+   "end": 10.949
+  },
+  {
+   "text": "from",
+   "start": 10.996,
+   "end": 11.135
+  },
+  {
+   "text": "2",
+   "start": 11.205,
+   "end": 11.379
+  },
+  {
+   "text": "to",
+   "start": 11.448,
+   "end": 11.506
+  },
+  {
+   "text": "12",
+   "start": 11.553,
+   "end": 11.89
+  },
+  {
+   "text": "is",
+   "start": 11.948,
+   "end": 12.029
+  },
+  {
+   "text": "equally",
+   "start": 12.145,
+   "end": 12.528
+  },
+  {
+   "text": "likely,",
+   "start": 12.586,
+   "end": 13.016
+  },
+  {
+   "text": "so",
+   "start": 13.039,
+   "end": 13.155
+  },
+  {
+   "text": "each",
+   "start": 13.248,
+   "end": 13.445
+  },
+  {
+   "text": "has",
+   "start": 13.48,
+   "end": 13.608
+  },
+  {
+   "text": "a",
+   "start": 13.666,
+   "end": 13.701
+  },
+  {
+   "text": "1",
+   "start": 13.794,
+   "end": 13.968
+  },
+  {
+   "text": "in",
+   "start": 14.049,
+   "end": 14.107
+  },
+  {
+   "text": "11",
+   "start": 14.142,
+   "end": 14.467
+  },
+  {
+   "text": "chance.",
+   "start": 14.525,
+   "end": 16.197
+  },
+  {
+   "text": "Monty",
+   "start": 16.697,
+   "end": 17.022
+  },
+  {
+   "text": "lists",
+   "start": 17.08,
+   "end": 17.301
+  },
+  {
+   "text": "the",
+   "start": 17.324,
+   "end": 17.394
+  },
+  {
+   "text": "sample",
+   "start": 17.44,
+   "end": 17.777
+  },
+  {
+   "text": "space,",
+   "start": 17.812,
+   "end": 18.276
+  },
+  {
+   "text": "every",
+   "start": 18.485,
+   "end": 18.775
+  },
+  {
+   "text": "possible",
+   "start": 18.833,
+   "end": 19.274
+  },
+  {
+   "text": "outcome.",
+   "start": 19.321,
+   "end": 19.867
+  },
+  {
+   "text": "Two",
+   "start": 20.679,
+   "end": 20.877
+  },
+  {
+   "text": "dice",
+   "start": 20.935,
+   "end": 21.202
+  },
+  {
+   "text": "make",
+   "start": 21.248,
+   "end": 21.422
+  },
+  {
+   "text": "36",
+   "start": 21.48,
+   "end": 21.98
+  },
+  {
+   "text": "ordered",
+   "start": 22.072,
+   "end": 22.351
+  },
+  {
+   "text": "pairs,",
+   "start": 22.386,
+   "end": 22.781
+  },
+  {
+   "text": "like",
+   "start": 22.815,
+   "end": 22.99
+  },
+  {
+   "text": "1",
+   "start": 23.024,
+   "end": 23.233
+  },
+  {
+   "text": "and",
+   "start": 23.303,
+   "end": 23.373
+  },
+  {
+   "text": "6,",
+   "start": 23.454,
+   "end": 23.942
+  },
+  {
+   "text": "or",
+   "start": 23.988,
+   "end": 24.093
+  },
+  {
+   "text": "6",
+   "start": 24.174,
+   "end": 24.348
+  },
+  {
+   "text": "and",
+   "start": 24.418,
+   "end": 24.487
+  },
+  {
+   "text": "1.",
+   "start": 24.534,
+   "end": 24.917
+  },
+  {
+   "text": "Each",
+   "start": 25.613,
+   "end": 25.822
+  },
+  {
+   "text": "pair",
+   "start": 25.88,
+   "end": 26.078
+  },
+  {
+   "text": "is",
+   "start": 26.136,
+   "end": 26.206
+  },
+  {
+   "text": "equally",
+   "start": 26.298,
+   "end": 26.682
+  },
+  {
+   "text": "likely.",
+   "start": 26.74,
+   "end": 27.843
+  },
+  {
+   "text": "Now",
+   "start": 28.342,
+   "end": 28.505
+  },
+  {
+   "text": "count",
+   "start": 28.574,
+   "end": 28.772
+  },
+  {
+   "text": "the",
+   "start": 28.806,
+   "end": 28.876
+  },
+  {
+   "text": "pairs",
+   "start": 28.911,
+   "end": 29.19
+  },
+  {
+   "text": "for",
+   "start": 29.236,
+   "end": 29.34
+  },
+  {
+   "text": "each",
+   "start": 29.41,
+   "end": 29.596
+  },
+  {
+   "text": "total.",
+   "start": 29.654,
+   "end": 30.165
+  },
+  {
+   "text": "Only",
+   "start": 30.768,
+   "end": 31.024
+  },
+  {
+   "text": "one",
+   "start": 31.094,
+   "end": 31.279
+  },
+  {
+   "text": "pair",
+   "start": 31.314,
+   "end": 31.5
+  },
+  {
+   "text": "makes",
+   "start": 31.558,
+   "end": 31.755
+  },
+  {
+   "text": "2.",
+   "start": 31.802,
+   "end": 32.22
+  },
+  {
+   "text": "But",
+   "start": 32.916,
+   "end": 33.09
+  },
+  {
+   "text": "six",
+   "start": 33.16,
+   "end": 33.392
+  },
+  {
+   "text": "pairs",
+   "start": 33.462,
+   "end": 33.706
+  },
+  {
+   "text": "make",
+   "start": 33.764,
+   "end": 33.938
+  },
+  {
+   "text": "7.",
+   "start": 33.996,
+   "end": 34.519
+  },
+  {
+   "text": "So",
+   "start": 35.029,
+   "end": 35.203
+  },
+  {
+   "text": "7",
+   "start": 35.32,
+   "end": 35.645
+  },
+  {
+   "text": "has",
+   "start": 35.738,
+   "end": 35.865
+  },
+  {
+   "text": "a",
+   "start": 35.923,
+   "end": 35.958
+  },
+  {
+   "text": "6",
+   "start": 36.039,
+   "end": 36.283
+  },
+  {
+   "text": "in",
+   "start": 36.353,
+   "end": 36.469
+  },
+  {
+   "text": "36",
+   "start": 36.55,
+   "end": 37.084
+  },
+  {
+   "text": "chance,",
+   "start": 37.142,
+   "end": 37.758
+  },
+  {
+   "text": "one",
+   "start": 38.002,
+   "end": 38.21
+  },
+  {
+   "text": "in",
+   "start": 38.245,
+   "end": 38.315
+  },
+  {
+   "text": "six.",
+   "start": 38.385,
+   "end": 40.045
+  },
+  {
+   "text": "The",
+   "start": 40.545,
+   "end": 40.696
+  },
+  {
+   "text": "newcomer",
+   "start": 40.754,
+   "end": 41.114
+  },
+  {
+   "text": "listed",
+   "start": 41.16,
+   "end": 41.462
+  },
+  {
+   "text": "totals,",
+   "start": 41.509,
+   "end": 42.019
+  },
+  {
+   "text": "which",
+   "start": 42.043,
+   "end": 42.205
+  },
+  {
+   "text": "aren't",
+   "start": 42.263,
+   "end": 42.565
+  },
+  {
+   "text": "equally",
+   "start": 42.623,
+   "end": 42.983
+  },
+  {
+   "text": "likely.",
+   "start": 43.03,
+   "end": 43.552
+  },
+  {
+   "text": "An",
+   "start": 44.249,
+   "end": 44.376
+  },
+  {
+   "text": "event,",
+   "start": 44.434,
+   "end": 44.748
+  },
+  {
+   "text": "like",
+   "start": 44.771,
+   "end": 44.957
+  },
+  {
+   "text": "rolling",
+   "start": 45.003,
+   "end": 45.328
+  },
+  {
+   "text": "a",
+   "start": 45.375,
+   "end": 45.398
+  },
+  {
+   "text": "7,",
+   "start": 45.491,
+   "end": 45.944
+  },
+  {
+   "text": "is",
+   "start": 45.978,
+   "end": 46.071
+  },
+  {
+   "text": "a",
+   "start": 46.118,
+   "end": 46.141
+  },
+  {
+   "text": "group",
+   "start": 46.211,
+   "end": 46.42
+  },
+  {
+   "text": "of",
+   "start": 46.466,
+   "end": 46.524
+  },
+  {
+   "text": "outcomes",
+   "start": 46.594,
+   "end": 46.965
+  },
+  {
+   "text": "from",
+   "start": 47,
+   "end": 47.128
+  },
+  {
+   "text": "the",
+   "start": 47.174,
+   "end": 47.244
+  },
+  {
+   "text": "sample",
+   "start": 47.279,
+   "end": 47.604
+  },
+  {
+   "text": "space.",
+   "start": 47.627,
+   "end": 48.579
+  },
+  {
+   "text": "So",
+   "start": 49.079,
+   "end": 49.253
+  },
+  {
+   "text": "before",
+   "start": 49.311,
+   "end": 49.578
+  },
+  {
+   "text": "working",
+   "start": 49.613,
+   "end": 49.88
+  },
+  {
+   "text": "out",
+   "start": 49.927,
+   "end": 50.043
+  },
+  {
+   "text": "any",
+   "start": 50.077,
+   "end": 50.217
+  },
+  {
+   "text": "chance,",
+   "start": 50.275,
+   "end": 50.646
+  },
+  {
+   "text": "list",
+   "start": 50.762,
+   "end": 50.995
+  },
+  {
+   "text": "what",
+   "start": 51.041,
+   "end": 51.238
+  },
+  {
+   "text": "can",
+   "start": 51.285,
+   "end": 51.401
+  },
+  {
+   "text": "actually",
+   "start": 51.482,
+   "end": 51.947
+  },
+  {
+   "text": "happen.",
+   "start": 52.005,
+   "end": 52.469
+  },
+  {
+   "text": "Get",
+   "start": 53.073,
+   "end": 53.247
+  },
+  {
+   "text": "the",
+   "start": 53.282,
+   "end": 53.351
+  },
+  {
+   "text": "list",
+   "start": 53.41,
+   "end": 53.607
+  },
+  {
+   "text": "right,",
+   "start": 53.688,
+   "end": 54.141
+  },
+  {
+   "text": "and",
+   "start": 54.269,
+   "end": 54.408
+  },
+  {
+   "text": "the",
+   "start": 54.454,
+   "end": 54.524
+  },
+  {
+   "text": "maths",
+   "start": 54.571,
+   "end": 54.826
+  },
+  {
+   "text": "takes",
+   "start": 54.872,
+   "end": 55.093
+  },
+  {
+   "text": "care",
+   "start": 55.139,
+   "end": 55.325
+  },
+  {
+   "text": "of",
+   "start": 55.36,
+   "end": 55.406
+  },
+  {
+   "text": "itself.",
+   "start": 55.453,
+   "end": 56.184
+  }
+ ]
+}

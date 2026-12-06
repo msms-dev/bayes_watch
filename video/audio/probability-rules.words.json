@@ -1,0 +1,663 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 55.719184,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Not",
+   "start": 6.073
+  },
+  {
+   "title": "3 · And",
+   "start": 14.839
+  },
+  {
+   "title": "4 · Or",
+   "start": 25.974
+  },
+  {
+   "title": "5 · At least one",
+   "start": 36.366
+  },
+  {
+   "title": "6 · Three rules",
+   "start": 49.729
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.197
+  },
+  {
+   "text": "likely",
+   "start": 0.267,
+   "end": 0.58
+  },
+  {
+   "text": "is",
+   "start": 0.627,
+   "end": 0.697
+  },
+  {
+   "text": "at",
+   "start": 0.731,
+   "end": 0.789
+  },
+  {
+   "text": "least",
+   "start": 0.824,
+   "end": 0.998
+  },
+  {
+   "text": "one",
+   "start": 1.115,
+   "end": 1.347
+  },
+  {
+   "text": "claim?",
+   "start": 1.393,
+   "end": 1.904
+  },
+  {
+   "text": "Monty's",
+   "start": 2.856,
+   "end": 3.239
+  },
+  {
+   "text": "helping",
+   "start": 3.286,
+   "end": 3.541
+  },
+  {
+   "text": "an",
+   "start": 3.576,
+   "end": 3.634
+  },
+  {
+   "text": "insurance",
+   "start": 3.669,
+   "end": 4.063
+  },
+  {
+   "text": "broker",
+   "start": 4.087,
+   "end": 4.365
+  },
+  {
+   "text": "work",
+   "start": 4.412,
+   "end": 4.574
+  },
+  {
+   "text": "it",
+   "start": 4.621,
+   "end": 4.679
+  },
+  {
+   "text": "out.",
+   "start": 4.725,
+   "end": 5.573
+  },
+  {
+   "text": "A",
+   "start": 6.073,
+   "end": 6.189
+  },
+  {
+   "text": "customer",
+   "start": 6.27,
+   "end": 6.653
+  },
+  {
+   "text": "has",
+   "start": 6.712,
+   "end": 6.816
+  },
+  {
+   "text": "a",
+   "start": 6.862,
+   "end": 6.897
+  },
+  {
+   "text": "0.1",
+   "start": 6.99,
+   "end": 7.733
+  },
+  {
+   "text": "chance",
+   "start": 7.826,
+   "end": 8.07
+  },
+  {
+   "text": "of",
+   "start": 8.105,
+   "end": 8.151
+  },
+  {
+   "text": "claiming",
+   "start": 8.209,
+   "end": 8.523
+  },
+  {
+   "text": "this",
+   "start": 8.569,
+   "end": 8.708
+  },
+  {
+   "text": "year.",
+   "start": 8.767,
+   "end": 9.01
+  },
+  {
+   "text": "So",
+   "start": 9.034,
+   "end": 9.115
+  },
+  {
+   "text": "the",
+   "start": 9.173,
+   "end": 9.243
+  },
+  {
+   "text": "chance",
+   "start": 9.289,
+   "end": 9.544
+  },
+  {
+   "text": "they",
+   "start": 9.568,
+   "end": 9.672
+  },
+  {
+   "text": "don't",
+   "start": 9.719,
+   "end": 9.916
+  },
+  {
+   "text": "claim",
+   "start": 9.962,
+   "end": 10.206
+  },
+  {
+   "text": "is",
+   "start": 10.253,
+   "end": 10.345
+  },
+  {
+   "text": "1",
+   "start": 10.787,
+   "end": 11.03
+  },
+  {
+   "text": "minus",
+   "start": 11.147,
+   "end": 11.483
+  },
+  {
+   "text": "0.1,",
+   "start": 11.565,
+   "end": 12.342
+  },
+  {
+   "text": "which",
+   "start": 12.366,
+   "end": 12.517
+  },
+  {
+   "text": "is",
+   "start": 12.551,
+   "end": 12.621
+  },
+  {
+   "text": "0.9.",
+   "start": 12.691,
+   "end": 14.339
+  },
+  {
+   "text": "Take",
+   "start": 14.839,
+   "end": 15.129
+  },
+  {
+   "text": "two",
+   "start": 15.164,
+   "end": 15.303
+  },
+  {
+   "text": "customers",
+   "start": 15.373,
+   "end": 15.826
+  },
+  {
+   "text": "who",
+   "start": 15.849,
+   "end": 15.942
+  },
+  {
+   "text": "don't",
+   "start": 16,
+   "end": 16.163
+  },
+  {
+   "text": "affect",
+   "start": 16.186,
+   "end": 16.441
+  },
+  {
+   "text": "each",
+   "start": 16.476,
+   "end": 16.615
+  },
+  {
+   "text": "other.",
+   "start": 16.662,
+   "end": 16.987
+  },
+  {
+   "text": "The",
+   "start": 17.312,
+   "end": 17.428
+  },
+  {
+   "text": "chance",
+   "start": 17.474,
+   "end": 17.753
+  },
+  {
+   "text": "both",
+   "start": 17.788,
+   "end": 17.985
+  },
+  {
+   "text": "claim",
+   "start": 18.02,
+   "end": 18.264
+  },
+  {
+   "text": "is",
+   "start": 18.334,
+   "end": 18.415
+  },
+  {
+   "text": "0.1",
+   "start": 18.473,
+   "end": 19.17
+  },
+  {
+   "text": "times",
+   "start": 19.286,
+   "end": 19.564
+  },
+  {
+   "text": "0.1,",
+   "start": 19.634,
+   "end": 20.574
+  },
+  {
+   "text": "which",
+   "start": 20.598,
+   "end": 20.748
+  },
+  {
+   "text": "is",
+   "start": 20.795,
+   "end": 20.865
+  },
+  {
+   "text": "0.01.",
+   "start": 20.934,
+   "end": 22.455
+  },
+  {
+   "text": "For",
+   "start": 23.57,
+   "end": 23.872
+  },
+  {
+   "text": "and,",
+   "start": 23.964,
+   "end": 24.266
+  },
+  {
+   "text": "multiply.",
+   "start": 24.382,
+   "end": 25.474
+  },
+  {
+   "text": "And",
+   "start": 25.974,
+   "end": 26.183
+  },
+  {
+   "text": "the",
+   "start": 26.241,
+   "end": 26.311
+  },
+  {
+   "text": "chance",
+   "start": 26.346,
+   "end": 26.601
+  },
+  {
+   "text": "at",
+   "start": 26.636,
+   "end": 26.694
+  },
+  {
+   "text": "least",
+   "start": 26.74,
+   "end": 26.914
+  },
+  {
+   "text": "one",
+   "start": 26.996,
+   "end": 27.181
+  },
+  {
+   "text": "claims?",
+   "start": 27.216,
+   "end": 27.774
+  },
+  {
+   "text": "Adding",
+   "start": 28.47,
+   "end": 28.784
+  },
+  {
+   "text": "gives",
+   "start": 28.83,
+   "end": 29.016
+  },
+  {
+   "text": "0.2,",
+   "start": 29.085,
+   "end": 29.887
+  },
+  {
+   "text": "but",
+   "start": 29.91,
+   "end": 30.014
+  },
+  {
+   "text": "that",
+   "start": 30.049,
+   "end": 30.188
+  },
+  {
+   "text": "counts",
+   "start": 30.246,
+   "end": 30.49
+  },
+  {
+   "text": "both",
+   "start": 30.548,
+   "end": 30.722
+  },
+  {
+   "text": "claiming",
+   "start": 30.769,
+   "end": 31.094
+  },
+  {
+   "text": "twice.",
+   "start": 31.152,
+   "end": 31.744
+  },
+  {
+   "text": "Take",
+   "start": 32.557,
+   "end": 32.801
+  },
+  {
+   "text": "off",
+   "start": 32.835,
+   "end": 32.963
+  },
+  {
+   "text": "the",
+   "start": 32.998,
+   "end": 33.068
+  },
+  {
+   "text": "overlap,",
+   "start": 33.126,
+   "end": 33.613
+  },
+  {
+   "text": "and",
+   "start": 33.637,
+   "end": 33.788
+  },
+  {
+   "text": "it's",
+   "start": 33.834,
+   "end": 33.962
+  },
+  {
+   "text": "0.19.",
+   "start": 34.078,
+   "end": 35.866
+  },
+  {
+   "text": "For",
+   "start": 36.366,
+   "end": 36.563
+  },
+  {
+   "text": "lots",
+   "start": 36.633,
+   "end": 36.854
+  },
+  {
+   "text": "of",
+   "start": 36.888,
+   "end": 36.935
+  },
+  {
+   "text": "customers,",
+   "start": 36.981,
+   "end": 37.539
+  },
+  {
+   "text": "use",
+   "start": 37.608,
+   "end": 37.817
+  },
+  {
+   "text": "not.",
+   "start": 37.875,
+   "end": 38.282
+  },
+  {
+   "text": "With",
+   "start": 38.885,
+   "end": 39.071
+  },
+  {
+   "text": "10",
+   "start": 39.118,
+   "end": 39.303
+  },
+  {
+   "text": "customers,",
+   "start": 39.361,
+   "end": 39.849
+  },
+  {
+   "text": "the",
+   "start": 39.872,
+   "end": 39.942
+  },
+  {
+   "text": "chance",
+   "start": 39.988,
+   "end": 40.279
+  },
+  {
+   "text": "nobody",
+   "start": 40.337,
+   "end": 40.697
+  },
+  {
+   "text": "claims",
+   "start": 40.755,
+   "end": 41.08
+  },
+  {
+   "text": "is",
+   "start": 41.126,
+   "end": 41.207
+  },
+  {
+   "text": "0.9",
+   "start": 41.358,
+   "end": 42.101
+  },
+  {
+   "text": "to",
+   "start": 42.159,
+   "end": 42.206
+  },
+  {
+   "text": "the",
+   "start": 42.252,
+   "end": 42.322
+  },
+  {
+   "text": "power",
+   "start": 42.357,
+   "end": 42.601
+  },
+  {
+   "text": "10,",
+   "start": 42.67,
+   "end": 43.042
+  },
+  {
+   "text": "about",
+   "start": 43.32,
+   "end": 43.599
+  },
+  {
+   "text": "0.35.",
+   "start": 43.657,
+   "end": 44.899
+  },
+  {
+   "text": "So",
+   "start": 45.503,
+   "end": 45.747
+  },
+  {
+   "text": "at",
+   "start": 45.863,
+   "end": 45.944
+  },
+  {
+   "text": "least",
+   "start": 45.979,
+   "end": 46.153
+  },
+  {
+   "text": "one",
+   "start": 46.223,
+   "end": 46.409
+  },
+  {
+   "text": "claim",
+   "start": 46.455,
+   "end": 46.664
+  },
+  {
+   "text": "is",
+   "start": 46.71,
+   "end": 46.78
+  },
+  {
+   "text": "about",
+   "start": 46.815,
+   "end": 47.024
+  },
+  {
+   "text": "0.65.",
+   "start": 47.082,
+   "end": 49.23
+  },
+  {
+   "text": "Not,",
+   "start": 49.729,
+   "end": 50.251
+  },
+  {
+   "text": "and,",
+   "start": 50.275,
+   "end": 50.693
+  },
+  {
+   "text": "or.",
+   "start": 50.774,
+   "end": 51.238
+  },
+  {
+   "text": "Three",
+   "start": 51.749,
+   "end": 52.051
+  },
+  {
+   "text": "rules",
+   "start": 52.109,
+   "end": 52.364
+  },
+  {
+   "text": "cover",
+   "start": 52.423,
+   "end": 52.655
+  },
+  {
+   "text": "almost",
+   "start": 52.724,
+   "end": 53.073
+  },
+  {
+   "text": "every",
+   "start": 53.189,
+   "end": 53.502
+  },
+  {
+   "text": "probability",
+   "start": 53.56,
+   "end": 54.141
+  },
+  {
+   "text": "question",
+   "start": 54.199,
+   "end": 54.559
+  },
+  {
+   "text": "the",
+   "start": 54.605,
+   "end": 54.675
+  },
+  {
+   "text": "broker",
+   "start": 54.71,
+   "end": 54.977
+  },
+  {
+   "text": "will",
+   "start": 55.012,
+   "end": 55.139
+  },
+  {
+   "text": "meet.",
+   "start": 55.174,
+   "end": 55.673
+  }
+ ]
+}

@@ -60,11 +60,11 @@ links, add the ids and lengths to `src/content/videos.ts`, run tsc and the tests
 | 33 | 7 | percentiles | a delivery firm | Promising "95% within 40 minutes": percentiles instead of averages | done |
 | 34 | 7 | distribution-shape | a cinema | Ticket sales per film: skew, long tails and what shape tells you | done |
 | 35 | 7 | z-scores | a running club | Comparing a 5k time with a marathon time on one fair scale | done |
-| 36 | 8 | visualising-data | a hotel | The same numbers in a bad chart and a good one | todo |
-| 37 | 8 | sample-spaces | a board game café | Every outcome of two dice, laid out before asking any question | todo |
-| 38 | 8 | probability-rules | an insurance broker | AND, OR and NOT for claims, and the overlap you must not count twice | todo |
-| 39 | 8 | combinatorics | a wedding planner | Seating plans: why the number of arrangements explodes | todo |
-| 40 | 8 | birthday-problem | a coworking space | 23 members, a 50% chance two share a birthday | todo |
+| 36 | 8 | visualising-data | a hotel | The same numbers in a bad chart and a good one | done |
+| 37 | 8 | sample-spaces | a board game café | Every outcome of two dice, laid out before asking any question | done |
+| 38 | 8 | probability-rules | an insurance broker | AND, OR and NOT for claims, and the overlap you must not count twice | done |
+| 39 | 8 | combinatorics | a wedding planner | Seating plans: why the number of arrangements explodes | done |
+| 40 | 8 | birthday-problem | a coworking space | 23 members, a 50% chance two share a birthday | done |
 
 ## After batch 4: bring the first three in line
 
