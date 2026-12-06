@@ -45,7 +45,10 @@ export type Card = McqCard;
 
 export interface TryField {
   label: string;
+  /** For a number field, the number. For a choice field, the index of the right choice. */
   answer: number;
+  /** Turns the field into a pick-one question (for judgement calls that aren't a number). */
+  choices?: string[];
   tolerance?: number;
   role?: FormulaRole;
 }

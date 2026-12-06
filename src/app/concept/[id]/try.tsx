@@ -13,7 +13,7 @@ export default function TryIt() {
       concept={c}
       step="try"
       title="Try it yourself"
-      intro="Small numbers, simple maths. Watch one worked example, then do the next one."
+      intro={c.tryIt?.yourTurn.fields.every((f) => f.choices) ? 'A real situation. Read one worked example, then make the call yourself.' : 'Small numbers, simple maths. Watch one worked example, then do the next one.'}
       footer={<NextButton concept={c} step="try" onPress={() => completeStep(c.id, 'try')} />}
     >
       {c.tryIt ? <TryItBlock tryIt={c.tryIt} onSolved={() => completeStep(c.id, 'try')} /> : <Body>No worked example for this concept yet.</Body>}

@@ -3,6 +3,7 @@ import { shuffled } from '../engine/random.ts';
 import { bands, layers, rows } from './syllabus.ts';
 import { fullConcepts } from './concepts/index.ts';
 import { extraPrereqs } from './prereqs.ts';
+import { extraTryIts } from './tryits/index.ts';
 
 export { bands, layers };
 
@@ -12,7 +13,9 @@ export const concepts: Concept[] = layerOrder.flatMap((layerId) =>
   (rows[layerId] ?? []).map(([id, title, hook, why]) => {
     const full = fullConcepts[id];
     const base: Concept = { id, layer: layerId, title, hook, why };
-    return full ? { ...base, ...full, id, layer: layerId } : base;
+    const merged: Concept = full ? { ...base, ...full, id, layer: layerId } : base;
+    // Try its written later live in tryits/ and fill only the gaps.
+    return !merged.tryIt && extraTryIts[id] ? { ...merged, tryIt: extraTryIts[id] } : merged;
   }),
 );
 

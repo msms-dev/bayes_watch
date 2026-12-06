@@ -253,6 +253,30 @@ export function TryItBlock({ tryIt, onSolved }: { tryIt: TryIt; onSolved: () => 
         {tryIt.yourTurn.fields.map((f, i) => (
           <View key={i} style={{ gap: 6 }}>
             <Mono style={{ fontSize: 13, color: f.role ? roleColor[f.role as FormulaRole] : colors.ink }}>{f.label}</Mono>
+            {f.choices ? (
+              <View accessibilityRole="radiogroup" accessibilityLabel={f.label} style={{ gap: 6 }}>
+                {f.choices.map((ch, k) => {
+                  const on = values[i] === String(k);
+                  return (
+                    <Pressable
+                      key={k}
+                      accessibilityRole="radio"
+                      accessibilityState={{ checked: on }}
+                      onPress={() => {
+                        if (result?.kind === 'right' || result?.kind === 'shown') return;
+                        setValues((vs) => vs.map((v, j) => (j === i ? String(k) : v)));
+                      }}
+                      style={{ flexDirection: 'row', gap: 10, alignItems: 'center', minHeight: 44, paddingVertical: 8, paddingHorizontal: 12, borderRadius: radius.sm, borderWidth: on ? 2 : 1, borderColor: on ? colors.accent : colors.border, backgroundColor: on ? colors.learningFill : colors.bg }}
+                    >
+                      <View style={{ width: 18, height: 18, borderRadius: 9, borderWidth: 2, borderColor: on ? colors.accent : colors.borderStrong, alignItems: 'center', justifyContent: 'center' }}>
+                        {on ? <View style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: colors.accent }} /> : null}
+                      </View>
+                      <Body style={{ flex: 1, fontSize: 14 }}>{ch}</Body>
+                    </Pressable>
+                  );
+                })}
+              </View>
+            ) : (
             <TextInput
               accessibilityLabel={f.label}
               value={values[i]}
@@ -264,6 +288,7 @@ export function TryItBlock({ tryIt, onSolved }: { tryIt: TryIt; onSolved: () => 
               placeholderTextColor={colors.muted}
               style={{ height: 44, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.bg, color: colors.ink, paddingHorizontal: 12, fontFamily: fonts.mono, fontSize: 16 }}
             />
+            )}
           </View>
         ))}
         <View style={{ flexDirection: 'row', gap: 8 }}>

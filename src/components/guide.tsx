@@ -11,7 +11,7 @@ import { MontySays } from './monty.tsx';
 const stepTips: Record<StepId, string> = {
   watch: 'Start here: a short video. Watch Monty work through a real example, then Unpack it explains the idea and the next steps let you try it yourself.',
   see: 'Now the idea unpacked: a picture, the idea in plain words, and how it works. Tap More detail to go deeper, or tap any part of a formula to see what it means.',
-  try: 'Follow one worked example, then try it yourself with small numbers. A wrong answer gets a hint, and "Show me" reveals the working.',
+  try: 'Follow one worked example, then have a go yourself. A wrong answer gets a hint, and "Show me" reveals the working.',
   play: 'Drag the sliders. The formula, the graph and the explanation all update, so you can see what each part does.',
   prove: 'Why it works, starting with numbers before any symbols. Take it slowly. It’s the step that makes the rest stick.',
   lock: 'A quick check of what you remember. How easy it felt decides when the Gym brings this concept back, just before you’d forget it.',
