@@ -1,0 +1,993 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 74.109388,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Two models",
+   "start": 12.481
+  },
+  {
+   "title": "3 · Next week",
+   "start": 24.87
+  },
+  {
+   "title": "4 · Pattern and luck",
+   "start": 36.934
+  },
+  {
+   "title": "5 · Name it",
+   "start": 51.18
+  },
+  {
+   "title": "6 · Catch it",
+   "start": 63.615
+  }
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "start": 0,
+   "end": 0.221
+  },
+  {
+   "text": "does",
+   "start": 0.267,
+   "end": 0.395
+  },
+  {
+   "text": "a",
+   "start": 0.43,
+   "end": 0.453
+  },
+  {
+   "text": "model",
+   "start": 0.522,
+   "end": 0.755
+  },
+  {
+   "text": "that's",
+   "start": 0.789,
+   "end": 0.964
+  },
+  {
+   "text": "perfect",
+   "start": 1.022,
+   "end": 1.416
+  },
+  {
+   "text": "on",
+   "start": 1.474,
+   "end": 1.567
+  },
+  {
+   "text": "old",
+   "start": 1.649,
+   "end": 1.916
+  },
+  {
+   "text": "data",
+   "start": 1.962,
+   "end": 2.31
+  },
+  {
+   "text": "fail",
+   "start": 2.635,
+   "end": 3.019
+  },
+  {
+   "text": "on",
+   "start": 3.1,
+   "end": 3.193
+  },
+  {
+   "text": "new",
+   "start": 3.274,
+   "end": 3.413
+  },
+  {
+   "text": "data?",
+   "start": 3.471,
+   "end": 3.959
+  },
+  {
+   "text": "Monty's",
+   "start": 4.911,
+   "end": 5.317
+  },
+  {
+   "text": "helping",
+   "start": 5.364,
+   "end": 5.619
+  },
+  {
+   "text": "a",
+   "start": 5.677,
+   "end": 5.7
+  },
+  {
+   "text": "bakery",
+   "start": 5.759,
+   "end": 6.13
+  },
+  {
+   "text": "predict",
+   "start": 6.2,
+   "end": 6.513
+  },
+  {
+   "text": "how",
+   "start": 6.571,
+   "end": 6.711
+  },
+  {
+   "text": "many",
+   "start": 6.769,
+   "end": 6.931
+  },
+  {
+   "text": "croissants",
+   "start": 6.989,
+   "end": 7.477
+  },
+  {
+   "text": "to",
+   "start": 7.523,
+   "end": 7.593
+  },
+  {
+   "text": "bake",
+   "start": 7.651,
+   "end": 7.872
+  },
+  {
+   "text": "each",
+   "start": 7.906,
+   "end": 8.081
+  },
+  {
+   "text": "morning.",
+   "start": 8.139,
+   "end": 8.603
+  },
+  {
+   "text": "Here",
+   "start": 9.416,
+   "end": 9.59
+  },
+  {
+   "text": "are",
+   "start": 9.613,
+   "end": 9.694
+  },
+  {
+   "text": "the",
+   "start": 9.718,
+   "end": 9.787
+  },
+  {
+   "text": "last",
+   "start": 9.845,
+   "end": 10.124
+  },
+  {
+   "text": "30",
+   "start": 10.194,
+   "end": 10.461
+  },
+  {
+   "text": "days",
+   "start": 10.519,
+   "end": 10.728
+  },
+  {
+   "text": "of",
+   "start": 10.774,
+   "end": 10.832
+  },
+  {
+   "text": "sales.",
+   "start": 10.879,
+   "end": 11.981
+  },
+  {
+   "text": "Monty",
+   "start": 12.481,
+   "end": 12.841
+  },
+  {
+   "text": "tries",
+   "start": 12.887,
+   "end": 13.154
+  },
+  {
+   "text": "two",
+   "start": 13.201,
+   "end": 13.34
+  },
+  {
+   "text": "models.",
+   "start": 13.41,
+   "end": 13.828
+  },
+  {
+   "text": "The",
+   "start": 13.851,
+   "end": 13.921
+  },
+  {
+   "text": "first",
+   "start": 13.979,
+   "end": 14.199
+  },
+  {
+   "text": "is",
+   "start": 14.246,
+   "end": 14.327
+  },
+  {
+   "text": "a",
+   "start": 14.373,
+   "end": 14.408
+  },
+  {
+   "text": "simple,",
+   "start": 14.466,
+   "end": 14.884
+  },
+  {
+   "text": "gentle",
+   "start": 14.942,
+   "end": 15.314
+  },
+  {
+   "text": "curve.",
+   "start": 15.36,
+   "end": 15.952
+  },
+  {
+   "text": "It",
+   "start": 16.336,
+   "end": 16.475
+  },
+  {
+   "text": "misses",
+   "start": 16.533,
+   "end": 16.812
+  },
+  {
+   "text": "most",
+   "start": 16.893,
+   "end": 17.113
+  },
+  {
+   "text": "days",
+   "start": 17.171,
+   "end": 17.392
+  },
+  {
+   "text": "by",
+   "start": 17.45,
+   "end": 17.566
+  },
+  {
+   "text": "a",
+   "start": 17.624,
+   "end": 17.647
+  },
+  {
+   "text": "little.",
+   "start": 17.682,
+   "end": 18.089
+  },
+  {
+   "text": "The",
+   "start": 18.692,
+   "end": 18.808
+  },
+  {
+   "text": "second",
+   "start": 18.866,
+   "end": 19.157
+  },
+  {
+   "text": "bends",
+   "start": 19.226,
+   "end": 19.47
+  },
+  {
+   "text": "through",
+   "start": 19.505,
+   "end": 19.726
+  },
+  {
+   "text": "every",
+   "start": 19.784,
+   "end": 20.132
+  },
+  {
+   "text": "single",
+   "start": 20.202,
+   "end": 20.527
+  },
+  {
+   "text": "point.",
+   "start": 20.573,
+   "end": 21.061
+  },
+  {
+   "text": "Zero",
+   "start": 21.502,
+   "end": 21.862
+  },
+  {
+   "text": "mistakes.",
+   "start": 21.932,
+   "end": 22.547
+  },
+  {
+   "text": "It",
+   "start": 22.663,
+   "end": 22.791
+  },
+  {
+   "text": "looks",
+   "start": 22.849,
+   "end": 23.069
+  },
+  {
+   "text": "perfect.",
+   "start": 23.127,
+   "end": 24.37
+  },
+  {
+   "text": "Then",
+   "start": 24.87,
+   "end": 25.114
+  },
+  {
+   "text": "next",
+   "start": 25.195,
+   "end": 25.404
+  },
+  {
+   "text": "week",
+   "start": 25.439,
+   "end": 25.601
+  },
+  {
+   "text": "arrives.",
+   "start": 25.648,
+   "end": 26.263
+  },
+  {
+   "text": "The",
+   "start": 26.437,
+   "end": 26.565
+  },
+  {
+   "text": "simple",
+   "start": 26.611,
+   "end": 26.902
+  },
+  {
+   "text": "curve",
+   "start": 26.937,
+   "end": 27.18
+  },
+  {
+   "text": "does",
+   "start": 27.215,
+   "end": 27.378
+  },
+  {
+   "text": "fine,",
+   "start": 27.436,
+   "end": 27.807
+  },
+  {
+   "text": "close",
+   "start": 28.016,
+   "end": 28.295
+  },
+  {
+   "text": "to",
+   "start": 28.318,
+   "end": 28.365
+  },
+  {
+   "text": "most",
+   "start": 28.423,
+   "end": 28.608
+  },
+  {
+   "text": "days.",
+   "start": 28.655,
+   "end": 29.108
+  },
+  {
+   "text": "But",
+   "start": 29.92,
+   "end": 30.071
+  },
+  {
+   "text": "the",
+   "start": 30.106,
+   "end": 30.176
+  },
+  {
+   "text": "wiggly",
+   "start": 30.234,
+   "end": 30.547
+  },
+  {
+   "text": "one",
+   "start": 30.617,
+   "end": 30.779
+  },
+  {
+   "text": "is",
+   "start": 30.814,
+   "end": 30.907
+  },
+  {
+   "text": "way",
+   "start": 31.023,
+   "end": 31.267
+  },
+  {
+   "text": "off.",
+   "start": 31.337,
+   "end": 31.755
+  },
+  {
+   "text": "It",
+   "start": 32.196,
+   "end": 32.312
+  },
+  {
+   "text": "predicts",
+   "start": 32.358,
+   "end": 32.672
+  },
+  {
+   "text": "80",
+   "start": 32.788,
+   "end": 32.997
+  },
+  {
+   "text": "croissants",
+   "start": 33.055,
+   "end": 33.531
+  },
+  {
+   "text": "on",
+   "start": 33.577,
+   "end": 33.647
+  },
+  {
+   "text": "Tuesday,",
+   "start": 33.694,
+   "end": 34.228
+  },
+  {
+   "text": "and",
+   "start": 34.251,
+   "end": 34.321
+  },
+  {
+   "text": "they",
+   "start": 34.355,
+   "end": 34.46
+  },
+  {
+   "text": "sell",
+   "start": 34.506,
+   "end": 34.692
+  },
+  {
+   "text": "40.",
+   "start": 34.785,
+   "end": 36.434
+  },
+  {
+   "text": "Here's",
+   "start": 36.934,
+   "end": 37.213
+  },
+  {
+   "text": "what",
+   "start": 37.236,
+   "end": 37.34
+  },
+  {
+   "text": "happened.",
+   "start": 37.387,
+   "end": 37.874
+  },
+  {
+   "text": "Every",
+   "start": 38.687,
+   "end": 38.954
+  },
+  {
+   "text": "day's",
+   "start": 39.001,
+   "end": 39.186
+  },
+  {
+   "text": "sales",
+   "start": 39.221,
+   "end": 39.546
+  },
+  {
+   "text": "are",
+   "start": 39.581,
+   "end": 39.674
+  },
+  {
+   "text": "part",
+   "start": 39.72,
+   "end": 39.941
+  },
+  {
+   "text": "pattern",
+   "start": 39.987,
+   "end": 40.347
+  },
+  {
+   "text": "and",
+   "start": 40.405,
+   "end": 40.568
+  },
+  {
+   "text": "part",
+   "start": 40.638,
+   "end": 40.858
+  },
+  {
+   "text": "luck.",
+   "start": 40.928,
+   "end": 41.357
+  },
+  {
+   "text": "A",
+   "start": 41.799,
+   "end": 41.88
+  },
+  {
+   "text": "rainy",
+   "start": 41.996,
+   "end": 42.251
+  },
+  {
+   "text": "morning,",
+   "start": 42.321,
+   "end": 42.751
+  },
+  {
+   "text": "a",
+   "start": 42.774,
+   "end": 42.832
+  },
+  {
+   "text": "school",
+   "start": 42.925,
+   "end": 43.203
+  },
+  {
+   "text": "trip,",
+   "start": 43.25,
+   "end": 43.668
+  },
+  {
+   "text": "a",
+   "start": 43.819,
+   "end": 43.9
+  },
+  {
+   "text": "road",
+   "start": 44.016,
+   "end": 44.248
+  },
+  {
+   "text": "closure.",
+   "start": 44.306,
+   "end": 44.864
+  },
+  {
+   "text": "The",
+   "start": 45.676,
+   "end": 45.792
+  },
+  {
+   "text": "wiggly",
+   "start": 45.85,
+   "end": 46.129
+  },
+  {
+   "text": "model",
+   "start": 46.187,
+   "end": 46.419
+  },
+  {
+   "text": "learned",
+   "start": 46.466,
+   "end": 46.698
+  },
+  {
+   "text": "the",
+   "start": 46.721,
+   "end": 46.791
+  },
+  {
+   "text": "luck",
+   "start": 46.837,
+   "end": 47.011
+  },
+  {
+   "text": "too.",
+   "start": 47.07,
+   "end": 47.511
+  },
+  {
+   "text": "It",
+   "start": 47.952,
+   "end": 48.091
+  },
+  {
+   "text": "memorised",
+   "start": 48.149,
+   "end": 48.683
+  },
+  {
+   "text": "last",
+   "start": 48.741,
+   "end": 48.985
+  },
+  {
+   "text": "month",
+   "start": 49.055,
+   "end": 49.276
+  },
+  {
+   "text": "instead",
+   "start": 49.322,
+   "end": 49.578
+  },
+  {
+   "text": "of",
+   "start": 49.613,
+   "end": 49.659
+  },
+  {
+   "text": "learning",
+   "start": 49.717,
+   "end": 49.961
+  },
+  {
+   "text": "the",
+   "start": 49.996,
+   "end": 50.065
+  },
+  {
+   "text": "pattern.",
+   "start": 50.1,
+   "end": 50.681
+  },
+  {
+   "text": "That's",
+   "start": 51.18,
+   "end": 51.447
+  },
+  {
+   "text": "called",
+   "start": 51.482,
+   "end": 51.714
+  },
+  {
+   "text": "overfitting.",
+   "start": 51.772,
+   "end": 52.608
+  },
+  {
+   "text": "Too",
+   "start": 53.305,
+   "end": 53.537
+  },
+  {
+   "text": "simple,",
+   "start": 53.63,
+   "end": 54.152
+  },
+  {
+   "text": "and",
+   "start": 54.187,
+   "end": 54.291
+  },
+  {
+   "text": "you",
+   "start": 54.338,
+   "end": 54.419
+  },
+  {
+   "text": "miss",
+   "start": 54.489,
+   "end": 54.686
+  },
+  {
+   "text": "the",
+   "start": 54.733,
+   "end": 54.802
+  },
+  {
+   "text": "pattern.",
+   "start": 54.849,
+   "end": 55.36
+  },
+  {
+   "text": "That's",
+   "start": 55.743,
+   "end": 56.033
+  },
+  {
+   "text": "underfitting.",
+   "start": 56.358,
+   "end": 57.113
+  },
+  {
+   "text": "Too",
+   "start": 57.554,
+   "end": 57.763
+  },
+  {
+   "text": "flexible,",
+   "start": 57.844,
+   "end": 58.483
+  },
+  {
+   "text": "and",
+   "start": 58.599,
+   "end": 58.75
+  },
+  {
+   "text": "you",
+   "start": 58.808,
+   "end": 58.889
+  },
+  {
+   "text": "learn",
+   "start": 58.935,
+   "end": 59.086
+  },
+  {
+   "text": "the",
+   "start": 59.121,
+   "end": 59.191
+  },
+  {
+   "text": "noise.",
+   "start": 59.249,
+   "end": 59.702
+  },
+  {
+   "text": "The",
+   "start": 60.085,
+   "end": 60.224
+  },
+  {
+   "text": "sweet",
+   "start": 60.282,
+   "end": 60.538
+  },
+  {
+   "text": "spot",
+   "start": 60.572,
+   "end": 60.839
+  },
+  {
+   "text": "is",
+   "start": 60.909,
+   "end": 60.99
+  },
+  {
+   "text": "in",
+   "start": 61.072,
+   "end": 61.211
+  },
+  {
+   "text": "between.",
+   "start": 61.281,
+   "end": 63.115
+  },
+  {
+   "text": "So",
+   "start": 63.615,
+   "end": 63.766
+  },
+  {
+   "text": "how",
+   "start": 63.812,
+   "end": 63.882
+  },
+  {
+   "text": "do",
+   "start": 63.905,
+   "end": 63.952
+  },
+  {
+   "text": "you",
+   "start": 63.975,
+   "end": 64.045
+  },
+  {
+   "text": "catch",
+   "start": 64.079,
+   "end": 64.312
+  },
+  {
+   "text": "it?",
+   "start": 64.358,
+   "end": 64.602
+  },
+  {
+   "text": "Hide",
+   "start": 65.043,
+   "end": 65.345
+  },
+  {
+   "text": "some",
+   "start": 65.38,
+   "end": 65.554
+  },
+  {
+   "text": "days",
+   "start": 65.589,
+   "end": 65.798
+  },
+  {
+   "text": "from",
+   "start": 65.833,
+   "end": 65.96
+  },
+  {
+   "text": "the",
+   "start": 65.995,
+   "end": 66.065
+  },
+  {
+   "text": "model",
+   "start": 66.111,
+   "end": 66.367
+  },
+  {
+   "text": "while",
+   "start": 66.413,
+   "end": 66.576
+  },
+  {
+   "text": "it",
+   "start": 66.61,
+   "end": 66.68
+  },
+  {
+   "text": "learns.",
+   "start": 66.726,
+   "end": 67.261
+  },
+  {
+   "text": "Then",
+   "start": 67.702,
+   "end": 67.887
+  },
+  {
+   "text": "test",
+   "start": 67.946,
+   "end": 68.189
+  },
+  {
+   "text": "it",
+   "start": 68.236,
+   "end": 68.305
+  },
+  {
+   "text": "on",
+   "start": 68.352,
+   "end": 68.422
+  },
+  {
+   "text": "those.",
+   "start": 68.468,
+   "end": 68.944
+  },
+  {
+   "text": "If",
+   "start": 69.641,
+   "end": 69.78
+  },
+  {
+   "text": "it's",
+   "start": 69.826,
+   "end": 69.954
+  },
+  {
+   "text": "brilliant",
+   "start": 70,
+   "end": 70.349
+  },
+  {
+   "text": "on",
+   "start": 70.384,
+   "end": 70.43
+  },
+  {
+   "text": "the",
+   "start": 70.465,
+   "end": 70.535
+  },
+  {
+   "text": "days",
+   "start": 70.569,
+   "end": 70.755
+  },
+  {
+   "text": "it",
+   "start": 70.802,
+   "end": 70.871
+  },
+  {
+   "text": "saw,",
+   "start": 70.929,
+   "end": 71.231
+  },
+  {
+   "text": "but",
+   "start": 71.266,
+   "end": 71.394
+  },
+  {
+   "text": "poor",
+   "start": 71.452,
+   "end": 71.672
+  },
+  {
+   "text": "on",
+   "start": 71.707,
+   "end": 71.754
+  },
+  {
+   "text": "the",
+   "start": 71.788,
+   "end": 71.858
+  },
+  {
+   "text": "ones",
+   "start": 71.905,
+   "end": 72.067
+  },
+  {
+   "text": "it",
+   "start": 72.102,
+   "end": 72.172
+  },
+  {
+   "text": "didn't,",
+   "start": 72.23,
+   "end": 72.706
+  },
+  {
+   "text": "it's",
+   "start": 72.857,
+   "end": 73.042
+  },
+  {
+   "text": "overfitting.",
+   "start": 73.1,
+   "end": 74.064
+  }
+ ]
+}

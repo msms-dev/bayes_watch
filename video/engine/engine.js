@@ -220,7 +220,47 @@
     if (label) { ctx.fillStyle = color; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(label, 0, 2); }
     ctx.restore();
   }
-  window.E = { card, tile, W, H, C, F, Z, clamp, lerp, ease, easeOut, back, quad, prog, window: window_, at, beat, norm, background, chip, text, dot, arrow, panel, camera, equation, captions, endCard, roundRect, monty };
+
+  // ---------- shared helpers for scenes ----------
+  const pop = (t, t0, d = 0.6) => back(prog(t, t0, d, clamp));
+  const fadeOut = (t, t0, d = 0.5) => 1 - prog(t, t0, d);
+  /** Draws a polyline on, 0→1. */
+  function strokeOn(ctx, pts, k, color, width = 4, alpha = 1, dash = null) {
+    if (k <= 0 || alpha <= 0) return;
+    const segs = pts.slice(1).map((p, i) => Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1]));
+    let left = segs.reduce((a, b) => a + b, 0) * Math.min(k, 1);
+    ctx.save(); ctx.globalAlpha *= alpha; ctx.strokeStyle = color; ctx.lineWidth = width; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    if (dash) ctx.setLineDash(dash);
+    ctx.beginPath(); ctx.moveTo(...pts[0]);
+    for (let i = 0; i < segs.length && left > 0; i++) { const f = Math.min(1, left / segs[i]); ctx.lineTo(lerp(pts[i][0], pts[i + 1][0], f), lerp(pts[i][1], pts[i + 1][1], f)); left -= segs[i]; }
+    ctx.stroke(); ctx.restore();
+  }
+  const circlePts = (x, y, r, n = 48) => Array.from({ length: n + 1 }, (_, i) => [x + r * Math.cos(-Math.PI / 2 + (i / n) * 6.283), y + r * Math.sin(-Math.PI / 2 + (i / n) * 6.283)]);
+  const tick = (ctx, x, y, k, s = 1, a = 1, color = C.greenDeep) => strokeOn(ctx, [[x - 22 * s, y], [x - 6 * s, y + 18 * s], [x + 26 * s, y - 20 * s]], k, color, 8 * s, a);
+  const cross = (ctx, x, y, k, s = 1, a = 1) => { strokeOn(ctx, [[x - 20 * s, y - 20 * s], [x + 20 * s, y + 20 * s]], Math.min(1, k * 2), C.salmonDeep, 8 * s, a); strokeOn(ctx, [[x + 20 * s, y - 20 * s], [x - 20 * s, y + 20 * s]], Math.max(0, k * 2 - 1), C.salmonDeep, 8 * s, a); };
+  /** A white card with a thick outline and centred, optionally typed, text. */
+  function bigCard(ctx, label, x, y, { alpha = 1, scale = 1, size = 40, typed = 1, sub = '', outline = C.teal } = {}) {
+    if (alpha <= 0 || scale <= 0.01) return;
+    ctx.save(); ctx.globalAlpha *= alpha; ctx.translate(x, y); ctx.scale(scale, scale);
+    ctx.font = F.semi(size); const tw = ctx.measureText(label).width, w = tw + 80, h = sub ? size + 92 : size + 60;
+    ctx.shadowColor = 'rgba(60,50,30,0.12)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 6;
+    roundRect(ctx, -w / 2, -h / 2, w, h, 26); ctx.fillStyle = C.surface; ctx.fill();
+    ctx.shadowColor = 'transparent'; ctx.lineWidth = 7; ctx.strokeStyle = outline; ctx.stroke();
+    ctx.fillStyle = C.ink; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+    ctx.fillText(label.slice(0, Math.round(label.length * clamp(typed))), -tw / 2, sub ? -16 : 2);
+    if (sub) { ctx.font = F.mono(24); ctx.fillStyle = C.tealDeep; ctx.textAlign = 'center'; ctx.fillText(sub, 0, h / 2 - 32); }
+    ctx.restore();
+  }
+  /** A business card header: white card with a title, plus Monty popping in beside it. */
+  function montyAt(ctx, t, x, y, size, t0, { hops = [], alpha = 1 } = {}) {
+    const k = pop(t, t0, 0.7);
+    if (k <= 0.01 || alpha <= 0) return;
+    const hop = hops.reduce((m, h) => Math.max(m, Math.sin(Math.PI * clamp((t - h) / 0.45))), 0);
+    const spin = 1.4 + 5 * hops.reduce((m, h) => Math.max(m, window_(t, h - 0.1, h + 1.2, 0.3)), 0);
+    const blinkPh = (t % 3.3), blink = blinkPh < 0.12 ? 0.15 : 1;
+    monty(ctx, x, y - hop * size * 0.25, size * k, t * spin, { alpha, blink });
+  }
+  window.E = { card, tile, W, H, C, F, Z, clamp, lerp, ease, easeOut, back, quad, prog, window: window_, at, beat, norm, background, chip, text, dot, arrow, panel, camera, equation, captions, endCard, roundRect, monty, pop, fadeOut, strokeOn, circlePts, tick, cross, bigCard, montyAt };
   window.loadTiming = (data) => { WORDS = data.words; DURATION = data.duration; BEATS = data.beats; E.duration = DURATION; E.words = WORDS; };
 
   window.renderFrame = (t) => {

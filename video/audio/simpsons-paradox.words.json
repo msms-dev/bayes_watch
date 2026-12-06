@@ -1,0 +1,938 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 71.314286,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Overall",
+   "start": 11.646
+  },
+  {
+   "title": "3 · Split by size",
+   "start": 21.341
+  },
+  {
+   "title": "4 · The mix",
+   "start": 35.308
+  },
+  {
+   "title": "5 · Name it",
+   "start": 50.251
+  },
+  {
+   "title": "6 · Everywhere",
+   "start": 60.503
+  }
+ ],
+ "words": [
+  {
+   "text": "Can",
+   "start": 0,
+   "end": 0.197
+  },
+  {
+   "text": "someone",
+   "start": 0.255,
+   "end": 0.499
+  },
+  {
+   "text": "be",
+   "start": 0.534,
+   "end": 0.615
+  },
+  {
+   "text": "better",
+   "start": 0.673,
+   "end": 0.906
+  },
+  {
+   "text": "at",
+   "start": 0.94,
+   "end": 1.01
+  },
+  {
+   "text": "every",
+   "start": 1.08,
+   "end": 1.358
+  },
+  {
+   "text": "part",
+   "start": 1.416,
+   "end": 1.591
+  },
+  {
+   "text": "of",
+   "start": 1.625,
+   "end": 1.672
+  },
+  {
+   "text": "a",
+   "start": 1.718,
+   "end": 1.741
+  },
+  {
+   "text": "job,",
+   "start": 1.8,
+   "end": 2.276
+  },
+  {
+   "text": "but",
+   "start": 2.334,
+   "end": 2.508
+  },
+  {
+   "text": "worse",
+   "start": 2.554,
+   "end": 2.786
+  },
+  {
+   "text": "overall?",
+   "start": 2.833,
+   "end": 3.413
+  },
+  {
+   "text": "Monty's",
+   "start": 4.365,
+   "end": 4.714
+  },
+  {
+   "text": "helping",
+   "start": 4.76,
+   "end": 5.027
+  },
+  {
+   "text": "a",
+   "start": 5.074,
+   "end": 5.097
+  },
+  {
+   "text": "dog",
+   "start": 5.155,
+   "end": 5.41
+  },
+  {
+   "text": "grooming",
+   "start": 5.457,
+   "end": 5.77
+  },
+  {
+   "text": "salon",
+   "start": 5.84,
+   "end": 6.165
+  },
+  {
+   "text": "compare",
+   "start": 6.235,
+   "end": 6.56
+  },
+  {
+   "text": "its",
+   "start": 6.583,
+   "end": 6.699
+  },
+  {
+   "text": "two",
+   "start": 6.745,
+   "end": 6.885
+  },
+  {
+   "text": "groomers,",
+   "start": 6.943,
+   "end": 7.546
+  },
+  {
+   "text": "using",
+   "start": 7.93,
+   "end": 8.185
+  },
+  {
+   "text": "how",
+   "start": 8.243,
+   "end": 8.359
+  },
+  {
+   "text": "often",
+   "start": 8.429,
+   "end": 8.696
+  },
+  {
+   "text": "customers",
+   "start": 8.766,
+   "end": 9.195
+  },
+  {
+   "text": "leave",
+   "start": 9.242,
+   "end": 9.416
+  },
+  {
+   "text": "five",
+   "start": 9.451,
+   "end": 9.694
+  },
+  {
+   "text": "stars.",
+   "start": 9.729,
+   "end": 11.146
+  },
+  {
+   "text": "Overall,",
+   "start": 11.646,
+   "end": 12.134
+  },
+  {
+   "text": "the",
+   "start": 12.157,
+   "end": 12.226
+  },
+  {
+   "text": "first",
+   "start": 12.273,
+   "end": 12.482
+  },
+  {
+   "text": "groomer",
+   "start": 12.528,
+   "end": 12.795
+  },
+  {
+   "text": "gets",
+   "start": 12.842,
+   "end": 12.993
+  },
+  {
+   "text": "five",
+   "start": 13.062,
+   "end": 13.306
+  },
+  {
+   "text": "stars",
+   "start": 13.329,
+   "end": 13.608
+  },
+  {
+   "text": "on",
+   "start": 13.655,
+   "end": 13.724
+  },
+  {
+   "text": "86",
+   "start": 13.817,
+   "end": 14.351
+  },
+  {
+   "text": "out",
+   "start": 14.409,
+   "end": 14.514
+  },
+  {
+   "text": "of",
+   "start": 14.537,
+   "end": 14.595
+  },
+  {
+   "text": "100",
+   "start": 14.665,
+   "end": 15.071
+  },
+  {
+   "text": "dogs.",
+   "start": 15.117,
+   "end": 15.675
+  },
+  {
+   "text": "The",
+   "start": 16.058,
+   "end": 16.186
+  },
+  {
+   "text": "second",
+   "start": 16.232,
+   "end": 16.487
+  },
+  {
+   "text": "gets",
+   "start": 16.534,
+   "end": 16.685
+  },
+  {
+   "text": "only",
+   "start": 16.731,
+   "end": 16.963
+  },
+  {
+   "text": "64.",
+   "start": 17.045,
+   "end": 17.846
+  },
+  {
+   "text": "Easy",
+   "start": 18.658,
+   "end": 18.937
+  },
+  {
+   "text": "decision.",
+   "start": 18.995,
+   "end": 19.541
+  },
+  {
+   "text": "Or",
+   "start": 19.715,
+   "end": 19.877
+  },
+  {
+   "text": "is",
+   "start": 19.947,
+   "end": 20.063
+  },
+  {
+   "text": "it?",
+   "start": 20.121,
+   "end": 20.841
+  },
+  {
+   "text": "Now",
+   "start": 21.341,
+   "end": 21.562
+  },
+  {
+   "text": "split",
+   "start": 21.643,
+   "end": 21.887
+  },
+  {
+   "text": "the",
+   "start": 21.921,
+   "end": 21.991
+  },
+  {
+   "text": "dogs",
+   "start": 22.014,
+   "end": 22.293
+  },
+  {
+   "text": "by",
+   "start": 22.339,
+   "end": 22.444
+  },
+  {
+   "text": "size.",
+   "start": 22.514,
+   "end": 23.071
+  },
+  {
+   "text": "Small",
+   "start": 23.582,
+   "end": 23.918
+  },
+  {
+   "text": "dogs,",
+   "start": 23.976,
+   "end": 24.29
+  },
+  {
+   "text": "the",
+   "start": 24.313,
+   "end": 24.394
+  },
+  {
+   "text": "second",
+   "start": 24.464,
+   "end": 24.743
+  },
+  {
+   "text": "groomer",
+   "start": 24.789,
+   "end": 25.056
+  },
+  {
+   "text": "wins,",
+   "start": 25.114,
+   "end": 25.486
+  },
+  {
+   "text": "100%",
+   "start": 25.555,
+   "end": 26.055
+  },
+  {
+   "text": "to",
+   "start": 26.182,
+   "end": 26.298
+  },
+  {
+   "text": "90%.",
+   "start": 26.415,
+   "end": 27.25
+  },
+  {
+   "text": "Big",
+   "start": 27.947,
+   "end": 28.168
+  },
+  {
+   "text": "dogs,",
+   "start": 28.226,
+   "end": 28.586
+  },
+  {
+   "text": "the",
+   "start": 28.609,
+   "end": 28.679
+  },
+  {
+   "text": "second",
+   "start": 28.737,
+   "end": 28.992
+  },
+  {
+   "text": "groomer",
+   "start": 29.038,
+   "end": 29.294
+  },
+  {
+   "text": "wins",
+   "start": 29.34,
+   "end": 29.538
+  },
+  {
+   "text": "again,",
+   "start": 29.572,
+   "end": 30.014
+  },
+  {
+   "text": "60%",
+   "start": 30.257,
+   "end": 30.85
+  },
+  {
+   "text": "to",
+   "start": 30.966,
+   "end": 31.012
+  },
+  {
+   "text": "50%.",
+   "start": 31.082,
+   "end": 31.964
+  },
+  {
+   "text": "Better",
+   "start": 32.568,
+   "end": 32.835
+  },
+  {
+   "text": "at",
+   "start": 32.881,
+   "end": 32.939
+  },
+  {
+   "text": "both,",
+   "start": 32.997,
+   "end": 33.334
+  },
+  {
+   "text": "but",
+   "start": 33.357,
+   "end": 33.485
+  },
+  {
+   "text": "worse",
+   "start": 33.543,
+   "end": 33.822
+  },
+  {
+   "text": "overall?",
+   "start": 33.868,
+   "end": 34.809
+  },
+  {
+   "text": "Here's",
+   "start": 35.308,
+   "end": 35.61
+  },
+  {
+   "text": "the",
+   "start": 35.645,
+   "end": 35.714
+  },
+  {
+   "text": "trick.",
+   "start": 35.749,
+   "end": 36.167
+  },
+  {
+   "text": "Big",
+   "start": 36.864,
+   "end": 37.084
+  },
+  {
+   "text": "dogs",
+   "start": 37.142,
+   "end": 37.456
+  },
+  {
+   "text": "are",
+   "start": 37.479,
+   "end": 37.584
+  },
+  {
+   "text": "much",
+   "start": 37.618,
+   "end": 37.804
+  },
+  {
+   "text": "harder.",
+   "start": 37.851,
+   "end": 38.327
+  },
+  {
+   "text": "And",
+   "start": 38.71,
+   "end": 38.849
+  },
+  {
+   "text": "the",
+   "start": 38.895,
+   "end": 38.965
+  },
+  {
+   "text": "second",
+   "start": 39.012,
+   "end": 39.267
+  },
+  {
+   "text": "groomer",
+   "start": 39.313,
+   "end": 39.592
+  },
+  {
+   "text": "does",
+   "start": 39.639,
+   "end": 39.789
+  },
+  {
+   "text": "almost",
+   "start": 39.824,
+   "end": 40.173
+  },
+  {
+   "text": "all",
+   "start": 40.231,
+   "end": 40.44
+  },
+  {
+   "text": "of",
+   "start": 40.498,
+   "end": 40.544
+  },
+  {
+   "text": "them,",
+   "start": 40.591,
+   "end": 40.904
+  },
+  {
+   "text": "90",
+   "start": 41.183,
+   "end": 41.473
+  },
+  {
+   "text": "out",
+   "start": 41.543,
+   "end": 41.659
+  },
+  {
+   "text": "of",
+   "start": 41.682,
+   "end": 41.728
+  },
+  {
+   "text": "100.",
+   "start": 41.786,
+   "end": 42.413
+  },
+  {
+   "text": "The",
+   "start": 43.017,
+   "end": 43.133
+  },
+  {
+   "text": "first",
+   "start": 43.191,
+   "end": 43.412
+  },
+  {
+   "text": "groomer",
+   "start": 43.458,
+   "end": 43.725
+  },
+  {
+   "text": "mostly",
+   "start": 43.795,
+   "end": 44.12
+  },
+  {
+   "text": "gets",
+   "start": 44.166,
+   "end": 44.341
+  },
+  {
+   "text": "the",
+   "start": 44.387,
+   "end": 44.457
+  },
+  {
+   "text": "easy",
+   "start": 44.55,
+   "end": 44.875
+  },
+  {
+   "text": "small",
+   "start": 44.956,
+   "end": 45.293
+  },
+  {
+   "text": "dogs.",
+   "start": 45.351,
+   "end": 45.931
+  },
+  {
+   "text": "The",
+   "start": 46.372,
+   "end": 46.5
+  },
+  {
+   "text": "mix,",
+   "start": 46.581,
+   "end": 46.988
+  },
+  {
+   "text": "not",
+   "start": 47.022,
+   "end": 47.162
+  },
+  {
+   "text": "the",
+   "start": 47.197,
+   "end": 47.266
+  },
+  {
+   "text": "skill,",
+   "start": 47.313,
+   "end": 47.731
+  },
+  {
+   "text": "made",
+   "start": 47.765,
+   "end": 47.928
+  },
+  {
+   "text": "the",
+   "start": 47.951,
+   "end": 48.021
+  },
+  {
+   "text": "overall",
+   "start": 48.102,
+   "end": 48.474
+  },
+  {
+   "text": "numbers.",
+   "start": 48.532,
+   "end": 49.751
+  },
+  {
+   "text": "This",
+   "start": 50.251,
+   "end": 50.46
+  },
+  {
+   "text": "is",
+   "start": 50.518,
+   "end": 50.599
+  },
+  {
+   "text": "Simpson's",
+   "start": 50.646,
+   "end": 51.064
+  },
+  {
+   "text": "paradox.",
+   "start": 51.11,
+   "end": 51.888
+  },
+  {
+   "text": "A",
+   "start": 52.213,
+   "end": 52.294
+  },
+  {
+   "text": "pattern",
+   "start": 52.387,
+   "end": 52.712
+  },
+  {
+   "text": "in",
+   "start": 52.747,
+   "end": 52.805
+  },
+  {
+   "text": "every",
+   "start": 52.898,
+   "end": 53.2
+  },
+  {
+   "text": "group",
+   "start": 53.246,
+   "end": 53.479
+  },
+  {
+   "text": "can",
+   "start": 53.537,
+   "end": 53.653
+  },
+  {
+   "text": "flip",
+   "start": 53.734,
+   "end": 54.001
+  },
+  {
+   "text": "when",
+   "start": 54.036,
+   "end": 54.14
+  },
+  {
+   "text": "you",
+   "start": 54.164,
+   "end": 54.233
+  },
+  {
+   "text": "combine",
+   "start": 54.291,
+   "end": 54.674
+  },
+  {
+   "text": "the",
+   "start": 54.709,
+   "end": 54.779
+  },
+  {
+   "text": "groups.",
+   "start": 54.814,
+   "end": 55.359
+  },
+  {
+   "text": "It",
+   "start": 55.743,
+   "end": 55.87
+  },
+  {
+   "text": "happens",
+   "start": 55.917,
+   "end": 56.195
+  },
+  {
+   "text": "when",
+   "start": 56.219,
+   "end": 56.323
+  },
+  {
+   "text": "the",
+   "start": 56.346,
+   "end": 56.416
+  },
+  {
+   "text": "groups",
+   "start": 56.439,
+   "end": 56.695
+  },
+  {
+   "text": "are",
+   "start": 56.729,
+   "end": 56.834
+  },
+  {
+   "text": "different",
+   "start": 56.857,
+   "end": 57.136
+  },
+  {
+   "text": "sizes,",
+   "start": 57.182,
+   "end": 57.635
+  },
+  {
+   "text": "and",
+   "start": 57.658,
+   "end": 57.739
+  },
+  {
+   "text": "one",
+   "start": 57.832,
+   "end": 57.96
+  },
+  {
+   "text": "of",
+   "start": 57.983,
+   "end": 58.03
+  },
+  {
+   "text": "them",
+   "start": 58.065,
+   "end": 58.181
+  },
+  {
+   "text": "is",
+   "start": 58.227,
+   "end": 58.308
+  },
+  {
+   "text": "much",
+   "start": 58.424,
+   "end": 58.657
+  },
+  {
+   "text": "harder.",
+   "start": 58.703,
+   "end": 60.003
+  },
+  {
+   "text": "You'll",
+   "start": 60.503,
+   "end": 60.77
+  },
+  {
+   "text": "see",
+   "start": 60.816,
+   "end": 60.921
+  },
+  {
+   "text": "it",
+   "start": 60.944,
+   "end": 61.002
+  },
+  {
+   "text": "in",
+   "start": 61.037,
+   "end": 61.095
+  },
+  {
+   "text": "hospitals",
+   "start": 61.165,
+   "end": 61.618
+  },
+  {
+   "text": "comparing",
+   "start": 61.664,
+   "end": 62.047
+  },
+  {
+   "text": "surgeons,",
+   "start": 62.117,
+   "end": 62.744
+  },
+  {
+   "text": "in",
+   "start": 62.918,
+   "end": 63.034
+  },
+  {
+   "text": "marketing",
+   "start": 63.115,
+   "end": 63.522
+  },
+  {
+   "text": "comparing",
+   "start": 63.568,
+   "end": 63.928
+  },
+  {
+   "text": "campaigns,",
+   "start": 63.986,
+   "end": 64.717
+  },
+  {
+   "text": "and",
+   "start": 64.996,
+   "end": 65.17
+  },
+  {
+   "text": "in",
+   "start": 65.228,
+   "end": 65.286
+  },
+  {
+   "text": "schools",
+   "start": 65.356,
+   "end": 65.716
+  },
+  {
+   "text": "comparing",
+   "start": 65.774,
+   "end": 66.157
+  },
+  {
+   "text": "results.",
+   "start": 66.215,
+   "end": 66.784
+  },
+  {
+   "text": "So",
+   "start": 67.481,
+   "end": 67.608
+  },
+  {
+   "text": "before",
+   "start": 67.666,
+   "end": 67.945
+  },
+  {
+   "text": "trusting",
+   "start": 67.991,
+   "end": 68.328
+  },
+  {
+   "text": "an",
+   "start": 68.363,
+   "end": 68.421
+  },
+  {
+   "text": "overall",
+   "start": 68.491,
+   "end": 68.885
+  },
+  {
+   "text": "number,",
+   "start": 68.943,
+   "end": 69.419
+  },
+  {
+   "text": "ask",
+   "start": 69.628,
+   "end": 69.919
+  },
+  {
+   "text": "what's",
+   "start": 69.965,
+   "end": 70.162
+  },
+  {
+   "text": "hiding",
+   "start": 70.197,
+   "end": 70.464
+  },
+  {
+   "text": "inside",
+   "start": 70.511,
+   "end": 70.882
+  },
+  {
+   "text": "it.",
+   "start": 70.917,
+   "end": 71.277
+  }
+ ]
+}

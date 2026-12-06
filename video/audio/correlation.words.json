@@ -1,0 +1,908 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 71.601633,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The pattern",
+   "start": 12.389
+  },
+  {
+   "title": "3 · One number",
+   "start": 24.359
+  },
+  {
+   "title": "4 · The plan",
+   "start": 38.095
+  },
+  {
+   "title": "5 · The hidden cause",
+   "start": 46.443
+  },
+  {
+   "title": "6 · Name it",
+   "start": 59.017
+  }
+ ],
+ "words": [
+  {
+   "text": "If",
+   "start": 0,
+   "end": 0.151
+  },
+  {
+   "text": "two",
+   "start": 0.209,
+   "end": 0.372
+  },
+  {
+   "text": "things",
+   "start": 0.43,
+   "end": 0.65
+  },
+  {
+   "text": "rise",
+   "start": 0.72,
+   "end": 0.964
+  },
+  {
+   "text": "together,",
+   "start": 0.998,
+   "end": 1.451
+  },
+  {
+   "text": "does",
+   "start": 1.486,
+   "end": 1.637
+  },
+  {
+   "text": "one",
+   "start": 1.707,
+   "end": 1.916
+  },
+  {
+   "text": "cause",
+   "start": 1.974,
+   "end": 2.229
+  },
+  {
+   "text": "the",
+   "start": 2.264,
+   "end": 2.334
+  },
+  {
+   "text": "other?",
+   "start": 2.392,
+   "end": 2.786
+  },
+  {
+   "text": "Monty's",
+   "start": 3.599,
+   "end": 3.994
+  },
+  {
+   "text": "helping",
+   "start": 4.04,
+   "end": 4.296
+  },
+  {
+   "text": "a",
+   "start": 4.342,
+   "end": 4.365
+  },
+  {
+   "text": "bike",
+   "start": 4.423,
+   "end": 4.644
+  },
+  {
+   "text": "rental",
+   "start": 4.679,
+   "end": 4.934
+  },
+  {
+   "text": "shop.",
+   "start": 4.981,
+   "end": 5.422
+  },
+  {
+   "text": "They've",
+   "start": 5.933,
+   "end": 6.177
+  },
+  {
+   "text": "noticed",
+   "start": 6.211,
+   "end": 6.455
+  },
+  {
+   "text": "something",
+   "start": 6.478,
+   "end": 6.769
+  },
+  {
+   "text": "odd.",
+   "start": 6.838,
+   "end": 7.291
+  },
+  {
+   "text": "On",
+   "start": 7.988,
+   "end": 8.162
+  },
+  {
+   "text": "days",
+   "start": 8.231,
+   "end": 8.464
+  },
+  {
+   "text": "they",
+   "start": 8.499,
+   "end": 8.603
+  },
+  {
+   "text": "sell",
+   "start": 8.649,
+   "end": 8.812
+  },
+  {
+   "text": "more",
+   "start": 8.882,
+   "end": 9.056
+  },
+  {
+   "text": "sunglasses,",
+   "start": 9.091,
+   "end": 9.718
+  },
+  {
+   "text": "they",
+   "start": 9.741,
+   "end": 9.857
+  },
+  {
+   "text": "rent",
+   "start": 9.927,
+   "end": 10.101
+  },
+  {
+   "text": "out",
+   "start": 10.147,
+   "end": 10.275
+  },
+  {
+   "text": "more",
+   "start": 10.321,
+   "end": 10.484
+  },
+  {
+   "text": "bikes.",
+   "start": 10.519,
+   "end": 11.889
+  },
+  {
+   "text": "Monty",
+   "start": 12.389,
+   "end": 12.772
+  },
+  {
+   "text": "plots",
+   "start": 12.83,
+   "end": 13.132
+  },
+  {
+   "text": "a",
+   "start": 13.167,
+   "end": 13.19
+  },
+  {
+   "text": "year",
+   "start": 13.26,
+   "end": 13.422
+  },
+  {
+   "text": "of",
+   "start": 13.48,
+   "end": 13.527
+  },
+  {
+   "text": "days.",
+   "start": 13.596,
+   "end": 14.142
+  },
+  {
+   "text": "Sunglasses",
+   "start": 14.746,
+   "end": 15.396
+  },
+  {
+   "text": "sold",
+   "start": 15.454,
+   "end": 15.733
+  },
+  {
+   "text": "along",
+   "start": 15.768,
+   "end": 15.965
+  },
+  {
+   "text": "the",
+   "start": 16.011,
+   "end": 16.081
+  },
+  {
+   "text": "bottom,",
+   "start": 16.127,
+   "end": 16.65
+  },
+  {
+   "text": "bikes",
+   "start": 17.033,
+   "end": 17.37
+  },
+  {
+   "text": "rented",
+   "start": 17.463,
+   "end": 17.741
+  },
+  {
+   "text": "up",
+   "start": 17.776,
+   "end": 17.857
+  },
+  {
+   "text": "the",
+   "start": 17.904,
+   "end": 17.973
+  },
+  {
+   "text": "side.",
+   "start": 18.02,
+   "end": 18.519
+  },
+  {
+   "text": "The",
+   "start": 19.123,
+   "end": 19.239
+  },
+  {
+   "text": "dots",
+   "start": 19.309,
+   "end": 19.587
+  },
+  {
+   "text": "line",
+   "start": 19.657,
+   "end": 19.877
+  },
+  {
+   "text": "up",
+   "start": 19.912,
+   "end": 20.005
+  },
+  {
+   "text": "in",
+   "start": 20.063,
+   "end": 20.121
+  },
+  {
+   "text": "a",
+   "start": 20.156,
+   "end": 20.179
+  },
+  {
+   "text": "clear",
+   "start": 20.249,
+   "end": 20.539
+  },
+  {
+   "text": "upward",
+   "start": 20.632,
+   "end": 20.992
+  },
+  {
+   "text": "streak.",
+   "start": 21.038,
+   "end": 21.561
+  },
+  {
+   "text": "That's",
+   "start": 22.374,
+   "end": 22.652
+  },
+  {
+   "text": "correlation.",
+   "start": 22.699,
+   "end": 23.86
+  },
+  {
+   "text": "You",
+   "start": 24.359,
+   "end": 24.522
+  },
+  {
+   "text": "can",
+   "start": 24.568,
+   "end": 24.672
+  },
+  {
+   "text": "measure",
+   "start": 24.719,
+   "end": 24.974
+  },
+  {
+   "text": "how",
+   "start": 25.009,
+   "end": 25.114
+  },
+  {
+   "text": "tightly",
+   "start": 25.183,
+   "end": 25.543
+  },
+  {
+   "text": "they",
+   "start": 25.59,
+   "end": 25.694
+  },
+  {
+   "text": "line",
+   "start": 25.764,
+   "end": 25.984
+  },
+  {
+   "text": "up",
+   "start": 26.019,
+   "end": 26.112
+  },
+  {
+   "text": "with",
+   "start": 26.159,
+   "end": 26.286
+  },
+  {
+   "text": "one",
+   "start": 26.368,
+   "end": 26.542
+  },
+  {
+   "text": "number,",
+   "start": 26.577,
+   "end": 26.925
+  },
+  {
+   "text": "called",
+   "start": 26.971,
+   "end": 27.227
+  },
+  {
+   "text": "r.",
+   "start": 27.273,
+   "end": 27.668
+  },
+  {
+   "text": "Plus",
+   "start": 28.481,
+   "end": 28.771
+  },
+  {
+   "text": "one",
+   "start": 28.852,
+   "end": 29.073
+  },
+  {
+   "text": "is",
+   "start": 29.107,
+   "end": 29.177
+  },
+  {
+   "text": "a",
+   "start": 29.224,
+   "end": 29.247
+  },
+  {
+   "text": "perfect",
+   "start": 29.328,
+   "end": 29.711
+  },
+  {
+   "text": "upward",
+   "start": 29.769,
+   "end": 30.071
+  },
+  {
+   "text": "line.",
+   "start": 30.118,
+   "end": 30.547
+  },
+  {
+   "text": "Zero",
+   "start": 31.499,
+   "end": 31.929
+  },
+  {
+   "text": "is",
+   "start": 32.01,
+   "end": 32.091
+  },
+  {
+   "text": "no",
+   "start": 32.161,
+   "end": 32.265
+  },
+  {
+   "text": "pattern",
+   "start": 32.335,
+   "end": 32.637
+  },
+  {
+   "text": "at",
+   "start": 32.672,
+   "end": 32.73
+  },
+  {
+   "text": "all.",
+   "start": 32.776,
+   "end": 33.159
+  },
+  {
+   "text": "Here,",
+   "start": 33.856,
+   "end": 34.297
+  },
+  {
+   "text": "r",
+   "start": 34.413,
+   "end": 34.622
+  },
+  {
+   "text": "is",
+   "start": 34.68,
+   "end": 34.738
+  },
+  {
+   "text": "about",
+   "start": 34.785,
+   "end": 35.017
+  },
+  {
+   "text": "0.8.",
+   "start": 35.11,
+   "end": 36.027
+  },
+  {
+   "text": "Strong.",
+   "start": 36.538,
+   "end": 37.594
+  },
+  {
+   "text": "So",
+   "start": 38.095,
+   "end": 38.281
+  },
+  {
+   "text": "the",
+   "start": 38.339,
+   "end": 38.408
+  },
+  {
+   "text": "owner",
+   "start": 38.478,
+   "end": 38.664
+  },
+  {
+   "text": "has",
+   "start": 38.699,
+   "end": 38.803
+  },
+  {
+   "text": "an",
+   "start": 38.838,
+   "end": 38.896
+  },
+  {
+   "text": "idea.",
+   "start": 38.931,
+   "end": 39.465
+  },
+  {
+   "text": "Give",
+   "start": 39.976,
+   "end": 40.173
+  },
+  {
+   "text": "away",
+   "start": 40.208,
+   "end": 40.394
+  },
+  {
+   "text": "free",
+   "start": 40.487,
+   "end": 40.73
+  },
+  {
+   "text": "sunglasses,",
+   "start": 40.777,
+   "end": 41.682
+  },
+  {
+   "text": "and",
+   "start": 41.799,
+   "end": 41.961
+  },
+  {
+   "text": "bike",
+   "start": 42.054,
+   "end": 42.321
+  },
+  {
+   "text": "rentals",
+   "start": 42.356,
+   "end": 42.669
+  },
+  {
+   "text": "will",
+   "start": 42.704,
+   "end": 42.855
+  },
+  {
+   "text": "soar.",
+   "start": 42.925,
+   "end": 43.424
+  },
+  {
+   "text": "There's",
+   "start": 44.121,
+   "end": 44.376
+  },
+  {
+   "text": "just",
+   "start": 44.422,
+   "end": 44.597
+  },
+  {
+   "text": "one",
+   "start": 44.666,
+   "end": 44.945
+  },
+  {
+   "text": "catch.",
+   "start": 45.003,
+   "end": 45.943
+  },
+  {
+   "text": "Colour",
+   "start": 46.443,
+   "end": 46.826
+  },
+  {
+   "text": "each",
+   "start": 46.907,
+   "end": 47.105
+  },
+  {
+   "text": "day",
+   "start": 47.163,
+   "end": 47.314
+  },
+  {
+   "text": "by",
+   "start": 47.372,
+   "end": 47.465
+  },
+  {
+   "text": "the",
+   "start": 47.523,
+   "end": 47.592
+  },
+  {
+   "text": "weather.",
+   "start": 47.639,
+   "end": 48.115
+  },
+  {
+   "text": "The",
+   "start": 48.811,
+   "end": 48.951
+  },
+  {
+   "text": "sunny",
+   "start": 49.009,
+   "end": 49.253
+  },
+  {
+   "text": "days",
+   "start": 49.311,
+   "end": 49.52
+  },
+  {
+   "text": "sit",
+   "start": 49.566,
+   "end": 49.717
+  },
+  {
+   "text": "up",
+   "start": 49.763,
+   "end": 49.845
+  },
+  {
+   "text": "in",
+   "start": 49.891,
+   "end": 49.938
+  },
+  {
+   "text": "the",
+   "start": 49.972,
+   "end": 50.042
+  },
+  {
+   "text": "top",
+   "start": 50.077,
+   "end": 50.286
+  },
+  {
+   "text": "corner.",
+   "start": 50.356,
+   "end": 50.843
+  },
+  {
+   "text": "The",
+   "start": 51.447,
+   "end": 51.586
+  },
+  {
+   "text": "rainy",
+   "start": 51.667,
+   "end": 51.946
+  },
+  {
+   "text": "days",
+   "start": 52.004,
+   "end": 52.236
+  },
+  {
+   "text": "sit",
+   "start": 52.283,
+   "end": 52.457
+  },
+  {
+   "text": "down",
+   "start": 52.515,
+   "end": 52.701
+  },
+  {
+   "text": "at",
+   "start": 52.736,
+   "end": 52.794
+  },
+  {
+   "text": "the",
+   "start": 52.828,
+   "end": 52.898
+  },
+  {
+   "text": "bottom.",
+   "start": 52.945,
+   "end": 53.467
+  },
+  {
+   "text": "Sunshine",
+   "start": 54.164,
+   "end": 54.698
+  },
+  {
+   "text": "drives",
+   "start": 54.733,
+   "end": 55.046
+  },
+  {
+   "text": "both.",
+   "start": 55.116,
+   "end": 55.603
+  },
+  {
+   "text": "Neither",
+   "start": 56.207,
+   "end": 56.509
+  },
+  {
+   "text": "one",
+   "start": 56.579,
+   "end": 56.718
+  },
+  {
+   "text": "causes",
+   "start": 56.764,
+   "end": 57.113
+  },
+  {
+   "text": "the",
+   "start": 57.159,
+   "end": 57.229
+  },
+  {
+   "text": "other.",
+   "start": 57.287,
+   "end": 58.517
+  },
+  {
+   "text": "That's",
+   "start": 59.017,
+   "end": 59.284
+  },
+  {
+   "text": "a",
+   "start": 59.319,
+   "end": 59.342
+  },
+  {
+   "text": "confounder,",
+   "start": 59.4,
+   "end": 60.213
+  },
+  {
+   "text": "a",
+   "start": 60.248,
+   "end": 60.317
+  },
+  {
+   "text": "hidden",
+   "start": 60.41,
+   "end": 60.642
+  },
+  {
+   "text": "cause",
+   "start": 60.7,
+   "end": 61.014
+  },
+  {
+   "text": "behind",
+   "start": 61.06,
+   "end": 61.327
+  },
+  {
+   "text": "both.",
+   "start": 61.385,
+   "end": 61.885
+  },
+  {
+   "text": "Correlation",
+   "start": 62.837,
+   "end": 63.429
+  },
+  {
+   "text": "tells",
+   "start": 63.475,
+   "end": 63.684
+  },
+  {
+   "text": "you",
+   "start": 63.719,
+   "end": 63.8
+  },
+  {
+   "text": "two",
+   "start": 63.87,
+   "end": 64.079
+  },
+  {
+   "text": "things",
+   "start": 64.16,
+   "end": 64.404
+  },
+  {
+   "text": "move",
+   "start": 64.474,
+   "end": 64.659
+  },
+  {
+   "text": "together.",
+   "start": 64.694,
+   "end": 65.228
+  },
+  {
+   "text": "It",
+   "start": 65.553,
+   "end": 65.67
+  },
+  {
+   "text": "doesn't",
+   "start": 65.704,
+   "end": 65.937
+  },
+  {
+   "text": "tell",
+   "start": 65.971,
+   "end": 66.111
+  },
+  {
+   "text": "you",
+   "start": 66.157,
+   "end": 66.227
+  },
+  {
+   "text": "why.",
+   "start": 66.285,
+   "end": 66.761
+  },
+  {
+   "text": "To",
+   "start": 67.365,
+   "end": 67.481
+  },
+  {
+   "text": "find",
+   "start": 67.55,
+   "end": 67.783
+  },
+  {
+   "text": "out,",
+   "start": 67.852,
+   "end": 68.003
+  },
+  {
+   "text": "you",
+   "start": 68.026,
+   "end": 68.108
+  },
+  {
+   "text": "need",
+   "start": 68.154,
+   "end": 68.293
+  },
+  {
+   "text": "an",
+   "start": 68.317,
+   "end": 68.363
+  },
+  {
+   "text": "experiment,",
+   "start": 68.409,
+   "end": 69.234
+  },
+  {
+   "text": "or",
+   "start": 69.303,
+   "end": 69.466
+  },
+  {
+   "text": "a",
+   "start": 69.536,
+   "end": 69.57
+  },
+  {
+   "text": "careful",
+   "start": 69.652,
+   "end": 70.012
+  },
+  {
+   "text": "look",
+   "start": 70.07,
+   "end": 70.244
+  },
+  {
+   "text": "at",
+   "start": 70.29,
+   "end": 70.337
+  },
+  {
+   "text": "what's",
+   "start": 70.383,
+   "end": 70.581
+  },
+  {
+   "text": "driving",
+   "start": 70.615,
+   "end": 70.952
+  },
+  {
+   "text": "both.",
+   "start": 71.033,
+   "end": 71.556
+  }
+ ]
+}

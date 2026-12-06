@@ -16,11 +16,11 @@ caption band. Already used businesses: ice cream van, plant shop, coffee subscri
 
 | # | Batch | Concept id | Business Monty helps | Story seed | Status |
 |---|---|---|---|---|---|
-| 1 | 1 | overfitting | a bakery | Predicting daily croissant demand: a wiggly model memorises last month and flops next week | todo |
-| 2 | 1 | correlation | a bike-rental shop | Sunglasses sales and rentals rise together; sunshine drives both | todo |
-| 3 | 1 | simpsons-paradox | a dog-grooming salon | One groomer wins on small dogs and on big dogs, yet loses overall | todo |
-| 4 | 1 | regression-to-mean | a pizza delivery shop | The worst-rated drivers "improve" after a pep talk, but they would have anyway | todo |
-| 5 | 1 | clt | a doughnut shop | Single orders are lopsided; averages of 30 orders form a bell | todo |
+| 1 | 1 | overfitting | a bakery | Predicting daily croissant demand: a wiggly model memorises last month and flops next week | done |
+| 2 | 1 | correlation | a bike-rental shop | Sunglasses sales and rentals rise together; sunshine drives both | done |
+| 3 | 1 | simpsons-paradox | a dog-grooming salon | One groomer wins on small dogs and on big dogs, yet loses overall | done |
+| 4 | 1 | regression-to-mean | a pizza delivery shop | The worst-rated drivers "improve" after a pep talk, but they would have anyway | done |
+| 5 | 1 | clt | a doughnut shop | Single orders are lopsided; averages of 30 orders form a bell | done |
 | 6 | 2 | linear-regression | a window-cleaning firm | Price a job from the number of windows: the best straight line | todo |
 | 7 | 2 | logistic-regression | a yoga studio | Will a trial member sign up? An S-curve of chance by classes attended | todo |
 | 8 | 2 | knn | a wine subscription | Recommend a wine from the 5 most similar customers | todo |

@@ -1,0 +1,1003 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 72.672653,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The pep talk",
+   "start": 11.831
+  },
+  {
+   "title": "3 · The best drivers",
+   "start": 22.362
+  },
+  {
+   "title": "4 · Skill and luck",
+   "start": 31.314
+  },
+  {
+   "title": "5 · Name it",
+   "start": 48.486
+  },
+  {
+   "title": "6 · A fair test",
+   "start": 60.039
+  }
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "start": 0,
+   "end": 0.279
+  },
+  {
+   "text": "do",
+   "start": 0.337,
+   "end": 0.43
+  },
+  {
+   "text": "the",
+   "start": 0.488,
+   "end": 0.557
+  },
+  {
+   "text": "worst",
+   "start": 0.615,
+   "end": 0.859
+  },
+  {
+   "text": "performers",
+   "start": 0.906,
+   "end": 1.405
+  },
+  {
+   "text": "often",
+   "start": 1.486,
+   "end": 1.858
+  },
+  {
+   "text": "improve,",
+   "start": 1.904,
+   "end": 2.543
+  },
+  {
+   "text": "even",
+   "start": 2.984,
+   "end": 3.228
+  },
+  {
+   "text": "if",
+   "start": 3.251,
+   "end": 3.32
+  },
+  {
+   "text": "you",
+   "start": 3.367,
+   "end": 3.448
+  },
+  {
+   "text": "do",
+   "start": 3.506,
+   "end": 3.587
+  },
+  {
+   "text": "nothing?",
+   "start": 3.669,
+   "end": 4.133
+  },
+  {
+   "text": "Monty's",
+   "start": 5.248,
+   "end": 5.631
+  },
+  {
+   "text": "helping",
+   "start": 5.677,
+   "end": 5.979
+  },
+  {
+   "text": "a",
+   "start": 6.026,
+   "end": 6.06
+  },
+  {
+   "text": "pizza",
+   "start": 6.153,
+   "end": 6.502
+  },
+  {
+   "text": "delivery",
+   "start": 6.548,
+   "end": 6.92
+  },
+  {
+   "text": "shop.",
+   "start": 6.978,
+   "end": 7.407
+  },
+  {
+   "text": "Every",
+   "start": 7.918,
+   "end": 8.197
+  },
+  {
+   "text": "week,",
+   "start": 8.243,
+   "end": 8.452
+  },
+  {
+   "text": "customers",
+   "start": 8.475,
+   "end": 8.928
+  },
+  {
+   "text": "rate",
+   "start": 8.998,
+   "end": 9.195
+  },
+  {
+   "text": "each",
+   "start": 9.253,
+   "end": 9.451
+  },
+  {
+   "text": "driver's",
+   "start": 9.497,
+   "end": 9.892
+  },
+  {
+   "text": "deliveries.",
+   "start": 9.927,
+   "end": 11.331
+  },
+  {
+   "text": "One",
+   "start": 11.831,
+   "end": 12.086
+  },
+  {
+   "text": "week,",
+   "start": 12.121,
+   "end": 12.33
+  },
+  {
+   "text": "the",
+   "start": 12.353,
+   "end": 12.423
+  },
+  {
+   "text": "manager",
+   "start": 12.47,
+   "end": 12.795
+  },
+  {
+   "text": "picks",
+   "start": 12.853,
+   "end": 13.062
+  },
+  {
+   "text": "the",
+   "start": 13.108,
+   "end": 13.178
+  },
+  {
+   "text": "five",
+   "start": 13.247,
+   "end": 13.561
+  },
+  {
+   "text": "lowest",
+   "start": 13.631,
+   "end": 13.956
+  },
+  {
+   "text": "rated",
+   "start": 14.002,
+   "end": 14.234
+  },
+  {
+   "text": "drivers,",
+   "start": 14.269,
+   "end": 14.78
+  },
+  {
+   "text": "and",
+   "start": 14.803,
+   "end": 14.873
+  },
+  {
+   "text": "gives",
+   "start": 14.931,
+   "end": 15.117
+  },
+  {
+   "text": "them",
+   "start": 15.14,
+   "end": 15.256
+  },
+  {
+   "text": "a",
+   "start": 15.291,
+   "end": 15.314
+  },
+  {
+   "text": "stern",
+   "start": 15.372,
+   "end": 15.697
+  },
+  {
+   "text": "pep",
+   "start": 15.767,
+   "end": 15.941
+  },
+  {
+   "text": "talk.",
+   "start": 15.999,
+   "end": 16.463
+  },
+  {
+   "text": "The",
+   "start": 17.067,
+   "end": 17.183
+  },
+  {
+   "text": "next",
+   "start": 17.23,
+   "end": 17.439
+  },
+  {
+   "text": "week,",
+   "start": 17.485,
+   "end": 17.822
+  },
+  {
+   "text": "all",
+   "start": 17.903,
+   "end": 18.124
+  },
+  {
+   "text": "five",
+   "start": 18.193,
+   "end": 18.449
+  },
+  {
+   "text": "improve.",
+   "start": 18.484,
+   "end": 19.041
+  },
+  {
+   "text": "The",
+   "start": 19.366,
+   "end": 19.482
+  },
+  {
+   "text": "pep",
+   "start": 19.54,
+   "end": 19.714
+  },
+  {
+   "text": "talk",
+   "start": 19.772,
+   "end": 19.981
+  },
+  {
+   "text": "worked!",
+   "start": 20.062,
+   "end": 20.504
+  },
+  {
+   "text": "Didn't",
+   "start": 20.713,
+   "end": 20.98
+  },
+  {
+   "text": "it?",
+   "start": 21.014,
+   "end": 21.862
+  },
+  {
+   "text": "But",
+   "start": 22.362,
+   "end": 22.559
+  },
+  {
+   "text": "look",
+   "start": 22.594,
+   "end": 22.734
+  },
+  {
+   "text": "at",
+   "start": 22.768,
+   "end": 22.815
+  },
+  {
+   "text": "the",
+   "start": 22.85,
+   "end": 22.919
+  },
+  {
+   "text": "five",
+   "start": 22.989,
+   "end": 23.244
+  },
+  {
+   "text": "best",
+   "start": 23.279,
+   "end": 23.453
+  },
+  {
+   "text": "drivers",
+   "start": 23.5,
+   "end": 23.871
+  },
+  {
+   "text": "from",
+   "start": 23.906,
+   "end": 24.011
+  },
+  {
+   "text": "that",
+   "start": 24.045,
+   "end": 24.162
+  },
+  {
+   "text": "same",
+   "start": 24.231,
+   "end": 24.475
+  },
+  {
+   "text": "week.",
+   "start": 24.521,
+   "end": 24.916
+  },
+  {
+   "text": "They",
+   "start": 25.427,
+   "end": 25.578
+  },
+  {
+   "text": "got",
+   "start": 25.624,
+   "end": 25.764
+  },
+  {
+   "text": "praise,",
+   "start": 25.822,
+   "end": 26.321
+  },
+  {
+   "text": "not",
+   "start": 26.391,
+   "end": 26.53
+  },
+  {
+   "text": "a",
+   "start": 26.565,
+   "end": 26.588
+  },
+  {
+   "text": "pep",
+   "start": 26.634,
+   "end": 26.797
+  },
+  {
+   "text": "talk.",
+   "start": 26.855,
+   "end": 27.227
+  },
+  {
+   "text": "And",
+   "start": 27.737,
+   "end": 27.865
+  },
+  {
+   "text": "the",
+   "start": 27.9,
+   "end": 27.97
+  },
+  {
+   "text": "next",
+   "start": 28.016,
+   "end": 28.213
+  },
+  {
+   "text": "week,",
+   "start": 28.26,
+   "end": 28.492
+  },
+  {
+   "text": "most",
+   "start": 28.55,
+   "end": 28.759
+  },
+  {
+   "text": "of",
+   "start": 28.794,
+   "end": 28.84
+  },
+  {
+   "text": "them",
+   "start": 28.864,
+   "end": 28.968
+  },
+  {
+   "text": "got",
+   "start": 29.015,
+   "end": 29.154
+  },
+  {
+   "text": "worse.",
+   "start": 29.2,
+   "end": 30.814
+  },
+  {
+   "text": "Here's",
+   "start": 31.314,
+   "end": 31.593
+  },
+  {
+   "text": "what's",
+   "start": 31.616,
+   "end": 31.767
+  },
+  {
+   "text": "going",
+   "start": 31.802,
+   "end": 32.011
+  },
+  {
+   "text": "on.",
+   "start": 32.08,
+   "end": 32.429
+  },
+  {
+   "text": "Each",
+   "start": 32.754,
+   "end": 32.963
+  },
+  {
+   "text": "week's",
+   "start": 33.009,
+   "end": 33.195
+  },
+  {
+   "text": "rating",
+   "start": 33.241,
+   "end": 33.497
+  },
+  {
+   "text": "is",
+   "start": 33.543,
+   "end": 33.613
+  },
+  {
+   "text": "part",
+   "start": 33.694,
+   "end": 33.915
+  },
+  {
+   "text": "skill",
+   "start": 33.973,
+   "end": 34.286
+  },
+  {
+   "text": "and",
+   "start": 34.379,
+   "end": 34.46
+  },
+  {
+   "text": "part",
+   "start": 34.53,
+   "end": 34.774
+  },
+  {
+   "text": "luck.",
+   "start": 34.843,
+   "end": 35.25
+  },
+  {
+   "text": "Cold",
+   "start": 36.202,
+   "end": 36.492
+  },
+  {
+   "text": "pizza,",
+   "start": 36.55,
+   "end": 37.061
+  },
+  {
+   "text": "a",
+   "start": 37.084,
+   "end": 37.142
+  },
+  {
+   "text": "wrong",
+   "start": 37.212,
+   "end": 37.467
+  },
+  {
+   "text": "address,",
+   "start": 37.514,
+   "end": 38.025
+  },
+  {
+   "text": "a",
+   "start": 38.071,
+   "end": 38.141
+  },
+  {
+   "text": "rainy",
+   "start": 38.257,
+   "end": 38.547
+  },
+  {
+   "text": "night.",
+   "start": 38.617,
+   "end": 39.058
+  },
+  {
+   "text": "A",
+   "start": 39.662,
+   "end": 39.743
+  },
+  {
+   "text": "really",
+   "start": 39.859,
+   "end": 40.126
+  },
+  {
+   "text": "bad",
+   "start": 40.184,
+   "end": 40.393
+  },
+  {
+   "text": "week",
+   "start": 40.451,
+   "end": 40.637
+  },
+  {
+   "text": "usually",
+   "start": 40.706,
+   "end": 40.985
+  },
+  {
+   "text": "means",
+   "start": 41.032,
+   "end": 41.217
+  },
+  {
+   "text": "bad",
+   "start": 41.275,
+   "end": 41.461
+  },
+  {
+   "text": "luck",
+   "start": 41.519,
+   "end": 41.693
+  },
+  {
+   "text": "as",
+   "start": 41.74,
+   "end": 41.809
+  },
+  {
+   "text": "well.",
+   "start": 41.867,
+   "end": 42.309
+  },
+  {
+   "text": "And",
+   "start": 42.819,
+   "end": 42.982
+  },
+  {
+   "text": "luck",
+   "start": 43.075,
+   "end": 43.249
+  },
+  {
+   "text": "doesn't",
+   "start": 43.307,
+   "end": 43.563
+  },
+  {
+   "text": "stick",
+   "start": 43.598,
+   "end": 43.795
+  },
+  {
+   "text": "around.",
+   "start": 43.841,
+   "end": 44.364
+  },
+  {
+   "text": "So",
+   "start": 45.316,
+   "end": 45.444
+  },
+  {
+   "text": "the",
+   "start": 45.502,
+   "end": 45.571
+  },
+  {
+   "text": "next",
+   "start": 45.629,
+   "end": 45.827
+  },
+  {
+   "text": "week,",
+   "start": 45.873,
+   "end": 46.059
+  },
+  {
+   "text": "they",
+   "start": 46.082,
+   "end": 46.187
+  },
+  {
+   "text": "drift",
+   "start": 46.245,
+   "end": 46.489
+  },
+  {
+   "text": "back",
+   "start": 46.547,
+   "end": 46.732
+  },
+  {
+   "text": "towards",
+   "start": 46.779,
+   "end": 47.034
+  },
+  {
+   "text": "their",
+   "start": 47.069,
+   "end": 47.22
+  },
+  {
+   "text": "usual",
+   "start": 47.278,
+   "end": 47.557
+  },
+  {
+   "text": "level.",
+   "start": 47.615,
+   "end": 47.986
+  },
+  {
+   "text": "This",
+   "start": 48.486,
+   "end": 48.695
+  },
+  {
+   "text": "is",
+   "start": 48.753,
+   "end": 48.823
+  },
+  {
+   "text": "regression",
+   "start": 48.892,
+   "end": 49.38
+  },
+  {
+   "text": "to",
+   "start": 49.426,
+   "end": 49.473
+  },
+  {
+   "text": "the",
+   "start": 49.531,
+   "end": 49.601
+  },
+  {
+   "text": "mean.",
+   "start": 49.647,
+   "end": 50.1
+  },
+  {
+   "text": "Extreme",
+   "start": 51.214,
+   "end": 51.667
+  },
+  {
+   "text": "results",
+   "start": 51.702,
+   "end": 52.073
+  },
+  {
+   "text": "tend",
+   "start": 52.108,
+   "end": 52.259
+  },
+  {
+   "text": "to",
+   "start": 52.294,
+   "end": 52.341
+  },
+  {
+   "text": "be",
+   "start": 52.387,
+   "end": 52.468
+  },
+  {
+   "text": "followed",
+   "start": 52.526,
+   "end": 52.851
+  },
+  {
+   "text": "by",
+   "start": 52.886,
+   "end": 52.979
+  },
+  {
+   "text": "more",
+   "start": 53.072,
+   "end": 53.246
+  },
+  {
+   "text": "ordinary",
+   "start": 53.304,
+   "end": 53.78
+  },
+  {
+   "text": "ones.",
+   "start": 53.85,
+   "end": 54.326
+  },
+  {
+   "text": "Not",
+   "start": 54.93,
+   "end": 55.104
+  },
+  {
+   "text": "because",
+   "start": 55.15,
+   "end": 55.394
+  },
+  {
+   "text": "anything",
+   "start": 55.44,
+   "end": 55.8
+  },
+  {
+   "text": "changed,",
+   "start": 55.87,
+   "end": 56.508
+  },
+  {
+   "text": "but",
+   "start": 56.683,
+   "end": 56.834
+  },
+  {
+   "text": "because",
+   "start": 56.868,
+   "end": 57.135
+  },
+  {
+   "text": "the",
+   "start": 57.159,
+   "end": 57.228
+  },
+  {
+   "text": "luck",
+   "start": 57.31,
+   "end": 57.519
+  },
+  {
+   "text": "evened",
+   "start": 57.6,
+   "end": 57.925
+  },
+  {
+   "text": "out.",
+   "start": 57.983,
+   "end": 59.539
+  },
+  {
+   "text": "So",
+   "start": 60.039,
+   "end": 60.341
+  },
+  {
+   "text": "to",
+   "start": 60.434,
+   "end": 60.503
+  },
+  {
+   "text": "know",
+   "start": 60.561,
+   "end": 60.701
+  },
+  {
+   "text": "if",
+   "start": 60.747,
+   "end": 60.805
+  },
+  {
+   "text": "the",
+   "start": 60.852,
+   "end": 60.921
+  },
+  {
+   "text": "pep",
+   "start": 60.968,
+   "end": 61.154
+  },
+  {
+   "text": "talk",
+   "start": 61.2,
+   "end": 61.397
+  },
+  {
+   "text": "really",
+   "start": 61.455,
+   "end": 61.676
+  },
+  {
+   "text": "works,",
+   "start": 61.734,
+   "end": 62.28
+  },
+  {
+   "text": "Monty",
+   "start": 62.558,
+   "end": 62.883
+  },
+  {
+   "text": "needs",
+   "start": 62.93,
+   "end": 63.127
+  },
+  {
+   "text": "a",
+   "start": 63.162,
+   "end": 63.185
+  },
+  {
+   "text": "fair",
+   "start": 63.243,
+   "end": 63.429
+  },
+  {
+   "text": "test.",
+   "start": 63.487,
+   "end": 64.021
+  },
+  {
+   "text": "Give",
+   "start": 64.718,
+   "end": 64.904
+  },
+  {
+   "text": "it",
+   "start": 64.938,
+   "end": 65.008
+  },
+  {
+   "text": "to",
+   "start": 65.043,
+   "end": 65.101
+  },
+  {
+   "text": "half",
+   "start": 65.182,
+   "end": 65.356
+  },
+  {
+   "text": "the",
+   "start": 65.403,
+   "end": 65.472
+  },
+  {
+   "text": "struggling",
+   "start": 65.507,
+   "end": 65.89
+  },
+  {
+   "text": "drivers,",
+   "start": 65.937,
+   "end": 66.424
+  },
+  {
+   "text": "and",
+   "start": 66.448,
+   "end": 66.529
+  },
+  {
+   "text": "not",
+   "start": 66.599,
+   "end": 66.773
+  },
+  {
+   "text": "the",
+   "start": 66.819,
+   "end": 66.889
+  },
+  {
+   "text": "other",
+   "start": 66.947,
+   "end": 67.133
+  },
+  {
+   "text": "half.",
+   "start": 67.179,
+   "end": 67.632
+  },
+  {
+   "text": "Then",
+   "start": 68.236,
+   "end": 68.456
+  },
+  {
+   "text": "compare.",
+   "start": 68.526,
+   "end": 69.164
+  },
+  {
+   "text": "That's",
+   "start": 69.548,
+   "end": 69.791
+  },
+  {
+   "text": "the",
+   "start": 69.826,
+   "end": 69.896
+  },
+  {
+   "text": "only",
+   "start": 69.977,
+   "end": 70.302
+  },
+  {
+   "text": "way",
+   "start": 70.36,
+   "end": 70.488
+  },
+  {
+   "text": "to",
+   "start": 70.534,
+   "end": 70.581
+  },
+  {
+   "text": "separate",
+   "start": 70.651,
+   "end": 71.034
+  },
+  {
+   "text": "the",
+   "start": 71.057,
+   "end": 71.127
+  },
+  {
+   "text": "effect",
+   "start": 71.173,
+   "end": 71.486
+  },
+  {
+   "text": "from",
+   "start": 71.51,
+   "end": 71.637
+  },
+  {
+   "text": "the",
+   "start": 71.672,
+   "end": 71.742
+  },
+  {
+   "text": "bounce",
+   "start": 71.777,
+   "end": 72.032
+  },
+  {
+   "text": "back.",
+   "start": 72.067,
+   "end": 72.624
+  }
+ ]
+}
