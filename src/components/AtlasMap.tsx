@@ -43,6 +43,21 @@ const wrap = (t: string, n: number): string[] => {
 const fitLines = (lines: string[], max: number): string[] =>
   lines.length <= max ? lines : [...lines.slice(0, max - 1), lines[max - 1].replace(/.?$/, '…')];
 
+/**
+ * Fit a section title into a box: shrink the font (down to 9 px on screen) until the longest word fits,
+ * wrap between words, cut any word that still won't fit, and keep only the lines the box has room for.
+ * Mono glyphs are about 0.62 em wide; the extra margin covers small differences between platforms.
+ */
+function fitTitle(title: string, availPx: number, heightPx: number): { lines: string[]; fs: number } {
+  const CH = 0.64;
+  const longest = Math.max(...title.split(' ').map((w) => w.length));
+  let fs = 12;
+  if (longest * fs * CH > availPx) fs = Math.max(9, availPx / (longest * CH));
+  const n = Math.max(3, Math.floor(availPx / (fs * CH)));
+  const lines = wrap(title, n).map((l) => trunc(l, n));
+  return { lines: fitLines(lines, Math.max(1, Math.floor(heightPx / (fs * 1.34)))), fs };
+}
+
 const trunc = (t: string, n: number) => (t.length <= n ? t : t.slice(0, Math.max(1, n - 1)) + '…');
 
 /** Smooth S-curve between two points, flowing left to right. */
@@ -175,19 +190,6 @@ export function AtlasMap({
     setZoom(z);
   };
 
-  /** Jump or glide to a zoom level, keeping a given screen point fixed. */
-  const zoomTo = useCallback(
-    (z: number, cx: number, cy: number, animate: boolean) => {
-      const c = cur.current;
-      const nz = Math.min(MAX_ZOOM, Math.max(c.minZ, z));
-      const wx = (cx - c.tx) / c.s;
-      const wy = (cy - c.ty) / c.s;
-      apply(nz, clampT(cx - wx * nz, nz, c.vw, WW), clampT(cy - wy * nz, nz, c.vh, WH), animate ? 380 : 0);
-      setZoom(nz);
-    },
-    [apply],
-  );
-
   /** Fit a section's box to the screen. */
   const focusLayer = useCallback(
     (id: string) => {
@@ -234,17 +236,7 @@ export function AtlasMap({
   const svg = (
     <Svg width={WW} height={WH}>
       {bandLabels.map((b) => (
-        <G key={b.id}>
-          <Rect x={b.x - 12} y={b.y} width={b.w + 24} height={b.h} rx={16} fill={colors.surface} opacity={0.45} />
-          <SvgText x={b.x} y={b.y + 8 + Math.min(px(15), 50)} fill={colors.ink} fontSize={Math.min(px(level === 0 ? 17 : 14), 54)} fontFamily={fonts.monoBold}>
-            {b.title.toUpperCase()}
-          </SvgText>
-          {level > 0 ? (
-            <SvgText x={b.x} y={b.y + 14 + px(15) + px(13)} fill={colors.muted} fontSize={px(11)} fontFamily={fonts.mono}>
-              {b.sub}
-            </SvgText>
-          ) : null}
-        </G>
+        <Rect key={b.id} x={b.x - 12} y={b.y} width={b.w + 24} height={b.h} rx={16} fill={colors.surface} opacity={0.45} />
       ))}
 
       {!selected
@@ -269,6 +261,25 @@ export function AtlasMap({
           })
         : null}
 
+      {bandLabels.map((b) => (
+        <G key={b.id}>
+          {(() => {
+            const fs = Math.min(px(level === 0 ? 17 : 14), 54);
+            const w = Math.max(b.title.length * fs * 0.64, level > 0 ? b.sub.length * px(11) * 0.64 : 0) + px(12);
+            const h = 8 + Math.min(px(15), 50) + (level > 0 ? px(13) + px(8) : px(8));
+            return <Rect x={b.x - px(6)} y={b.y + 4} width={w} height={h} rx={px(6)} fill={colors.bg} opacity={0.92} />;
+          })()}
+          <SvgText x={b.x} y={b.y + 8 + Math.min(px(15), 50)} fill={colors.ink} fontSize={Math.min(px(level === 0 ? 17 : 14), 54)} fontFamily={fonts.monoBold}>
+            {b.title.toUpperCase()}
+          </SvgText>
+          {level > 0 ? (
+            <SvgText x={b.x} y={b.y + 14 + px(15) + px(13)} fill={colors.muted} fontSize={px(11)} fontFamily={fonts.mono}>
+              {b.sub}
+            </SvgText>
+          ) : null}
+        </G>
+      ))}
+
       {boxes.map((b) => {
         const p = progressOf(b.id);
         return (
@@ -276,20 +287,31 @@ export function AtlasMap({
             <Rect x={b.x} y={b.y} width={b.w} height={b.h} rx={10} fill={colors.bg} stroke={colors.border} strokeWidth={px(1)} />
             <Rect x={b.x} y={b.y + b.h - px(3)} width={b.w * p} height={px(3)} fill={colors.good} />
             {level === 1
-              ? fitLines(wrap(`${b.id} · ${b.title}`, Math.max(6, Math.floor(((COL_W - 44) * zoom) / (12 * 0.6)))), Math.max(1, Math.floor((b.h - px(14)) / px(16)))).map((line, i) => (
-                  <SvgText key={i} x={b.x + 30} y={b.y + px(18) + i * px(16)} fill={colors.ink} fontSize={px(12)} fontFamily={fonts.monoBold}>
-                    {line}
-                  </SvgText>
-                ))
+              ? (() => {
+                  const avail = (b.w - 30 - 10) * zoom;
+                  // Use the whole box for the title when it's short; "x% done" only shows if there's room left.
+                  const { lines, fs } = fitTitle(`${b.id} · ${b.title}`, avail, Math.max(b.h * zoom - 14, 16));
+                  const lh = fs * 1.34;
+                  const fitsDone = lines.length * lh + 14 + 22 <= b.h * zoom;
+                  return (
+                    <>
+                      {lines.map((line, i) => (
+                        <SvgText key={i} x={b.x + 30} y={b.y + px(8 + fs) + i * px(lh)} fill={colors.ink} fontSize={px(fs)} fontFamily={fonts.monoBold}>
+                          {line}
+                        </SvgText>
+                      ))}
+                      {fitsDone ? (
+                        <SvgText x={b.x + 30} y={b.y + b.h - px(10)} fill={colors.muted} fontSize={px(11)} fontFamily={fonts.mono}>
+                          {Math.round(p * 100)}% done
+                        </SvgText>
+                      ) : null}
+                    </>
+                  );
+                })()
               : null}
-            {level === 1 && wrap(`${b.id} · ${b.title}`, Math.max(6, Math.floor(((COL_W - 44) * zoom) / (12 * 0.6)))).length * px(16) + px(34) <= b.h ? (
-              <SvgText x={b.x + 30} y={b.y + b.h - px(10)} fill={colors.muted} fontSize={px(11)} fontFamily={fonts.mono}>
-                {Math.round(p * 100)}% done
-              </SvgText>
-            ) : null}
             {level === 2 ? (
               <SvgText x={b.x + 10} y={b.y + 9 + px(11)} fill={colors.ink} fontSize={px(12)} fontFamily={fonts.monoBold}>
-                {trunc(`${b.id} · ${b.title}`, Math.floor(((COL_W - 20) * zoom) / (12 * 0.62)))}
+                {trunc(`${b.id} · ${b.title}`, Math.floor(((b.w - 20) * zoom) / (12 * 0.64)))}
               </SvgText>
             ) : null}
           </G>
@@ -317,7 +339,7 @@ export function AtlasMap({
             <Circle cx={n.x} cy={n.y} r={isSel ? dotR * 1.4 : dotR} fill={st === 'new' ? colors.bg : statusColor[st]} stroke={ring} strokeWidth={px(isSel ? 2.5 : 1.5)} />
             {level === 2 ? (
               <SvgText x={n.x + 12} y={n.y + px(4)} fill={st === 'new' ? colors.inkSoft : colors.ink} fontSize={px(12)} fontFamily={fonts.sans}>
-                {trunc(n.title, Math.floor(((COL_W - 30) * zoom) / 6.6))}
+                {trunc(n.title, Math.floor(((COL_W - 36) * zoom) / 7.0))}
               </SvgText>
             ) : null}
           </G>
@@ -327,6 +349,24 @@ export function AtlasMap({
   );
 
   const sliderValue = view.w ? Math.log(zoom / minZoom) / Math.log(MAX_ZOOM / minZoom) : 0;
+  // While the slider is held, the map scales smoothly and the text is redrawn at most every 90 ms
+  // (redrawing every label on each tiny step is what made it judder). The slider isn't fed its own value back mid-drag.
+  const sliding = useRef<{ last: number; timer: ReturnType<typeof setTimeout> | null }>({ last: 0, timer: null });
+  const [slidingOn, setSlidingOn] = useState(false);
+  const onSlide = (v: number) => {
+    const sl = sliding.current;
+    const c = cur.current;
+    const nz = Math.min(MAX_ZOOM, Math.max(c.minZ, minZoom * (MAX_ZOOM / minZoom) ** v));
+    const wx = (view.w / 2 - c.tx) / c.s;
+    const wy = (view.h / 2 - c.ty) / c.s;
+    apply(nz, clampT(view.w / 2 - wx * nz, nz, c.vw, WW), clampT(view.h / 2 - wy * nz, nz, c.vh, WH));
+    const now = Date.now();
+    if (sl.timer) clearTimeout(sl.timer);
+    if (now - sl.last > 90 || levelOf(nz) !== levelOf(zoom)) {
+      sl.last = now;
+      setZoom(nz);
+    } else sl.timer = setTimeout(() => setZoom(cur.current.s), 90);
+  };
 
   return (
     <View style={{ flex: 1, gap: 8 }}>
@@ -345,8 +385,14 @@ export function AtlasMap({
           accessibilityLabel="Zoom"
           minimumValue={0}
           maximumValue={1}
-          value={sliderValue}
-          onValueChange={(v) => zoomTo(minZoom * (MAX_ZOOM / minZoom) ** v, view.w / 2, view.h / 2, false)}
+          value={slidingOn ? undefined : sliderValue}
+          onSlidingStart={() => setSlidingOn(true)}
+          onValueChange={onSlide}
+          onSlidingComplete={(v) => {
+            setSlidingOn(false);
+            onSlide(v);
+            setZoom(cur.current.s);
+          }}
           minimumTrackTintColor={colors.accent}
           maximumTrackTintColor={colors.border}
           thumbTintColor={colors.accent}
