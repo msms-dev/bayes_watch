@@ -1,0 +1,603 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 42.840816,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Best guess",
+   "start": 5.19
+  },
+  {
+   "title": "3 · The catch",
+   "start": 12.935
+  },
+  {
+   "title": "4 · Try them all",
+   "start": 20.076
+  },
+  {
+   "title": "5 · Wider",
+   "start": 27.263
+  },
+  {
+   "title": "6 · Name it",
+   "start": 35.565
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.163
+  },
+  {
+   "text": "many",
+   "start": 0.197,
+   "end": 0.337
+  },
+  {
+   "text": "new",
+   "start": 0.372,
+   "end": 0.476
+  },
+  {
+   "text": "subscribers",
+   "start": 0.511,
+   "end": 1.045
+  },
+  {
+   "text": "next",
+   "start": 1.103,
+   "end": 1.265
+  },
+  {
+   "text": "month?",
+   "start": 1.324,
+   "end": 1.672
+  },
+  {
+   "text": "Monty's",
+   "start": 2.183,
+   "end": 2.543
+  },
+  {
+   "text": "helping",
+   "start": 2.577,
+   "end": 2.81
+  },
+  {
+   "text": "a",
+   "start": 2.856,
+   "end": 2.879
+  },
+  {
+   "text": "pet",
+   "start": 2.937,
+   "end": 3.111
+  },
+  {
+   "text": "food",
+   "start": 3.158,
+   "end": 3.32
+  },
+  {
+   "text": "brand",
+   "start": 3.355,
+   "end": 3.553
+  },
+  {
+   "text": "forecast.",
+   "start": 3.611,
+   "end": 4.69
+  },
+  {
+   "text": "Next",
+   "start": 5.19,
+   "end": 5.469
+  },
+  {
+   "text": "month,",
+   "start": 5.527,
+   "end": 5.829
+  },
+  {
+   "text": "100",
+   "start": 5.887,
+   "end": 6.363
+  },
+  {
+   "text": "people",
+   "start": 6.421,
+   "end": 6.664
+  },
+  {
+   "text": "will",
+   "start": 6.688,
+   "end": 6.815
+  },
+  {
+   "text": "try",
+   "start": 6.85,
+   "end": 6.99
+  },
+  {
+   "text": "a",
+   "start": 7.048,
+   "end": 7.082
+  },
+  {
+   "text": "free",
+   "start": 7.129,
+   "end": 7.303
+  },
+  {
+   "text": "bag.",
+   "start": 7.349,
+   "end": 7.756
+  },
+  {
+   "text": "The",
+   "start": 8.081,
+   "end": 8.197
+  },
+  {
+   "text": "best",
+   "start": 8.243,
+   "end": 8.429
+  },
+  {
+   "text": "guess",
+   "start": 8.476,
+   "end": 8.685
+  },
+  {
+   "text": "is",
+   "start": 8.731,
+   "end": 8.801
+  },
+  {
+   "text": "that",
+   "start": 8.859,
+   "end": 8.986
+  },
+  {
+   "text": "30",
+   "start": 9.056,
+   "end": 9.288
+  },
+  {
+   "text": "percent",
+   "start": 9.346,
+   "end": 9.613
+  },
+  {
+   "text": "subscribe,",
+   "start": 9.648,
+   "end": 10.298
+  },
+  {
+   "text": "so",
+   "start": 10.322,
+   "end": 10.542
+  },
+  {
+   "text": "expect",
+   "start": 10.612,
+   "end": 11.03
+  },
+  {
+   "text": "about",
+   "start": 11.076,
+   "end": 11.274
+  },
+  {
+   "text": "30.",
+   "start": 11.32,
+   "end": 12.435
+  },
+  {
+   "text": "There's",
+   "start": 12.935,
+   "end": 13.225
+  },
+  {
+   "text": "a",
+   "start": 13.26,
+   "end": 13.283
+  },
+  {
+   "text": "catch.",
+   "start": 13.33,
+   "end": 13.817
+  },
+  {
+   "text": "The",
+   "start": 13.992,
+   "end": 14.108
+  },
+  {
+   "text": "brand",
+   "start": 14.154,
+   "end": 14.363
+  },
+  {
+   "text": "isn't",
+   "start": 14.409,
+   "end": 14.595
+  },
+  {
+   "text": "sure",
+   "start": 14.642,
+   "end": 14.793
+  },
+  {
+   "text": "about",
+   "start": 14.816,
+   "end": 14.99
+  },
+  {
+   "text": "that",
+   "start": 15.025,
+   "end": 15.153
+  },
+  {
+   "text": "30",
+   "start": 15.211,
+   "end": 15.443
+  },
+  {
+   "text": "percent.",
+   "start": 15.501,
+   "end": 16.012
+  },
+  {
+   "text": "The",
+   "start": 16.395,
+   "end": 16.522
+  },
+  {
+   "text": "true",
+   "start": 16.569,
+   "end": 16.778
+  },
+  {
+   "text": "rate",
+   "start": 16.824,
+   "end": 17.01
+  },
+  {
+   "text": "could",
+   "start": 17.045,
+   "end": 17.184
+  },
+  {
+   "text": "be",
+   "start": 17.219,
+   "end": 17.3
+  },
+  {
+   "text": "anywhere",
+   "start": 17.358,
+   "end": 17.742
+  },
+  {
+   "text": "from",
+   "start": 17.776,
+   "end": 17.904
+  },
+  {
+   "text": "20",
+   "start": 17.997,
+   "end": 18.322
+  },
+  {
+   "text": "to",
+   "start": 18.368,
+   "end": 18.415
+  },
+  {
+   "text": "40.",
+   "start": 18.496,
+   "end": 19.576
+  },
+  {
+   "text": "So",
+   "start": 20.076,
+   "end": 20.239
+  },
+  {
+   "text": "try",
+   "start": 20.355,
+   "end": 20.598
+  },
+  {
+   "text": "each",
+   "start": 20.691,
+   "end": 20.889
+  },
+  {
+   "text": "possible",
+   "start": 20.947,
+   "end": 21.341
+  },
+  {
+   "text": "rate,",
+   "start": 21.388,
+   "end": 21.748
+  },
+  {
+   "text": "weighted",
+   "start": 22.073,
+   "end": 22.398
+  },
+  {
+   "text": "by",
+   "start": 22.444,
+   "end": 22.549
+  },
+  {
+   "text": "how",
+   "start": 22.607,
+   "end": 22.723
+  },
+  {
+   "text": "believable",
+   "start": 22.793,
+   "end": 23.269
+  },
+  {
+   "text": "it",
+   "start": 23.304,
+   "end": 23.373
+  },
+  {
+   "text": "is,",
+   "start": 23.42,
+   "end": 23.722
+  },
+  {
+   "text": "and",
+   "start": 24,
+   "end": 24.151
+  },
+  {
+   "text": "pool",
+   "start": 24.221,
+   "end": 24.453
+  },
+  {
+   "text": "all",
+   "start": 24.511,
+   "end": 24.639
+  },
+  {
+   "text": "the",
+   "start": 24.685,
+   "end": 24.755
+  },
+  {
+   "text": "forecasts",
+   "start": 24.79,
+   "end": 25.242
+  },
+  {
+   "text": "together.",
+   "start": 25.277,
+   "end": 26.763
+  },
+  {
+   "text": "Plugging",
+   "start": 27.263,
+   "end": 27.658
+  },
+  {
+   "text": "in",
+   "start": 27.704,
+   "end": 27.762
+  },
+  {
+   "text": "one",
+   "start": 27.832,
+   "end": 27.971
+  },
+  {
+   "text": "guess",
+   "start": 28.018,
+   "end": 28.238
+  },
+  {
+   "text": "said",
+   "start": 28.273,
+   "end": 28.47
+  },
+  {
+   "text": "21",
+   "start": 28.645,
+   "end": 29.097
+  },
+  {
+   "text": "to",
+   "start": 29.19,
+   "end": 29.237
+  },
+  {
+   "text": "39.",
+   "start": 29.295,
+   "end": 29.945
+  },
+  {
+   "text": "Pooling",
+   "start": 30.328,
+   "end": 30.688
+  },
+  {
+   "text": "says",
+   "start": 30.746,
+   "end": 30.92
+  },
+  {
+   "text": "16",
+   "start": 30.967,
+   "end": 31.373
+  },
+  {
+   "text": "to",
+   "start": 31.431,
+   "end": 31.477
+  },
+  {
+   "text": "44.",
+   "start": 31.559,
+   "end": 32.267
+  },
+  {
+   "text": "Still",
+   "start": 32.871,
+   "end": 33.103
+  },
+  {
+   "text": "centred",
+   "start": 33.161,
+   "end": 33.428
+  },
+  {
+   "text": "on",
+   "start": 33.463,
+   "end": 33.532
+  },
+  {
+   "text": "30,",
+   "start": 33.602,
+   "end": 33.939
+  },
+  {
+   "text": "but",
+   "start": 33.974,
+   "end": 34.124
+  },
+  {
+   "text": "honestly",
+   "start": 34.171,
+   "end": 34.589
+  },
+  {
+   "text": "wider.",
+   "start": 34.67,
+   "end": 35.065
+  },
+  {
+   "text": "That's",
+   "start": 35.565,
+   "end": 35.878
+  },
+  {
+   "text": "the",
+   "start": 35.913,
+   "end": 35.983
+  },
+  {
+   "text": "posterior",
+   "start": 36.018,
+   "end": 36.517
+  },
+  {
+   "text": "predictive.",
+   "start": 36.575,
+   "end": 37.19
+  },
+  {
+   "text": "It",
+   "start": 37.515,
+   "end": 37.643
+  },
+  {
+   "text": "forecasts",
+   "start": 37.69,
+   "end": 38.154
+  },
+  {
+   "text": "new",
+   "start": 38.212,
+   "end": 38.328
+  },
+  {
+   "text": "data",
+   "start": 38.386,
+   "end": 38.63
+  },
+  {
+   "text": "with",
+   "start": 38.676,
+   "end": 38.793
+  },
+  {
+   "text": "your",
+   "start": 38.827,
+   "end": 38.944
+  },
+  {
+   "text": "doubt",
+   "start": 39.002,
+   "end": 39.234
+  },
+  {
+   "text": "included.",
+   "start": 39.269,
+   "end": 39.884
+  },
+  {
+   "text": "So",
+   "start": 40.267,
+   "end": 40.406
+  },
+  {
+   "text": "the",
+   "start": 40.453,
+   "end": 40.522
+  },
+  {
+   "text": "brand",
+   "start": 40.557,
+   "end": 40.789
+  },
+  {
+   "text": "orders",
+   "start": 40.859,
+   "end": 41.091
+  },
+  {
+   "text": "enough",
+   "start": 41.126,
+   "end": 41.324
+  },
+  {
+   "text": "stock",
+   "start": 41.358,
+   "end": 41.602
+  },
+  {
+   "text": "for",
+   "start": 41.66,
+   "end": 41.765
+  },
+  {
+   "text": "a",
+   "start": 41.811,
+   "end": 41.846
+  },
+  {
+   "text": "busy",
+   "start": 41.904,
+   "end": 42.171
+  },
+  {
+   "text": "month.",
+   "start": 42.241,
+   "end": 42.81
+  }
+ ]
+}

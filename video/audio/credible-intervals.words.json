@@ -1,0 +1,663 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 42.945306,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The results",
+   "start": 5.423
+  },
+  {
+   "title": "3 · The curve",
+   "start": 14.282
+  },
+  {
+   "title": "4 · Shade it",
+   "start": 20.587
+  },
+  {
+   "title": "5 · Say it plainly",
+   "start": 26.799
+  },
+  {
+   "title": "6 · More data",
+   "start": 34.637
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.174
+  },
+  {
+   "text": "sure",
+   "start": 0.255,
+   "end": 0.406
+  },
+  {
+   "text": "can",
+   "start": 0.43,
+   "end": 0.522
+  },
+  {
+   "text": "you",
+   "start": 0.569,
+   "end": 0.639
+  },
+  {
+   "text": "be",
+   "start": 0.685,
+   "end": 0.766
+  },
+  {
+   "text": "about",
+   "start": 0.801,
+   "end": 0.952
+  },
+  {
+   "text": "a",
+   "start": 0.987,
+   "end": 1.01
+  },
+  {
+   "text": "pass",
+   "start": 1.057,
+   "end": 1.324
+  },
+  {
+   "text": "rate?",
+   "start": 1.382,
+   "end": 1.776
+  },
+  {
+   "text": "Monty's",
+   "start": 2.218,
+   "end": 2.589
+  },
+  {
+   "text": "helping",
+   "start": 2.635,
+   "end": 2.879
+  },
+  {
+   "text": "a",
+   "start": 2.926,
+   "end": 2.949
+  },
+  {
+   "text": "tutoring",
+   "start": 2.995,
+   "end": 3.367
+  },
+  {
+   "text": "service",
+   "start": 3.425,
+   "end": 3.738
+  },
+  {
+   "text": "find",
+   "start": 3.773,
+   "end": 3.982
+  },
+  {
+   "text": "out.",
+   "start": 4.04,
+   "end": 4.923
+  },
+  {
+   "text": "Last",
+   "start": 5.423,
+   "end": 5.736
+  },
+  {
+   "text": "term,",
+   "start": 5.771,
+   "end": 6.015
+  },
+  {
+   "text": "62",
+   "start": 6.073,
+   "end": 6.526
+  },
+  {
+   "text": "of",
+   "start": 6.607,
+   "end": 6.654
+  },
+  {
+   "text": "80",
+   "start": 6.747,
+   "end": 6.956
+  },
+  {
+   "text": "students",
+   "start": 7.014,
+   "end": 7.362
+  },
+  {
+   "text": "passed",
+   "start": 7.408,
+   "end": 7.664
+  },
+  {
+   "text": "their",
+   "start": 7.687,
+   "end": 7.826
+  },
+  {
+   "text": "exams.",
+   "start": 7.861,
+   "end": 8.534
+  },
+  {
+   "text": "The",
+   "start": 8.976,
+   "end": 9.092
+  },
+  {
+   "text": "tutors",
+   "start": 9.138,
+   "end": 9.428
+  },
+  {
+   "text": "want",
+   "start": 9.463,
+   "end": 9.579
+  },
+  {
+   "text": "to",
+   "start": 9.603,
+   "end": 9.649
+  },
+  {
+   "text": "put",
+   "start": 9.684,
+   "end": 9.788
+  },
+  {
+   "text": "a",
+   "start": 9.823,
+   "end": 9.846
+  },
+  {
+   "text": "pass",
+   "start": 9.904,
+   "end": 10.171
+  },
+  {
+   "text": "rate",
+   "start": 10.23,
+   "end": 10.38
+  },
+  {
+   "text": "on",
+   "start": 10.404,
+   "end": 10.45
+  },
+  {
+   "text": "their",
+   "start": 10.485,
+   "end": 10.601
+  },
+  {
+   "text": "website,",
+   "start": 10.636,
+   "end": 11.182
+  },
+  {
+   "text": "but",
+   "start": 11.205,
+   "end": 11.344
+  },
+  {
+   "text": "80",
+   "start": 11.437,
+   "end": 11.669
+  },
+  {
+   "text": "students",
+   "start": 11.727,
+   "end": 12.099
+  },
+  {
+   "text": "is",
+   "start": 12.134,
+   "end": 12.215
+  },
+  {
+   "text": "not",
+   "start": 12.273,
+   "end": 12.424
+  },
+  {
+   "text": "that",
+   "start": 12.459,
+   "end": 12.598
+  },
+  {
+   "text": "many.",
+   "start": 12.656,
+   "end": 13.782
+  },
+  {
+   "text": "That",
+   "start": 14.282,
+   "end": 14.514
+  },
+  {
+   "text": "gives",
+   "start": 14.561,
+   "end": 14.746
+  },
+  {
+   "text": "a",
+   "start": 14.781,
+   "end": 14.816
+  },
+  {
+   "text": "curve",
+   "start": 14.886,
+   "end": 15.141
+  },
+  {
+   "text": "of",
+   "start": 15.176,
+   "end": 15.222
+  },
+  {
+   "text": "belief",
+   "start": 15.28,
+   "end": 15.571
+  },
+  {
+   "text": "about",
+   "start": 15.629,
+   "end": 15.826
+  },
+  {
+   "text": "the",
+   "start": 15.861,
+   "end": 15.931
+  },
+  {
+   "text": "true",
+   "start": 15.977,
+   "end": 16.186
+  },
+  {
+   "text": "pass",
+   "start": 16.232,
+   "end": 16.5
+  },
+  {
+   "text": "rate.",
+   "start": 16.569,
+   "end": 16.917
+  },
+  {
+   "text": "Most",
+   "start": 17.521,
+   "end": 17.765
+  },
+  {
+   "text": "of",
+   "start": 17.8,
+   "end": 17.846
+  },
+  {
+   "text": "it",
+   "start": 17.893,
+   "end": 17.962
+  },
+  {
+   "text": "sits",
+   "start": 18.009,
+   "end": 18.218
+  },
+  {
+   "text": "near",
+   "start": 18.264,
+   "end": 18.427
+  },
+  {
+   "text": "78",
+   "start": 18.508,
+   "end": 18.996
+  },
+  {
+   "text": "percent.",
+   "start": 19.054,
+   "end": 20.087
+  },
+  {
+   "text": "Shade",
+   "start": 20.587,
+   "end": 20.935
+  },
+  {
+   "text": "the",
+   "start": 20.97,
+   "end": 21.04
+  },
+  {
+   "text": "middle",
+   "start": 21.098,
+   "end": 21.342
+  },
+  {
+   "text": "90",
+   "start": 21.411,
+   "end": 21.667
+  },
+  {
+   "text": "percent",
+   "start": 21.748,
+   "end": 22.015
+  },
+  {
+   "text": "of",
+   "start": 22.05,
+   "end": 22.096
+  },
+  {
+   "text": "the",
+   "start": 22.131,
+   "end": 22.201
+  },
+  {
+   "text": "curve.",
+   "start": 22.236,
+   "end": 22.7
+  },
+  {
+   "text": "It",
+   "start": 23.141,
+   "end": 23.269
+  },
+  {
+   "text": "runs",
+   "start": 23.315,
+   "end": 23.513
+  },
+  {
+   "text": "from",
+   "start": 23.548,
+   "end": 23.675
+  },
+  {
+   "text": "70",
+   "start": 23.791,
+   "end": 24.186
+  },
+  {
+   "text": "to",
+   "start": 24.279,
+   "end": 24.349
+  },
+  {
+   "text": "85",
+   "start": 24.476,
+   "end": 24.976
+  },
+  {
+   "text": "percent.",
+   "start": 25.045,
+   "end": 26.299
+  },
+  {
+   "text": "So",
+   "start": 26.799,
+   "end": 26.973
+  },
+  {
+   "text": "the",
+   "start": 27.031,
+   "end": 27.101
+  },
+  {
+   "text": "tutors",
+   "start": 27.136,
+   "end": 27.414
+  },
+  {
+   "text": "can",
+   "start": 27.449,
+   "end": 27.565
+  },
+  {
+   "text": "say,",
+   "start": 27.623,
+   "end": 27.937
+  },
+  {
+   "text": "we're",
+   "start": 27.995,
+   "end": 28.204
+  },
+  {
+   "text": "90",
+   "start": 28.285,
+   "end": 28.552
+  },
+  {
+   "text": "percent",
+   "start": 28.622,
+   "end": 28.935
+  },
+  {
+   "text": "sure",
+   "start": 28.993,
+   "end": 29.225
+  },
+  {
+   "text": "our",
+   "start": 29.272,
+   "end": 29.376
+  },
+  {
+   "text": "true",
+   "start": 29.434,
+   "end": 29.655
+  },
+  {
+   "text": "pass",
+   "start": 29.701,
+   "end": 29.969
+  },
+  {
+   "text": "rate",
+   "start": 30.027,
+   "end": 30.201
+  },
+  {
+   "text": "is",
+   "start": 30.236,
+   "end": 30.305
+  },
+  {
+   "text": "between",
+   "start": 30.352,
+   "end": 30.665
+  },
+  {
+   "text": "70",
+   "start": 30.758,
+   "end": 31.118
+  },
+  {
+   "text": "and",
+   "start": 31.176,
+   "end": 31.246
+  },
+  {
+   "text": "85.",
+   "start": 31.315,
+   "end": 32.023
+  },
+  {
+   "text": "That's",
+   "start": 32.627,
+   "end": 32.894
+  },
+  {
+   "text": "a",
+   "start": 32.929,
+   "end": 32.952
+  },
+  {
+   "text": "credible",
+   "start": 33.01,
+   "end": 33.37
+  },
+  {
+   "text": "interval.",
+   "start": 33.405,
+   "end": 34.137
+  },
+  {
+   "text": "It",
+   "start": 34.637,
+   "end": 34.776
+  },
+  {
+   "text": "means",
+   "start": 34.834,
+   "end": 35.09
+  },
+  {
+   "text": "just",
+   "start": 35.159,
+   "end": 35.345
+  },
+  {
+   "text": "what",
+   "start": 35.403,
+   "end": 35.554
+  },
+  {
+   "text": "it",
+   "start": 35.601,
+   "end": 35.659
+  },
+  {
+   "text": "sounds",
+   "start": 35.717,
+   "end": 36.007
+  },
+  {
+   "text": "like,",
+   "start": 36.042,
+   "end": 36.344
+  },
+  {
+   "text": "which",
+   "start": 36.367,
+   "end": 36.518
+  },
+  {
+   "text": "is",
+   "start": 36.564,
+   "end": 36.634
+  },
+  {
+   "text": "why",
+   "start": 36.68,
+   "end": 36.913
+  },
+  {
+   "text": "people",
+   "start": 36.982,
+   "end": 37.238
+  },
+  {
+   "text": "like",
+   "start": 37.284,
+   "end": 37.481
+  },
+  {
+   "text": "it.",
+   "start": 37.516,
+   "end": 37.772
+  },
+  {
+   "text": "And",
+   "start": 38.213,
+   "end": 38.375
+  },
+  {
+   "text": "with",
+   "start": 38.433,
+   "end": 38.561
+  },
+  {
+   "text": "more",
+   "start": 38.619,
+   "end": 38.817
+  },
+  {
+   "text": "students",
+   "start": 38.851,
+   "end": 39.188
+  },
+  {
+   "text": "next",
+   "start": 39.235,
+   "end": 39.432
+  },
+  {
+   "text": "term,",
+   "start": 39.467,
+   "end": 39.873
+  },
+  {
+   "text": "the",
+   "start": 40.117,
+   "end": 40.233
+  },
+  {
+   "text": "range",
+   "start": 40.326,
+   "end": 40.593
+  },
+  {
+   "text": "gets",
+   "start": 40.628,
+   "end": 40.814
+  },
+  {
+   "text": "narrower,",
+   "start": 40.883,
+   "end": 41.417
+  },
+  {
+   "text": "so",
+   "start": 41.44,
+   "end": 41.533
+  },
+  {
+   "text": "the",
+   "start": 41.591,
+   "end": 41.661
+  },
+  {
+   "text": "claim",
+   "start": 41.707,
+   "end": 41.951
+  },
+  {
+   "text": "gets",
+   "start": 42.009,
+   "end": 42.183
+  },
+  {
+   "text": "sharper.",
+   "start": 42.242,
+   "end": 42.903
+  }
+ ]
+}

@@ -82,11 +82,11 @@ links, add the ids and lengths to `src/content/videos.ts`, run tsc and the tests
 | 48 | 10 | bayes-odds | a pizza takeaway | Odds a late order means a driver problem, multiplied by each new clue | done |
 | 49 | 10 | sequential-updating | a window cleaner | Updating the chance of rain-free days as each forecast comes in | done |
 | 50 | 10 | beta-binomial | a brewery | A new beer's repeat-order rate: counting wins and losses into a belief | done |
-| 51 | 11 | conjugate-pairs | a ski school | Why the update is just adding counts: lesson rebookings, step by step | todo |
-| 52 | 11 | choosing-priors | a theatre box office | How much a new show's first night should count against past shows | todo |
-| 53 | 11 | posterior-predictive | a pet food brand | Predicting next month's subscriptions, uncertainty included | todo |
-| 54 | 11 | credible-intervals | a tutoring service | "90% sure the pass rate is between 70% and 85%" | todo |
-| 55 | 11 | bayesian-ab | a pharmacy | Two reminder texts: the chance B really beats A | todo |
+| 51 | 11 | conjugate-pairs | a ski school | Why the update is just adding counts: lesson rebookings, step by step | done |
+| 52 | 11 | choosing-priors | a theatre box office | How much a new show's first night should count against past shows | done |
+| 53 | 11 | posterior-predictive | a pet food brand | Predicting next month's subscriptions, uncertainty included | done |
+| 54 | 11 | credible-intervals | a tutoring service | "90% sure the pass rate is between 70% and 85%" | done |
+| 55 | 11 | bayesian-ab | a pharmacy | Two reminder texts: the chance B really beats A | done |
 | 56 | 12 | thompson-sampling | a car wash | Trying three offers while mostly using the best so far | todo |
 | 57 | 12 | bayesian-networks | a festival organiser | Rain, traffic and late arrivals: reasoning across causes | todo |
 | 58 | 12 | sampling-bias | a ski hire shop | A feedback survey that only reached the happiest customers | todo |

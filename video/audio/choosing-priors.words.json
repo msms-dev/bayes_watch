@@ -1,0 +1,628 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 43.41551,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · One night",
+   "start": 7.512
+  },
+  {
+   "title": "3 · Past shows",
+   "start": 13.074
+  },
+  {
+   "title": "4 · A weak prior",
+   "start": 21.005
+  },
+  {
+   "title": "5 · A strong prior",
+   "start": 28.424
+  },
+  {
+   "title": "6 · Choosing",
+   "start": 35.008
+  }
+ ],
+ "words": [
+  {
+   "text": "A",
+   "start": 0,
+   "end": 0.093
+  },
+  {
+   "text": "new",
+   "start": 0.186,
+   "end": 0.337
+  },
+  {
+   "text": "show",
+   "start": 0.383,
+   "end": 0.58
+  },
+  {
+   "text": "sells",
+   "start": 0.662,
+   "end": 0.894
+  },
+  {
+   "text": "out",
+   "start": 0.929,
+   "end": 1.033
+  },
+  {
+   "text": "its",
+   "start": 1.068,
+   "end": 1.173
+  },
+  {
+   "text": "first",
+   "start": 1.219,
+   "end": 1.463
+  },
+  {
+   "text": "night.",
+   "start": 1.521,
+   "end": 1.892
+  },
+  {
+   "text": "Is",
+   "start": 2.705,
+   "end": 2.868
+  },
+  {
+   "text": "it",
+   "start": 2.914,
+   "end": 2.984
+  },
+  {
+   "text": "a",
+   "start": 3.019,
+   "end": 3.042
+  },
+  {
+   "text": "hit?",
+   "start": 3.088,
+   "end": 3.402
+  },
+  {
+   "text": "Monty's",
+   "start": 4.214,
+   "end": 4.574
+  },
+  {
+   "text": "helping",
+   "start": 4.609,
+   "end": 4.841
+  },
+  {
+   "text": "a",
+   "start": 4.888,
+   "end": 4.911
+  },
+  {
+   "text": "theatre",
+   "start": 4.981,
+   "end": 5.259
+  },
+  {
+   "text": "box",
+   "start": 5.294,
+   "end": 5.515
+  },
+  {
+   "text": "office",
+   "start": 5.584,
+   "end": 5.851
+  },
+  {
+   "text": "decide.",
+   "start": 5.886,
+   "end": 7.012
+  },
+  {
+   "text": "On",
+   "start": 7.512,
+   "end": 7.686
+  },
+  {
+   "text": "the",
+   "start": 7.721,
+   "end": 7.791
+  },
+  {
+   "text": "first",
+   "start": 7.825,
+   "end": 8.058
+  },
+  {
+   "text": "night,",
+   "start": 8.116,
+   "end": 8.394
+  },
+  {
+   "text": "9",
+   "start": 8.51,
+   "end": 8.719
+  },
+  {
+   "text": "in",
+   "start": 8.777,
+   "end": 8.836
+  },
+  {
+   "text": "every",
+   "start": 8.917,
+   "end": 9.207
+  },
+  {
+   "text": "10",
+   "start": 9.265,
+   "end": 9.474
+  },
+  {
+   "text": "seats",
+   "start": 9.532,
+   "end": 9.764
+  },
+  {
+   "text": "were",
+   "start": 9.799,
+   "end": 9.915
+  },
+  {
+   "text": "sold.",
+   "start": 9.95,
+   "end": 10.38
+  },
+  {
+   "text": "But",
+   "start": 10.705,
+   "end": 10.844
+  },
+  {
+   "text": "that's",
+   "start": 10.879,
+   "end": 11.053
+  },
+  {
+   "text": "just",
+   "start": 11.088,
+   "end": 11.262
+  },
+  {
+   "text": "one",
+   "start": 11.343,
+   "end": 11.575
+  },
+  {
+   "text": "night.",
+   "start": 11.622,
+   "end": 12.574
+  },
+  {
+   "text": "Past",
+   "start": 13.074,
+   "end": 13.376
+  },
+  {
+   "text": "shows",
+   "start": 13.399,
+   "end": 13.643
+  },
+  {
+   "text": "usually",
+   "start": 13.701,
+   "end": 13.945
+  },
+  {
+   "text": "fill",
+   "start": 13.991,
+   "end": 14.154
+  },
+  {
+   "text": "about",
+   "start": 14.2,
+   "end": 14.386
+  },
+  {
+   "text": "60",
+   "start": 14.456,
+   "end": 14.723
+  },
+  {
+   "text": "percent",
+   "start": 14.781,
+   "end": 15.059
+  },
+  {
+   "text": "of",
+   "start": 15.094,
+   "end": 15.141
+  },
+  {
+   "text": "seats",
+   "start": 15.187,
+   "end": 15.431
+  },
+  {
+   "text": "over",
+   "start": 15.477,
+   "end": 15.64
+  },
+  {
+   "text": "a",
+   "start": 15.686,
+   "end": 15.709
+  },
+  {
+   "text": "run.",
+   "start": 15.779,
+   "end": 16.127
+  },
+  {
+   "text": "That's",
+   "start": 17.079,
+   "end": 17.346
+  },
+  {
+   "text": "the",
+   "start": 17.393,
+   "end": 17.463
+  },
+  {
+   "text": "prior,",
+   "start": 17.521,
+   "end": 18.09
+  },
+  {
+   "text": "what",
+   "start": 18.159,
+   "end": 18.345
+  },
+  {
+   "text": "you",
+   "start": 18.38,
+   "end": 18.449
+  },
+  {
+   "text": "believe",
+   "start": 18.519,
+   "end": 18.798
+  },
+  {
+   "text": "before",
+   "start": 18.833,
+   "end": 19.088
+  },
+  {
+   "text": "the",
+   "start": 19.123,
+   "end": 19.192
+  },
+  {
+   "text": "new",
+   "start": 19.239,
+   "end": 19.343
+  },
+  {
+   "text": "data.",
+   "start": 19.39,
+   "end": 20.504
+  },
+  {
+   "text": "Give",
+   "start": 21.005,
+   "end": 21.26
+  },
+  {
+   "text": "the",
+   "start": 21.295,
+   "end": 21.365
+  },
+  {
+   "text": "prior",
+   "start": 21.411,
+   "end": 21.713
+  },
+  {
+   "text": "a",
+   "start": 21.76,
+   "end": 21.783
+  },
+  {
+   "text": "light",
+   "start": 21.829,
+   "end": 22.015
+  },
+  {
+   "text": "weight,",
+   "start": 22.05,
+   "end": 22.41
+  },
+  {
+   "text": "worth",
+   "start": 22.468,
+   "end": 22.735
+  },
+  {
+   "text": "2",
+   "start": 22.816,
+   "end": 22.99
+  },
+  {
+   "text": "nights.",
+   "start": 23.072,
+   "end": 23.594
+  },
+  {
+   "text": "The",
+   "start": 24.198,
+   "end": 24.314
+  },
+  {
+   "text": "first",
+   "start": 24.372,
+   "end": 24.581
+  },
+  {
+   "text": "night",
+   "start": 24.627,
+   "end": 24.813
+  },
+  {
+   "text": "pulls",
+   "start": 24.86,
+   "end": 25.092
+  },
+  {
+   "text": "the",
+   "start": 25.127,
+   "end": 25.196
+  },
+  {
+   "text": "guess",
+   "start": 25.243,
+   "end": 25.463
+  },
+  {
+   "text": "up",
+   "start": 25.521,
+   "end": 25.626
+  },
+  {
+   "text": "to",
+   "start": 25.672,
+   "end": 25.73
+  },
+  {
+   "text": "about",
+   "start": 25.8,
+   "end": 26.021
+  },
+  {
+   "text": "70",
+   "start": 26.102,
+   "end": 26.427
+  },
+  {
+   "text": "percent.",
+   "start": 26.497,
+   "end": 27.925
+  },
+  {
+   "text": "Now",
+   "start": 28.424,
+   "end": 28.621
+  },
+  {
+   "text": "give",
+   "start": 28.668,
+   "end": 28.784
+  },
+  {
+   "text": "it",
+   "start": 28.807,
+   "end": 28.854
+  },
+  {
+   "text": "a",
+   "start": 28.877,
+   "end": 28.9
+  },
+  {
+   "text": "heavy",
+   "start": 28.946,
+   "end": 29.144
+  },
+  {
+   "text": "weight,",
+   "start": 29.202,
+   "end": 29.573
+  },
+  {
+   "text": "worth",
+   "start": 29.724,
+   "end": 29.991
+  },
+  {
+   "text": "20",
+   "start": 30.061,
+   "end": 30.305
+  },
+  {
+   "text": "nights.",
+   "start": 30.363,
+   "end": 30.827
+  },
+  {
+   "text": "The",
+   "start": 31.338,
+   "end": 31.454
+  },
+  {
+   "text": "guess",
+   "start": 31.512,
+   "end": 31.733
+  },
+  {
+   "text": "barely",
+   "start": 31.826,
+   "end": 32.104
+  },
+  {
+   "text": "moves,",
+   "start": 32.174,
+   "end": 32.441
+  },
+  {
+   "text": "to",
+   "start": 32.464,
+   "end": 32.534
+  },
+  {
+   "text": "about",
+   "start": 32.604,
+   "end": 32.813
+  },
+  {
+   "text": "61",
+   "start": 32.882,
+   "end": 33.37
+  },
+  {
+   "text": "percent.",
+   "start": 33.463,
+   "end": 34.508
+  },
+  {
+   "text": "So",
+   "start": 35.008,
+   "end": 35.205
+  },
+  {
+   "text": "choose",
+   "start": 35.275,
+   "end": 35.53
+  },
+  {
+   "text": "a",
+   "start": 35.554,
+   "end": 35.588
+  },
+  {
+   "text": "prior",
+   "start": 35.658,
+   "end": 35.96
+  },
+  {
+   "text": "that",
+   "start": 36.006,
+   "end": 36.111
+  },
+  {
+   "text": "matches",
+   "start": 36.169,
+   "end": 36.482
+  },
+  {
+   "text": "what",
+   "start": 36.517,
+   "end": 36.633
+  },
+  {
+   "text": "you",
+   "start": 36.68,
+   "end": 36.761
+  },
+  {
+   "text": "really",
+   "start": 36.842,
+   "end": 37.075
+  },
+  {
+   "text": "know.",
+   "start": 37.121,
+   "end": 37.516
+  },
+  {
+   "text": "It",
+   "start": 38.328,
+   "end": 38.468
+  },
+  {
+   "text": "matters",
+   "start": 38.526,
+   "end": 38.816
+  },
+  {
+   "text": "most",
+   "start": 38.886,
+   "end": 39.118
+  },
+  {
+   "text": "when",
+   "start": 39.141,
+   "end": 39.269
+  },
+  {
+   "text": "data",
+   "start": 39.304,
+   "end": 39.536
+  },
+  {
+   "text": "is",
+   "start": 39.594,
+   "end": 39.675
+  },
+  {
+   "text": "scarce.",
+   "start": 39.722,
+   "end": 40.302
+  },
+  {
+   "text": "After",
+   "start": 40.999,
+   "end": 41.266
+  },
+  {
+   "text": "a",
+   "start": 41.312,
+   "end": 41.335
+  },
+  {
+   "text": "month",
+   "start": 41.382,
+   "end": 41.579
+  },
+  {
+   "text": "of",
+   "start": 41.614,
+   "end": 41.684
+  },
+  {
+   "text": "shows,",
+   "start": 41.742,
+   "end": 42.137
+  },
+  {
+   "text": "both",
+   "start": 42.183,
+   "end": 42.415
+  },
+  {
+   "text": "guesses",
+   "start": 42.462,
+   "end": 42.763
+  },
+  {
+   "text": "agree.",
+   "start": 42.81,
+   "end": 43.367
+  }
+ ]
+}

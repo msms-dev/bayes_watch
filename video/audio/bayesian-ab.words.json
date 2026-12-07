@@ -1,0 +1,633 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 48.84898,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The test",
+   "start": 7.141
+  },
+  {
+   "title": "3 · Two curves",
+   "start": 16.511
+  },
+  {
+   "title": "4 · Race them",
+   "start": 24.906
+  },
+  {
+   "title": "5 · The answer",
+   "start": 30.003
+  },
+  {
+   "title": "6 · Why it helps",
+   "start": 38.77
+  }
+ ],
+ "words": [
+  {
+   "text": "Which",
+   "start": 0,
+   "end": 0.232
+  },
+  {
+   "text": "reminder",
+   "start": 0.279,
+   "end": 0.615
+  },
+  {
+   "text": "text",
+   "start": 0.662,
+   "end": 0.894
+  },
+  {
+   "text": "gets",
+   "start": 0.929,
+   "end": 1.103
+  },
+  {
+   "text": "more",
+   "start": 1.149,
+   "end": 1.324
+  },
+  {
+   "text": "people",
+   "start": 1.358,
+   "end": 1.602
+  },
+  {
+   "text": "to",
+   "start": 1.637,
+   "end": 1.683
+  },
+  {
+   "text": "collect",
+   "start": 1.73,
+   "end": 1.985
+  },
+  {
+   "text": "their",
+   "start": 2.009,
+   "end": 2.136
+  },
+  {
+   "text": "prescriptions?",
+   "start": 2.171,
+   "end": 3.007
+  },
+  {
+   "text": "Monty's",
+   "start": 3.704,
+   "end": 4.087
+  },
+  {
+   "text": "helping",
+   "start": 4.133,
+   "end": 4.389
+  },
+  {
+   "text": "a",
+   "start": 4.435,
+   "end": 4.47
+  },
+  {
+   "text": "pharmacy",
+   "start": 4.528,
+   "end": 5.004
+  },
+  {
+   "text": "test",
+   "start": 5.062,
+   "end": 5.306
+  },
+  {
+   "text": "two.",
+   "start": 5.422,
+   "end": 6.641
+  },
+  {
+   "text": "Text",
+   "start": 7.141,
+   "end": 7.501
+  },
+  {
+   "text": "A",
+   "start": 7.594,
+   "end": 7.768
+  },
+  {
+   "text": "goes",
+   "start": 7.884,
+   "end": 8.105
+  },
+  {
+   "text": "to",
+   "start": 8.139,
+   "end": 8.198
+  },
+  {
+   "text": "200",
+   "start": 8.279,
+   "end": 8.697
+  },
+  {
+   "text": "customers,",
+   "start": 8.755,
+   "end": 9.324
+  },
+  {
+   "text": "and",
+   "start": 9.359,
+   "end": 9.475
+  },
+  {
+   "text": "120",
+   "start": 9.591,
+   "end": 10.287
+  },
+  {
+   "text": "collect",
+   "start": 10.345,
+   "end": 10.636
+  },
+  {
+   "text": "on",
+   "start": 10.694,
+   "end": 10.763
+  },
+  {
+   "text": "time.",
+   "start": 10.821,
+   "end": 11.321
+  },
+  {
+   "text": "Text",
+   "start": 12.133,
+   "end": 12.458
+  },
+  {
+   "text": "B",
+   "start": 12.528,
+   "end": 12.644
+  },
+  {
+   "text": "goes",
+   "start": 12.818,
+   "end": 13.016
+  },
+  {
+   "text": "to",
+   "start": 13.05,
+   "end": 13.109
+  },
+  {
+   "text": "200,",
+   "start": 13.19,
+   "end": 13.689
+  },
+  {
+   "text": "and",
+   "start": 13.724,
+   "end": 13.84
+  },
+  {
+   "text": "134",
+   "start": 13.956,
+   "end": 14.78
+  },
+  {
+   "text": "do.",
+   "start": 14.873,
+   "end": 16.011
+  },
+  {
+   "text": "Each",
+   "start": 16.511,
+   "end": 16.778
+  },
+  {
+   "text": "text",
+   "start": 16.824,
+   "end": 17.103
+  },
+  {
+   "text": "gets",
+   "start": 17.138,
+   "end": 17.3
+  },
+  {
+   "text": "a",
+   "start": 17.335,
+   "end": 17.359
+  },
+  {
+   "text": "curve",
+   "start": 17.417,
+   "end": 17.684
+  },
+  {
+   "text": "for",
+   "start": 17.718,
+   "end": 17.811
+  },
+  {
+   "text": "its",
+   "start": 17.858,
+   "end": 17.962
+  },
+  {
+   "text": "true",
+   "start": 18.009,
+   "end": 18.229
+  },
+  {
+   "text": "rate.",
+   "start": 18.276,
+   "end": 18.647
+  },
+  {
+   "text": "A",
+   "start": 19.03,
+   "end": 19.123
+  },
+  {
+   "text": "sits",
+   "start": 19.239,
+   "end": 19.46
+  },
+  {
+   "text": "around",
+   "start": 19.483,
+   "end": 19.681
+  },
+  {
+   "text": "60",
+   "start": 19.75,
+   "end": 19.994
+  },
+  {
+   "text": "percent,",
+   "start": 20.052,
+   "end": 20.563
+  },
+  {
+   "text": "B",
+   "start": 20.772,
+   "end": 20.888
+  },
+  {
+   "text": "around",
+   "start": 21.004,
+   "end": 21.225
+  },
+  {
+   "text": "67.",
+   "start": 21.283,
+   "end": 22.049
+  },
+  {
+   "text": "They",
+   "start": 22.746,
+   "end": 22.896
+  },
+  {
+   "text": "overlap",
+   "start": 22.955,
+   "end": 23.338
+  },
+  {
+   "text": "a",
+   "start": 23.384,
+   "end": 23.407
+  },
+  {
+   "text": "little.",
+   "start": 23.454,
+   "end": 24.406
+  },
+  {
+   "text": "Draw",
+   "start": 24.906,
+   "end": 25.196
+  },
+  {
+   "text": "a",
+   "start": 25.231,
+   "end": 25.254
+  },
+  {
+   "text": "rate",
+   "start": 25.312,
+   "end": 25.498
+  },
+  {
+   "text": "from",
+   "start": 25.521,
+   "end": 25.661
+  },
+  {
+   "text": "each",
+   "start": 25.73,
+   "end": 25.916
+  },
+  {
+   "text": "curve,",
+   "start": 25.974,
+   "end": 26.369
+  },
+  {
+   "text": "thousands",
+   "start": 26.404,
+   "end": 26.868
+  },
+  {
+   "text": "of",
+   "start": 26.903,
+   "end": 26.949
+  },
+  {
+   "text": "times,",
+   "start": 27.007,
+   "end": 27.402
+  },
+  {
+   "text": "and",
+   "start": 27.425,
+   "end": 27.507
+  },
+  {
+   "text": "count",
+   "start": 27.576,
+   "end": 27.808
+  },
+  {
+   "text": "how",
+   "start": 27.855,
+   "end": 27.959
+  },
+  {
+   "text": "often",
+   "start": 28.029,
+   "end": 28.308
+  },
+  {
+   "text": "B",
+   "start": 28.366,
+   "end": 28.435
+  },
+  {
+   "text": "wins.",
+   "start": 28.586,
+   "end": 29.504
+  },
+  {
+   "text": "B",
+   "start": 30.003,
+   "end": 30.177
+  },
+  {
+   "text": "wins",
+   "start": 30.305,
+   "end": 30.607
+  },
+  {
+   "text": "93",
+   "start": 30.781,
+   "end": 31.385
+  },
+  {
+   "text": "percent",
+   "start": 31.477,
+   "end": 31.791
+  },
+  {
+   "text": "of",
+   "start": 31.826,
+   "end": 31.872
+  },
+  {
+   "text": "the",
+   "start": 31.895,
+   "end": 31.965
+  },
+  {
+   "text": "time.",
+   "start": 32,
+   "end": 32.429
+  },
+  {
+   "text": "So",
+   "start": 33.126,
+   "end": 33.242
+  },
+  {
+   "text": "there's",
+   "start": 33.289,
+   "end": 33.474
+  },
+  {
+   "text": "a",
+   "start": 33.498,
+   "end": 33.521
+  },
+  {
+   "text": "93",
+   "start": 33.637,
+   "end": 34.09
+  },
+  {
+   "text": "percent",
+   "start": 34.183,
+   "end": 34.473
+  },
+  {
+   "text": "chance",
+   "start": 34.519,
+   "end": 34.821
+  },
+  {
+   "text": "B",
+   "start": 34.868,
+   "end": 34.949
+  },
+  {
+   "text": "really",
+   "start": 35.158,
+   "end": 35.46
+  },
+  {
+   "text": "is",
+   "start": 35.518,
+   "end": 35.587
+  },
+  {
+   "text": "better,",
+   "start": 35.645,
+   "end": 35.947
+  },
+  {
+   "text": "probably",
+   "start": 35.994,
+   "end": 36.412
+  },
+  {
+   "text": "by",
+   "start": 36.458,
+   "end": 36.563
+  },
+  {
+   "text": "about",
+   "start": 36.609,
+   "end": 36.806
+  },
+  {
+   "text": "7",
+   "start": 36.923,
+   "end": 37.166
+  },
+  {
+   "text": "points.",
+   "start": 37.248,
+   "end": 38.269
+  },
+  {
+   "text": "That's",
+   "start": 38.77,
+   "end": 39.037
+  },
+  {
+   "text": "a",
+   "start": 39.072,
+   "end": 39.095
+  },
+  {
+   "text": "Bayesian",
+   "start": 39.165,
+   "end": 39.583
+  },
+  {
+   "text": "A/B",
+   "start": 39.664,
+   "end": 39.943
+  },
+  {
+   "text": "test.",
+   "start": 40.094,
+   "end": 40.593
+  },
+  {
+   "text": "It",
+   "start": 41.196,
+   "end": 41.313
+  },
+  {
+   "text": "answers",
+   "start": 41.359,
+   "end": 41.661
+  },
+  {
+   "text": "the",
+   "start": 41.696,
+   "end": 41.765
+  },
+  {
+   "text": "question",
+   "start": 41.812,
+   "end": 42.16
+  },
+  {
+   "text": "people",
+   "start": 42.218,
+   "end": 42.508
+  },
+  {
+   "text": "actually",
+   "start": 42.555,
+   "end": 42.926
+  },
+  {
+   "text": "ask.",
+   "start": 42.996,
+   "end": 43.472
+  },
+  {
+   "text": "A",
+   "start": 44.285,
+   "end": 44.378
+  },
+  {
+   "text": "p-value",
+   "start": 44.47,
+   "end": 45.121
+  },
+  {
+   "text": "asks",
+   "start": 45.179,
+   "end": 45.515
+  },
+  {
+   "text": "something",
+   "start": 45.55,
+   "end": 45.875
+  },
+  {
+   "text": "else,",
+   "start": 45.945,
+   "end": 46.258
+  },
+  {
+   "text": "how",
+   "start": 46.282,
+   "end": 46.398
+  },
+  {
+   "text": "surprising",
+   "start": 46.467,
+   "end": 46.978
+  },
+  {
+   "text": "this",
+   "start": 47.025,
+   "end": 47.164
+  },
+  {
+   "text": "is",
+   "start": 47.234,
+   "end": 47.361
+  },
+  {
+   "text": "if",
+   "start": 47.419,
+   "end": 47.489
+  },
+  {
+   "text": "the",
+   "start": 47.536,
+   "end": 47.605
+  },
+  {
+   "text": "texts",
+   "start": 47.652,
+   "end": 47.953
+  },
+  {
+   "text": "were",
+   "start": 47.977,
+   "end": 48.093
+  },
+  {
+   "text": "the",
+   "start": 48.128,
+   "end": 48.197
+  },
+  {
+   "text": "same.",
+   "start": 48.244,
+   "end": 48.801
+  }
+ ]
+}
