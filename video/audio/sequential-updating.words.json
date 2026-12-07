@@ -1,0 +1,613 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 42.34449,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Monday",
+   "start": 6.166
+  },
+  {
+   "title": "3 · Tuesday",
+   "start": 13.028
+  },
+  {
+   "title": "4 · Wednesday",
+   "start": 18.822
+  },
+  {
+   "title": "5 · Thursday",
+   "start": 28.192
+  },
+  {
+   "title": "6 · Same answer",
+   "start": 34.915
+  }
+ ],
+ "words": [
+  {
+   "text": "Should",
+   "start": 0,
+   "end": 0.221
+  },
+  {
+   "text": "the",
+   "start": 0.244,
+   "end": 0.313
+  },
+  {
+   "text": "window",
+   "start": 0.348,
+   "end": 0.557
+  },
+  {
+   "text": "cleaner",
+   "start": 0.592,
+   "end": 0.848
+  },
+  {
+   "text": "book",
+   "start": 0.894,
+   "end": 1.045
+  },
+  {
+   "text": "Friday?",
+   "start": 1.103,
+   "end": 1.649
+  },
+  {
+   "text": "Monty's",
+   "start": 2.345,
+   "end": 2.728
+  },
+  {
+   "text": "helping",
+   "start": 2.763,
+   "end": 3.007
+  },
+  {
+   "text": "them",
+   "start": 3.042,
+   "end": 3.146
+  },
+  {
+   "text": "decide",
+   "start": 3.193,
+   "end": 3.576
+  },
+  {
+   "text": "as",
+   "start": 3.599,
+   "end": 3.669
+  },
+  {
+   "text": "the",
+   "start": 3.715,
+   "end": 3.785
+  },
+  {
+   "text": "forecasts",
+   "start": 3.82,
+   "end": 4.319
+  },
+  {
+   "text": "come",
+   "start": 4.365,
+   "end": 4.528
+  },
+  {
+   "text": "in.",
+   "start": 4.563,
+   "end": 5.666
+  },
+  {
+   "text": "On",
+   "start": 6.166,
+   "end": 6.363
+  },
+  {
+   "text": "Monday,",
+   "start": 6.433,
+   "end": 6.816
+  },
+  {
+   "text": "rain",
+   "start": 6.932,
+   "end": 7.164
+  },
+  {
+   "text": "on",
+   "start": 7.211,
+   "end": 7.281
+  },
+  {
+   "text": "a",
+   "start": 7.315,
+   "end": 7.339
+  },
+  {
+   "text": "Friday",
+   "start": 7.397,
+   "end": 7.826
+  },
+  {
+   "text": "is",
+   "start": 7.907,
+   "end": 8.035
+  },
+  {
+   "text": "fairly",
+   "start": 8.105,
+   "end": 8.476
+  },
+  {
+   "text": "rare",
+   "start": 8.546,
+   "end": 8.72
+  },
+  {
+   "text": "this",
+   "start": 8.755,
+   "end": 8.883
+  },
+  {
+   "text": "time",
+   "start": 8.918,
+   "end": 9.103
+  },
+  {
+   "text": "of",
+   "start": 9.138,
+   "end": 9.185
+  },
+  {
+   "text": "year,",
+   "start": 9.243,
+   "end": 9.405
+  },
+  {
+   "text": "about",
+   "start": 9.428,
+   "end": 9.637
+  },
+  {
+   "text": "30",
+   "start": 9.695,
+   "end": 9.916
+  },
+  {
+   "text": "percent.",
+   "start": 9.974,
+   "end": 10.531
+  },
+  {
+   "text": "That's",
+   "start": 10.914,
+   "end": 11.158
+  },
+  {
+   "text": "the",
+   "start": 11.193,
+   "end": 11.263
+  },
+  {
+   "text": "starting",
+   "start": 11.298,
+   "end": 11.611
+  },
+  {
+   "text": "belief.",
+   "start": 11.658,
+   "end": 12.528
+  },
+  {
+   "text": "On",
+   "start": 13.028,
+   "end": 13.249
+  },
+  {
+   "text": "Tuesday,",
+   "start": 13.295,
+   "end": 13.725
+  },
+  {
+   "text": "a",
+   "start": 13.748,
+   "end": 13.771
+  },
+  {
+   "text": "forecast",
+   "start": 13.841,
+   "end": 14.317
+  },
+  {
+   "text": "says",
+   "start": 14.352,
+   "end": 14.526
+  },
+  {
+   "text": "showers.",
+   "start": 14.642,
+   "end": 15.338
+  },
+  {
+   "text": "The",
+   "start": 15.722,
+   "end": 15.849
+  },
+  {
+   "text": "belief",
+   "start": 15.896,
+   "end": 16.151
+  },
+  {
+   "text": "rises",
+   "start": 16.221,
+   "end": 16.534
+  },
+  {
+   "text": "to",
+   "start": 16.581,
+   "end": 16.639
+  },
+  {
+   "text": "50",
+   "start": 16.79,
+   "end": 17.08
+  },
+  {
+   "text": "percent.",
+   "start": 17.138,
+   "end": 18.322
+  },
+  {
+   "text": "On",
+   "start": 18.822,
+   "end": 19.054
+  },
+  {
+   "text": "Wednesday,",
+   "start": 19.112,
+   "end": 19.542
+  },
+  {
+   "text": "a",
+   "start": 19.565,
+   "end": 19.623
+  },
+  {
+   "text": "second",
+   "start": 19.739,
+   "end": 20.053
+  },
+  {
+   "text": "forecast",
+   "start": 20.111,
+   "end": 20.587
+  },
+  {
+   "text": "says",
+   "start": 20.633,
+   "end": 20.819
+  },
+  {
+   "text": "dry.",
+   "start": 20.9,
+   "end": 21.399
+  },
+  {
+   "text": "It",
+   "start": 21.841,
+   "end": 21.957
+  },
+  {
+   "text": "drops",
+   "start": 21.992,
+   "end": 22.259
+  },
+  {
+   "text": "to",
+   "start": 22.293,
+   "end": 22.351
+  },
+  {
+   "text": "35",
+   "start": 22.433,
+   "end": 22.932
+  },
+  {
+   "text": "percent.",
+   "start": 23.002,
+   "end": 23.559
+  },
+  {
+   "text": "Each",
+   "start": 24.163,
+   "end": 24.383
+  },
+  {
+   "text": "new",
+   "start": 24.453,
+   "end": 24.581
+  },
+  {
+   "text": "clue",
+   "start": 24.65,
+   "end": 24.882
+  },
+  {
+   "text": "nudges",
+   "start": 24.964,
+   "end": 25.277
+  },
+  {
+   "text": "the",
+   "start": 25.324,
+   "end": 25.393
+  },
+  {
+   "text": "belief",
+   "start": 25.44,
+   "end": 25.742
+  },
+  {
+   "text": "from",
+   "start": 25.788,
+   "end": 25.927
+  },
+  {
+   "text": "wherever",
+   "start": 25.974,
+   "end": 26.334
+  },
+  {
+   "text": "it",
+   "start": 26.392,
+   "end": 26.461
+  },
+  {
+   "text": "was.",
+   "start": 26.508,
+   "end": 27.692
+  },
+  {
+   "text": "On",
+   "start": 28.192,
+   "end": 28.401
+  },
+  {
+   "text": "Thursday,",
+   "start": 28.447,
+   "end": 28.912
+  },
+  {
+   "text": "a",
+   "start": 28.935,
+   "end": 28.993
+  },
+  {
+   "text": "third",
+   "start": 29.086,
+   "end": 29.33
+  },
+  {
+   "text": "forecast",
+   "start": 29.388,
+   "end": 29.875
+  },
+  {
+   "text": "says",
+   "start": 29.91,
+   "end": 30.108
+  },
+  {
+   "text": "dry",
+   "start": 30.177,
+   "end": 30.526
+  },
+  {
+   "text": "again.",
+   "start": 30.584,
+   "end": 31.094
+  },
+  {
+   "text": "Down",
+   "start": 31.605,
+   "end": 31.826
+  },
+  {
+   "text": "to",
+   "start": 31.872,
+   "end": 31.93
+  },
+  {
+   "text": "20",
+   "start": 32.012,
+   "end": 32.209
+  },
+  {
+   "text": "percent,",
+   "start": 32.279,
+   "end": 32.627
+  },
+  {
+   "text": "so",
+   "start": 32.65,
+   "end": 32.743
+  },
+  {
+   "text": "the",
+   "start": 32.801,
+   "end": 32.871
+  },
+  {
+   "text": "cleaner",
+   "start": 32.917,
+   "end": 33.184
+  },
+  {
+   "text": "books",
+   "start": 33.231,
+   "end": 33.428
+  },
+  {
+   "text": "Friday.",
+   "start": 33.475,
+   "end": 34.415
+  },
+  {
+   "text": "Whether",
+   "start": 34.915,
+   "end": 35.194
+  },
+  {
+   "text": "you",
+   "start": 35.228,
+   "end": 35.31
+  },
+  {
+   "text": "update",
+   "start": 35.391,
+   "end": 35.681
+  },
+  {
+   "text": "day",
+   "start": 35.716,
+   "end": 35.855
+  },
+  {
+   "text": "by",
+   "start": 35.913,
+   "end": 36.018
+  },
+  {
+   "text": "day",
+   "start": 36.099,
+   "end": 36.355
+  },
+  {
+   "text": "or",
+   "start": 36.436,
+   "end": 36.552
+  },
+  {
+   "text": "all",
+   "start": 36.61,
+   "end": 36.749
+  },
+  {
+   "text": "at",
+   "start": 36.796,
+   "end": 36.854
+  },
+  {
+   "text": "once",
+   "start": 36.912,
+   "end": 37.086
+  },
+  {
+   "text": "at",
+   "start": 37.121,
+   "end": 37.179
+  },
+  {
+   "text": "the",
+   "start": 37.214,
+   "end": 37.283
+  },
+  {
+   "text": "end,",
+   "start": 37.353,
+   "end": 37.632
+  },
+  {
+   "text": "you",
+   "start": 37.748,
+   "end": 37.841
+  },
+  {
+   "text": "land",
+   "start": 37.922,
+   "end": 38.131
+  },
+  {
+   "text": "in",
+   "start": 38.177,
+   "end": 38.224
+  },
+  {
+   "text": "the",
+   "start": 38.259,
+   "end": 38.328
+  },
+  {
+   "text": "same",
+   "start": 38.363,
+   "end": 38.572
+  },
+  {
+   "text": "place.",
+   "start": 38.607,
+   "end": 39.083
+  },
+  {
+   "text": "That's",
+   "start": 39.408,
+   "end": 39.64
+  },
+  {
+   "text": "why",
+   "start": 39.675,
+   "end": 39.78
+  },
+  {
+   "text": "models",
+   "start": 39.872,
+   "end": 40.174
+  },
+  {
+   "text": "can",
+   "start": 40.209,
+   "end": 40.314
+  },
+  {
+   "text": "keep",
+   "start": 40.36,
+   "end": 40.511
+  },
+  {
+   "text": "learning",
+   "start": 40.569,
+   "end": 40.859
+  },
+  {
+   "text": "as",
+   "start": 40.917,
+   "end": 41.022
+  },
+  {
+   "text": "new",
+   "start": 41.103,
+   "end": 41.219
+  },
+  {
+   "text": "data",
+   "start": 41.277,
+   "end": 41.486
+  },
+  {
+   "text": "streams",
+   "start": 41.533,
+   "end": 41.846
+  },
+  {
+   "text": "in.",
+   "start": 41.893,
+   "end": 42.299
+  }
+ ]
+}

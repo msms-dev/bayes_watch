@@ -1,0 +1,753 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 55.24898,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Starting odds",
+   "start": 7.466
+  },
+  {
+   "title": "3 · A clue",
+   "start": 15.489
+  },
+  {
+   "title": "4 · Multiply",
+   "start": 24.906
+  },
+  {
+   "title": "5 · Another clue",
+   "start": 32.511
+  },
+  {
+   "title": "6 · Why odds",
+   "start": 47.454
+  }
+ ],
+ "words": [
+  {
+   "text": "An",
+   "start": 0,
+   "end": 0.139
+  },
+  {
+   "text": "order",
+   "start": 0.209,
+   "end": 0.511
+  },
+  {
+   "text": "is",
+   "start": 0.569,
+   "end": 0.65
+  },
+  {
+   "text": "running",
+   "start": 0.72,
+   "end": 0.964
+  },
+  {
+   "text": "late.",
+   "start": 1.033,
+   "end": 1.463
+  },
+  {
+   "text": "Is",
+   "start": 2.276,
+   "end": 2.426
+  },
+  {
+   "text": "it",
+   "start": 2.473,
+   "end": 2.543
+  },
+  {
+   "text": "a",
+   "start": 2.577,
+   "end": 2.601
+  },
+  {
+   "text": "driver",
+   "start": 2.647,
+   "end": 2.984
+  },
+  {
+   "text": "problem?",
+   "start": 3.042,
+   "end": 3.564
+  },
+  {
+   "text": "Monty's",
+   "start": 4.261,
+   "end": 4.609
+  },
+  {
+   "text": "helping",
+   "start": 4.656,
+   "end": 4.888
+  },
+  {
+   "text": "a",
+   "start": 4.934,
+   "end": 4.957
+  },
+  {
+   "text": "pizza",
+   "start": 5.016,
+   "end": 5.294
+  },
+  {
+   "text": "takeaway",
+   "start": 5.341,
+   "end": 5.689
+  },
+  {
+   "text": "work",
+   "start": 5.735,
+   "end": 5.898
+  },
+  {
+   "text": "it",
+   "start": 5.944,
+   "end": 6.002
+  },
+  {
+   "text": "out.",
+   "start": 6.037,
+   "end": 6.966
+  },
+  {
+   "text": "Usually,",
+   "start": 7.466,
+   "end": 7.907
+  },
+  {
+   "text": "1",
+   "start": 7.93,
+   "end": 8.046
+  },
+  {
+   "text": "in",
+   "start": 8.105,
+   "end": 8.174
+  },
+  {
+   "text": "5",
+   "start": 8.267,
+   "end": 8.476
+  },
+  {
+   "text": "late",
+   "start": 8.557,
+   "end": 8.743
+  },
+  {
+   "text": "orders",
+   "start": 8.79,
+   "end": 9.057
+  },
+  {
+   "text": "is",
+   "start": 9.091,
+   "end": 9.161
+  },
+  {
+   "text": "a",
+   "start": 9.207,
+   "end": 9.231
+  },
+  {
+   "text": "driver",
+   "start": 9.277,
+   "end": 9.602
+  },
+  {
+   "text": "problem,",
+   "start": 9.66,
+   "end": 10.148
+  },
+  {
+   "text": "and",
+   "start": 10.392,
+   "end": 10.543
+  },
+  {
+   "text": "4",
+   "start": 10.659,
+   "end": 10.868
+  },
+  {
+   "text": "in",
+   "start": 10.926,
+   "end": 10.984
+  },
+  {
+   "text": "5",
+   "start": 11.077,
+   "end": 11.321
+  },
+  {
+   "text": "are",
+   "start": 11.402,
+   "end": 11.506
+  },
+  {
+   "text": "the",
+   "start": 11.541,
+   "end": 11.611
+  },
+  {
+   "text": "kitchen.",
+   "start": 11.657,
+   "end": 12.133
+  },
+  {
+   "text": "So",
+   "start": 12.516,
+   "end": 12.644
+  },
+  {
+   "text": "the",
+   "start": 12.702,
+   "end": 12.772
+  },
+  {
+   "text": "odds",
+   "start": 12.841,
+   "end": 13.074
+  },
+  {
+   "text": "are",
+   "start": 13.097,
+   "end": 13.387
+  },
+  {
+   "text": "1",
+   "start": 13.434,
+   "end": 13.584
+  },
+  {
+   "text": "to",
+   "start": 13.643,
+   "end": 13.689
+  },
+  {
+   "text": "4.",
+   "start": 13.759,
+   "end": 14.989
+  },
+  {
+   "text": "Then",
+   "start": 15.489,
+   "end": 15.71
+  },
+  {
+   "text": "a",
+   "start": 15.756,
+   "end": 15.779
+  },
+  {
+   "text": "clue.",
+   "start": 15.837,
+   "end": 16.267
+  },
+  {
+   "text": "The",
+   "start": 16.418,
+   "end": 16.534
+  },
+  {
+   "text": "pizza",
+   "start": 16.58,
+   "end": 16.859
+  },
+  {
+   "text": "left",
+   "start": 16.905,
+   "end": 17.068
+  },
+  {
+   "text": "the",
+   "start": 17.103,
+   "end": 17.172
+  },
+  {
+   "text": "oven",
+   "start": 17.23,
+   "end": 17.416
+  },
+  {
+   "text": "on",
+   "start": 17.474,
+   "end": 17.556
+  },
+  {
+   "text": "time.",
+   "start": 17.614,
+   "end": 18.055
+  },
+  {
+   "text": "That's",
+   "start": 18.438,
+   "end": 18.682
+  },
+  {
+   "text": "3",
+   "start": 18.763,
+   "end": 18.937
+  },
+  {
+   "text": "times",
+   "start": 18.995,
+   "end": 19.227
+  },
+  {
+   "text": "more",
+   "start": 19.285,
+   "end": 19.425
+  },
+  {
+   "text": "likely",
+   "start": 19.471,
+   "end": 19.75
+  },
+  {
+   "text": "if",
+   "start": 19.808,
+   "end": 19.866
+  },
+  {
+   "text": "it's",
+   "start": 19.912,
+   "end": 20.04
+  },
+  {
+   "text": "the",
+   "start": 20.075,
+   "end": 20.145
+  },
+  {
+   "text": "driver",
+   "start": 20.191,
+   "end": 20.574
+  },
+  {
+   "text": "than",
+   "start": 20.644,
+   "end": 20.76
+  },
+  {
+   "text": "if",
+   "start": 20.795,
+   "end": 20.853
+  },
+  {
+   "text": "it's",
+   "start": 20.899,
+   "end": 21.027
+  },
+  {
+   "text": "the",
+   "start": 21.062,
+   "end": 21.131
+  },
+  {
+   "text": "kitchen.",
+   "start": 21.178,
+   "end": 21.7
+  },
+  {
+   "text": "That's",
+   "start": 22.304,
+   "end": 22.525
+  },
+  {
+   "text": "called",
+   "start": 22.559,
+   "end": 22.757
+  },
+  {
+   "text": "the",
+   "start": 22.78,
+   "end": 22.85
+  },
+  {
+   "text": "likelihood",
+   "start": 22.919,
+   "end": 23.384
+  },
+  {
+   "text": "ratio.",
+   "start": 23.43,
+   "end": 24.405
+  },
+  {
+   "text": "To",
+   "start": 24.906,
+   "end": 25.08
+  },
+  {
+   "text": "update,",
+   "start": 25.161,
+   "end": 25.672
+  },
+  {
+   "text": "multiply",
+   "start": 25.707,
+   "end": 26.125
+  },
+  {
+   "text": "the",
+   "start": 26.183,
+   "end": 26.253
+  },
+  {
+   "text": "odds",
+   "start": 26.311,
+   "end": 26.52
+  },
+  {
+   "text": "by",
+   "start": 26.566,
+   "end": 26.647
+  },
+  {
+   "text": "the",
+   "start": 26.694,
+   "end": 26.764
+  },
+  {
+   "text": "ratio.",
+   "start": 26.81,
+   "end": 27.449
+  },
+  {
+   "text": "1",
+   "start": 28.052,
+   "end": 28.226
+  },
+  {
+   "text": "to",
+   "start": 28.308,
+   "end": 28.366
+  },
+  {
+   "text": "4,",
+   "start": 28.447,
+   "end": 28.761
+  },
+  {
+   "text": "times",
+   "start": 28.969,
+   "end": 29.318
+  },
+  {
+   "text": "3,",
+   "start": 29.399,
+   "end": 29.782
+  },
+  {
+   "text": "gives",
+   "start": 30.026,
+   "end": 30.281
+  },
+  {
+   "text": "3",
+   "start": 30.351,
+   "end": 30.502
+  },
+  {
+   "text": "to",
+   "start": 30.548,
+   "end": 30.595
+  },
+  {
+   "text": "4.",
+   "start": 30.665,
+   "end": 32.011
+  },
+  {
+   "text": "Another",
+   "start": 32.511,
+   "end": 32.894
+  },
+  {
+   "text": "clue.",
+   "start": 32.941,
+   "end": 33.324
+  },
+  {
+   "text": "The",
+   "start": 33.765,
+   "end": 33.893
+  },
+  {
+   "text": "driver's",
+   "start": 33.939,
+   "end": 34.357
+  },
+  {
+   "text": "map",
+   "start": 34.403,
+   "end": 34.601
+  },
+  {
+   "text": "has",
+   "start": 34.659,
+   "end": 34.787
+  },
+  {
+   "text": "stopped",
+   "start": 34.833,
+   "end": 35.158
+  },
+  {
+   "text": "moving.",
+   "start": 35.228,
+   "end": 35.681
+  },
+  {
+   "text": "That's",
+   "start": 36.064,
+   "end": 36.319
+  },
+  {
+   "text": "4",
+   "start": 36.389,
+   "end": 36.598
+  },
+  {
+   "text": "times",
+   "start": 36.667,
+   "end": 36.934
+  },
+  {
+   "text": "more",
+   "start": 36.992,
+   "end": 37.143
+  },
+  {
+   "text": "likely",
+   "start": 37.19,
+   "end": 37.492
+  },
+  {
+   "text": "with",
+   "start": 37.527,
+   "end": 37.643
+  },
+  {
+   "text": "a",
+   "start": 37.677,
+   "end": 37.701
+  },
+  {
+   "text": "driver",
+   "start": 37.747,
+   "end": 38.037
+  },
+  {
+   "text": "problem.",
+   "start": 38.084,
+   "end": 38.606
+  },
+  {
+   "text": "3",
+   "start": 39.303,
+   "end": 39.512
+  },
+  {
+   "text": "to",
+   "start": 39.57,
+   "end": 39.616
+  },
+  {
+   "text": "4,",
+   "start": 39.686,
+   "end": 40.104
+  },
+  {
+   "text": "times",
+   "start": 40.15,
+   "end": 40.429
+  },
+  {
+   "text": "4,",
+   "start": 40.499,
+   "end": 40.824
+  },
+  {
+   "text": "gives",
+   "start": 40.94,
+   "end": 41.16
+  },
+  {
+   "text": "3",
+   "start": 41.218,
+   "end": 41.369
+  },
+  {
+   "text": "to",
+   "start": 41.427,
+   "end": 41.486
+  },
+  {
+   "text": "1.",
+   "start": 41.544,
+   "end": 41.962
+  },
+  {
+   "text": "Now",
+   "start": 42.774,
+   "end": 42.925
+  },
+  {
+   "text": "a",
+   "start": 42.983,
+   "end": 43.006
+  },
+  {
+   "text": "driver",
+   "start": 43.053,
+   "end": 43.343
+  },
+  {
+   "text": "problem",
+   "start": 43.401,
+   "end": 43.715
+  },
+  {
+   "text": "is",
+   "start": 43.761,
+   "end": 43.831
+  },
+  {
+   "text": "likely,",
+   "start": 43.9,
+   "end": 44.411
+  },
+  {
+   "text": "about",
+   "start": 44.469,
+   "end": 44.783
+  },
+  {
+   "text": "75",
+   "start": 44.899,
+   "end": 45.456
+  },
+  {
+   "text": "percent.",
+   "start": 45.537,
+   "end": 46.954
+  },
+  {
+   "text": "Odds",
+   "start": 47.454,
+   "end": 47.779
+  },
+  {
+   "text": "make",
+   "start": 47.826,
+   "end": 47.988
+  },
+  {
+   "text": "Bayes",
+   "start": 48.034,
+   "end": 48.29
+  },
+  {
+   "text": "simple.",
+   "start": 48.348,
+   "end": 48.847
+  },
+  {
+   "text": "Start",
+   "start": 49.358,
+   "end": 49.637
+  },
+  {
+   "text": "with",
+   "start": 49.672,
+   "end": 49.788
+  },
+  {
+   "text": "the",
+   "start": 49.822,
+   "end": 49.892
+  },
+  {
+   "text": "odds,",
+   "start": 49.962,
+   "end": 50.31
+  },
+  {
+   "text": "and",
+   "start": 50.345,
+   "end": 50.449
+  },
+  {
+   "text": "multiply",
+   "start": 50.519,
+   "end": 50.972
+  },
+  {
+   "text": "by",
+   "start": 51.041,
+   "end": 51.146
+  },
+  {
+   "text": "each",
+   "start": 51.262,
+   "end": 51.471
+  },
+  {
+   "text": "clue's",
+   "start": 51.529,
+   "end": 51.831
+  },
+  {
+   "text": "ratio.",
+   "start": 51.901,
+   "end": 52.528
+  },
+  {
+   "text": "It's",
+   "start": 52.969,
+   "end": 53.154
+  },
+  {
+   "text": "how",
+   "start": 53.189,
+   "end": 53.294
+  },
+  {
+   "text": "spam",
+   "start": 53.375,
+   "end": 53.677
+  },
+  {
+   "text": "filters",
+   "start": 53.758,
+   "end": 54.13
+  },
+  {
+   "text": "weigh",
+   "start": 54.199,
+   "end": 54.374
+  },
+  {
+   "text": "up",
+   "start": 54.408,
+   "end": 54.501
+  },
+  {
+   "text": "words.",
+   "start": 54.559,
+   "end": 55.209
+  }
+ ]
+}

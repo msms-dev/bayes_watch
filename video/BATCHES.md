@@ -77,11 +77,11 @@ links, add the ids and lengths to `src/content/videos.ts`, run tsc and the tests
 | 43 | 9 | total-probability | an escape room | Overall escape rate from easy, medium and hard rooms, weighted by bookings | done |
 | 44 | 9 | joint-marginal | a bookshop | A table of genre by age group: joint chances, row and column totals | done |
 | 45 | 9 | bayes-theorem | a dental practice | A positive X-ray: flipping "chance of shadow given cavity" into "cavity given shadow" | done |
-| 46 | 10 | prior-posterior | a sandwich shop | Belief about a new sandwich's sell-out rate, before and after a week of sales | todo |
-| 47 | 10 | inverse-conditional | a recruitment agency | "Most top hires had a degree" is not "most graduates become top hires" | todo |
-| 48 | 10 | bayes-odds | a pizza takeaway | Odds a late order means a driver problem, multiplied by each new clue | todo |
-| 49 | 10 | sequential-updating | a window cleaner | Updating the chance of rain-free days as each forecast comes in | todo |
-| 50 | 10 | beta-binomial | a brewery | A new beer's repeat-order rate: counting wins and losses into a belief | todo |
+| 46 | 10 | prior-posterior | a sandwich shop | Belief about a new sandwich's sell-out rate, before and after a week of sales | done |
+| 47 | 10 | inverse-conditional | a recruitment agency | "Most top hires had a degree" is not "most graduates become top hires" | done |
+| 48 | 10 | bayes-odds | a pizza takeaway | Odds a late order means a driver problem, multiplied by each new clue | done |
+| 49 | 10 | sequential-updating | a window cleaner | Updating the chance of rain-free days as each forecast comes in | done |
+| 50 | 10 | beta-binomial | a brewery | A new beer's repeat-order rate: counting wins and losses into a belief | done |
 | 51 | 11 | conjugate-pairs | a ski school | Why the update is just adding counts: lesson rebookings, step by step | todo |
 | 52 | 11 | choosing-priors | a theatre box office | How much a new show's first night should count against past shows | todo |
 | 53 | 11 | posterior-predictive | a pet food brand | Predicting next month's subscriptions, uncertainty included | todo |

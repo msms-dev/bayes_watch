@@ -1,0 +1,678 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 51.774694,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The prior",
+   "start": 6.955
+  },
+  {
+   "title": "3 · The evidence",
+   "start": 16.697
+  },
+  {
+   "title": "4 · The posterior",
+   "start": 22.305
+  },
+  {
+   "title": "5 · Narrower",
+   "start": 36.18
+  },
+  {
+   "title": "6 · Again and again",
+   "start": 41.51
+  }
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0,
+   "end": 0.197
+  },
+  {
+   "text": "sure",
+   "start": 0.279,
+   "end": 0.453
+  },
+  {
+   "text": "can",
+   "start": 0.488,
+   "end": 0.58
+  },
+  {
+   "text": "you",
+   "start": 0.627,
+   "end": 0.697
+  },
+  {
+   "text": "be",
+   "start": 0.743,
+   "end": 0.813
+  },
+  {
+   "text": "about",
+   "start": 0.848,
+   "end": 1.01
+  },
+  {
+   "text": "a",
+   "start": 1.045,
+   "end": 1.068
+  },
+  {
+   "text": "brand",
+   "start": 1.115,
+   "end": 1.347
+  },
+  {
+   "text": "new",
+   "start": 1.405,
+   "end": 1.533
+  },
+  {
+   "text": "sandwich?",
+   "start": 1.602,
+   "end": 2.299
+  },
+  {
+   "text": "Monty's",
+   "start": 3.251,
+   "end": 3.622
+  },
+  {
+   "text": "helping",
+   "start": 3.669,
+   "end": 3.901
+  },
+  {
+   "text": "a",
+   "start": 3.947,
+   "end": 3.971
+  },
+  {
+   "text": "sandwich",
+   "start": 4.017,
+   "end": 4.354
+  },
+  {
+   "text": "shop",
+   "start": 4.377,
+   "end": 4.574
+  },
+  {
+   "text": "decide",
+   "start": 4.632,
+   "end": 4.923
+  },
+  {
+   "text": "how",
+   "start": 4.957,
+   "end": 5.05
+  },
+  {
+   "text": "many",
+   "start": 5.097,
+   "end": 5.248
+  },
+  {
+   "text": "to",
+   "start": 5.294,
+   "end": 5.341
+  },
+  {
+   "text": "make.",
+   "start": 5.387,
+   "end": 6.455
+  },
+  {
+   "text": "Before",
+   "start": 6.955,
+   "end": 7.315
+  },
+  {
+   "text": "it",
+   "start": 7.35,
+   "end": 7.419
+  },
+  {
+   "text": "launches,",
+   "start": 7.454,
+   "end": 7.872
+  },
+  {
+   "text": "the",
+   "start": 7.895,
+   "end": 7.965
+  },
+  {
+   "text": "owner",
+   "start": 8.035,
+   "end": 8.244
+  },
+  {
+   "text": "guesses",
+   "start": 8.302,
+   "end": 8.615
+  },
+  {
+   "text": "from",
+   "start": 8.65,
+   "end": 8.778
+  },
+  {
+   "text": "similar",
+   "start": 8.859,
+   "end": 9.207
+  },
+  {
+   "text": "sandwiches.",
+   "start": 9.265,
+   "end": 9.962
+  },
+  {
+   "text": "New",
+   "start": 10.403,
+   "end": 10.577
+  },
+  {
+   "text": "ones",
+   "start": 10.624,
+   "end": 10.786
+  },
+  {
+   "text": "usually",
+   "start": 10.844,
+   "end": 11.111
+  },
+  {
+   "text": "sell",
+   "start": 11.158,
+   "end": 11.344
+  },
+  {
+   "text": "out",
+   "start": 11.402,
+   "end": 11.518
+  },
+  {
+   "text": "about",
+   "start": 11.553,
+   "end": 11.75
+  },
+  {
+   "text": "half",
+   "start": 11.808,
+   "end": 11.982
+  },
+  {
+   "text": "the",
+   "start": 12.029,
+   "end": 12.098
+  },
+  {
+   "text": "time.",
+   "start": 12.145,
+   "end": 12.551
+  },
+  {
+   "text": "That",
+   "start": 13.062,
+   "end": 13.282
+  },
+  {
+   "text": "starting",
+   "start": 13.352,
+   "end": 13.666
+  },
+  {
+   "text": "belief",
+   "start": 13.712,
+   "end": 14.014
+  },
+  {
+   "text": "is",
+   "start": 14.072,
+   "end": 14.153
+  },
+  {
+   "text": "the",
+   "start": 14.211,
+   "end": 14.281
+  },
+  {
+   "text": "prior.",
+   "start": 14.327,
+   "end": 16.197
+  },
+  {
+   "text": "Then",
+   "start": 16.697,
+   "end": 16.906
+  },
+  {
+   "text": "the",
+   "start": 16.952,
+   "end": 17.022
+  },
+  {
+   "text": "first",
+   "start": 17.069,
+   "end": 17.289
+  },
+  {
+   "text": "week",
+   "start": 17.336,
+   "end": 17.498
+  },
+  {
+   "text": "comes",
+   "start": 17.545,
+   "end": 17.754
+  },
+  {
+   "text": "in.",
+   "start": 17.812,
+   "end": 18.137
+  },
+  {
+   "text": "The",
+   "start": 18.52,
+   "end": 18.636
+  },
+  {
+   "text": "new",
+   "start": 18.694,
+   "end": 18.81
+  },
+  {
+   "text": "sandwich",
+   "start": 18.868,
+   "end": 19.193
+  },
+  {
+   "text": "sells",
+   "start": 19.228,
+   "end": 19.483
+  },
+  {
+   "text": "out",
+   "start": 19.541,
+   "end": 19.669
+  },
+  {
+   "text": "on",
+   "start": 19.716,
+   "end": 19.797
+  },
+  {
+   "text": "6",
+   "start": 19.913,
+   "end": 20.122
+  },
+  {
+   "text": "of",
+   "start": 20.192,
+   "end": 20.238
+  },
+  {
+   "text": "the",
+   "start": 20.273,
+   "end": 20.343
+  },
+  {
+   "text": "7",
+   "start": 20.401,
+   "end": 20.61
+  },
+  {
+   "text": "days.",
+   "start": 20.679,
+   "end": 21.805
+  },
+  {
+   "text": "Monty",
+   "start": 22.305,
+   "end": 22.653
+  },
+  {
+   "text": "blends",
+   "start": 22.711,
+   "end": 23.013
+  },
+  {
+   "text": "the",
+   "start": 23.06,
+   "end": 23.129
+  },
+  {
+   "text": "two.",
+   "start": 23.176,
+   "end": 23.605
+  },
+  {
+   "text": "The",
+   "start": 24.418,
+   "end": 24.546
+  },
+  {
+   "text": "belief",
+   "start": 24.592,
+   "end": 24.871
+  },
+  {
+   "text": "shifts",
+   "start": 24.929,
+   "end": 25.196
+  },
+  {
+   "text": "towards",
+   "start": 25.231,
+   "end": 25.498
+  },
+  {
+   "text": "selling",
+   "start": 25.533,
+   "end": 25.823
+  },
+  {
+   "text": "out",
+   "start": 25.869,
+   "end": 25.985
+  },
+  {
+   "text": "more",
+   "start": 26.055,
+   "end": 26.218
+  },
+  {
+   "text": "often,",
+   "start": 26.264,
+   "end": 26.636
+  },
+  {
+   "text": "to",
+   "start": 26.659,
+   "end": 26.74
+  },
+  {
+   "text": "about",
+   "start": 26.81,
+   "end": 27.007
+  },
+  {
+   "text": "65",
+   "start": 27.158,
+   "end": 27.762
+  },
+  {
+   "text": "percent.",
+   "start": 27.843,
+   "end": 28.4
+  },
+  {
+   "text": "Not",
+   "start": 29.097,
+   "end": 29.283
+  },
+  {
+   "text": "all",
+   "start": 29.317,
+   "end": 29.399
+  },
+  {
+   "text": "the",
+   "start": 29.445,
+   "end": 29.515
+  },
+  {
+   "text": "way",
+   "start": 29.55,
+   "end": 29.631
+  },
+  {
+   "text": "to",
+   "start": 29.677,
+   "end": 29.724
+  },
+  {
+   "text": "6",
+   "start": 29.805,
+   "end": 30.014
+  },
+  {
+   "text": "out",
+   "start": 30.072,
+   "end": 30.165
+  },
+  {
+   "text": "of",
+   "start": 30.2,
+   "end": 30.246
+  },
+  {
+   "text": "7,",
+   "start": 30.316,
+   "end": 30.618
+  },
+  {
+   "text": "because",
+   "start": 30.653,
+   "end": 30.931
+  },
+  {
+   "text": "one",
+   "start": 30.989,
+   "end": 31.187
+  },
+  {
+   "text": "week",
+   "start": 31.221,
+   "end": 31.384
+  },
+  {
+   "text": "is",
+   "start": 31.43,
+   "end": 31.512
+  },
+  {
+   "text": "only",
+   "start": 31.57,
+   "end": 31.744
+  },
+  {
+   "text": "a",
+   "start": 31.79,
+   "end": 31.814
+  },
+  {
+   "text": "little",
+   "start": 31.848,
+   "end": 32.046
+  },
+  {
+   "text": "evidence.",
+   "start": 32.081,
+   "end": 32.603
+  },
+  {
+   "text": "The",
+   "start": 33.3,
+   "end": 33.427
+  },
+  {
+   "text": "updated",
+   "start": 33.485,
+   "end": 33.88
+  },
+  {
+   "text": "belief",
+   "start": 33.927,
+   "end": 34.228
+  },
+  {
+   "text": "is",
+   "start": 34.286,
+   "end": 34.368
+  },
+  {
+   "text": "the",
+   "start": 34.426,
+   "end": 34.495
+  },
+  {
+   "text": "posterior.",
+   "start": 34.542,
+   "end": 35.68
+  },
+  {
+   "text": "The",
+   "start": 36.18,
+   "end": 36.308
+  },
+  {
+   "text": "posterior",
+   "start": 36.354,
+   "end": 36.935
+  },
+  {
+   "text": "is",
+   "start": 37.004,
+   "end": 37.086
+  },
+  {
+   "text": "narrower",
+   "start": 37.155,
+   "end": 37.573
+  },
+  {
+   "text": "too.",
+   "start": 37.643,
+   "end": 38.072
+  },
+  {
+   "text": "More",
+   "start": 38.583,
+   "end": 38.804
+  },
+  {
+   "text": "evidence,",
+   "start": 38.85,
+   "end": 39.419
+  },
+  {
+   "text": "less",
+   "start": 39.512,
+   "end": 39.756
+  },
+  {
+   "text": "doubt.",
+   "start": 39.802,
+   "end": 41.01
+  },
+  {
+   "text": "Next",
+   "start": 41.51,
+   "end": 41.823
+  },
+  {
+   "text": "week,",
+   "start": 41.87,
+   "end": 42.114
+  },
+  {
+   "text": "today's",
+   "start": 42.137,
+   "end": 42.45
+  },
+  {
+   "text": "posterior",
+   "start": 42.508,
+   "end": 43.066
+  },
+  {
+   "text": "becomes",
+   "start": 43.124,
+   "end": 43.46
+  },
+  {
+   "text": "the",
+   "start": 43.507,
+   "end": 43.577
+  },
+  {
+   "text": "new",
+   "start": 43.623,
+   "end": 43.739
+  },
+  {
+   "text": "prior.",
+   "start": 43.797,
+   "end": 44.366
+  },
+  {
+   "text": "Belief,",
+   "start": 44.97,
+   "end": 45.62
+  },
+  {
+   "text": "evidence,",
+   "start": 45.771,
+   "end": 46.409
+  },
+  {
+   "text": "updated",
+   "start": 46.584,
+   "end": 47.048
+  },
+  {
+   "text": "belief,",
+   "start": 47.094,
+   "end": 47.617
+  },
+  {
+   "text": "again",
+   "start": 47.895,
+   "end": 48.221
+  },
+  {
+   "text": "and",
+   "start": 48.267,
+   "end": 48.36
+  },
+  {
+   "text": "again.",
+   "start": 48.406,
+   "end": 48.906
+  },
+  {
+   "text": "That's",
+   "start": 49.718,
+   "end": 49.974
+  },
+  {
+   "text": "how",
+   "start": 50.009,
+   "end": 50.113
+  },
+  {
+   "text": "Bayesian",
+   "start": 50.206,
+   "end": 50.624
+  },
+  {
+   "text": "thinking",
+   "start": 50.693,
+   "end": 51.019
+  },
+  {
+   "text": "learns.",
+   "start": 51.088,
+   "end": 51.727
+  }
+ ]
+}

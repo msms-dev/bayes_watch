@@ -1,0 +1,678 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 50.050612,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The pattern",
+   "start": 9.231
+  },
+  {
+   "title": "3 · Everyone",
+   "start": 15.675
+  },
+  {
+   "title": "4 · Count it",
+   "start": 19.333
+  },
+  {
+   "title": "5 · Two questions",
+   "start": 29.632
+  },
+  {
+   "title": "6 · Everywhere",
+   "start": 41.788
+  }
+ ],
+ "words": [
+  {
+   "text": "Most",
+   "start": 0,
+   "end": 0.325
+  },
+  {
+   "text": "top",
+   "start": 0.36,
+   "end": 0.557
+  },
+  {
+   "text": "hires",
+   "start": 0.615,
+   "end": 0.906
+  },
+  {
+   "text": "had",
+   "start": 0.94,
+   "end": 1.033
+  },
+  {
+   "text": "a",
+   "start": 1.068,
+   "end": 1.091
+  },
+  {
+   "text": "degree.",
+   "start": 1.138,
+   "end": 1.683
+  },
+  {
+   "text": "So",
+   "start": 2.496,
+   "end": 2.694
+  },
+  {
+   "text": "does",
+   "start": 2.786,
+   "end": 2.937
+  },
+  {
+   "text": "a",
+   "start": 2.972,
+   "end": 2.995
+  },
+  {
+   "text": "degree",
+   "start": 3.053,
+   "end": 3.379
+  },
+  {
+   "text": "make",
+   "start": 3.437,
+   "end": 3.611
+  },
+  {
+   "text": "a",
+   "start": 3.634,
+   "end": 3.657
+  },
+  {
+   "text": "top",
+   "start": 3.715,
+   "end": 3.936
+  },
+  {
+   "text": "hire?",
+   "start": 3.994,
+   "end": 4.458
+  },
+  {
+   "text": "Monty's",
+   "start": 5.573,
+   "end": 5.968
+  },
+  {
+   "text": "helping",
+   "start": 6.002,
+   "end": 6.258
+  },
+  {
+   "text": "a",
+   "start": 6.304,
+   "end": 6.327
+  },
+  {
+   "text": "recruitment",
+   "start": 6.385,
+   "end": 6.792
+  },
+  {
+   "text": "agency",
+   "start": 6.827,
+   "end": 7.198
+  },
+  {
+   "text": "check.",
+   "start": 7.268,
+   "end": 8.731
+  },
+  {
+   "text": "Last",
+   "start": 9.231,
+   "end": 9.533
+  },
+  {
+   "text": "year,",
+   "start": 9.579,
+   "end": 9.788
+  },
+  {
+   "text": "90",
+   "start": 9.904,
+   "end": 10.137
+  },
+  {
+   "text": "percent",
+   "start": 10.206,
+   "end": 10.462
+  },
+  {
+   "text": "of",
+   "start": 10.485,
+   "end": 10.531
+  },
+  {
+   "text": "the",
+   "start": 10.566,
+   "end": 10.636
+  },
+  {
+   "text": "agency's",
+   "start": 10.682,
+   "end": 11.112
+  },
+  {
+   "text": "top",
+   "start": 11.158,
+   "end": 11.367
+  },
+  {
+   "text": "performers",
+   "start": 11.414,
+   "end": 11.878
+  },
+  {
+   "text": "had",
+   "start": 11.925,
+   "end": 12.029
+  },
+  {
+   "text": "a",
+   "start": 12.064,
+   "end": 12.087
+  },
+  {
+   "text": "degree.",
+   "start": 12.133,
+   "end": 12.656
+  },
+  {
+   "text": "That",
+   "start": 13.353,
+   "end": 13.527
+  },
+  {
+   "text": "sounds",
+   "start": 13.573,
+   "end": 13.794
+  },
+  {
+   "text": "like",
+   "start": 13.817,
+   "end": 13.933
+  },
+  {
+   "text": "a",
+   "start": 13.956,
+   "end": 13.979
+  },
+  {
+   "text": "strong",
+   "start": 14.014,
+   "end": 14.281
+  },
+  {
+   "text": "signal.",
+   "start": 14.339,
+   "end": 15.175
+  },
+  {
+   "text": "But",
+   "start": 15.675,
+   "end": 15.896
+  },
+  {
+   "text": "80",
+   "start": 15.965,
+   "end": 16.151
+  },
+  {
+   "text": "percent",
+   "start": 16.221,
+   "end": 16.488
+  },
+  {
+   "text": "of",
+   "start": 16.523,
+   "end": 16.569
+  },
+  {
+   "text": "all",
+   "start": 16.639,
+   "end": 16.801
+  },
+  {
+   "text": "their",
+   "start": 16.848,
+   "end": 16.975
+  },
+  {
+   "text": "candidates",
+   "start": 17.022,
+   "end": 17.416
+  },
+  {
+   "text": "had",
+   "start": 17.451,
+   "end": 17.556
+  },
+  {
+   "text": "a",
+   "start": 17.591,
+   "end": 17.614
+  },
+  {
+   "text": "degree",
+   "start": 17.672,
+   "end": 17.951
+  },
+  {
+   "text": "too.",
+   "start": 17.997,
+   "end": 18.833
+  },
+  {
+   "text": "So",
+   "start": 19.333,
+   "end": 19.635
+  },
+  {
+   "text": "of",
+   "start": 19.751,
+   "end": 19.867
+  },
+  {
+   "text": "the",
+   "start": 19.913,
+   "end": 19.995
+  },
+  {
+   "text": "800",
+   "start": 20.088,
+   "end": 20.506
+  },
+  {
+   "text": "graduates,",
+   "start": 20.564,
+   "end": 21.214
+  },
+  {
+   "text": "only",
+   "start": 21.423,
+   "end": 21.678
+  },
+  {
+   "text": "90",
+   "start": 21.759,
+   "end": 21.992
+  },
+  {
+   "text": "were",
+   "start": 22.061,
+   "end": 22.189
+  },
+  {
+   "text": "top",
+   "start": 22.224,
+   "end": 22.398
+  },
+  {
+   "text": "performers,",
+   "start": 22.444,
+   "end": 23.129
+  },
+  {
+   "text": "about",
+   "start": 23.513,
+   "end": 23.756
+  },
+  {
+   "text": "11",
+   "start": 23.791,
+   "end": 24.081
+  },
+  {
+   "text": "percent.",
+   "start": 24.128,
+   "end": 24.639
+  },
+  {
+   "text": "Without",
+   "start": 25.15,
+   "end": 25.475
+  },
+  {
+   "text": "a",
+   "start": 25.51,
+   "end": 25.533
+  },
+  {
+   "text": "degree,",
+   "start": 25.579,
+   "end": 25.974
+  },
+  {
+   "text": "it",
+   "start": 25.997,
+   "end": 26.067
+  },
+  {
+   "text": "was",
+   "start": 26.102,
+   "end": 26.218
+  },
+  {
+   "text": "10",
+   "start": 26.299,
+   "end": 26.543
+  },
+  {
+   "text": "out",
+   "start": 26.578,
+   "end": 26.671
+  },
+  {
+   "text": "of",
+   "start": 26.705,
+   "end": 26.752
+  },
+  {
+   "text": "200,",
+   "start": 26.81,
+   "end": 27.402
+  },
+  {
+   "text": "or",
+   "start": 27.46,
+   "end": 27.623
+  },
+  {
+   "text": "5",
+   "start": 27.692,
+   "end": 27.866
+  },
+  {
+   "text": "percent.",
+   "start": 27.936,
+   "end": 29.132
+  },
+  {
+   "text": "The",
+   "start": 29.632,
+   "end": 29.806
+  },
+  {
+   "text": "chance",
+   "start": 29.853,
+   "end": 30.096
+  },
+  {
+   "text": "of",
+   "start": 30.131,
+   "end": 30.189
+  },
+  {
+   "text": "a",
+   "start": 30.236,
+   "end": 30.259
+  },
+  {
+   "text": "degree,",
+   "start": 30.305,
+   "end": 30.793
+  },
+  {
+   "text": "given",
+   "start": 30.839,
+   "end": 31.06
+  },
+  {
+   "text": "a",
+   "start": 31.106,
+   "end": 31.13
+  },
+  {
+   "text": "top",
+   "start": 31.188,
+   "end": 31.397
+  },
+  {
+   "text": "performer,",
+   "start": 31.455,
+   "end": 31.942
+  },
+  {
+   "text": "is",
+   "start": 31.966,
+   "end": 32.058
+  },
+  {
+   "text": "90",
+   "start": 32.175,
+   "end": 32.442
+  },
+  {
+   "text": "percent.",
+   "start": 32.511,
+   "end": 33.057
+  },
+  {
+   "text": "The",
+   "start": 33.661,
+   "end": 33.777
+  },
+  {
+   "text": "chance",
+   "start": 33.823,
+   "end": 34.067
+  },
+  {
+   "text": "of",
+   "start": 34.102,
+   "end": 34.16
+  },
+  {
+   "text": "a",
+   "start": 34.206,
+   "end": 34.23
+  },
+  {
+   "text": "top",
+   "start": 34.288,
+   "end": 34.485
+  },
+  {
+   "text": "performer,",
+   "start": 34.543,
+   "end": 35.007
+  },
+  {
+   "text": "given",
+   "start": 35.042,
+   "end": 35.274
+  },
+  {
+   "text": "a",
+   "start": 35.321,
+   "end": 35.344
+  },
+  {
+   "text": "degree,",
+   "start": 35.402,
+   "end": 35.89
+  },
+  {
+   "text": "is",
+   "start": 35.913,
+   "end": 36.006
+  },
+  {
+   "text": "just",
+   "start": 36.064,
+   "end": 36.25
+  },
+  {
+   "text": "11",
+   "start": 36.331,
+   "end": 36.714
+  },
+  {
+   "text": "percent.",
+   "start": 36.772,
+   "end": 37.306
+  },
+  {
+   "text": "Swapping",
+   "start": 38.421,
+   "end": 38.827
+  },
+  {
+   "text": "them",
+   "start": 38.874,
+   "end": 38.99
+  },
+  {
+   "text": "is",
+   "start": 39.036,
+   "end": 39.106
+  },
+  {
+   "text": "called",
+   "start": 39.164,
+   "end": 39.396
+  },
+  {
+   "text": "confusing",
+   "start": 39.454,
+   "end": 40.151
+  },
+  {
+   "text": "the",
+   "start": 40.209,
+   "end": 40.278
+  },
+  {
+   "text": "inverse.",
+   "start": 40.36,
+   "end": 41.288
+  },
+  {
+   "text": "You'll",
+   "start": 41.788,
+   "end": 42.067
+  },
+  {
+   "text": "see",
+   "start": 42.101,
+   "end": 42.206
+  },
+  {
+   "text": "it",
+   "start": 42.241,
+   "end": 42.299
+  },
+  {
+   "text": "everywhere.",
+   "start": 42.345,
+   "end": 42.856
+  },
+  {
+   "text": "Most",
+   "start": 43.669,
+   "end": 43.913
+  },
+  {
+   "text": "crashes",
+   "start": 43.959,
+   "end": 44.342
+  },
+  {
+   "text": "happen",
+   "start": 44.389,
+   "end": 44.621
+  },
+  {
+   "text": "near",
+   "start": 44.679,
+   "end": 44.818
+  },
+  {
+   "text": "home.",
+   "start": 44.876,
+   "end": 45.236
+  },
+  {
+   "text": "Most",
+   "start": 45.561,
+   "end": 45.782
+  },
+  {
+   "text": "lottery",
+   "start": 45.828,
+   "end": 46.13
+  },
+  {
+   "text": "winners",
+   "start": 46.177,
+   "end": 46.42
+  },
+  {
+   "text": "bought",
+   "start": 46.467,
+   "end": 46.641
+  },
+  {
+   "text": "a",
+   "start": 46.664,
+   "end": 46.687
+  },
+  {
+   "text": "ticket.",
+   "start": 46.734,
+   "end": 47.187
+  },
+  {
+   "text": "Always",
+   "start": 47.79,
+   "end": 48.115
+  },
+  {
+   "text": "ask",
+   "start": 48.162,
+   "end": 48.336
+  },
+  {
+   "text": "which",
+   "start": 48.382,
+   "end": 48.545
+  },
+  {
+   "text": "way",
+   "start": 48.591,
+   "end": 48.708
+  },
+  {
+   "text": "round",
+   "start": 48.766,
+   "end": 48.928
+  },
+  {
+   "text": "the",
+   "start": 48.963,
+   "end": 49.033
+  },
+  {
+   "text": "condition",
+   "start": 49.067,
+   "end": 49.416
+  },
+  {
+   "text": "goes.",
+   "start": 49.474,
+   "end": 50.008
+  }
+ ]
+}
