@@ -1,0 +1,693 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 51.957551,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · Three offers",
+   "start": 6.723
+  },
+  {
+   "title": "3 · A belief each",
+   "start": 17.208
+  },
+  {
+   "title": "4 · Draw and pick",
+   "start": 23.048
+  },
+  {
+   "title": "5 · It learns",
+   "start": 33.3
+  },
+  {
+   "title": "6 · Name it",
+   "start": 44.11
+  }
+ ],
+ "words": [
+  {
+   "text": "Three",
+   "start": 0,
+   "end": 0.302
+  },
+  {
+   "text": "offers,",
+   "start": 0.36,
+   "end": 0.94
+  },
+  {
+   "text": "one",
+   "start": 1.057,
+   "end": 1.289
+  },
+  {
+   "text": "sign.",
+   "start": 1.335,
+   "end": 1.8
+  },
+  {
+   "text": "Which",
+   "start": 2.241,
+   "end": 2.473
+  },
+  {
+   "text": "should",
+   "start": 2.508,
+   "end": 2.67
+  },
+  {
+   "text": "a",
+   "start": 2.705,
+   "end": 2.728
+  },
+  {
+   "text": "car",
+   "start": 2.775,
+   "end": 2.949
+  },
+  {
+   "text": "wash",
+   "start": 3.019,
+   "end": 3.274
+  },
+  {
+   "text": "show?",
+   "start": 3.309,
+   "end": 3.715
+  },
+  {
+   "text": "Monty's",
+   "start": 4.667,
+   "end": 5.004
+  },
+  {
+   "text": "helping",
+   "start": 5.039,
+   "end": 5.283
+  },
+  {
+   "text": "find",
+   "start": 5.341,
+   "end": 5.538
+  },
+  {
+   "text": "out.",
+   "start": 5.596,
+   "end": 6.223
+  },
+  {
+   "text": "The",
+   "start": 6.723,
+   "end": 6.862
+  },
+  {
+   "text": "car",
+   "start": 6.92,
+   "end": 7.083
+  },
+  {
+   "text": "wash",
+   "start": 7.153,
+   "end": 7.373
+  },
+  {
+   "text": "has",
+   "start": 7.408,
+   "end": 7.536
+  },
+  {
+   "text": "three",
+   "start": 7.617,
+   "end": 7.884
+  },
+  {
+   "text": "offers:",
+   "start": 7.942,
+   "end": 8.499
+  },
+  {
+   "text": "free",
+   "start": 8.882,
+   "end": 9.138
+  },
+  {
+   "text": "wax,",
+   "start": 9.184,
+   "end": 9.73
+  },
+  {
+   "text": "a",
+   "start": 9.765,
+   "end": 9.834
+  },
+  {
+   "text": "half-price",
+   "start": 9.916,
+   "end": 10.427
+  },
+  {
+   "text": "vacuum,",
+   "start": 10.473,
+   "end": 11.019
+  },
+  {
+   "text": "and",
+   "start": 11.228,
+   "end": 11.39
+  },
+  {
+   "text": "a",
+   "start": 11.448,
+   "end": 11.471
+  },
+  {
+   "text": "loyalty",
+   "start": 11.53,
+   "end": 11.889
+  },
+  {
+   "text": "stamp.",
+   "start": 11.936,
+   "end": 12.377
+  },
+  {
+   "text": "Which",
+   "start": 13.074,
+   "end": 13.306
+  },
+  {
+   "text": "brings",
+   "start": 13.352,
+   "end": 13.584
+  },
+  {
+   "text": "the",
+   "start": 13.619,
+   "end": 13.689
+  },
+  {
+   "text": "most",
+   "start": 13.724,
+   "end": 13.956
+  },
+  {
+   "text": "customers",
+   "start": 14.014,
+   "end": 14.455
+  },
+  {
+   "text": "back?",
+   "start": 14.502,
+   "end": 14.896
+  },
+  {
+   "text": "Nobody",
+   "start": 15.407,
+   "end": 15.744
+  },
+  {
+   "text": "knows",
+   "start": 15.779,
+   "end": 15.988
+  },
+  {
+   "text": "yet.",
+   "start": 16.034,
+   "end": 16.708
+  },
+  {
+   "text": "So",
+   "start": 17.208,
+   "end": 17.359
+  },
+  {
+   "text": "keep",
+   "start": 17.429,
+   "end": 17.591
+  },
+  {
+   "text": "a",
+   "start": 17.638,
+   "end": 17.661
+  },
+  {
+   "text": "belief",
+   "start": 17.707,
+   "end": 17.986
+  },
+  {
+   "text": "curve",
+   "start": 18.056,
+   "end": 18.288
+  },
+  {
+   "text": "for",
+   "start": 18.311,
+   "end": 18.415
+  },
+  {
+   "text": "each",
+   "start": 18.485,
+   "end": 18.671
+  },
+  {
+   "text": "offer's",
+   "start": 18.741,
+   "end": 19.031
+  },
+  {
+   "text": "success",
+   "start": 19.054,
+   "end": 19.437
+  },
+  {
+   "text": "rate.",
+   "start": 19.495,
+   "end": 19.832
+  },
+  {
+   "text": "At",
+   "start": 20.645,
+   "end": 20.772
+  },
+  {
+   "text": "first,",
+   "start": 20.842,
+   "end": 21.063
+  },
+  {
+   "text": "they're",
+   "start": 21.086,
+   "end": 21.271
+  },
+  {
+   "text": "all",
+   "start": 21.295,
+   "end": 21.422
+  },
+  {
+   "text": "wide",
+   "start": 21.504,
+   "end": 21.748
+  },
+  {
+   "text": "and",
+   "start": 21.771,
+   "end": 21.84
+  },
+  {
+   "text": "flat.",
+   "start": 21.898,
+   "end": 22.549
+  },
+  {
+   "text": "When",
+   "start": 23.048,
+   "end": 23.245
+  },
+  {
+   "text": "a",
+   "start": 23.28,
+   "end": 23.303
+  },
+  {
+   "text": "customer",
+   "start": 23.361,
+   "end": 23.756
+  },
+  {
+   "text": "arrives,",
+   "start": 23.803,
+   "end": 24.267
+  },
+  {
+   "text": "draw",
+   "start": 24.302,
+   "end": 24.534
+  },
+  {
+   "text": "one",
+   "start": 24.65,
+   "end": 24.894
+  },
+  {
+   "text": "random",
+   "start": 24.952,
+   "end": 25.266
+  },
+  {
+   "text": "rate",
+   "start": 25.335,
+   "end": 25.509
+  },
+  {
+   "text": "from",
+   "start": 25.533,
+   "end": 25.672
+  },
+  {
+   "text": "each",
+   "start": 25.742,
+   "end": 25.927
+  },
+  {
+   "text": "curve,",
+   "start": 25.985,
+   "end": 26.485
+  },
+  {
+   "text": "and",
+   "start": 26.763,
+   "end": 26.914
+  },
+  {
+   "text": "show",
+   "start": 26.972,
+   "end": 27.135
+  },
+  {
+   "text": "whichever",
+   "start": 27.193,
+   "end": 27.576
+  },
+  {
+   "text": "offer",
+   "start": 27.657,
+   "end": 27.936
+  },
+  {
+   "text": "drew",
+   "start": 28.005,
+   "end": 28.191
+  },
+  {
+   "text": "highest.",
+   "start": 28.261,
+   "end": 28.841
+  },
+  {
+   "text": "Then",
+   "start": 29.352,
+   "end": 29.55
+  },
+  {
+   "text": "update",
+   "start": 29.701,
+   "end": 30.107
+  },
+  {
+   "text": "that",
+   "start": 30.142,
+   "end": 30.269
+  },
+  {
+   "text": "curve",
+   "start": 30.327,
+   "end": 30.594
+  },
+  {
+   "text": "with",
+   "start": 30.618,
+   "end": 30.734
+  },
+  {
+   "text": "what",
+   "start": 30.769,
+   "end": 30.908
+  },
+  {
+   "text": "happened.",
+   "start": 30.954,
+   "end": 32.8
+  },
+  {
+   "text": "After",
+   "start": 33.3,
+   "end": 33.567
+  },
+  {
+   "text": "a",
+   "start": 33.613,
+   "end": 33.637
+  },
+  {
+   "text": "few",
+   "start": 33.695,
+   "end": 33.834
+  },
+  {
+   "text": "hundred",
+   "start": 33.88,
+   "end": 34.113
+  },
+  {
+   "text": "customers,",
+   "start": 34.159,
+   "end": 34.728
+  },
+  {
+   "text": "free",
+   "start": 34.774,
+   "end": 34.995
+  },
+  {
+   "text": "wax",
+   "start": 35.041,
+   "end": 35.297
+  },
+  {
+   "text": "pulls",
+   "start": 35.355,
+   "end": 35.587
+  },
+  {
+   "text": "ahead.",
+   "start": 35.634,
+   "end": 36.075
+  },
+  {
+   "text": "Its",
+   "start": 36.4,
+   "end": 36.574
+  },
+  {
+   "text": "curve",
+   "start": 36.632,
+   "end": 36.853
+  },
+  {
+   "text": "is",
+   "start": 36.887,
+   "end": 36.957
+  },
+  {
+   "text": "high",
+   "start": 37.015,
+   "end": 37.259
+  },
+  {
+   "text": "and",
+   "start": 37.294,
+   "end": 37.375
+  },
+  {
+   "text": "narrow,",
+   "start": 37.445,
+   "end": 37.793
+  },
+  {
+   "text": "so",
+   "start": 37.828,
+   "end": 37.932
+  },
+  {
+   "text": "it",
+   "start": 38.002,
+   "end": 38.072
+  },
+  {
+   "text": "wins",
+   "start": 38.118,
+   "end": 38.42
+  },
+  {
+   "text": "most",
+   "start": 38.501,
+   "end": 38.733
+  },
+  {
+   "text": "draws.",
+   "start": 38.78,
+   "end": 39.372
+  },
+  {
+   "text": "The",
+   "start": 39.755,
+   "end": 39.871
+  },
+  {
+   "text": "others",
+   "start": 39.918,
+   "end": 40.15
+  },
+  {
+   "text": "still",
+   "start": 40.185,
+   "end": 40.382
+  },
+  {
+   "text": "get",
+   "start": 40.429,
+   "end": 40.556
+  },
+  {
+   "text": "the",
+   "start": 40.591,
+   "end": 40.661
+  },
+  {
+   "text": "odd",
+   "start": 40.719,
+   "end": 40.893
+  },
+  {
+   "text": "turn,",
+   "start": 40.939,
+   "end": 41.299
+  },
+  {
+   "text": "just",
+   "start": 41.415,
+   "end": 41.624
+  },
+  {
+   "text": "in",
+   "start": 41.671,
+   "end": 41.729
+  },
+  {
+   "text": "case.",
+   "start": 41.799,
+   "end": 43.61
+  },
+  {
+   "text": "That's",
+   "start": 44.11,
+   "end": 44.412
+  },
+  {
+   "text": "Thompson",
+   "start": 44.458,
+   "end": 44.818
+  },
+  {
+   "text": "sampling.",
+   "start": 44.876,
+   "end": 45.526
+  },
+  {
+   "text": "Each",
+   "start": 46.478,
+   "end": 46.687
+  },
+  {
+   "text": "offer",
+   "start": 46.745,
+   "end": 46.989
+  },
+  {
+   "text": "is",
+   "start": 47.036,
+   "end": 47.094
+  },
+  {
+   "text": "shown",
+   "start": 47.129,
+   "end": 47.326
+  },
+  {
+   "text": "as",
+   "start": 47.372,
+   "end": 47.454
+  },
+  {
+   "text": "often",
+   "start": 47.523,
+   "end": 47.779
+  },
+  {
+   "text": "as",
+   "start": 47.814,
+   "end": 47.883
+  },
+  {
+   "text": "it's",
+   "start": 47.93,
+   "end": 48.057
+  },
+  {
+   "text": "likely",
+   "start": 48.104,
+   "end": 48.394
+  },
+  {
+   "text": "to",
+   "start": 48.441,
+   "end": 48.487
+  },
+  {
+   "text": "be",
+   "start": 48.533,
+   "end": 48.615
+  },
+  {
+   "text": "the",
+   "start": 48.65,
+   "end": 48.719
+  },
+  {
+   "text": "best,",
+   "start": 48.777,
+   "end": 49.276
+  },
+  {
+   "text": "mostly",
+   "start": 49.602,
+   "end": 49.938
+  },
+  {
+   "text": "using",
+   "start": 50.008,
+   "end": 50.217
+  },
+  {
+   "text": "the",
+   "start": 50.263,
+   "end": 50.333
+  },
+  {
+   "text": "winner",
+   "start": 50.368,
+   "end": 50.6
+  },
+  {
+   "text": "while",
+   "start": 50.646,
+   "end": 50.832
+  },
+  {
+   "text": "still",
+   "start": 50.855,
+   "end": 51.053
+  },
+  {
+   "text": "exploring.",
+   "start": 51.099,
+   "end": 51.912
+  }
+ ]
+}

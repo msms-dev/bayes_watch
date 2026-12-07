@@ -87,11 +87,11 @@ links, add the ids and lengths to `src/content/videos.ts`, run tsc and the tests
 | 53 | 11 | posterior-predictive | a pet food brand | Predicting next month's subscriptions, uncertainty included | done |
 | 54 | 11 | credible-intervals | a tutoring service | "90% sure the pass rate is between 70% and 85%" | done |
 | 55 | 11 | bayesian-ab | a pharmacy | Two reminder texts: the chance B really beats A | done |
-| 56 | 12 | thompson-sampling | a car wash | Trying three offers while mostly using the best so far | todo |
-| 57 | 12 | bayesian-networks | a festival organiser | Rain, traffic and late arrivals: reasoning across causes | todo |
-| 58 | 12 | sampling-bias | a ski hire shop | A feedback survey that only reached the happiest customers | todo |
-| 59 | 12 | standard-error | a smoothie bar | How sure is the average order value from 25 orders, and from 400? | todo |
-| 60 | 12 | confidence-intervals | a museum | Average visit length, with a range you can put in a report | todo |
+| 56 | 12 | thompson-sampling | a car wash | Trying three offers while mostly using the best so far | done |
+| 57 | 12 | bayesian-networks | a festival organiser | Rain, traffic and late arrivals: reasoning across causes | done |
+| 58 | 12 | sampling-bias | a ski hire shop | A feedback survey that only reached the happiest customers | done |
+| 59 | 12 | standard-error | a smoothie bar | How sure is the average order value from 25 orders, and from 400? | done |
+| 60 | 12 | confidence-intervals | a museum | Average visit length, with a range you can put in a report | done |
 
 ## After batch 4: bring the first three in line
 

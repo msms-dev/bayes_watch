@@ -1,0 +1,653 @@
+{
+ "voice": "UgBBYS2sOqTuMpoF3BR0",
+ "model": "eleven_multilingual_v2",
+ "duration": 49.031837,
+ "beats": [
+  {
+   "title": "1 · Hook",
+   "start": 0
+  },
+  {
+   "title": "2 · The map",
+   "start": 7.048
+  },
+  {
+   "title": "3 · Reason back",
+   "start": 18.322
+  },
+  {
+   "title": "4 · A new clue",
+   "start": 26.299
+  },
+  {
+   "title": "5 · Explaining away",
+   "start": 34.554
+  },
+  {
+   "title": "6 · Name it",
+   "start": 39.188
+  }
+ ],
+ "words": [
+  {
+   "text": "Crowds",
+   "start": 0,
+   "end": 0.36
+  },
+  {
+   "text": "are",
+   "start": 0.383,
+   "end": 0.464
+  },
+  {
+   "text": "arriving",
+   "start": 0.488,
+   "end": 0.824
+  },
+  {
+   "text": "late",
+   "start": 0.882,
+   "end": 1.103
+  },
+  {
+   "text": "to",
+   "start": 1.138,
+   "end": 1.196
+  },
+  {
+   "text": "a",
+   "start": 1.265,
+   "end": 1.289
+  },
+  {
+   "text": "festival.",
+   "start": 1.347,
+   "end": 1.974
+  },
+  {
+   "text": "Why?",
+   "start": 2.577,
+   "end": 3.088
+  },
+  {
+   "text": "Monty's",
+   "start": 3.692,
+   "end": 4.075
+  },
+  {
+   "text": "helping",
+   "start": 4.122,
+   "end": 4.389
+  },
+  {
+   "text": "the",
+   "start": 4.435,
+   "end": 4.505
+  },
+  {
+   "text": "organiser",
+   "start": 4.563,
+   "end": 5.039
+  },
+  {
+   "text": "reason",
+   "start": 5.12,
+   "end": 5.399
+  },
+  {
+   "text": "it",
+   "start": 5.445,
+   "end": 5.515
+  },
+  {
+   "text": "out.",
+   "start": 5.561,
+   "end": 6.548
+  },
+  {
+   "text": "Draw",
+   "start": 7.048,
+   "end": 7.338
+  },
+  {
+   "text": "the",
+   "start": 7.396,
+   "end": 7.466
+  },
+  {
+   "text": "causes",
+   "start": 7.512,
+   "end": 7.919
+  },
+  {
+   "text": "as",
+   "start": 7.965,
+   "end": 8.046
+  },
+  {
+   "text": "a",
+   "start": 8.093,
+   "end": 8.116
+  },
+  {
+   "text": "map.",
+   "start": 8.186,
+   "end": 8.615
+  },
+  {
+   "text": "Rain",
+   "start": 9.126,
+   "end": 9.382
+  },
+  {
+   "text": "can",
+   "start": 9.451,
+   "end": 9.579
+  },
+  {
+   "text": "cause",
+   "start": 9.637,
+   "end": 9.881
+  },
+  {
+   "text": "traffic,",
+   "start": 9.916,
+   "end": 10.496
+  },
+  {
+   "text": "and",
+   "start": 10.647,
+   "end": 10.81
+  },
+  {
+   "text": "so",
+   "start": 10.879,
+   "end": 11.007
+  },
+  {
+   "text": "can",
+   "start": 11.077,
+   "end": 11.193
+  },
+  {
+   "text": "roadworks.",
+   "start": 11.262,
+   "end": 11.982
+  },
+  {
+   "text": "Traffic",
+   "start": 12.586,
+   "end": 12.992
+  },
+  {
+   "text": "causes",
+   "start": 13.039,
+   "end": 13.41
+  },
+  {
+   "text": "late",
+   "start": 13.526,
+   "end": 13.735
+  },
+  {
+   "text": "arrivals.",
+   "start": 13.759,
+   "end": 14.444
+  },
+  {
+   "text": "Each",
+   "start": 14.769,
+   "end": 14.989
+  },
+  {
+   "text": "arrow",
+   "start": 15.047,
+   "end": 15.303
+  },
+  {
+   "text": "comes",
+   "start": 15.372,
+   "end": 15.605
+  },
+  {
+   "text": "with",
+   "start": 15.628,
+   "end": 15.732
+  },
+  {
+   "text": "a",
+   "start": 15.779,
+   "end": 15.802
+  },
+  {
+   "text": "table",
+   "start": 15.848,
+   "end": 16.15
+  },
+  {
+   "text": "of",
+   "start": 16.185,
+   "end": 16.243
+  },
+  {
+   "text": "chances.",
+   "start": 16.301,
+   "end": 17.822
+  },
+  {
+   "text": "Late",
+   "start": 18.322,
+   "end": 18.589
+  },
+  {
+   "text": "arrivals",
+   "start": 18.612,
+   "end": 19.053
+  },
+  {
+   "text": "make",
+   "start": 19.111,
+   "end": 19.262
+  },
+  {
+   "text": "traffic",
+   "start": 19.297,
+   "end": 19.646
+  },
+  {
+   "text": "more",
+   "start": 19.704,
+   "end": 19.855
+  },
+  {
+   "text": "likely.",
+   "start": 19.901,
+   "end": 20.412
+  },
+  {
+   "text": "And",
+   "start": 20.853,
+   "end": 21.027
+  },
+  {
+   "text": "traffic",
+   "start": 21.074,
+   "end": 21.433
+  },
+  {
+   "text": "makes",
+   "start": 21.492,
+   "end": 21.689
+  },
+  {
+   "text": "rain",
+   "start": 21.782,
+   "end": 22.002
+  },
+  {
+   "text": "more",
+   "start": 22.06,
+   "end": 22.211
+  },
+  {
+   "text": "likely,",
+   "start": 22.258,
+   "end": 22.641
+  },
+  {
+   "text": "from",
+   "start": 22.664,
+   "end": 22.803
+  },
+  {
+   "text": "20",
+   "start": 22.92,
+   "end": 23.198
+  },
+  {
+   "text": "percent",
+   "start": 23.245,
+   "end": 23.512
+  },
+  {
+   "text": "up",
+   "start": 23.57,
+   "end": 23.674
+  },
+  {
+   "text": "to",
+   "start": 23.721,
+   "end": 23.767
+  },
+  {
+   "text": "about",
+   "start": 23.837,
+   "end": 24.022
+  },
+  {
+   "text": "45.",
+   "start": 24.081,
+   "end": 25.799
+  },
+  {
+   "text": "Then",
+   "start": 26.299,
+   "end": 26.496
+  },
+  {
+   "text": "a",
+   "start": 26.543,
+   "end": 26.566
+  },
+  {
+   "text": "new",
+   "start": 26.624,
+   "end": 26.74
+  },
+  {
+   "text": "clue.",
+   "start": 26.798,
+   "end": 27.205
+  },
+  {
+   "text": "There",
+   "start": 27.239,
+   "end": 27.379
+  },
+  {
+   "text": "are",
+   "start": 27.425,
+   "end": 27.564
+  },
+  {
+   "text": "roadworks",
+   "start": 27.634,
+   "end": 28.145
+  },
+  {
+   "text": "on",
+   "start": 28.203,
+   "end": 28.273
+  },
+  {
+   "text": "the",
+   "start": 28.308,
+   "end": 28.377
+  },
+  {
+   "text": "main",
+   "start": 28.412,
+   "end": 28.563
+  },
+  {
+   "text": "road.",
+   "start": 28.633,
+   "end": 29.016
+  },
+  {
+   "text": "That",
+   "start": 29.399,
+   "end": 29.585
+  },
+  {
+   "text": "explains",
+   "start": 29.631,
+   "end": 30.026
+  },
+  {
+   "text": "the",
+   "start": 30.072,
+   "end": 30.142
+  },
+  {
+   "text": "traffic,",
+   "start": 30.177,
+   "end": 30.595
+  },
+  {
+   "text": "so",
+   "start": 30.618,
+   "end": 30.734
+  },
+  {
+   "text": "rain",
+   "start": 30.85,
+   "end": 31.082
+  },
+  {
+   "text": "drops",
+   "start": 31.129,
+   "end": 31.384
+  },
+  {
+   "text": "back",
+   "start": 31.431,
+   "end": 31.582
+  },
+  {
+   "text": "to",
+   "start": 31.628,
+   "end": 31.686
+  },
+  {
+   "text": "about",
+   "start": 31.744,
+   "end": 31.93
+  },
+  {
+   "text": "25",
+   "start": 31.988,
+   "end": 32.487
+  },
+  {
+   "text": "percent.",
+   "start": 32.557,
+   "end": 34.054
+  },
+  {
+   "text": "One",
+   "start": 34.554,
+   "end": 34.833
+  },
+  {
+   "text": "cause",
+   "start": 34.867,
+   "end": 35.088
+  },
+  {
+   "text": "explaining",
+   "start": 35.123,
+   "end": 35.506
+  },
+  {
+   "text": "away",
+   "start": 35.541,
+   "end": 35.703
+  },
+  {
+   "text": "another",
+   "start": 35.75,
+   "end": 36.04
+  },
+  {
+   "text": "is",
+   "start": 36.098,
+   "end": 36.168
+  },
+  {
+   "text": "something",
+   "start": 36.214,
+   "end": 36.504
+  },
+  {
+   "text": "these",
+   "start": 36.551,
+   "end": 36.725
+  },
+  {
+   "text": "maps",
+   "start": 36.772,
+   "end": 37.027
+  },
+  {
+   "text": "handle",
+   "start": 37.073,
+   "end": 37.375
+  },
+  {
+   "text": "naturally.",
+   "start": 37.422,
+   "end": 38.687
+  },
+  {
+   "text": "This",
+   "start": 39.188,
+   "end": 39.432
+  },
+  {
+   "text": "is",
+   "start": 39.478,
+   "end": 39.56
+  },
+  {
+   "text": "a",
+   "start": 39.606,
+   "end": 39.629
+  },
+  {
+   "text": "Bayesian",
+   "start": 39.71,
+   "end": 40.117
+  },
+  {
+   "text": "network,",
+   "start": 40.175,
+   "end": 40.732
+  },
+  {
+   "text": "a",
+   "start": 40.883,
+   "end": 40.941
+  },
+  {
+   "text": "map",
+   "start": 41.057,
+   "end": 41.255
+  },
+  {
+   "text": "of",
+   "start": 41.313,
+   "end": 41.371
+  },
+  {
+   "text": "causes",
+   "start": 41.44,
+   "end": 41.87
+  },
+  {
+   "text": "where",
+   "start": 41.905,
+   "end": 42.09
+  },
+  {
+   "text": "any",
+   "start": 42.183,
+   "end": 42.45
+  },
+  {
+   "text": "clue",
+   "start": 42.52,
+   "end": 42.775
+  },
+  {
+   "text": "updates",
+   "start": 42.834,
+   "end": 43.205
+  },
+  {
+   "text": "everything",
+   "start": 43.263,
+   "end": 43.646
+  },
+  {
+   "text": "else.",
+   "start": 43.716,
+   "end": 44.122
+  },
+  {
+   "text": "So",
+   "start": 44.935,
+   "end": 45.063
+  },
+  {
+   "text": "the",
+   "start": 45.121,
+   "end": 45.19
+  },
+  {
+   "text": "organiser",
+   "start": 45.26,
+   "end": 45.736
+  },
+  {
+   "text": "skips",
+   "start": 45.806,
+   "end": 46.073
+  },
+  {
+   "text": "the",
+   "start": 46.108,
+   "end": 46.177
+  },
+  {
+   "text": "rain",
+   "start": 46.224,
+   "end": 46.398
+  },
+  {
+   "text": "tents,",
+   "start": 46.444,
+   "end": 46.793
+  },
+  {
+   "text": "and",
+   "start": 46.827,
+   "end": 46.943
+  },
+  {
+   "text": "sends",
+   "start": 47.013,
+   "end": 47.269
+  },
+  {
+   "text": "staff",
+   "start": 47.303,
+   "end": 47.594
+  },
+  {
+   "text": "to",
+   "start": 47.628,
+   "end": 47.675
+  },
+  {
+   "text": "the",
+   "start": 47.721,
+   "end": 47.791
+  },
+  {
+   "text": "car",
+   "start": 47.837,
+   "end": 47.988
+  },
+  {
+   "text": "park",
+   "start": 48.058,
+   "end": 48.255
+  },
+  {
+   "text": "instead.",
+   "start": 48.313,
+   "end": 48.987
+  }
+ ]
+}

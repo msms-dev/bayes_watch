@@ -62,6 +62,11 @@ export const videoSeconds: Record<string, number> = {
   'posterior-predictive': 46,
   'credible-intervals': 46,
   'bayesian-ab': 52,
+  'thompson-sampling': 55,
+  'bayesian-networks': 53,
+  'sampling-bias': 52,
+  'standard-error': 48,
+  'confidence-intervals': 55,
 };
 
 export const hasVideo = (id: string) => id in videoSeconds;
